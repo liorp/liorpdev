@@ -25,7 +25,6 @@ import { getCommandOutput, highlightCommand } from "./util";
 declare global {
 	interface Window {
 		klaro: { show: (arg1: undefined, arg2: boolean) => void };
-		adsbygoogle: unknown[];
 	}
 }
 
@@ -165,15 +164,6 @@ const App = () => {
 	const handleHeaderDoubleClick = () => {
 		handleMaximize();
 	};
-
-	useEffect(() => {
-		try {
-			window.adsbygoogle = window.adsbygoogle || [];
-			window.adsbygoogle.push({});
-		} catch (err) {
-			console.log(err);
-		}
-	}, []);
 
 	useEffect(() => {
 		const timer = setTimeout(() => setAnimationComplete(true), TIMING.cursor);
@@ -534,15 +524,6 @@ const App = () => {
 							</span>
 						</div>
 					</div>
-
-					<ins
-						className="adsbygoogle w-full max-w-sm mx-auto mt-8 block"
-						style={{ display: "block" }}
-						data-ad-client="ca-pub-4529248472834919"
-						data-ad-slot="6061011972"
-						data-ad-format="auto"
-						data-full-width-responsive="true"
-					/>
 
 					<div className="text-center mt-8 text-[#333] text-xs">
 						<span className="text-[#444]">{">"}</span> Crafted with{" "}
