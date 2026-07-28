@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { LIOR_ASCII } from "../const";
+import { LIOR_ASCII, skills } from "../const";
 
 export const getCommandOutput = (cmd: string): ReactNode => {
 	const trimmed = cmd.trim().toLowerCase();
@@ -66,15 +66,15 @@ export const getCommandOutput = (cmd: string): ReactNode => {
 					</div>
 					<div>
 						<span className="text-[#ffb000]">Role:</span>{" "}
-						<span className="text-[#888]">Software Engineer</span>
+						<span className="text-[#888]">CTO at Stealth</span>
 					</div>
 					<div>
 						<span className="text-[#ffb000]">Shell:</span>{" "}
-						<span className="text-[#888]">zsh 5.9</span>
+						<span className="text-[#888]">zsh 6.7</span>
 					</div>
 					<div>
 						<span className="text-[#ffb000]">Specialty:</span>{" "}
-						<span className="text-[#888]">AI Agents Manager</span>
+						<span className="text-[#888]">AI Systems & Platforms</span>
 					</div>
 					<div>
 						<span className="text-[#ffb000]">Uptime:</span>{" "}
@@ -118,20 +118,7 @@ export const getCommandOutput = (cmd: string): ReactNode => {
 	) {
 		return (
 			<div className="flex flex-wrap gap-1 mt-1">
-				{[
-					"ML/AI",
-					"LLMs",
-					"Python",
-					"TypeScript",
-					"React",
-					"Node.js",
-					"FastAPI",
-					"PostgreSQL",
-					"Redis",
-					"Docker",
-					"Kubernetes",
-					"AWS",
-				].map((skill) => (
+				{skills.map((skill) => (
 					<span key={skill} className="skill-tag">
 						{skill}
 					</span>
@@ -216,13 +203,11 @@ export const getCommandOutput = (cmd: string): ReactNode => {
 	if (trimmed === "about" || trimmed === "cat about.txt") {
 		return (
 			<div className="text-[#888]">
-				Building at the intersection of{" "}
-				<span className="text-[#00ff41]">AI</span> and{" "}
-				<span className="text-[#00ff41]">software engineering</span>.
-				<br />I specialize in scalable systems - from microservices architecture
-				to ML pipelines.
+				Building AI-native products and the platforms behind them.
+				<br />I lead technology from zero to production — setting direction,
+				building teams, and staying close to the code.
 				<br />
-				Open source contributor. Problem solver. Lifelong learner.
+				Hands-on builder. Systems thinker. Operator.
 			</div>
 		);
 	}

@@ -38,18 +38,17 @@ export const projects: Project[] = [
 ];
 
 export const skills = [
-	"ML/AI",
-	"LLMs",
+	"AI/ML",
+	"LLMs & Agents",
+	"Systems Architecture",
+	"Platform Engineering",
+	"Engineering Leadership",
+	"Product Strategy",
 	"Python",
 	"TypeScript",
-	"React",
-	"Node.js",
-	"FastAPI",
 	"PostgreSQL",
-	"Redis",
-	"Docker",
 	"Kubernetes",
-	"AWS",
+	"Cloud Infrastructure",
 ];
 
 export type SocialLink = {
