@@ -313,15 +313,17 @@ const App = () => {
 										</div>
 										<div>
 											<span className="text-[#ffb000]">Role:</span>{" "}
-											<span className="text-[#888]">Software Engineer</span>
+											<span className="text-[#888]">CTO at Stealth</span>
 										</div>
 										<div>
 											<span className="text-[#ffb000]">Shell:</span>{" "}
-											<span className="text-[#888]">zsh 5.9</span>
+											<span className="text-[#888]">zsh 6.7</span>
 										</div>
 										<div>
 											<span className="text-[#ffb000]">Specialty:</span>{" "}
-											<span className="text-[#888]">AI Agents Manager</span>
+											<span className="text-[#888]">
+												AI Systems & Platforms
+											</span>
 										</div>
 										<div>
 											<span className="text-[#ffb000]">Uptime:</span>{" "}
@@ -348,13 +350,11 @@ const App = () => {
 
 							<TerminalLine delay={TIMING.catOutput}>
 								<div className="command-output text-[#888] leading-relaxed">
-									Building at the intersection of{" "}
-									<span className="text-[#00ff41]">AI</span> and{" "}
-									<span className="text-[#00ff41]">software engineering</span>.
-									<br />I specialize in scalable systems - from microservices
-									architecture to ML pipelines.
+									Building AI-native products and the platforms behind them.
+									<br />I lead technology from zero to production — setting
+									direction, building teams, and staying close to the code.
 									<br />
-									Open source contributor. Problem solver. Lifelong learner.
+									Hands-on builder. Systems thinker. Operator.
 								</div>
 							</TerminalLine>
 
