@@ -65,9 +65,7 @@ export function Hero() {
 					<h2 className="font-app-display text-app-heading font-semibold">
 						Tag a night
 					</h2>
-					<p className="mt-1 text-app-small text-app-muted">
-						Tap nights to compare.
-					</p>
+					<p className="mt-1 text-app-small text-app-muted">Tap to compare.</p>
 
 					<fieldset className="mt-5">
 						<legend className="sr-only">Tag</legend>
@@ -110,7 +108,9 @@ export function Hero() {
 								aria-label={`Week ${Math.floor(i / 7) + 1}, ${weekdays[i % 7]}: ${night.deep} minutes deep. ${tag.name}`}
 								onClick={() => toggle(i)}
 							>
-								<span className="sr-only">{night.deep}</span>
+								<span className="dw-minutes" aria-hidden="true">
+									{night.deep}
+								</span>
 								<span
 									className="dw-bar"
 									style={{

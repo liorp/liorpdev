@@ -4,22 +4,20 @@ export type Stage = "Awake" | "REM" | "Core" | "Deep";
 export type Segment = { stage: Stage; start: number; end: number };
 // Authored illustrative night, 23:00–06:30. No recorded user data.
 export const night: Segment[] = [
-	{ stage: "Awake", start: 0, end: 20 },
-	{ stage: "Core", start: 20, end: 45 },
+	{ stage: "Awake", start: 0, end: 8 },
+	{ stage: "Core", start: 8, end: 45 },
 	{ stage: "Deep", start: 45, end: 95 },
 	{ stage: "Core", start: 95, end: 120 },
 	{ stage: "REM", start: 120, end: 145 },
-	{ stage: "Awake", start: 145, end: 160 },
-	{ stage: "Core", start: 160, end: 185 },
+	{ stage: "Awake", start: 145, end: 153 },
+	{ stage: "Core", start: 153, end: 185 },
 	{ stage: "Deep", start: 185, end: 217 },
 	{ stage: "Core", start: 217, end: 250 },
 	{ stage: "REM", start: 250, end: 280 },
-	{ stage: "Core", start: 280, end: 325 },
-	{ stage: "Awake", start: 325, end: 340 },
-	{ stage: "Core", start: 340, end: 382 },
+	{ stage: "Core", start: 280, end: 382 },
 	{ stage: "REM", start: 382, end: 427 },
-	{ stage: "Core", start: 427, end: 440 },
-	{ stage: "Awake", start: 440, end: 450 },
+	{ stage: "Core", start: 427, end: 442 },
+	{ stage: "Awake", start: 442, end: 450 },
 ];
 export const totalMinutes = night.at(-1)?.end ?? 0;
 export const stageMinutes = (stage: Stage, until = totalMinutes) =>
