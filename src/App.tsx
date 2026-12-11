@@ -1,14 +1,14 @@
 import { useEffect, useRef, useState } from "react";
 import {
-	AppsListing,
 	AsciiArt,
 	CommandLine,
+	Listing,
 	MatrixRain,
-	ProjectEntry,
 	SkillTag,
 	TerminalLine,
 } from "./component";
 import {
+	apps,
 	CMD_APPS,
 	CMD_CAT,
 	CMD_CONNECT,
@@ -297,7 +297,7 @@ const App = () => {
 								onClick={handleMaximize}
 								aria-label="Maximize"
 							/>
-							<div className="terminal-title">
+							<div className="terminal-title max-md:pr-[52px]">
 								lior@dev:~ -- bash -- {terminalSize.cols}x{terminalSize.rows}
 							</div>
 						</div>
@@ -416,25 +416,9 @@ const App = () => {
 								cursorUntil={TIMING.projectsOutput}
 							/>
 
-							<div className="command-output grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-1">
-								{projects.map((project, index) => (
-									<ProjectEntry
-										key={project.name}
-										name={project.name}
-										description={project.description}
-										url={project.url}
-										icon={project.icon}
-										delay={TIMING.projectsOutput + index * 50}
-									/>
-								))}
-								<ProjectEntry
-									name="analytics"
-									description="Privacy preferences - manage your data settings"
-									icon="/project-icons/analytics.png"
-									onClick={() => window.klaro?.show(undefined, true)}
-									delay={TIMING.projectsOutput + projects.length * 50}
-								/>
-							</div>
+							<TerminalLine delay={TIMING.projectsOutput}>
+								<Listing entries={projects} />
+							</TerminalLine>
 
 							<CommandLine
 								command={CMD_APPS}
@@ -445,7 +429,7 @@ const App = () => {
 							/>
 
 							<TerminalLine delay={TIMING.appsOutput}>
-								<AppsListing />
+								<Listing entries={apps} />
 							</TerminalLine>
 
 							<CommandLine

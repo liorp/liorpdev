@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import { AppsListing } from "../component";
-import { LIOR_ASCII, skills } from "../const";
+import { Listing } from "../component";
+import { apps, LIOR_ASCII, projects, skills } from "../const";
 
 export const getCommandOutput = (cmd: string): ReactNode => {
 	const trimmed = cmd.trim().toLowerCase();
@@ -136,30 +136,7 @@ export const getCommandOutput = (cmd: string): ReactNode => {
 		trimmed === "ls -la ./projects/" ||
 		trimmed === "ls -la projects/"
 	) {
-		return (
-			<div className="text-[#888] mt-1">
-				<div>
-					<span className="text-[#00ff41]">blog</span> - Tech & AI thoughts -
-					deep dives into software engineering
-				</div>
-				<div>
-					<span className="text-[#00ff41]">milan</span> - Hebrew word game -
-					daily puzzle challenge
-				</div>
-				<div>
-					<span className="text-[#00ff41]">hzi</span> - Smart electricity
-					calculator - optimize your energy usage
-				</div>
-				<div>
-					<span className="text-[#00ff41]">fireplace</span> - Retirement
-					location finder - discover your ideal destination
-				</div>
-				<div>
-					<span className="text-[#00ff41]">cmprsr</span> - Learn compression
-					algorithms - interactive visualizations
-				</div>
-			</div>
-		);
+		return <Listing entries={projects} />;
 	}
 
 	if (
@@ -168,7 +145,7 @@ export const getCommandOutput = (cmd: string): ReactNode => {
 		trimmed === "ls -la ~/apps" ||
 		trimmed === "ls -la ~/apps/"
 	) {
-		return <AppsListing />;
+		return <Listing entries={apps} />;
 	}
 
 	if (

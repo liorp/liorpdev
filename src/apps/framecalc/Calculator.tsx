@@ -1,4 +1,4 @@
-import type { ReactNode, Ref } from "react";
+import { type ReactNode, type Ref, useRef } from "react";
 import { cn } from "@/lib/utils";
 import {
 	clearsAll,
@@ -37,6 +37,10 @@ export function Readout({
 	const settled = entryIsEmpty(engine.entry) || engine.entry.recalled !== null;
 	const approximate = settled && value !== null && isApproximate(value, prefs);
 	const chips = value ? conversions(value, prefs) : [];
+	// With no value to convert, the last chips stay in place and fade out.
+	const lastChips = useRef(chips);
+	if (chips.length > 0) lastChips.current = chips;
+	const noChips = chips.length === 0;
 	const recent = lines.slice(-2);
 
 	const adopt = (id: string) => {
@@ -113,14 +117,24 @@ export function Readout({
 							≈
 						</span>
 					)}
-					<span aria-hidden="true" data-readout>
+					<span
+						aria-hidden="true"
+						data-readout
+						className={cn(engine.justEvaluated && settled && "oc-result")}
+					>
 						{text}
 					</span>
 				</output>
 			</div>
 
-			<div className="oc-chips mt-2 flex h-9 gap-2 overflow-x-auto">
-				{chips.map((chip, i) => (
+			<div
+				className={cn(
+					"oc-chips mt-2 flex h-9 gap-2 overflow-x-auto",
+					noChips && "is-empty",
+				)}
+				inert={noChips}
+			>
+				{lastChips.current.map((chip, i) => (
 					<button
 						key={chip.id}
 						type="button"
