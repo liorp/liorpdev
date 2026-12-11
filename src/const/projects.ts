@@ -70,8 +70,8 @@ export const apps: Project[] = [
 	{
 		name: "Offcut",
 		description: "A feet, inch and fraction calculator for builders.",
-		url: "/framecalc/",
-		icon: "/framecalc/icon.png",
+		url: "/offcut/",
+		icon: "/offcut/icon.png",
 	},
 	{
 		name: "Cashout",
