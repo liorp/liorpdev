@@ -77,7 +77,6 @@ export function CuecardPage() {
 				<PriceTable
 					app={app}
 					theme={glass}
-					intro="Buy Pro once, or subscribe monthly or yearly. Remove Ads is a separate one-time purchase."
 					className="border-t border-app-line"
 				/>
 				<Support app={app} theme={paper} className="cue-on-paper" />

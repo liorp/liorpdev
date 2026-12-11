@@ -35,17 +35,17 @@ export const GAME = {
 	MEDIUM_UNLOCK_TIME: 8000,
 	FAST_UNLOCK_TIME: 20000,
 	ENEMY_TRACKING_DURATION: 1000,
-	ENEMY_MAX_LIFETIME: 10000,
+	ENEMY_MAX_DURATION: 10000,
 	BOOSTER_RADIUS: 28,
 	BOOSTER_SPAWN_INTERVAL: 8000,
-	BOOSTER_LIFETIME: 5000,
+	BOOSTER_DURATION: 5000,
 	BOOSTER_PLUS_POINTS: 10,
 	BOOSTER_SHIELD_DURATION: 3000,
 	BOOSTER_MULTIPLIER_DURATION: 5000,
 	BOOSTER_MULTIPLIER_VALUE: 3,
 	DEBUFF_RADIUS: 28,
 	DEBUFF_SPAWN_INTERVAL: 12000,
-	DEBUFF_LIFETIME: 5000,
+	DEBUFF_DURATION: 5000,
 	DEBUFF_UNLOCK_TIME: 30000,
 	DEBUFF_ENLARGE_DURATION: 3000,
 	DEBUFF_ENLARGE_SCALE: 1.2,
@@ -456,9 +456,9 @@ export function step(run: Run, dt: number, random: Random = Math.random) {
 		run.debuff = { ...at, id: random(), kind: "enlarge", born: time };
 		run.lastDebuff = time;
 	}
-	if (run.booster && time - run.booster.born > GAME.BOOSTER_LIFETIME)
+	if (run.booster && time - run.booster.born > GAME.BOOSTER_DURATION)
 		run.booster = null;
-	if (run.debuff && time - run.debuff.born > GAME.DEBUFF_LIFETIME)
+	if (run.debuff && time - run.debuff.born > GAME.DEBUFF_DURATION)
 		run.debuff = null;
 
 	// 4. Move. A shape follows the player for a second, then keeps its heading.
@@ -481,7 +481,7 @@ export function step(run: Run, dt: number, random: Random = Math.random) {
 			e.x <= run.w + enemyRadius &&
 			e.y >= -enemyRadius &&
 			e.y <= run.h + enemyRadius &&
-			time - e.born <= GAME.ENEMY_MAX_LIFETIME,
+			time - e.born <= GAME.ENEMY_MAX_DURATION,
 	);
 
 	// 5. Score every shape that left the field.

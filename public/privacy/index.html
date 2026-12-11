@@ -114,7 +114,7 @@ li{margin:4px 0}
 <li>Analytics: the app uses Google Analytics for Firebase to count a few named actions. These are the screen viewed, a finished calculation or tool result, a paywall view and its layout, a purchase and its plan, a watched rewarded ad, a share, and a rating prompt. Events do not include the numbers you type, your results or the names you give saved results.</li>
 <li>Firebase also records app sessions, device and app information and a random app-instance ID. It derives approximate location from your IP address.</li>
 <li>Firebase Remote Config downloads settings such as ad limits and the paywall layout. It uses the same Firebase installation ID and sends none of your content.</li>
-<li>Apple handles purchases (Pro Lifetime, Pro Yearly, Pro Monthly, Remove Ads) through StoreKit. We do not receive your payment details. There is no purchase server.</li>
+<li>RevenueCat manages purchases and restores through Apple In-App Purchase on iOS and Google Play Billing on Android (Pro Yearly, Pro Monthly and Remove Ads). RevenueCat receives an anonymous app user identifier and purchase information. We do not receive your payment details.</li>
 <li>The app does not use location services, the camera, the microphone, contacts or photos.</li>
 </ul>
 
@@ -126,7 +126,7 @@ li{margin:4px 0}
 <li>Analytics: Cashout uses Google Analytics for Firebase. It counts a few actions: a shift was saved, a backup or CSV was shared, the Pro screen was opened, a rewarded ad was watched, a rating prompt was shown, and purchases. It also records app opens, screen views, your plan type, device and app version, and approximate location from your IP address. Events never contain amounts, wages, hours, job names, notes or dates. It is not used for advertising.</li>
 <li>Remote Config: Cashout uses Firebase Remote Config to adjust settings such as how often ads appear. It uses the same Firebase installation identifier as Analytics.</li>
 <li>Advertising: the free version shows Google AdMob ads. These are a banner, a full-screen ad at most once a day after you save a shift, and an optional ad you can watch to open Insights for 24 hours. Where the law requires it, Cashout first shows Google's consent form. iOS then asks for tracking permission, which you can decline. If you decline, the app cannot read your device's advertising identifier. AdMob may still collect device information, ad interactions, approximate location and diagnostics. Google uses these to serve and measure ads and to prevent fraud. Change your choice in Settings, under Privacy Choices, or in iOS Settings.</li>
-<li>Purchases go through Apple. Cashout uses RevenueCat to check what you bought. RevenueCat receives your purchase history under a random ID it creates; it does not get your name, email or Apple Account. Cashout Pro and Remove Ads turn off ads. With either one, the ads SDK does not start.</li>
+<li>Purchases go through Apple. Cuecard sees only which products you own.</li>
 <li>Cashout has no crash reporting service of its own. It does not access precise location, camera, microphone, photos or contacts.</li>
 </ul>
 
@@ -162,7 +162,7 @@ li{margin:4px 0}
 <li>Analytics: the app uses Google Analytics for Firebase to count a few actions (finishing a save, sharing, viewing the Pro screen, unlocking a feature with an ad, purchases, screens viewed) and your plan (free, Remove Ads or Pro) together with device, app-version and approximate-location information derived from IP address and a random app-instance ID. It never sends coordinates, addresses, names, notes, areas or lengths. Analytics data is not linked to your identity.</li>
 <li>Remote Config: the app downloads settings from Google Firebase Remote Config (for example how often ads may appear, or which Pro screen layout to show). The request uses the same random Firebase installation ID as Analytics and carries no measurement data.</li>
 <li>Advertising: the free version shows a Google AdMob banner on the Saved list, at most a few full-screen ads a day after you finish saving or sharing, and an optional rewarded ad you choose to watch to use a Pro feature once. Before any ad is requested, the app shows Google's consent form where required (for example in the EEA, the UK and Switzerland) and then Apple's App Tracking Transparency prompt. If you decline tracking, the app doesn't access your device's advertising identifier (IDFA). AdMob may still collect device and usage information to serve and measure ads and prevent fraud, as described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. You can change your choice in Settings › Privacy choices.</li>
-<li>Purchases (Remove Ads, Pro Monthly, Pro Yearly, Pro Lifetime) are processed by Apple. Pro and Remove Ads remove all ads. The ads SDK does not start for those users.</li>
+<li>Purchases (Remove Ads, Pro Monthly, Pro Yearly) are processed by Apple. RevenueCat receives your purchase history under a random ID, to know which purchases are active; it has no name or email. Pro and Remove Ads remove all ads. The ads SDK does not start for those users.</li>
 </ul>
 
 <h2 id="deepwave">DeepWave: Deep Sleep Trends</h2>

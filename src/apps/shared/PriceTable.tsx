@@ -14,7 +14,7 @@ type Props = {
 
 /**
  * Section 5 of every page (id="price"). Prices come from pricing.json through data.gen.ts.
- * Lifetime is the featured option when the app sells it. For a custom layout, build on
+ * Pro Yearly is the featured subscription. For a custom layout, build on
  * priceRows(app) and keep its labels, prices and notes.
  */
 export function PriceTable({
@@ -25,8 +25,6 @@ export function PriceTable({
 	className,
 }: Props) {
 	const rows = priceRows(app);
-	const hero = rows.find((row) => row.hero);
-	const rest = rows.filter((row) => !row.hero);
 	return (
 		<Section
 			id="price"
@@ -35,42 +33,62 @@ export function PriceTable({
 			intro={intro}
 			className={className}
 		>
-			<div
-				className={cn(
-					"grid items-start gap-app-gap",
-					hero && "lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]",
-				)}
-			>
-				{hero && (
-					<div className="rounded-app-lg bg-app-accent p-8 text-app-on-accent">
-						<h3 className="font-app-display text-app-heading font-semibold">
-							{hero.label}
-						</h3>
-						<p className="mt-3 font-app-display text-app-title font-bold">
-							{hero.price}
-						</p>
-						<p className="mt-2 text-app-body">{hero.note}</p>
-					</div>
-				)}
-				<dl className="divide-y divide-app-line border-y border-app-line">
-					{rest.map((row) => (
+			{hasPro(app) ? (
+				<dl className="grid grid-cols-2 gap-6 lg:grid-cols-4 lg:gap-8">
+					{rows.map((row) => (
 						<div
 							key={row.id}
-							className="grid grid-cols-[1fr_auto] gap-x-6 gap-y-1 py-4"
+							className={cn(
+								"border-t border-app-line pt-4",
+								row.hero && "border-app-accent",
+							)}
 						>
-							<dt className="font-app-display text-app-body font-semibold">
+							<dt
+								className={cn(
+									"text-app-small text-app-muted",
+									row.hero && "font-semibold text-app-text",
+								)}
+							>
 								{row.label}
 							</dt>
-							<dd className="text-right text-app-body font-semibold tabular-nums">
+							<dd className="mt-2 font-app-display text-[clamp(1rem,1.6vw,1.8rem)] tabular-nums">
 								{row.price}
 							</dd>
-							<dd className="col-span-2 text-app-small text-app-muted">
-								{row.note}
-							</dd>
+							{row.id === "removeAds" && (
+								<dd className="mt-1 text-app-small text-app-muted">
+									One-time purchase
+								</dd>
+							)}
+							{row.hero && (
+								<dd className="mt-1 text-app-small text-app-muted">
+									{row.note}
+								</dd>
+							)}
 						</div>
 					))}
 				</dl>
-			</div>
+			) : (
+				<div className="grid items-start gap-app-gap">
+					<dl className="divide-y divide-app-line border-y border-app-line">
+						{rows.map((row) => (
+							<div
+								key={row.id}
+								className="grid grid-cols-[1fr_auto] gap-x-6 gap-y-1 py-4"
+							>
+								<dt className="font-app-display text-app-body font-semibold">
+									{row.label}
+								</dt>
+								<dd className="text-right text-app-body font-semibold tabular-nums">
+									{row.price}
+								</dd>
+								<dd className="col-span-2 text-app-small text-app-muted">
+									{row.note}
+								</dd>
+							</div>
+						))}
+					</dl>
+				</div>
+			)}
 			<p className="mt-6 max-w-app-text text-app-small text-app-muted">
 				US prices. The app shows your local price before you buy.
 				{hasPro(app) && " Pro and Remove Ads both turn ads off."}

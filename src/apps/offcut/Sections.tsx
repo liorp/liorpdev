@@ -5,7 +5,6 @@ import {
 	type Screenshot,
 	Section,
 	themed,
-	usd,
 } from "../shared";
 import { app, birch, graphite } from "./theme";
 
@@ -167,17 +166,6 @@ export function Features() {
 							</li>
 						))}
 					</ul>
-					{app.prices.lifetime != null && (
-						<p className="mt-8 text-app-body text-app-muted">
-							Pro Lifetime is {usd(app.prices.lifetime)}, paid once.{" "}
-							<a
-								href="#price"
-								className="font-semibold text-app-text underline underline-offset-4"
-							>
-								See all prices
-							</a>
-						</p>
-					)}
 				</div>
 				<div className="flex items-start justify-center gap-4 sm:gap-6">
 					<figure className="w-1/2 max-w-[13rem] lg:w-[13rem]">
