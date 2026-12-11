@@ -18,7 +18,7 @@ const describe = ({ name, url }: Project) => {
 // shows the permission, owner, group and date columns. A narrow one keeps the
 // icon and names, with the description on the next line. The two name columns
 // have fixed minimum widths so that every listing lines up with the others:
-// `framecalc/` is 10ch, and both columns together fit `agent-course.liorp.dev`.
+// `heatcheck/` is 10ch, and both columns together fit `agent-course.liorp.dev`.
 export const Listing = ({ entries }: { entries: Project[] }) => {
 	const date = new Date().toLocaleDateString("en-US", {
 		month: "short",

@@ -1,6 +1,6 @@
 // Checks this port against the values in Offcut's own unit tests
-// (~/Web/apps/framecalc/Tests: RationalTests, MeasureTests, EntryEngineTests).
-// Run: bun src/apps/framecalc/calc/check.ts
+// (~/Web/apps/offcut/Tests: RationalTests, MeasureTests, EntryEngineTests).
+// Run: bun src/apps/offcut/calc/check.ts
 import {
 	type Engine,
 	expressionText,

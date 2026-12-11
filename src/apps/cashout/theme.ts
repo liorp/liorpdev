@@ -1,13 +1,13 @@
 import { apps, pairings, type Theme } from "../shared";
 
-export const app = apps.tiplog;
+export const app = apps.cashout;
 
 /**
  * The page is a guest check on a green counter, the same picture as the app icon: cream paper,
  * ledger-green ink, a gold coin. Two themes share one set of fonts.
  *
  * Besley is a Clarendon, the face of printed checks and ledgers. It is not one of the shared
- * pairings, so its file is self-hosted in ./fonts and declared in tiplog.css.
+ * pairings, so its file is self-hosted in ./fonts and declared in cashout.css.
  */
 const fonts = {
 	display: '"Besley Variable", ui-serif, Georgia, "Times New Roman", serif',

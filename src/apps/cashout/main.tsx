@@ -1,11 +1,11 @@
-// Entry for /tiplog/ (loaded by /tiplog/index.html).
+// Entry for /cashout/ (loaded by /cashout/index.html).
 import "../shared/app.css";
 // Archivo for text and Martian Mono for typed figures, both self-hosted. Besley, the display
-// face, is declared in tiplog.css from ./fonts.
+// face, is declared in cashout.css from ./fonts.
 import "@fontsource-variable/archivo";
 import "@fontsource-variable/martian-mono";
-import "./tiplog.css";
+import "./cashout.css";
 import { mount } from "../shared";
-import { TiplogPage } from "./TiplogPage";
+import { CashoutPage } from "./CashoutPage";
 
-mount(<TiplogPage />);
+mount(<CashoutPage />);

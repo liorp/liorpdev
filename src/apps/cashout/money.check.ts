@@ -1,7 +1,7 @@
 /**
  * Checks money.ts against the expected values in the app's own unit tests
- * (~/Web/apps/tiplog/Tests/MoneyTests.swift and AggregationTests.swift) and against the
- * figures in the app's screenshots. Run it with: bun src/apps/tiplog/money.check.ts
+ * (~/Web/apps/cashout/Tests/MoneyTests.swift and AggregationTests.swift) and against the
+ * figures in the app's screenshots. Run it with: bun src/apps/cashout/money.check.ts
  */
 import { defaults, weekSoFar } from "./example";
 import {
@@ -146,7 +146,7 @@ check('reject "12.3.4"', parsed("12.3.4"), null);
 check('reject "1-2"', parsed("1-2"), null);
 check('reject "1,23,4"', parsed("1,23,4"), null);
 
-// The app's screenshots (public/tiplog/s1.jpg to s3.jpg): the week of Dec 6 to Dec 12, 2026.
+// The app's screenshots (public/cashout/s1.jpg to s3.jpg): the week of Dec 6 to Dec 12, 2026.
 const fields = (v: typeof defaults): Shift =>
 	shift(v.hours, v.wage, v.cash, v.card, v.tipOut);
 const tonight = fields(defaults);

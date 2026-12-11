@@ -1,3 +1,35 @@
 {
-	"bunVersion": "1.x"
+	"bunVersion": "1.x",
+	"redirects": [
+		{
+			"source": "/tiplog",
+			"destination": "/cashout",
+			"permanent": true
+		},
+		{
+			"source": "/tiplog/",
+			"destination": "/cashout/",
+			"permanent": true
+		},
+		{
+			"source": "/tiplog/:path+",
+			"destination": "/cashout/:path+",
+			"permanent": true
+		},
+		{
+			"source": "/framecalc",
+			"destination": "/offcut",
+			"permanent": true
+		},
+		{
+			"source": "/framecalc/",
+			"destination": "/offcut/",
+			"permanent": true
+		},
+		{
+			"source": "/framecalc/:path+",
+			"destination": "/offcut/:path+",
+			"permanent": true
+		}
+	]
 }

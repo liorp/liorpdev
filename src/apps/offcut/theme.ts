@@ -1,6 +1,6 @@
 import { apps, type Theme } from "../shared";
 
-export const app = apps.framecalc;
+export const app = apps.offcut;
 
 // The app's own colors (App/UI/Theme.swift and the icon): chalk-line blue, tape-measure amber,
 // graphite keys, birch paper.

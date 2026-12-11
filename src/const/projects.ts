@@ -70,14 +70,14 @@ export const apps: Project[] = [
 	{
 		name: "Offcut",
 		description: "A feet, inch and fraction calculator for builders.",
-		url: "/framecalc/",
-		icon: "/framecalc/icon.png",
+		url: "/offcut/",
+		icon: "/offcut/icon.png",
 	},
 	{
 		name: "Cashout",
 		description: "A tip log for servers that shows what you earn per hour.",
-		url: "/tiplog/",
-		icon: "/tiplog/icon.png",
+		url: "/cashout/",
+		icon: "/cashout/icon.png",
 	},
 	{
 		name: "HeatCheck",

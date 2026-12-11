@@ -1,5 +1,5 @@
 /**
- * The example on the check is the week in the app's own screenshots (public/tiplog/s1.jpg to
+ * The example on the check is the week in the app's own screenshots (public/cashout/s1.jpg to
  * s3.jpg): Dec 6 to Dec 12, 2026, two jobs. Friday is the shift the visitor edits. The four
  * earlier shifts are fixed and add up to the totals card in s1.jpg ($487.58, 26.5 h, $18.40/h).
  */

@@ -16,7 +16,7 @@ import {
 import { ShiftCheck } from "./ShiftCheck";
 import { app, felt, paper } from "./theme";
 
-// public/tiplog/s1.jpg to s4.jpg: shifts and totals, the Log Shift sheet, calendar, Insights.
+// public/cashout/s1.jpg to s4.jpg: shifts and totals, the Log Shift sheet, calendar, Insights.
 const [totalsShot, logShot, calendarShot, insightsShot] = app.screenshots;
 
 // How it works. The wording is the store listing's and the app's support text.
@@ -131,7 +131,7 @@ function FeatureList({
 	);
 }
 
-export function TiplogPage() {
+export function CashoutPage() {
 	return (
 		<Page theme={felt} className="tl-page">
 			{/* 1. Top bar */}
