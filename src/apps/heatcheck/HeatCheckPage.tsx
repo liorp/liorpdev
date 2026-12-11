@@ -246,12 +246,7 @@ export function HeatCheckPage() {
 					</div>
 				</Section>
 
-				<PriceTable
-					app={app}
-					theme={theme}
-					intro="Buy Pro once, or subscribe by month or year."
-					className="bg-app-surface"
-				/>
+				<PriceTable app={app} theme={theme} className="bg-app-surface" />
 
 				<Support app={app} theme={theme} />
 			</main>

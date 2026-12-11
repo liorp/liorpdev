@@ -13,7 +13,7 @@ import {
 import { app, theme } from "./theme";
 
 const stages: Stage[] = ["Awake", "REM", "Core", "Deep"];
-const ink = ["#B6AACA", "#BAACF9", "#7999D9", "#9CB5FF"];
+const ink = ["#B6AACA", "#B9A0EE", "#759BE3", "#D3E3FF"];
 
 export function Night() {
 	const root = useRef<HTMLDivElement>(null);
@@ -48,7 +48,7 @@ export function Night() {
 			ctx.clearRect(0, 0, width, height);
 			// Sparse fixed stars keep the sky still while the night moves.
 			for (let i = 0; i < 42; i++) {
-				ctx.fillStyle = `rgba(185,203,255,${0.12 + (i % 4) * 0.08})`;
+				ctx.fillStyle = `rgba(185,203,255,${0.035 + (i % 4) * 0.015})`;
 				ctx.fillRect((i * 137.3) % width, (i * 73.7) % height, 1, 1);
 			}
 			stages.forEach((stage, i) => {
@@ -62,18 +62,19 @@ export function Night() {
 				ctx.fillStyle = ink[i];
 				ctx.fillText(stage, 0, y(stage) + 4);
 			});
-			const glow = ctx.createLinearGradient(0, y("Deep") - 28, 0, height);
-			glow.addColorStop(0, "#7f9bff00");
-			glow.addColorStop(0.5, "#7f9bff18");
-			glow.addColorStop(1, "#7f9bff00");
-			ctx.fillStyle = glow;
-			ctx.fillRect(60, y("Deep") - 28, width - 80, 70);
+			const fill = ctx.createLinearGradient(0, y("Awake"), 0, height - 24);
+			fill.addColorStop(0, "#9B7DEB03");
+			fill.addColorStop(0.45, "#7B8EEF15");
+			fill.addColorStop(0.8, "#628CFF45");
+			fill.addColorStop(1, "#7DA6FF90");
 			night.forEach((s, i) => {
 				if (s.start >= minute) return;
 				ctx.strokeStyle = ink[stages.indexOf(s.stage)];
-				ctx.lineWidth = s.stage === "Deep" ? 4 : 2;
+				ctx.lineWidth = s.stage === "Deep" ? 6 : 3;
+				ctx.lineJoin = "round";
+				ctx.lineCap = "round";
 				ctx.shadowColor = ctx.strokeStyle;
-				ctx.shadowBlur = s.stage === "Deep" ? 18 : 5;
+				ctx.shadowBlur = s.stage === "Deep" ? 26 : 10;
 				ctx.beginPath();
 				const prev = night[i - 1];
 				if (prev) {
@@ -92,6 +93,12 @@ export function Night() {
 					y(s.stage),
 				);
 				ctx.stroke();
+				ctx.shadowBlur = 0;
+				ctx.lineTo(x(Math.min(s.end, minute)), height - 24);
+				ctx.lineTo(x(s.start), height - 24);
+				ctx.closePath();
+				ctx.fillStyle = fill;
+				ctx.fill();
 			});
 			ctx.shadowBlur = 0;
 			// The chips depict scheduled windows from history, as core/src/messages.rs does.
@@ -102,14 +109,31 @@ export function Night() {
 				if (minute < m) continue;
 				const cx = Math.min(width - 96, Math.max(63, x(m) - 20));
 				ctx.globalAlpha = Math.min(1, (minute - m) / 12);
-				ctx.fillStyle = "#222E4C";
+				const elapsed = Math.min(1, p / 0.76) * totalMinutes - m;
+				const pulse =
+					!media.matches &&
+					cursor.current == null &&
+					elapsed > 0 &&
+					elapsed < 36
+						? Math.sin((elapsed / 36) * Math.PI)
+						: 0;
+				ctx.shadowColor = "#B8CEFF";
+				ctx.shadowBlur = pulse * 24;
+				ctx.fillStyle = `rgba(${34 + pulse * 36},${46 + pulse * 42},${76 + pulse * 60},1)`;
 				ctx.beginPath();
-				ctx.roundRect(cx, y(stage) - 32, 92, 24, 12);
+				ctx.roundRect(
+					cx - pulse * 3,
+					y(stage) - 32 - pulse * 2,
+					92 + pulse * 6,
+					24 + pulse * 4,
+					12,
+				);
 				ctx.fill();
 				ctx.fillStyle = "#E3E9FF";
 				ctx.font = "12px Figtree Variable, sans-serif";
 				ctx.fillText("Your words", cx + 15, y(stage) - 16);
 				ctx.globalAlpha = 1;
+				ctx.shadowBlur = 0;
 			}
 			ctx.strokeStyle = "#C9D7FF88";
 			ctx.lineWidth = 1;
@@ -117,31 +141,27 @@ export function Night() {
 			ctx.moveTo(x(minute), 16);
 			ctx.lineTo(x(minute), height - 24);
 			ctx.stroke();
+			if (!media.matches && p < 0.76 && cursor.current == null) {
+				const headY = y(stageAt(minute));
+				const highlight = ctx.createRadialGradient(
+					x(minute),
+					headY,
+					0,
+					x(minute),
+					headY,
+					40,
+				);
+				highlight.addColorStop(0, "#D3E3FF99");
+				highlight.addColorStop(0.3, "#9CB5FF38");
+				highlight.addColorStop(1, "#9CB5FF00");
+				ctx.fillStyle = highlight;
+				ctx.fillRect(x(minute) - 40, headY - 40, 80, 80);
+			}
 			ctx.fillStyle = "#F2F5F9";
 			ctx.beginPath();
 			ctx.arc(x(minute), y(stageAt(minute)), 4, 0, Math.PI * 2);
 			ctx.fill();
 			const filledScore = score * Math.min(1, Math.max(0, (p - 0.76) / 0.2));
-			const ring = host.querySelector<HTMLCanvasElement>(".dw-score-ring");
-			const ringCtx = ring?.getContext("2d");
-			if (ringCtx) {
-				ringCtx.clearRect(0, 0, 100, 100);
-				ringCtx.lineWidth = 5;
-				ringCtx.strokeStyle = "#2A3446";
-				ringCtx.beginPath();
-				ringCtx.arc(50, 50, 43, 0, Math.PI * 2);
-				ringCtx.stroke();
-				ringCtx.strokeStyle = "#9CB5FF";
-				ringCtx.beginPath();
-				ringCtx.arc(
-					50,
-					50,
-					43,
-					-Math.PI / 2,
-					-Math.PI / 2 + (filledScore / 100) * Math.PI * 2,
-				);
-				ringCtx.stroke();
-			}
 			setReadout({
 				minute: Math.round(minute),
 				deep: Math.round(stageMinutes("Deep", minute)),
@@ -194,7 +214,7 @@ export function Night() {
 		cursor.current = Math.max(0, Math.min(totalMinutes, minute));
 		root.current?.dispatchEvent(new Event("night-scrub"));
 	};
-	const label = `Illustrative night, 23:00 to 06:30. ${stageMinutes("Deep")} minutes deep sleep. Repeated for 14 nights: sleep score ${score}, sleep age ${age.ready ? age.label : "unavailable"}. Message windows scheduled from past nights. Use arrow keys to explore.`;
+	const label = `Illustrative night, ${clock(0)} to ${clock(totalMinutes)}. ${stageMinutes("Deep")} minutes deep sleep. Repeated for 14 nights: sleep score ${score}, sleep age ${age.ready ? age.label : "unavailable"}. Message windows scheduled from past nights. Use arrow keys to explore.`;
 	return (
 		<section className="dw-night-hero">
 			<div className="dw-head mx-auto max-w-app px-app-gutter">
@@ -204,7 +224,7 @@ export function Night() {
 					<span>In focus.</span>
 				</h1>
 				<div>
-					<p>See your watch’s sleep stages and play your words overnight.</p>
+					<p>See sleep stages. Play your words overnight.</p>
 					<StoreButton app={app} theme={theme} />
 				</div>
 			</div>
@@ -221,13 +241,6 @@ export function Night() {
 						<span>Deep sleep</span>
 					</div>
 					<div className="dw-score">
-						<canvas
-							className="dw-score-ring"
-							width="100"
-							height="100"
-							aria-hidden="true"
-							tabIndex={-1}
-						/>
 						<strong>{readout.score}</strong>
 						<span>14-night score</span>
 					</div>
@@ -280,11 +293,11 @@ export function Night() {
 					/>
 				</div>
 				<div className="dw-time">
-					<span>23:00</span>
+					<span>{clock(0)}</span>
 					<output>
 						{clock(readout.minute)} · {stageAt(readout.minute)}
 					</output>
-					<span>06:30</span>
+					<span>{clock(totalMinutes)}</span>
 				</div>
 			</div>
 		</section>

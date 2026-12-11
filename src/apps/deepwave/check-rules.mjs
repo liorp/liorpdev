@@ -1,5 +1,5 @@
 // Runs the DeepWave core's own test values (core/tests/statistics.rs) against the page's port.
-// node --experimental-strip-types src/apps/deepwave/check-rules.mjs
+// bun src/apps/deepwave/check-rules.mjs
 import assert from "node:assert/strict";
 import { compareValues, duration, median } from "./rules.ts";
 
@@ -91,6 +91,9 @@ assert.equal(stageMinutes("Deep", 0), 0);
 assert.equal(stageAt(95), "Core");
 assert.equal(clock(0), "23:00");
 assert.equal(clock(450), "06:30");
-assert.equal(score, 93);
-assert.equal(age.label, "69");
-console.log("hero: 41 checks passed (including every segment boundary)");
+assert.equal(score, 94);
+assert.equal(stageMinutes("Awake"), 24);
+assert.ok(stageMinutes("Deep") >= 80 && stageMinutes("Deep") <= 100);
+assert.equal(age.label, "32");
+near(age.awakePercent, (34 / 460) * 100);
+console.log("hero: contiguous night, stage totals, score and age passed");

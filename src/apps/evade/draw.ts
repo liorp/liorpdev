@@ -78,7 +78,7 @@ export function drawShape(
 
 function drawEnemy(ctx: Ctx, e: Enemy, time: number, scale: number, dim = 1) {
 	const age = time - e.born;
-	const ttl = Math.max(0, 1 - age / GAME.ENEMY_MAX_LIFETIME);
+	const ttl = Math.max(0, 1 - age / GAME.ENEMY_MAX_DURATION);
 	const fadeIn = Math.min(1, age / 200);
 	const fadeOut = ttl < 0.025 ? ttl / 0.025 : 1;
 	drawShape(
@@ -105,10 +105,10 @@ function roundRect(
 }
 
 function drawPickup(ctx: Ctx, p: Pickup, time: number, scale: number, dim = 1) {
-	const lifetime =
-		p.kind === "enlarge" ? GAME.DEBUFF_LIFETIME : GAME.BOOSTER_LIFETIME;
+	const duration =
+		p.kind === "enlarge" ? GAME.DEBUFF_DURATION : GAME.BOOSTER_DURATION;
 	const age = time - p.born;
-	const ttl = Math.max(0, 1 - age / lifetime);
+	const ttl = Math.max(0, 1 - age / duration);
 	const alpha = Math.min(1, age / 200) * (ttl < 0.04 ? ttl / 0.04 : 1) * dim;
 	// The app pulses a pickup between 1 and 1.1 every 400 ms.
 	const pulse = 1 + 0.1 * (0.5 - 0.5 * Math.cos((age / 400) * Math.PI));

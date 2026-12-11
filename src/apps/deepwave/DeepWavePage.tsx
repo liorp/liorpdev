@@ -4,30 +4,30 @@ import { Night } from "./Night";
 import { app, theme } from "./theme";
 
 const features = [
-	["Deep sleep", "Every night, beside your usual.", "Free"],
+	["Deep sleep", "Beside your usual.", "Free"],
 	[
 		"Sleep score",
-		"Your sleep rhythm, scored.",
+		"Sleep rhythm.",
 		"Free",
 		"Phillips 2017",
 		"10.1038/s41598-017-03171-4",
 	],
 	[
 		"Sleep age",
-		"Your awake time, matched to age.",
+		"Age from awake time.",
 		"Pro",
 		"Boulos 2019",
 		"10.1016/S2213-2600(19)30057-8",
 	],
 	[
 		"Night messages",
-		"Your words in deep sleep or REM.",
+		"Words during deep sleep or REM.",
 		"Pro",
 		"Hu 2020",
 		"10.1037/bul0000223",
 	],
-	["Sounds", "Noise with a sleep timer.", "Free"],
-	["Experiments", "Compare randomly assigned nights.", "Pro"],
+	["Sounds", "Noise with timer.", "Free"],
+	["Experiments", "Randomized night comparisons.", "Pro"],
 ];
 
 export function DeepWavePage() {
@@ -37,9 +37,9 @@ export function DeepWavePage() {
 			<main id="main">
 				<Night />
 				<ol className="dw-steps mx-auto max-w-app px-app-gutter">
-					<li>Wear your watch</li>
-					<li>Tag your evening</li>
-					<li>Compare your nights</li>
+					<li>Wear watch</li>
+					<li>Tag evening</li>
+					<li>Compare nights</li>
 				</ol>
 				<Hero />
 				<Section
@@ -63,19 +63,28 @@ export function DeepWavePage() {
 						))}
 					</dl>
 					<p className="mt-8 text-app-small text-app-muted">
-						Data stays on your device. No account.
+						On-device data. No account.
 					</p>
 				</Section>
 				<Section id="price" theme={theme} title="Price">
 					<dl className="dw-prices">
 						{priceRows(app).map((row) => (
-							<div key={row.id}>
-								<dt>{row.label}</dt>
+							<div
+								key={row.id}
+								style={
+									row.hero ? { borderColor: theme.palette.accent } : undefined
+								}
+							>
+								<dt
+									className={
+										row.hero ? "font-semibold text-app-text" : undefined
+									}
+								>
+									{row.label}
+								</dt>
 								<dd>{row.price}</dd>
-								{row.id === "yearly" && (
-									<dd className="text-app-small text-app-muted">
-										7-day free trial for new subscribers
-									</dd>
+								{row.hero && (
+									<dd className="text-app-small text-app-muted">{row.note}</dd>
 								)}
 							</div>
 						))}
@@ -97,10 +106,7 @@ export function DeepWavePage() {
 							<a href="/privacy/#deepwave">Privacy</a>
 							<a href="/terms/">Terms</a>
 						</nav>
-						<p>
-							DeepWave is a wellness app and does not diagnose or treat any
-							condition.
-						</p>
+						<p>Wellness estimates. No diagnosis or treatment.</p>
 					</div>
 					<div className="dw-faq mt-10">
 						<h3 className="sr-only">FAQ</h3>
