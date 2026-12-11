@@ -184,7 +184,7 @@ export function DeepWavePage() {
 				<PriceTable
 					app={app}
 					theme={theme}
-					intro="Buy Pro once, or subscribe by month or year. There is no free trial."
+					intro="Subscribe by year or by month. Pro Yearly starts with a 7-day free trial for new subscribers."
 				/>
 
 				<Support app={app} theme={theme} className="bg-app-surface" />

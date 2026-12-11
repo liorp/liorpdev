@@ -4835,7 +4835,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Pro adds sleep age, night messages, experiments, and trends for REM, core sleep, time asleep, time awake, heart rate, heart rate variability, breathing rate and wrist temperature. Pro removes ads. There is no free trial."
+								"text": "Pro adds sleep age, night messages, experiments, and trends for REM, core sleep, time asleep, time awake, heart rate, heart rate variability, breathing rate and wrist temperature. Pro removes ads. Pro Yearly starts with a 7-day free trial for new subscribers."
 							}
 						]
 					},
@@ -4859,7 +4859,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Subscription terms: Pro Monthly and Pro Yearly renew automatically at the price shown. Payment is charged to your Apple Account when you confirm the purchase. A subscription renews unless you cancel at least 24 hours before the end of the current period. Manage or cancel it in your Apple Account settings."
+								"text": "Subscription terms: Pro Monthly and Pro Yearly renew automatically at the price shown. Payment is charged to your Apple Account when you confirm the purchase. A free trial converts to a paid subscription when it ends. A subscription renews unless you cancel at least 24 hours before the end of the current period. Manage or cancel it in your Apple Account settings."
 							}
 						]
 					},
@@ -4894,7 +4894,7 @@ export const apps: Record<Slug, AppData> = {
 			"removeAds": 2.99,
 			"monthly": 3.99,
 			"yearly": 14.99,
-			"lifetime": 29.99
+			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846098705",
 		"storeUrl": null,
@@ -5036,7 +5036,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Prices in the US: Pro Yearly $14.99 a year, Pro Monthly $3.99 a month, Pro Lifetime $29.99 once. Remove Ads costs $2.99 once and keeps Pro features locked. There is no free trial, so nothing is charged that you did not choose."
+									"text": "Prices in the US: Pro Yearly $14.99 a year with a 7-day free trial for new subscribers, Pro Monthly $3.99 a month. Remove Ads costs $2.99 once and keeps Pro features locked. Every purchase removes ads."
 								}
 							],
 							[
@@ -5330,7 +5330,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Prices in the US: Pro Yearly $14.99 a year, Pro Monthly $3.99 a month, Pro Lifetime $29.99 once. Remove Ads costs $2.99 once and keeps Pro features locked. There is no free trial, so nothing is charged that you did not choose."
+									"text": "Prices in the US: Pro Yearly $14.99 a year with a 7-day free trial for new subscribers, Pro Monthly $3.99 a month. Remove Ads costs $2.99 once and keeps Pro features locked. Every purchase removes ads."
 								}
 							]
 						]
