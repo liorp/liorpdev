@@ -164,6 +164,22 @@ li{margin:4px 0}
 <li>Advertising: the free version shows a Google AdMob banner on the Saved list, at most a few full-screen ads a day after you finish saving or sharing, and an optional rewarded ad you choose to watch to use a Pro feature once. Before any ad is requested, the app shows Google's consent form where required (for example in the EEA, the UK and Switzerland) and then Apple's App Tracking Transparency prompt. If you decline tracking, the app doesn't access your device's advertising identifier (IDFA). AdMob may still collect device and usage information to serve and measure ads and prevent fraud, as described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. You can change your choice in Settings › Privacy choices.</li>
 <li>Purchases (Remove Ads, Pro Monthly, Pro Yearly, Pro Lifetime) are processed by Apple. Pro and Remove Ads remove all ads. The ads SDK does not start for those users.</li>
 </ul>
+
+<h2 id="deepwave">DeepWave: Deep Sleep Trends</h2>
+<ul>
+<li>DeepWave works without an account and has no server of its own.</li>
+<li>Health data: with your permission the app reads sleep, heart rate, heart rate variability, breathing rate and wrist temperature from Apple Health on iPhone and iPad, or from Health Connect on Android. It only reads. This data, and the sleep score, sleep age and comparisons computed from it, stay on your device. They are not sent to us, to advertising or analytics services, or to any other company, and they are not stored in iCloud by the app.</li>
+<li>Your tags, evening log and settings stay on your device. You can export them to a file and import that file on another device. Deleting the app deletes them.</li>
+<li>Watch: the last 14 night summaries and your tag list travel directly between your phone and your own paired watch.</li>
+<li>Night messages: the text you write and the recordings you make stay on your device. Typed messages are spoken by the device's own voice, on the device. The microphone is used only while you record a message. The app uses motion sensing only to stop messages when the phone is moved, and to notice a shake for feedback.</li>
+<li>Advertising: the free version shows Google AdMob ads. A banner shows on the Compare and Settings screens. You can choose to watch a rewarded ad to use a Pro feature once. Google's consent form appears first where the law requires it. Then, on iPhone and iPad, the app asks for tracking permission (App Tracking Transparency). If you decline, the advertising identifier (IDFA) is not used. AdMob may collect device and usage information, approximate location from your IP address, and diagnostics. Google uses this to show and measure ads. No ad request carries health data, tags or anything derived from them. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a>.</li>
+<li>Analytics: the app uses Google Analytics for Firebase. It counts screen views and a few actions: task completed, paywall viewed, rewarded ad watched, rating prompt shown and purchases. Each action carries fixed values such as "evening_logged". The app sets a "plan" property such as free or pro_yearly. It never sends a tag name, a night, a minute count, a score, a sleep age, a message or any health value. Firebase also records sessions, app version and device model, and derives approximate location from your IP address.</li>
+<li>Remote Config: the app downloads settings from Firebase Remote Config, such as how often ads may appear. This uses the same Firebase installation identifier as Analytics.</li>
+<li>Purchases: Apple and Google handle payment. RevenueCat checks purchases and restores with an anonymous app user ID. It receives no health data.</li>
+<li>Notifications: the bedtime reminder and the morning notification are local notifications scheduled on your device.</li>
+<li>Feedback: Send feedback opens your own mail app with the app version, device model and system version in the message. Nothing is sent until you press send.</li>
+<li>DeepWave does not use the camera, contacts, photos or precise location.</li>
+</ul>
 <!-- /app-sections -->
 
 <h2>Changes</h2>
