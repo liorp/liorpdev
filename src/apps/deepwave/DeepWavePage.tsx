@@ -1,195 +1,121 @@
-import {
-	Footer,
-	Page,
-	PhoneFrame,
-	PriceTable,
-	Section,
-	Support,
-	TopBar,
-} from "../shared";
+import { Footer, Page, priceRows, RichText, Section, TopBar } from "../shared";
 import { Hero } from "./Hero";
+import { Night } from "./Night";
 import { app, theme } from "./theme";
 
-// public/deepwave/s1.jpg to s4.jpg, once the app's screenshots exist: last night, the score, sleep age, compare.
-const [nightShot, scoreShot, , compareShot] = app.screenshots;
-
-// Wording from the app's support text and store listing.
-const steps = [
-	{
-		title: "Wear your watch to bed",
-		body: "DeepWave reads the sleep your watch or tracker saved in Apple Health on iPhone and iPad, or in Health Connect on Android. It needs a tracker that records sleep stages, such as an Apple Watch.",
-		shot: nightShot,
-		alt: "DeepWave showing last night's deep sleep beside your usual",
-	},
-	{
-		title: "Tag your evening",
-		body: "One tap on the Sleep tab: late caffeine, alcohol, exercise, a late meal, or a tag you add yourself.",
-		shot: scoreShot,
-		alt: "DeepWave showing the sleep score and its three parts",
-	},
-	{
-		title: "See what differs",
-		body: "Compare shows your deep sleep on nights with a tag beside nights without it. A tag needs 5 nights with it and 5 without before the app shows a result.",
-		shot: compareShot,
-		alt: "DeepWave comparing nights with a tag to nights without it",
-	},
-];
-
-// Free and Pro, from the store description and the support text.
-const features: {
-	name: string;
-	body: string;
-	source?: string;
-	pro?: boolean;
-}[] = [
-	{
-		name: "Deep sleep",
-		body: "Deep, core and REM minutes for every night, beside your own usual, with trends over 14, 30 and 90 nights. Every night is free to see.",
-	},
-	{
-		name: "Sleep score",
-		body: "One number from 0 to 100 over your last 14 nights: regularity, duration and continuity.",
-		source:
-			"Based on Phillips 2017, Windred 2024, Hirshkowitz 2015 and Ohayon 2017.",
-	},
-	{
-		name: "Sleep age",
-		body: "The age at which healthy sleepers in sleep labs are awake for the same share of the night as you.",
-		source: "Based on Boulos 2019 and Mitterling 2015.",
-		pro: true,
-	},
-	{
-		name: "Tags and comparisons",
-		body: "Tag an evening in one tap and see your deep sleep on nights with the tag beside nights without it. Pro adds experiments, where the app picks the nights at random.",
-	},
-	{
-		name: "Night messages",
-		body: "Your own words, played quietly while you sleep. Write up to 5 messages or record them in your own voice, and choose deep sleep, dreams (REM), or both. Messages stop when the phone is moved or unlocked.",
-		source: "Based on Hu 2020 and Konkoly 2021.",
-		pro: true,
-	},
-	{
-		name: "Sounds",
-		body: "Pink, white and brown noise with a volume control and a sleep timer. It keeps playing with the screen off.",
-	},
-	{
-		name: "Watch and widgets",
-		body: "An Apple Watch app and a Wear OS app with last night's deep sleep and score, and widgets for the home screen.",
-	},
-	{
-		name: "More measures",
-		body: "Trends and comparisons for REM, core sleep, time asleep, time awake, heart rate, heart rate variability, breathing rate and wrist temperature.",
-		pro: true,
-	},
+const features = [
+	["Deep sleep", "Every night, beside your usual.", "Free"],
+	[
+		"Sleep score",
+		"Your sleep rhythm, scored.",
+		"Free",
+		"Phillips 2017",
+		"10.1038/s41598-017-03171-4",
+	],
+	[
+		"Sleep age",
+		"Your awake time, matched to age.",
+		"Pro",
+		"Boulos 2019",
+		"10.1016/S2213-2600(19)30057-8",
+	],
+	[
+		"Night messages",
+		"Your words in deep sleep or REM.",
+		"Pro",
+		"Hu 2020",
+		"10.1037/bul0000223",
+	],
+	["Sounds", "Noise with a sleep timer.", "Free"],
+	["Experiments", "Compare randomly assigned nights.", "Pro"],
 ];
 
 export function DeepWavePage() {
 	return (
 		<Page theme={theme}>
-			<TopBar app={app} theme={theme} className="bg-app-bg" />
-
+			<TopBar app={app} theme={theme} />
 			<main id="main">
+				<Night />
+				<ol className="dw-steps mx-auto max-w-app px-app-gutter">
+					<li>Wear your watch</li>
+					<li>Tag your evening</li>
+					<li>Compare your nights</li>
+				</ol>
 				<Hero />
-
-				<Section theme={theme} title="How it works">
-					<ol className="grid gap-x-app-gap gap-y-app-stack md:grid-cols-3">
-						{steps.map((step, i) => (
-							<li key={step.title} className="flex flex-col">
-								<div className="flex-1 pb-8">
-									<p
-										aria-hidden="true"
-										className="grid size-10 place-items-center rounded-full bg-app-accent font-app-display text-app-body font-bold text-app-on-accent"
-									>
-										{i + 1}
-									</p>
-									<h3 className="mt-5 font-app-display text-app-heading font-semibold">
-										<span className="sr-only">Step {i + 1}: </span>
-										{step.title}
-									</h3>
-									<p className="mt-2 max-w-[26rem] text-app-body text-app-muted">
-										{step.body}
-									</p>
-								</div>
-								{step.shot && (
-									<div className="max-h-[24rem] overflow-hidden rounded-t-app-lg bg-app-surface px-6 pt-8 md:max-h-[27rem] lg:px-8 lg:pt-10">
-										<PhoneFrame
-											shot={step.shot}
-											alt={step.alt}
-											theme={theme}
-											className="mx-auto max-w-[16.5rem] lg:max-w-[18rem]"
-										/>
-									</div>
-								)}
-							</li>
-						))}
-					</ol>
-				</Section>
-
 				<Section
 					id="features"
 					theme={theme}
-					title="Free and Pro"
-					intro="Free features have no time limit. DeepWave Pro adds sleep age, night messages, experiments and more measures."
+					title="Features"
 					className="bg-app-surface"
 				>
-					<dl className="dw-rows max-w-[56rem] border-b border-app-line">
-						{features.map((f) => (
-							<div
-								key={f.name}
-								className="grid gap-x-8 gap-y-2 py-6 sm:grid-cols-[13rem_minmax(0,1fr)_auto]"
-							>
-								<dt className="font-app-display text-app-heading font-semibold">
-									{f.name}
+					<dl className="dw-features">
+						{features.map(([name, body, tier, source, doi]) => (
+							<div key={name}>
+								<dt>
+									{name}
+									<small>{tier}</small>
 								</dt>
-								<dd className="max-w-app-text text-app-body">
-									{f.body}
-									{f.source && (
-										<span className="mt-1 block text-app-small text-app-muted">
-											{f.source}
-										</span>
-									)}
-								</dd>
-								<dd className="sm:text-right">
-									<span
-										className={
-											f.pro
-												? "rounded-full bg-app-accent px-3 py-1 text-app-small font-semibold text-app-on-accent"
-												: "rounded-full border border-app-line px-3 py-1 text-app-small font-semibold"
-										}
-									>
-										{f.pro ? "Pro" : "Free"}
-									</span>
+								<dd>
+									{body}
+									{source && <a href={`https://doi.org/${doi}`}>{source}</a>}
 								</dd>
 							</div>
 						))}
 					</dl>
-					<div className="mt-8 max-w-app-text space-y-4 text-app-body text-app-muted">
+					<p className="mt-8 text-app-small text-app-muted">
+						Data stays on your device. No account.
+					</p>
+				</Section>
+				<Section id="price" theme={theme} title="Price">
+					<dl className="dw-prices">
+						{priceRows(app).map((row) => (
+							<div key={row.id}>
+								<dt>{row.label}</dt>
+								<dd>{row.price}</dd>
+								{row.id === "yearly" && (
+									<dd className="text-app-small text-app-muted">
+										7-day free trial for new subscribers
+									</dd>
+								)}
+							</div>
+						))}
+					</dl>
+					<p className="mt-6 text-app-small text-app-muted">
+						Subscriptions renew until cancelled.
+					</p>
+				</Section>
+				<Section
+					id="support"
+					theme={theme}
+					title="Support"
+					className="bg-app-surface"
+				>
+					<div className="dw-contact">
+						<a href={`mailto:${app.supportEmail}`}>{app.supportEmail}</a>
+						<nav>
+							<a href="/support/">Support</a>
+							<a href="/privacy/#deepwave">Privacy</a>
+							<a href="/terms/">Terms</a>
+						</nav>
 						<p>
-							Your sleep and heart data stay on your device. DeepWave has no
-							account and no server, and it sends no health data to ads or
-							analytics.
-						</p>
-						<p>
-							The free version shows a banner ad on the Compare and Settings
-							screens. The Sleep, Trends and Sounds screens have no ads. Every
-							purchase removes ads.
-						</p>
-						<p>
-							The sleep score and sleep age are estimates. Settings lists every
-							paper with a link, under Sources.
+							DeepWave is a wellness app and does not diagnose or treat any
+							condition.
 						</p>
 					</div>
+					<div className="dw-faq mt-10">
+						<h3 className="sr-only">FAQ</h3>
+						{app.faq.map((item) => (
+							<details key={item.q}>
+								<summary>
+									{item.q}
+									<span aria-hidden="true">+</span>
+								</summary>
+								<RichText blocks={item.a} className="pb-6 text-app-muted" />
+							</details>
+						))}
+					</div>
 				</Section>
-
-				<PriceTable
-					app={app}
-					theme={theme}
-					intro="Subscribe by year or by month. Pro Yearly starts with a 7-day free trial for new subscribers."
-				/>
-
-				<Support app={app} theme={theme} className="bg-app-surface" />
 			</main>
-
 			<Footer app={app} theme={theme} />
 		</Page>
 	);
