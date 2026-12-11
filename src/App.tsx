@@ -1,15 +1,15 @@
 import { useEffect, useRef, useState } from "react";
 import {
+	AppsListing,
 	AsciiArt,
 	CommandLine,
 	MatrixRain,
 	ProjectEntry,
-	SectionHeader,
 	SkillTag,
 	TerminalLine,
 } from "./component";
 import {
-	apps,
+	CMD_APPS,
 	CMD_CAT,
 	CMD_CONNECT,
 	CMD_NEOFETCH,
@@ -423,33 +423,29 @@ const App = () => {
 										name={project.name}
 										description={project.description}
 										url={project.url}
+										icon={project.icon}
 										delay={TIMING.projectsOutput + index * 50}
 									/>
 								))}
 								<ProjectEntry
 									name="analytics"
 									description="Privacy preferences - manage your data settings"
+									icon="/project-icons/analytics.png"
 									onClick={() => window.klaro?.show(undefined, true)}
 									delay={TIMING.projectsOutput + projects.length * 50}
 								/>
 							</div>
 
-							<TerminalLine
-								delay={TIMING.projectsOutput + (projects.length + 1) * 50}
-							>
-								<SectionHeader>Apps</SectionHeader>
-								<div className="command-output grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-1">
-									{apps.map((app, index) => (
-										<ProjectEntry
-											key={app.name}
-											name={app.name}
-											description={app.description}
-											url={app.url}
-											icon={app.icon}
-											delay={index * 50}
-										/>
-									))}
-								</div>
+							<CommandLine
+								command={CMD_APPS}
+								delay={TIMING.appsCmd}
+								typingDelay={TIMING.appsTypingDelay}
+								typingSpeed={TYPING_SPEED}
+								cursorUntil={TIMING.appsOutput}
+							/>
+
+							<TerminalLine delay={TIMING.appsOutput}>
+								<AppsListing />
 							</TerminalLine>
 
 							<CommandLine

@@ -1,3 +1,4 @@
+export { AppsListing } from "./AppsListing";
 export { AsciiArt } from "./AsciiArt";
 export { CommandLine } from "./CommandLine";
 export { ProjectEntry } from "./ProjectEntry";
