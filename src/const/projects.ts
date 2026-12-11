@@ -1,46 +1,54 @@
+// A row in a listing: a link when it has a url, a button when it has onClick.
 export type Project = {
 	name: string;
 	description: string;
-	url: string;
-	icon?: string;
+	icon: string;
+	url?: string;
+	onClick?: () => void;
 };
 
 export const projects: Project[] = [
 	{
 		name: "agent-course",
-		description: "AI agent harness development - hands-on building with LLMs",
+		description: "AI agent harness development, hands-on building with LLMs",
 		url: "https://agent-course.liorp.dev/",
 		icon: "/project-icons/agent-course.svg",
 	},
 	{
 		name: "blog",
-		description: "Tech & AI thoughts - deep dives into software engineering",
+		description: "Tech & AI thoughts, deep dives into software engineering",
 		url: "https://blog.liorp.dev/",
 		icon: "/project-icons/blog.png",
 	},
 	{
 		name: "milan",
-		description: "Hebrew word game - daily puzzle challenge",
+		description: "Hebrew word game, daily puzzle challenge",
 		url: "https://milan.liorp.dev/",
 		icon: "/project-icons/milan.png",
 	},
 	{
 		name: "hzi",
-		description: "Smart electricity calculator - optimize your energy usage",
+		description: "Smart electricity calculator, optimize your energy usage",
 		url: "https://hzi.liorp.dev/",
 		icon: "/project-icons/hzi.png",
 	},
 	{
 		name: "fireplace",
-		description: "Retirement location finder - discover your ideal destination",
+		description: "Retirement location finder, discover your ideal destination",
 		url: "https://fireplace.liorp.dev/",
 		icon: "/project-icons/fireplace.png",
 	},
 	{
 		name: "cmprsr",
-		description: "Learn compression algorithms - interactive visualizations",
+		description: "Learn compression algorithms, interactive visualizations",
 		url: "https://cmprsr.liorp.dev/",
 		icon: "/project-icons/cmprsr.png",
+	},
+	{
+		name: "analytics",
+		description: "Privacy preferences, manage your data settings",
+		icon: "/project-icons/analytics.png",
+		onClick: () => window.klaro?.show(undefined, true),
 	},
 ];
 
