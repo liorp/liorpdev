@@ -35,11 +35,13 @@ export const clock = (minute: number) => {
 };
 const awake = stageMinutes("Awake");
 const asleep = totalMinutes - awake;
-// core/src/score.rs: 14 identical consecutive nights have 100 regularity.
+// core/src/score.rs: regularity is 40% of the score. The example sleeper keeps bedtime within
+// about half an hour, a Sleep Regularity Index of 86 (Phillips 2017 scale, 0 to 100).
 // Duration: 30 * (1 - distance from 420..540 / 120). Continuity: 30 * clamp((% - 65) / 20).
-// Score and age depict that repeated history, not a one-night score or age.
+// Score and age depict 14 such nights, not a one-night score or age.
+const regularity = 86;
 export const score = Math.round(
-	40 +
+	0.4 * regularity +
 		30 * Math.max(0, 1 - Math.max(420 - asleep, asleep - 540, 0) / 120) +
 		30 * Math.min(1, Math.max(0, ((100 * asleep) / totalMinutes - 65) / 20)),
 );

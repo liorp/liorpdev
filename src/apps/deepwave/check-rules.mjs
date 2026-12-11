@@ -91,7 +91,7 @@ assert.equal(stageMinutes("Deep", 0), 0);
 assert.equal(stageAt(95), "Core");
 assert.equal(clock(0), "23:00");
 assert.equal(clock(450), "06:30");
-assert.equal(score, 100);
+assert.equal(score, 94);
 assert.equal(stageMinutes("Awake"), 24);
 assert.ok(stageMinutes("Deep") >= 80 && stageMinutes("Deep") <= 100);
 assert.equal(age.label, "32");
