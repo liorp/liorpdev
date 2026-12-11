@@ -11,7 +11,7 @@ type Props = {
 
 /**
  * A figure whose digits roll into place like a register when it changes, and once on load.
- * It moves with transform only and stays still under prefers-reduced-motion (see tiplog.css).
+ * It moves with transform only and stays still under prefers-reduced-motion (see cashout.css).
  * It is hidden from screen readers: put the same value in text next to it.
  */
 export function RollingFigure({ value, className }: Props) {

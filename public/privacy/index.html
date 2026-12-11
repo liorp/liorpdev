@@ -105,7 +105,7 @@ li{margin:4px 0}
 <li>No analytics SDK, no crash reporting, and no location, camera, microphone or contacts access.</li>
 </ul>
 
-<h2 id="framecalc">Offcut: Feet Inch Calculator</h2>
+<h2 id="offcut">Offcut: Feet Inch Calculator</h2>
 <ul>
 <li>Offcut works without an account. Your calculations, history tape, saved results and settings stay on your device. Deleting the app deletes them. You can export the tape or saved results from the app at any time.</li>
 <li>Advertising: the free version shows Google AdMob ads. A banner appears on the Trades and Settings screens. A full-screen ad can appear after you clear a tape. You can choose to watch a rewarded ad to use a locked tool once.</li>
@@ -118,15 +118,15 @@ li{margin:4px 0}
 <li>The app does not use location services, the camera, the microphone, contacts or photos.</li>
 </ul>
 
-<h2 id="tiplog">Cashout: Server Tip Log</h2>
+<h2 id="cashout">Cashout: Server Tip Log</h2>
 <ul>
 <li>Cashout works without an account. Shifts, jobs, wages, tips, sales, notes and goals stay on your device and in your device backup. They are never sent to us, Google or anyone else.</li>
 <li>Quick entry runs on your iPhone with Apple's on-device model. What you type is not sent anywhere.</li>
 <li>Backup and CSV files are created only when you export them. They go only where you send them.</li>
-<li>Analytics: Cashout uses Google Analytics for Firebase. It counts a few actions: a shift was saved, a backup or CSV was shared, the Pro screen was opened, a rewarded ad was watched, a rating prompt was shown, and purchases. It also records app opens, screen views, your plan type, device and app version, and approximate location from your IP address. Events never contain amounts, wages, hours, job names, notes or dates. This data is not linked to your identity. It is not used for advertising.</li>
+<li>Analytics: Cashout uses Google Analytics for Firebase. It counts a few actions: a shift was saved, a backup or CSV was shared, the Pro screen was opened, a rewarded ad was watched, a rating prompt was shown, and purchases. It also records app opens, screen views, your plan type, device and app version, and approximate location from your IP address. Events never contain amounts, wages, hours, job names, notes or dates. It is not used for advertising.</li>
 <li>Remote Config: Cashout uses Firebase Remote Config to adjust settings such as how often ads appear. It uses the same Firebase installation identifier as Analytics.</li>
 <li>Advertising: the free version shows Google AdMob ads. These are a banner, a full-screen ad at most once a day after you save a shift, and an optional ad you can watch to open Insights for 24 hours. Where the law requires it, Cashout first shows Google's consent form. iOS then asks for tracking permission, which you can decline. If you decline, the app cannot read your device's advertising identifier. AdMob may still collect device information, ad interactions, approximate location and diagnostics. Google uses these to serve and measure ads and to prevent fraud. Change your choice in Settings, under Privacy Choices, or in iOS Settings.</li>
-<li>Purchases go through Apple. Cashout Pro and Remove Ads turn off ads. With either one, the ads SDK does not start.</li>
+<li>Purchases go through Apple. Cashout uses RevenueCat to check what you bought. RevenueCat receives your purchase history under a random ID it creates; it does not get your name, email or Apple Account. Cashout Pro and Remove Ads turn off ads. With either one, the ads SDK does not start.</li>
 <li>Cashout has no crash reporting service of its own. It does not access precise location, camera, microphone, photos or contacts.</li>
 </ul>
 
@@ -187,4 +187,19 @@ li{margin:4px 0}
 
 <h2>Contact</h2>
 <p>Lior Polak · <a href="mailto:support@liorp.dev">support@liorp.dev</a></p>
-</main></body></html>
+</main>
+<script>
+(()=> {
+  var map = { "#tiplog": "#cashout", "#framecalc": "#offcut" };
+  function redirectHash() {
+    var next = map[location.hash.toLowerCase()];
+    if (!next) return;
+    history.replaceState(null, "", next);
+    var el = document.querySelector(next);
+    if (el) el.scrollIntoView();
+  }
+  redirectHash();
+  addEventListener("hashchange", redirectHash);
+})();
+</script>
+</body></html>
