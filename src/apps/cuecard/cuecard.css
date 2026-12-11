@@ -405,17 +405,24 @@ html:has(.cue-page) {
 	width: 1.625rem;
 	height: 1.625rem;
 }
+/* Mirror and Restart, as the app's icon buttons: the icon with its name underneath. */
 .cue-chip {
 	flex: 1;
 	display: inline-flex;
+	flex-direction: column;
 	align-items: center;
 	justify-content: center;
-	gap: 0.5rem;
-	min-height: 2.75rem;
-	border-radius: 999px;
+	gap: 0.25rem;
+	min-height: 4rem;
+	border-radius: 1.125rem;
 	background: var(--cue-key);
-	font-size: 0.9375rem;
+	font-size: 0.8125rem;
 	font-weight: 600;
+	line-height: 1.2;
+}
+.cue-chip svg {
+	width: 1.25rem;
+	height: 1.25rem;
 }
 .cue-chip[aria-pressed="true"] {
 	background: var(--cue-ink);

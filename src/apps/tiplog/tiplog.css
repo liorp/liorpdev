@@ -95,6 +95,26 @@
 	height: 1.1em;
 }
 
+/* The help button beside a label, as on the app's Tips section. A 44px target around an 18px mark. */
+.tl-help {
+	display: grid;
+	place-items: center;
+	width: 2.75rem;
+	height: 2.75rem;
+	border-radius: 999px;
+	color: var(--tl-ink);
+}
+
+.tl-help svg {
+	width: 1.125rem;
+	height: 1.125rem;
+}
+
+.tl-help:hover,
+.tl-help[aria-expanded="true"] {
+	background: rgb(23 120 74 / 0.12);
+}
+
 /* A blank on the form. 16px or larger so iOS does not zoom when it takes focus. */
 .tl-blank {
 	width: 100%;

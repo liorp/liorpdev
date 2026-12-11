@@ -26,7 +26,7 @@ const steps = [
 	},
 	{
 		title: "Walk the boundary",
-		body: "With Pro, tap Walk and walk the edge with the app open. Tap Mark corner at each corner for straighter sides.",
+		body: "With Pro, tap Walk and walk the edge with the app open. Tap Corner at each corner for straighter sides.",
 		shot: walkShot,
 		alt: "Acreage recording a GPS walk along a fence line. The panel reads 5,703 ft walked and 72.02 acres so far.",
 	},

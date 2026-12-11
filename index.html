@@ -6,6 +6,14 @@
     <link rel="icon" href="/src/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>lior@dev:~$</title>
+    <script>
+        // Escape pressed before the app has loaded: remember it, so the intro starts skipped.
+        window.__introKey = (e) => {
+            if (e.key === 'Escape' || e.key === 'Esc' || e.code === 'Escape') window.__introSkipped = true
+        }
+        document.addEventListener('keydown', window.__introKey, true)
+        document.addEventListener('keyup', window.__introKey, true)
+    </script>
     <meta property="og:title" content="Lior" />
     <meta name="description" content="CTO at Stealth building AI-native products, teams, and platforms" />
     <meta property="og:url" content="https://liorp.dev/" />
