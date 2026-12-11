@@ -1,5 +1,6 @@
-import { type ReactNode, useEffect, useState } from "react";
+import { type ReactNode, useContext, useEffect, useState } from "react";
 import { KNOWN_COMMANDS } from "../../const";
+import { SkipContext, useReveal } from "../../hook";
 import { Prompt } from "./Prompt";
 
 const DEFAULT_TYPING_SPEED = 30;
@@ -35,36 +36,30 @@ export const CommandLine = ({
 	typingSpeed = DEFAULT_TYPING_SPEED,
 	cursorUntil,
 }: CommandLineProps) => {
-	const [visible, setVisible] = useState(delay === 0);
+	const skipped = useContext(SkipContext);
+	const visible = useReveal(delay);
 	const [displayedCommand, setDisplayedCommand] = useState("");
 	const [showCursor, setShowCursor] = useState(false);
 	const [typingStarted, setTypingStarted] = useState(typingDelay === 0);
 	const [isTyping, setIsTyping] = useState(false);
 
 	useEffect(() => {
-		if (delay > 0) {
-			const timer = setTimeout(() => setVisible(true), delay);
-			return () => clearTimeout(timer);
-		}
-	}, [delay]);
-
-	useEffect(() => {
-		if (!visible) return;
+		if (!visible || skipped) return;
 		setShowCursor(true);
 		if (typingDelay > 0) {
 			const timer = setTimeout(() => setTypingStarted(true), typingDelay);
 			return () => clearTimeout(timer);
 		}
-	}, [visible, typingDelay]);
+	}, [visible, typingDelay, skipped]);
 
 	useEffect(() => {
-		if (cursorUntil === undefined) return;
+		if (cursorUntil === undefined || skipped) return;
 		const timer = setTimeout(() => setShowCursor(false), cursorUntil);
 		return () => clearTimeout(timer);
-	}, [cursorUntil]);
+	}, [cursorUntil, skipped]);
 
 	useEffect(() => {
-		if (!visible || !typingStarted) return;
+		if (!visible || !typingStarted || skipped) return;
 
 		let index = 0;
 		setDisplayedCommand("");
@@ -82,15 +77,18 @@ export const CommandLine = ({
 		}, typingSpeed);
 
 		return () => clearInterval(interval);
-	}, [visible, typingStarted, command, typingSpeed]);
+	}, [visible, typingStarted, command, typingSpeed, skipped]);
 
 	if (!visible) return null;
+
+	// Skipped: the whole command, and the cursor as it is once typing has ended.
+	const cursorShown = skipped ? cursorUntil === undefined : showCursor;
 
 	return (
 		<div className="mb-1">
 			<Prompt />
-			{highlightCommand(displayedCommand)}
-			{showCursor && (
+			{highlightCommand(skipped ? command : displayedCommand)}
+			{cursorShown && (
 				<span className={isTyping ? "cursor cursor-solid" : "cursor"} />
 			)}
 		</div>
