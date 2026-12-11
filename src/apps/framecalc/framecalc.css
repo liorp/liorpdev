@@ -165,10 +165,28 @@
 	bottom: 20%;
 }
 
+/* Motion on this page is slow and eases out. Nothing overshoots, shakes or cuts in. */
+.oc-page {
+	--oc-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+@keyframes oc-fade {
+	from {
+		opacity: 0;
+	}
+}
+
+@keyframes oc-dim {
+	from {
+		opacity: 0.35;
+	}
+}
+
 /* The pencil line at the mark while a number is being typed. */
 .oc-line {
 	width: 2px;
 	background: var(--crayon);
+	animation: oc-fade 500ms var(--oc-ease) backwards;
 }
 
 /* The white pencil line in the kerf, as on the app icon. */
@@ -179,7 +197,7 @@
 	border-radius: 2px;
 	background: #fff;
 	transform-origin: 50% 0;
-	animation: oc-kerf 300ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+	animation: oc-kerf 600ms var(--oc-ease) backwards;
 }
 
 @keyframes oc-kerf {
@@ -192,7 +210,7 @@
 .oc-offcut {
 	overflow: hidden;
 	transform-origin: 0 50%;
-	transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+	transition: transform 700ms var(--oc-ease);
 }
 
 .oc-offcut.is-cut {
@@ -201,10 +219,11 @@
 
 /* ---------- The calculator ---------- */
 
+/* A key goes down at once and comes back up slowly. */
 .oc-key {
 	transition:
-		transform 90ms cubic-bezier(0.16, 1, 0.3, 1),
-		filter 90ms linear;
+		transform 260ms var(--oc-ease),
+		filter 260ms var(--oc-ease);
 	touch-action: manipulation;
 	-webkit-tap-highlight-color: transparent;
 	user-select: none;
@@ -218,42 +237,46 @@
 
 .oc-key:active,
 .oc-key[data-active="true"] {
-	transform: scale(0.94);
-	filter: brightness(0.9);
+	transform: scale(0.96);
+	filter: brightness(0.92);
+	transition-duration: 60ms;
 }
 
+/* The conversion chips fade in with a value and fade out without one. */
 .oc-chips {
 	scrollbar-width: none;
+	transition: opacity 500ms var(--oc-ease);
+}
+
+.oc-chips.is-empty {
+	opacity: 0;
 }
 
 .oc-chips::-webkit-scrollbar {
 	display: none;
 }
 
+/* A key the calculator cannot use: the readout dims and comes back. */
 .oc-reject {
-	animation: oc-reject 220ms cubic-bezier(0.36, 0.07, 0.19, 0.97);
+	animation: oc-dim 500ms var(--oc-ease);
 }
 
-@keyframes oc-reject {
-	25% {
-		transform: translateX(-5px);
-	}
-	60% {
-		transform: translateX(4px);
-	}
-	85% {
-		transform: translateX(-2px);
-	}
+/* The answer fades in. Typed digits show at once. */
+.oc-result {
+	animation: oc-dim 600ms var(--oc-ease) backwards;
 }
 
 @media (prefers-reduced-motion: reduce) {
 	.oc-offcut,
-	.oc-key {
+	.oc-key,
+	.oc-chips {
 		transition: none;
 	}
 
 	.oc-reject,
-	.oc-kerf {
+	.oc-kerf,
+	.oc-line,
+	.oc-result {
 		animation: none;
 	}
 }

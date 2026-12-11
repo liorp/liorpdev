@@ -125,7 +125,7 @@ export function useCalculator() {
 	const flash = useCallback((id: string) => {
 		window.clearTimeout(timers.current.flash);
 		setActive(id);
-		timers.current.flash = window.setTimeout(() => setActive(null), 140);
+		timers.current.flash = window.setTimeout(() => setActive(null), 220);
 	}, []);
 
 	const stopExample = useCallback(() => {
@@ -148,10 +148,11 @@ export function useCalculator() {
 			flash(keyId(key));
 			const next = example[index + 1];
 			if (!next) return;
-			const pause = key.k === "op" || next.k === "equals" ? 520 : 250;
+			// An unhurried pace. The longer rests let the tape settle on each length.
+			const pause = key.k === "op" ? 800 : next.k === "equals" ? 1300 : 360;
 			timers.current.demo = window.setTimeout(() => step(index + 1), pause);
 		};
-		timers.current.demo = window.setTimeout(() => step(0), 350);
+		timers.current.demo = window.setTimeout(() => step(0), 500);
 	}, [commit, flash, put, setSlash, stopExample]);
 
 	// Play the example once when the page opens, unless the visitor got there first.
@@ -159,7 +160,7 @@ export function useCalculator() {
 		const all = timers.current;
 		const start = window.setTimeout(() => {
 			if (!touched.current) playExample();
-		}, 700);
+		}, 900);
 		return () => {
 			window.clearTimeout(start);
 			window.clearTimeout(all.demo);
