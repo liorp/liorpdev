@@ -10,31 +10,37 @@ export const projects: Project[] = [
 		name: "agent-course",
 		description: "AI agent harness development - hands-on building with LLMs",
 		url: "https://agent-course.liorp.dev/",
+		icon: "/project-icons/agent-course.svg",
 	},
 	{
 		name: "blog",
 		description: "Tech & AI thoughts - deep dives into software engineering",
 		url: "https://blog.liorp.dev/",
+		icon: "/project-icons/blog.png",
 	},
 	{
 		name: "milan",
 		description: "Hebrew word game - daily puzzle challenge",
 		url: "https://milan.liorp.dev/",
+		icon: "/project-icons/milan.png",
 	},
 	{
 		name: "hzi",
 		description: "Smart electricity calculator - optimize your energy usage",
 		url: "https://hzi.liorp.dev/",
+		icon: "/project-icons/hzi.png",
 	},
 	{
 		name: "fireplace",
 		description: "Retirement location finder - discover your ideal destination",
 		url: "https://fireplace.liorp.dev/",
+		icon: "/project-icons/fireplace.png",
 	},
 	{
 		name: "cmprsr",
 		description: "Learn compression algorithms - interactive visualizations",
 		url: "https://cmprsr.liorp.dev/",
+		icon: "/project-icons/cmprsr.png",
 	},
 ];
 

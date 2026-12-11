@@ -3,6 +3,7 @@ export { KNOWN_COMMANDS } from "./commands";
 export type { Project, SocialLink } from "./projects";
 export { apps, projects, skills, socialLinks } from "./projects";
 export {
+	CMD_APPS,
 	CMD_CAT,
 	CMD_CONNECT,
 	CMD_NEOFETCH,

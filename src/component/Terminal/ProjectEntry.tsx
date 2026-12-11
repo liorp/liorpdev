@@ -21,7 +21,6 @@ export const ProjectEntry = ({
 
 	if (!visible) return null;
 
-	const indent = icon ? "ml-8" : "ml-6";
 	const external = url?.startsWith("http");
 
 	const content = (
@@ -36,12 +35,12 @@ export const ProjectEntry = ({
 						className="size-5 shrink-0 rounded-[5px]"
 					/>
 				) : (
-					<span className="text-[#00ff41]">{">"}</span>
+					<span className="w-5 shrink-0 text-center text-[#00ff41]">{">"}</span>
 				)}
 				<span className="project-name">{name}</span>
 			</div>
-			<div className={`project-desc ${indent}`}>{description}</div>
-			{url && <div className={`project-link ${indent} mt-1`}>{url}</div>}
+			<div className="project-desc ml-8">{description}</div>
+			{url && <div className="project-link ml-8 mt-1">{url}</div>}
 		</>
 	);
 
