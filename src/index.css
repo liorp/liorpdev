@@ -7,3 +7,11 @@
 @import "./style/terminal.css";
 @import "./style/resize.css";
 @import "./style/component.css";
+
+/* The app landing pages have their own stylesheet (src/apps/shared/app.css).
+   Keep their classes out of the home page CSS. */
+@source not "./apps";
+@source not "./components/magicui";
+@source not "./lib";
+@source not "../.claude";
+@source not "../docs";
