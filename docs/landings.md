@@ -52,7 +52,10 @@ const app = apps.evade;
 
 `app` has `name`, `shortName`, `subtitle`, `pitch`, `description` (the store description as sections of
 paragraphs and lists), `prices`, `appStoreId`, `storeUrl` (null until the app is live), `accent`, `icon`,
-`screenshots` (`src`, `width`, `height`, `caption`) and `support` (how to use it, purchases, refunds, contact).
+`screenshots` (`src`, `width`, `height`, `caption`), `support` (how to use it, purchases, refunds, contact) and
+`faq` (the same support text as questions and answers, without the contact section). The questions are in
+`~/Web/app-machine/faq.json`: each one names the support lines that answer it, and the answers are those lines
+unchanged. After an app's support text changes, check the script's `faq.json:` warnings and update that file.
 Rich text is structured data. Render it with `<RichText blocks={...} />`, or read it with `plain()`. Helpers:
 `priceRows(app)`, `hasPro(app)`, `otherApps(slug)`, `usd(n)`, `supportEmail`.
 
@@ -116,7 +119,7 @@ All from `"../shared"`. All take `theme`, and `className` for local styling.
 | `Steps` | 3. How it works: steps with `title`, `body`, `shot`. |
 | `FeatureGrid` | 4. Features with `tier: "free" \| "pro"`. |
 | `PriceTable` | 5. A whole section (`id="price"`). Lifetime is featured when the app sells it. |
-| `Support` | 6. A whole section (`id="support"`). Everything visible at rest, email included. Apple reviews it. |
+| `Support` | 6. A whole section (`id="support"`). The contact email and links are always visible. The rest is `app.faq` as a question accordion on native `<details>`, first one open. Apple reviews it. |
 | `Footer` | 7. Privacy, terms, support, email, the other six apps, copyright. |
 | `RichText`, `Runs` | Render generated paragraphs, lists, links. |
 
