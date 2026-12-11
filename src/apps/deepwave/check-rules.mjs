@@ -75,3 +75,22 @@ assert.equal(roundHalfEven(20.5), 20);
 assert.equal(roundHalfEven(20.4), 20);
 assert.equal(duration(43.5), "44 min");
 console.log("rules: 27 checks passed");
+
+// The hero is one complete, contiguous illustrative night with a repeated 14-night history.
+const { night, totalMinutes, stageMinutes, stageAt, clock, score, age } =
+	await import("./nightData.ts");
+assert.equal(night[0].start, 0);
+night.forEach((s, i) => {
+	assert.ok(s.end > s.start);
+	if (i) assert.equal(s.start, night[i - 1].end);
+});
+assert.equal(totalMinutes, 450);
+assert.equal(stageMinutes("Deep"), 82);
+assert.equal(stageMinutes("Deep", 70), 25);
+assert.equal(stageMinutes("Deep", 0), 0);
+assert.equal(stageAt(95), "Core");
+assert.equal(clock(0), "23:00");
+assert.equal(clock(450), "06:30");
+assert.equal(score, 93);
+assert.equal(age.label, "69");
+console.log("hero: 41 checks passed (including every segment boundary)");

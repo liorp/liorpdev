@@ -1,9 +1,15 @@
 import { useState } from "react";
 import { cn } from "@/lib/utils";
-import { StoreButton, themed } from "../shared";
+import { themed } from "../shared";
 import { nights, type TagId, tags, weekdays } from "./nights";
-import { compareValues, comparisonSentence, duration, sleepAge } from "./rules";
-import { app, theme } from "./theme";
+import {
+	compareValues,
+	comparisonSentence,
+	duration,
+	roundHalfEven,
+	verdictLabel,
+} from "./rules";
+import { theme } from "./theme";
 
 const presets = () =>
 	Object.fromEntries(
@@ -12,9 +18,6 @@ const presets = () =>
 
 // The tallest bar is the night with the most deep sleep.
 const most = Math.max(...nights.map((n) => n.deep));
-// Sleep age comes from awake time, so tagging a night does not change it.
-const age = sleepAge(nights);
-
 function Stat({
 	label,
 	minutes,
@@ -37,7 +40,7 @@ function Stat({
 	);
 }
 
-/** The hero: what the app does, and 28 sample nights to tag. The numbers use the app's own rules. */
+/** Interactive comparison using the app’s rules. */
 export function Hero() {
 	const [tagId, setTagId] = useState<TagId>("caffeine");
 	const [tagged, setTagged] = useState(presets);
@@ -57,30 +60,13 @@ export function Hero() {
 
 	return (
 		<section {...themed(theme, "dw-hero text-app-text")}>
-			<div className="mx-auto grid max-w-app items-center gap-app-stack px-app-gutter pt-12 pb-app-section lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:pt-20">
-				<div>
-					<h1 className="text-balance font-app-display text-app-hero font-semibold">
-						Your deep sleep, night by night.
-					</h1>
-					<p className="mt-6 max-w-[34rem] text-pretty text-app-lead text-app-muted">
-						DeepWave reads the sleep your watch already records. It gives you a
-						sleep score and a sleep age, and shows which evenings your deep
-						sleep differs on.
-					</p>
-					<div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-						<StoreButton app={app} theme={theme} />
-						<p className="text-app-small text-app-muted">
-							iPhone, iPad, Apple Watch and Android.
-						</p>
-					</div>
-				</div>
-
+			<div className="mx-auto max-w-app px-app-gutter py-12">
 				<div className="rounded-app-lg border border-app-line bg-app-surface p-4 sm:p-6">
 					<h2 className="font-app-display text-app-heading font-semibold">
-						Tag a night and see the difference
+						Tag a night
 					</h2>
 					<p className="mt-1 text-app-small text-app-muted">
-						28 sample nights. Each bar is one night's deep sleep in minutes.
+						Tap nights to compare.
 					</p>
 
 					<fieldset className="mt-5">
@@ -109,10 +95,7 @@ export function Hero() {
 						</div>
 					</fieldset>
 
-					<div
-						aria-hidden="true"
-						className="dw-grid mt-5 text-center text-app-small text-app-muted"
-					>
+					<div aria-hidden="true" className="sr-only">
 						{weekdays.map((day) => (
 							<span key={day}>{day.slice(0, 1)}</span>
 						))}
@@ -127,7 +110,7 @@ export function Hero() {
 								aria-label={`Week ${Math.floor(i / 7) + 1}, ${weekdays[i % 7]}: ${night.deep} minutes deep. ${tag.name}`}
 								onClick={() => toggle(i)}
 							>
-								<span className="dw-minutes">{night.deep}</span>
+								<span className="sr-only">{night.deep}</span>
 								<span
 									className="dw-bar"
 									style={{
@@ -155,32 +138,20 @@ export function Hero() {
 						aria-live="polite"
 						className="mt-4 min-h-[3.25rem] text-pretty text-app-body font-semibold"
 					>
-						{comparisonSentence(tag.name, result)}
-						{result.verdict === "notEnough" && (
-							<span className="block font-normal text-app-muted">
-								A tag needs 5 nights with it and 5 without. Tap a night to add
-								it.
-							</span>
-						)}
+						{result.difference == null || result.verdict === "notEnough"
+							? comparisonSentence(tag.name, result)
+							: result.verdict === "noClearDifference"
+								? verdictLabel.noClearDifference
+								: `${roundHalfEven(Math.abs(result.difference))} min ${result.difference > 0 ? "more" : "less"} deep sleep.`}
 					</p>
 
 					<div className="mt-4 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-t border-app-line pt-4">
-						{age.ready && (
-							<p className="text-app-small text-app-muted">
-								Sleep age for these nights:{" "}
-								<span className="font-semibold text-app-text tabular-nums">
-									{age.label}
-									{age.range && `, ${age.range}`}
-								</span>
-								. Estimate.
-							</p>
-						)}
 						<button
 							type="button"
 							className="rounded-app-sm py-2 text-app-small font-semibold text-app-text underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-app-text"
 							onClick={() => setTagged(presets)}
 						>
-							Reset the nights
+							Reset
 						</button>
 					</div>
 				</div>
