@@ -33,6 +33,9 @@ import { getCommandOutput, highlightCommand } from "./util";
 declare global {
 	interface Window {
 		klaro: { show: (arg1: undefined, arg2: boolean) => void };
+		// Set by the inline script in index.html, which listens for Escape before this bundle loads.
+		__introKey?: (e: KeyboardEvent) => void;
+		__introSkipped?: boolean;
 	}
 }
 
@@ -46,9 +49,12 @@ const App = () => {
 	const [isMinimized] = useState(false);
 	const [isMaximized, setIsMaximized] = useState(false);
 	const [isHidden] = useState(false);
-	// Skip shows the whole typed sequence at once. Reduced motion starts skipped.
+	// Skip shows the whole typed sequence at once. Reduced motion starts skipped, and so does a
+	// visit where Escape was pressed while the page was still loading.
 	const [skipped, setSkipped] = useState(
-		() => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+		() =>
+			window.__introSkipped === true ||
+			window.matchMedia("(prefers-reduced-motion: reduce)").matches,
 	);
 	const [typingDone, setTypingDone] = useState(false);
 	const animationComplete = skipped || typingDone;
@@ -188,7 +194,17 @@ const App = () => {
 	// phase, so nothing below it can stop the key first. Key up counts too: a browser that
 	// takes the key down for itself (stop loading, leave full screen) still sends the key up.
 	useEffect(() => {
+		// This listener takes over from the one in index.html, which covered the time before it.
+		if (window.__introKey) {
+			document.removeEventListener("keydown", window.__introKey, true);
+			document.removeEventListener("keyup", window.__introKey, true);
+			window.__introKey = undefined;
+		}
 		if (animationComplete) return;
+		if (window.__introSkipped) {
+			setSkipped(true);
+			return;
+		}
 		const handleEscape = (e: KeyboardEvent) => {
 			if (e.key === "Escape" || e.key === "Esc" || e.code === "Escape")
 				setSkipped(true);
