@@ -297,7 +297,7 @@ const App = () => {
 								onClick={handleMaximize}
 								aria-label="Maximize"
 							/>
-							<div className="terminal-title">
+							<div className="terminal-title max-md:pr-[52px]">
 								lior@dev:~ -- bash -- {terminalSize.cols}x{terminalSize.rows}
 							</div>
 						</div>
