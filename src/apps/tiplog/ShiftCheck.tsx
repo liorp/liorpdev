@@ -1,3 +1,4 @@
+import { QuestionMarkCircledIcon } from "@radix-ui/react-icons";
 import { type KeyboardEvent, useId, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import { defaults, tonight, weekSoFar, weekTitle } from "./example";
@@ -98,6 +99,8 @@ export function ShiftCheck({ className }: { className?: string }) {
 	// The last shift that was valid. It stays on the check, dimmed, while a field is being fixed.
 	const [shift, setShift] = useState<Shift>(firstShift);
 	const inputs = useRef<Partial<Record<FieldId, HTMLInputElement | null>>>({});
+	// As in the app, the tip-out explanation waits behind a help button.
+	const [tipOutHelp, setTipOutHelp] = useState(false);
 
 	const { bad } = read(fields);
 	const valid = bad.size === 0;
@@ -257,16 +260,30 @@ export function ShiftCheck({ className }: { className?: string }) {
 					{tips.map(({ field, name, dot }) => (
 						<div key={field} className="border-b border-app-line">
 							<div className="grid grid-cols-[1fr_8.75rem] items-center gap-3 px-4 py-2 lg:px-5 lg:py-3">
-								<label
-									htmlFor={`${id}-${field}`}
-									className="flex min-h-11 items-center gap-2.5 text-app-body font-medium"
-								>
-									<span
-										aria-hidden="true"
-										className={cn("size-2 shrink-0 rounded-full", dot)}
-									/>
-									{name}
-								</label>
+								<div className="flex items-center gap-1">
+									<label
+										htmlFor={`${id}-${field}`}
+										className="flex min-h-11 items-center gap-2.5 text-app-body font-medium"
+									>
+										<span
+											aria-hidden="true"
+											className={cn("size-2 shrink-0 rounded-full", dot)}
+										/>
+										{name}
+									</label>
+									{field === "tipOut" && (
+										<button
+											type="button"
+											className="tl-help"
+											aria-label="About tip-out"
+											aria-expanded={tipOutHelp}
+											aria-controls={`${id}-tipout-help`}
+											onClick={() => setTipOutHelp((open) => !open)}
+										>
+											<QuestionMarkCircledIcon aria-hidden="true" />
+										</button>
+									)}
+								</div>
 								{blank(
 									field,
 									true,
@@ -278,6 +295,7 @@ export function ShiftCheck({ className }: { className?: string }) {
 					))}
 					<p
 						id={`${id}-tipout-help`}
+						hidden={!tipOutHelp}
 						className="px-4 py-3 text-app-small text-app-muted lg:px-5 lg:py-4"
 					>
 						Tip-out is what you paid to bussers, bar or hosts. It is subtracted

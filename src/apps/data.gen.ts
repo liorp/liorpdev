@@ -2683,7 +2683,14 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Allow location to see the forecast where you are. You can also tap the pin icon and search for your school or field."
+									"text": "Allow location to see the forecast where you are. You can also tap "
+								},
+								{
+									"text": "Places",
+									"bold": true
+								},
+								{
+									"text": " and search for your school or field."
 								}
 							],
 							[
@@ -2893,7 +2900,14 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Allow location to see the forecast where you are. You can also tap the pin icon and search for your school or field."
+									"text": "Allow location to see the forecast where you are. You can also tap "
+								},
+								{
+									"text": "Places",
+									"bold": true
+								},
+								{
+									"text": " and search for your school or field."
 								}
 							],
 							[
@@ -4071,14 +4085,14 @@ export const apps: Record<Slug, AppData> = {
 									"text": "Tap "
 								},
 								{
-									"text": "Mark corner",
+									"text": "Corner",
 									"bold": true
 								},
 								{
-									"text": " at each corner for straighter sides, then "
+									"text": " at each corner for straighter sides, then tap "
 								},
 								{
-									"text": "Finish boundary",
+									"text": "Finish",
 									"bold": true
 								},
 								{
@@ -4387,14 +4401,14 @@ export const apps: Record<Slug, AppData> = {
 									"text": "Tap "
 								},
 								{
-									"text": "Mark corner",
+									"text": "Corner",
 									"bold": true
 								},
 								{
-									"text": " at each corner for straighter sides, then "
+									"text": " at each corner for straighter sides, then tap "
 								},
 								{
-									"text": "Finish boundary",
+									"text": "Finish",
 									"bold": true
 								},
 								{
