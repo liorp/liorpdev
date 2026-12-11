@@ -97,6 +97,12 @@ export const apps: Project[] = [
 		url: "/acreage/",
 		icon: "/acreage/icon.png",
 	},
+	{
+		name: "DeepWave",
+		description: "Your deep sleep, sleep score and sleep age from your watch.",
+		url: "/deepwave/",
+		icon: "/deepwave/icon.png",
+	},
 ];
 
 export const skills = [
