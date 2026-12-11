@@ -184,13 +184,21 @@ const App = () => {
 		return () => clearTimeout(timer);
 	}, [skipped]);
 
+	// Escape does what the Skip button does. The listener sits on the document in the capture
+	// phase, so nothing below it can stop the key first. Key up counts too: a browser that
+	// takes the key down for itself (stop loading, leave full screen) still sends the key up.
 	useEffect(() => {
 		if (animationComplete) return;
 		const handleEscape = (e: KeyboardEvent) => {
-			if (e.key === "Escape") setSkipped(true);
+			if (e.key === "Escape" || e.key === "Esc" || e.code === "Escape")
+				setSkipped(true);
 		};
-		window.addEventListener("keydown", handleEscape);
-		return () => window.removeEventListener("keydown", handleEscape);
+		document.addEventListener("keydown", handleEscape, true);
+		document.addEventListener("keyup", handleEscape, true);
+		return () => {
+			document.removeEventListener("keydown", handleEscape, true);
+			document.removeEventListener("keyup", handleEscape, true);
+		};
 	}, [animationComplete]);
 
 	useEffect(() => {
