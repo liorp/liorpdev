@@ -1,3 +1,20 @@
 {
-	"bunVersion": "1.x"
+	"bunVersion": "1.x",
+	"redirects": [
+		{
+			"source": "/tiplog",
+			"destination": "/cashout",
+			"permanent": true
+		},
+		{
+			"source": "/tiplog/",
+			"destination": "/cashout/",
+			"permanent": true
+		},
+		{
+			"source": "/tiplog/:path+",
+			"destination": "/cashout/:path+",
+			"permanent": true
+		}
+	]
 }

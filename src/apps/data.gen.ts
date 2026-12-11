@@ -41,7 +41,7 @@ export type AppData = {
 	/** The support text as questions and answers, without the contact section. Questions come from faq.json. */
 	faq: { q: string; a: Block[] }[];
 };
-export type Slug = "evade" | "taleme" | "framecalc" | "tiplog" | "heatcheck" | "cuecard" | "acreage" | "deepwave";
+export type Slug = "evade" | "taleme" | "framecalc" | "cashout" | "heatcheck" | "cuecard" | "acreage" | "deepwave";
 
 export const supportEmail = "support@liorp.dev";
 
@@ -1619,8 +1619,8 @@ export const apps: Record<Slug, AppData> = {
 			}
 		]
 	},
-	"tiplog": {
-		"slug": "tiplog",
+	"cashout": {
+		"slug": "cashout",
 		"name": "Cashout: Server Tip Log",
 		"shortName": "Cashout",
 		"subtitle": "Shift income & hourly earnings",
@@ -1839,8 +1839,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Privacy Policy: "
 							},
 							{
-								"text": "https://liorp.dev/privacy/#tiplog",
-								"href": "https://liorp.dev/privacy/#tiplog"
+								"text": "https://liorp.dev/privacy/#cashout",
+								"href": "https://liorp.dev/privacy/#cashout"
 							}
 						]
 					}
@@ -1858,28 +1858,28 @@ export const apps: Record<Slug, AppData> = {
 		"storeUrl": null,
 		"accent": "#3ddc84",
 		"supportEmail": "cashout@liorp.dev",
-		"icon": "/tiplog/icon.png",
+		"icon": "/cashout/icon.png",
 		"screenshots": [
 			{
-				"src": "/tiplog/s1.jpg",
+				"src": "/cashout/s1.jpg",
 				"width": 506,
 				"height": 1100,
 				"caption": "Your tip log by week, month and year"
 			},
 			{
-				"src": "/tiplog/s2.jpg",
+				"src": "/cashout/s2.jpg",
 				"width": 506,
 				"height": 1100,
 				"caption": "Log a server shift in 10 seconds"
 			},
 			{
-				"src": "/tiplog/s3.jpg",
+				"src": "/cashout/s3.jpg",
 				"width": 506,
 				"height": 1100,
 				"caption": "Each day's earnings on one calendar"
 			},
 			{
-				"src": "/tiplog/s4.jpg",
+				"src": "/cashout/s4.jpg",
 				"width": 506,
 				"height": 1100,
 				"caption": "See which shifts pay best with Pro"
@@ -2118,7 +2118,7 @@ export const apps: Record<Slug, AppData> = {
 							},
 							{
 								"text": "Privacy Policy",
-								"href": "/privacy/#tiplog"
+								"href": "/privacy/#cashout"
 							},
 							{
 								"text": " and the "

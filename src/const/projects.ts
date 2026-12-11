@@ -76,8 +76,8 @@ export const apps: Project[] = [
 	{
 		name: "Cashout",
 		description: "A tip log for servers that shows what you earn per hour.",
-		url: "/tiplog/",
-		icon: "/tiplog/icon.png",
+		url: "/cashout/",
+		icon: "/cashout/icon.png",
 	},
 	{
 		name: "HeatCheck",

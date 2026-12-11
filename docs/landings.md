@@ -1,7 +1,7 @@
 # App landing pages
 
 One landing page per app at `liorp.dev/<slug>/`, for seven apps: `evade`, `taleme`, `framecalc` (Offcut),
-`tiplog` (Cashout), `heatcheck`, `cuecard`, `acreage`. The contract for each page is
+`cashout`, `heatcheck`, `cuecard`, `acreage`. The contract for each page is
 `~/Web/app-machine/LANDING_BRIEF.md`. Copy rules are `~/Web/app-machine/COPY.md`. This file is how the
 code fits together.
 

@@ -1,5 +1,5 @@
 /**
- * The app's money rules, ported from ~/Web/apps/tiplog/App/Model (Money.swift, Models.swift,
+ * The app's money rules, ported from ~/Web/apps/cashout/App/Model (Money.swift, Models.swift,
  * Aggregation.swift). The app uses Decimal and never Double. Here every amount is a whole number
  * of cents in a bigint, and hours and wages are exact decimals (a bigint coefficient and a
  * scale), so 0.1 + 0.2 is 0.3 and nothing drifts.
