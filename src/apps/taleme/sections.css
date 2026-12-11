@@ -1,0 +1,242 @@
+/*
+ * TaleMe landing page, below the hero: how it works, features, and the type of the shared
+ * price and support sections. Same system as taleme.css.
+ */
+
+/* ---------- Screens ----------
+ * Real app screens, shown as the app's own sheet. A whole screen keeps its round corners.
+ * A screen cut to its upper part gets a torn lower edge, like the clue slip, so the cut is
+ * plain to see. The hard shadow is a drop-shadow filter so it follows the torn edge.
+ */
+.tm-shot {
+	--shadow: var(--tm-vermilion);
+	/* Torn lower edge: a drawn tear, tiled along the bottom as a mask. */
+	--torn:
+		linear-gradient(#000 0 0) top / 100% calc(100% - 11px) no-repeat,
+		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='12'%3E%3Cpath d='M0 0h96v7l-6 3-6-5-7 4-6 2-7-5-6 3-8-6-7 5-6 3-7-6-6 3-7-4-6 6-6-4-5 1z'/%3E%3C/svg%3E")
+		left bottom / 96px 12px repeat-x;
+	width: min(100%, 17rem);
+	filter: drop-shadow(8px 8px 0 var(--shadow));
+	transform: rotate(var(--tilt, 0deg));
+}
+.tm-shot[data-tone="vermilion"] {
+	--shadow: var(--tm-paper);
+}
+.tm-shot[data-tone="outline"] {
+	--shadow: var(--tm-ink);
+}
+.tm-shot-clip {
+	overflow: hidden;
+	border-radius: 22px;
+	background: var(--tm-paper);
+}
+.tm-shot[data-tone="outline"] .tm-shot-clip {
+	border: 2.5px solid var(--tm-ink);
+}
+.tm-shot img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+.tm-shot[data-cut="always"] {
+	filter: drop-shadow(0 2.5px 0 var(--tm-ink))
+		drop-shadow(7px 7px 0 var(--shadow));
+}
+.tm-shot[data-cut="always"] .tm-shot-clip {
+	aspect-ratio: 4 / 5;
+	border-bottom: 0;
+	border-radius: 22px 22px 0 0;
+	-webkit-mask: var(--torn);
+	mask: var(--torn);
+}
+.tm-shot[data-cut="always"] img {
+	height: 100%;
+	object-fit: cover;
+	object-position: top;
+}
+
+/* ---------- How it works: the phone going round the table ---------- */
+.tm-steps {
+	display: grid;
+	gap: 3.5rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.tm-step-copy {
+	display: flex;
+	align-items: flex-start;
+	gap: 14px;
+	max-width: 22rem;
+	margin-top: 1.75rem;
+}
+.tm-step-copy .tm-token {
+	margin-top: 2px;
+	border-color: var(--tm-paper);
+	background: var(--tm-vermilion);
+	color: var(--tm-ink);
+	box-shadow: none;
+}
+.tm-step-copy p {
+	margin-top: 0.4rem;
+	text-wrap: pretty;
+}
+@media (max-width: 767px) {
+	/* On a phone each screen is cut to its upper part, so three steps stay a short scroll. */
+	.tm-shot[data-cut="phone"] {
+		width: min(76%, 17rem);
+	}
+	.tm-shot[data-cut="phone"] .tm-shot-clip {
+		aspect-ratio: 5 / 7;
+		border-radius: 22px 22px 0 0;
+		-webkit-mask: var(--torn);
+		mask: var(--torn);
+	}
+	.tm-shot[data-cut="phone"] img {
+		height: 100%;
+		object-fit: cover;
+		object-position: top;
+	}
+	.tm-step:nth-child(even) .tm-shot {
+		margin-left: auto;
+		margin-right: 8px;
+	}
+}
+@media (min-width: 768px) {
+	.tm-steps {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: clamp(1.5rem, 4vw, 4rem);
+		align-items: start;
+	}
+	.tm-step {
+		margin-top: calc(var(--i) * 3rem);
+	}
+}
+
+/* ---------- Features: the dossier ---------- */
+.tm-feature {
+	display: grid;
+	align-items: center;
+	gap: 2.25rem;
+	padding-block: clamp(2.5rem, 5vw, 4rem);
+	border-top: 2.5px solid var(--tm-ink);
+}
+.tm-feature:last-child {
+	padding-bottom: 0;
+}
+.tm-feature h3 {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5rem 0.875rem;
+	font-size: clamp(1.75rem, 1.35rem + 1.8vw, 2.75rem);
+	line-height: 1.05;
+}
+.tm-list {
+	display: grid;
+	gap: 0.75rem;
+	max-width: 36rem;
+	margin: 1.25rem 0 0;
+	padding: 0;
+	list-style: none;
+}
+.tm-list li {
+	position: relative;
+	padding-left: 1.875rem;
+	text-wrap: pretty;
+}
+/* Bullets are short ink bars, the mark on the app icon. The last one is the last word. */
+.tm-list li::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 0.62em;
+	width: 1.125rem;
+	height: 0.4rem;
+	border-radius: 2px;
+	background: var(--tm-ink);
+}
+.tm-list li:last-child::before {
+	background: var(--tm-vermilion);
+}
+.tm-feature .tm-shot {
+	width: min(74%, 17rem);
+}
+@media (max-width: 767px) {
+	.tm-feature-b .tm-shot {
+		order: -1;
+		margin-left: auto;
+		margin-right: 8px;
+	}
+	.tm-feature-c {
+		gap: 0;
+	}
+}
+@media (min-width: 768px) {
+	.tm-feature {
+		gap: clamp(2.5rem, 7vw, 6rem);
+	}
+	.tm-feature .tm-shot {
+		width: 100%;
+	}
+	.tm-feature-a {
+		grid-template-columns: 17rem minmax(0, 1fr);
+	}
+	.tm-feature-b {
+		grid-template-columns: minmax(0, 1fr) 17rem;
+	}
+	.tm-feature-c {
+		grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+		align-items: start;
+	}
+	.tm-feature-c .tm-list {
+		margin-top: 0.5rem;
+	}
+}
+
+/* ---------- Price and support: shared sections, set in the app's type ---------- */
+.tm-price dl {
+	max-width: 44rem;
+	border-block: 2.5px solid var(--tm-ink);
+}
+.tm-price dl > div {
+	padding-block: 1.25rem;
+}
+.tm-price dl > div:not(:last-child) {
+	border-bottom: 2px dashed var(--tm-rule-dark);
+}
+.tm-price dt,
+.tm-price dd:first-of-type {
+	font-family: var(--app-font-display);
+	font-size: clamp(1.5rem, 1.3rem + 0.9vw, 2rem);
+	font-weight: 900;
+	line-height: 1.15;
+	letter-spacing: -0.02em;
+}
+@media (min-width: 1024px) {
+	/* Heading on the left, the list on the right. */
+	.tm-price > div {
+		display: grid;
+		grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+		column-gap: clamp(2.5rem, 7vw, 6rem);
+	}
+	.tm-price > div > header {
+		grid-row: span 2;
+		margin-bottom: 0;
+	}
+}
+.tm-support a {
+	text-decoration-thickness: 2px;
+}
+
+/* ---------- Reduced motion: no wipes, no stamps. Everything is in its final state. ---------- */
+@media (prefers-reduced-motion: reduce) {
+	.tm *,
+	.tm *::before,
+	.tm *::after {
+		/* biome-ignore lint/complexity/noImportantStyles: a reduced-motion switch has to beat every animation on the page */
+		animation: none !important;
+		/* biome-ignore lint/complexity/noImportantStyles: same switch, for transitions */
+		transition: none !important;
+	}
+}

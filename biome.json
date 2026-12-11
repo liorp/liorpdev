@@ -11,7 +11,14 @@
 		}
 	},
 	"files": {
-		"ignoreUnknown": false
+		"ignoreUnknown": false,
+		"includes": [
+			"**",
+			"!src/components/magicui",
+			"!src/apps/data.gen.ts",
+			"!.claude",
+			"!.impeccable"
+		]
 	},
 	"formatter": {
 		"enabled": true,

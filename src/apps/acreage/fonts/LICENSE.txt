@@ -1,0 +1,4 @@
+Besley (besley-latin-wght-normal.woff2)
+Copyright 2020 The Besley Project Authors (https://github.com/indestructible-type/Besley)
+Licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org
+File from Fontsource (https://fontsource.org/fonts/besley), Latin subset, weight axis 400 to 900.

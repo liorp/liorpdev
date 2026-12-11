@@ -1,0 +1,376 @@
+/*
+ * HeatCheck's own styles: the type widths, the field, the scale and its marker, the colour wipe.
+ * Layout is Tailwind in the components. Everything here is scoped to .hc-page.
+ */
+
+/* One family, three widths. Headings run wide, labels and figures run narrow. */
+.hc-page .font-app-display {
+	font-stretch: 114%;
+}
+
+.hc-page .hc-label {
+	font-stretch: 90%;
+	font-variant-numeric: tabular-nums;
+}
+
+/* The shared top bar has no room to spare at 360 px: the app name goes back to normal width there. */
+@media (max-width: 23.5rem) {
+	.hc-page > header .font-app-display {
+		font-stretch: 100%;
+	}
+}
+
+.hc-page p,
+.hc-page li {
+	text-wrap: pretty;
+}
+
+.hc-page ::selection {
+	background: var(--app-text);
+	color: var(--app-bg);
+}
+
+.hc-page :focus-visible {
+	outline: 3px solid currentColor;
+	outline-offset: 3px;
+}
+
+/* Hero ground */
+
+.hc-hero {
+	transition: color 240ms ease-out;
+}
+
+.hc-layer[data-wipe] {
+	animation: hc-wipe 620ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes hc-wipe {
+	from {
+		clip-path: circle(0 at var(--hc-x) var(--hc-y));
+	}
+	to {
+		clip-path: circle(var(--hc-r) at var(--hc-x) var(--hc-y));
+	}
+}
+
+/* Five stripes of 5 °F each, like a mown field, in line with the scale. */
+.hc-stripes {
+	background: repeating-linear-gradient(
+		90deg,
+		rgb(0 0 0 / 0.05) 0 20%,
+		transparent 20% 40%
+	);
+}
+
+.hc-stripes[data-dark] {
+	background: repeating-linear-gradient(
+		90deg,
+		rgb(255 255 255 / 0.055) 0 20%,
+		transparent 20% 40%
+	);
+}
+
+.hc-page .hc-h1 {
+	font-size: clamp(1.875rem, 1.3rem + 2.3vw, 2.875rem);
+	letter-spacing: -0.02em;
+	line-height: 1.06;
+}
+
+/* The reading */
+
+.hc-page .hc-reading {
+	font-size: clamp(5.25rem, 23vw, 11.5rem);
+	font-stretch: 125%;
+	font-weight: 800;
+	font-variant-numeric: tabular-nums;
+	letter-spacing: -0.035em;
+	line-height: 0.8;
+	margin-left: -0.045em;
+}
+
+@media (min-width: 64rem) {
+	.hc-page .hc-reading {
+		font-size: clamp(6rem, 10.4vw, 9.75rem);
+	}
+}
+
+.hc-guidance {
+	font-size: clamp(1.0625rem, 0.95rem + 0.45vw, 1.25rem);
+	line-height: 1.5;
+}
+
+/* The scale */
+
+.hc-ruler {
+	--hc-thumb: 3rem;
+	container-type: inline-size;
+	padding-top: 2.5rem;
+}
+
+.hc-ticks {
+	height: 1.125rem;
+}
+
+.hc-tick {
+	width: 1.5px;
+	height: 0.5rem;
+	margin-left: -0.75px;
+	background: currentColor;
+	opacity: 0.6;
+}
+
+.hc-tick[data-major] {
+	width: 2px;
+	height: 1.125rem;
+	margin-left: -1px;
+	opacity: 1;
+}
+
+.hc-seg {
+	box-shadow: inset 0 0 0 1.5px currentColor;
+	transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hc-seg[data-current] {
+	transform: scaleY(1.5);
+	z-index: 1;
+}
+
+.hc-numbers {
+	height: 1.875rem;
+}
+
+.hc-marker {
+	position: absolute;
+	top: 0;
+	bottom: 1.875rem;
+	left: 0;
+	width: 0;
+	pointer-events: none;
+	transform: translateX(calc(var(--hc-frac) * 100cqw));
+}
+
+.hc-ruler[data-glide] .hc-marker {
+	transition: transform 480ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hc-marker::after {
+	content: "";
+	position: absolute;
+	top: 1.5rem;
+	bottom: -0.3rem;
+	left: -1.5px;
+	width: 3px;
+	background: currentColor;
+}
+
+.hc-knob {
+	position: absolute;
+	top: 0;
+	left: -1.125rem;
+	display: grid;
+	width: 2.25rem;
+	height: 2.25rem;
+	place-items: center;
+	border-radius: 999px;
+	background: currentColor;
+	box-shadow: 0 3px 8px rgb(0 0 0 / 0.22);
+	transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hc-grip {
+	width: 0.5rem;
+	height: 0.75rem;
+	border-inline: 2px solid var(--app-bg);
+}
+
+/* The native slider sits on top, invisible. It is wider than the scale by one thumb, so the
+   thumb's centre runs from the scale's first tick to its last. */
+.hc-range {
+	position: absolute;
+	top: 0;
+	left: calc(var(--hc-thumb) / -2);
+	width: calc(100% + var(--hc-thumb));
+	height: 100%;
+	margin: 0;
+	appearance: none;
+	background: transparent;
+	cursor: ew-resize;
+	opacity: 0;
+	touch-action: pan-y;
+}
+
+.hc-range::-webkit-slider-runnable-track {
+	height: 100%;
+}
+
+.hc-range::-webkit-slider-thumb {
+	width: var(--hc-thumb);
+	height: 100%;
+	appearance: none;
+}
+
+.hc-range::-moz-range-thumb {
+	width: var(--hc-thumb);
+	height: 6rem;
+	border: 0;
+}
+
+.hc-range:hover ~ .hc-marker .hc-knob {
+	transform: scale(1.08);
+}
+
+.hc-range:active ~ .hc-marker .hc-knob {
+	transform: scale(1.18);
+}
+
+.hc-range:focus-visible ~ .hc-marker .hc-knob {
+	outline: 3px solid currentColor;
+	outline-offset: 3px;
+}
+
+/* Controls on the coloured ground */
+
+.hc-button {
+	display: inline-grid;
+	place-items: center;
+	border: 2px solid currentColor;
+	border-radius: var(--app-radius-button);
+	cursor: pointer;
+	transition:
+		background-color 140ms ease-out,
+		color 140ms ease-out;
+}
+
+.hc-button:hover:not(:disabled),
+.hc-button:active:not(:disabled) {
+	background: var(--app-text);
+	color: var(--app-bg);
+}
+
+.hc-button:disabled {
+	cursor: default;
+	opacity: 0.4;
+}
+
+.hc-option {
+	display: grid;
+	min-height: 3.25rem;
+	grid-template-columns: 1.375rem minmax(7.5rem, 9.5rem) minmax(0, 1fr);
+	align-items: center;
+	gap: 0.875rem;
+	border-top: 1px solid color-mix(in srgb, currentColor 40%, transparent);
+	cursor: pointer;
+}
+
+.hc-option:last-child {
+	border-bottom: 1px solid color-mix(in srgb, currentColor 40%, transparent);
+}
+
+.hc-option:has(:checked) .hc-strip {
+	transform: scaleY(1.6);
+}
+
+.hc-option .hc-strip {
+	transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hc-option .hc-seg {
+	box-shadow: inset 0 0 0 1px currentColor;
+}
+
+.hc-radio {
+	width: 1.375rem;
+	height: 1.375rem;
+	margin: 0;
+	appearance: none;
+	border: 2px solid currentColor;
+	border-radius: 999px;
+	cursor: pointer;
+}
+
+.hc-radio:checked {
+	background: currentColor;
+	box-shadow: inset 0 0 0 3.5px var(--app-bg);
+}
+
+.hc-row {
+	display: grid;
+	width: 100%;
+	min-height: 3.25rem;
+	grid-template-columns: 1.375rem minmax(0, 1fr) auto minmax(4.5rem, auto);
+	align-items: center;
+	gap: 0.875rem;
+	text-align: left;
+}
+
+.hc-row-button {
+	cursor: pointer;
+	transition: background-color 140ms ease-out;
+}
+
+.hc-row-button:hover {
+	background: color-mix(in srgb, currentColor 9%, transparent);
+}
+
+.hc-swatch {
+	width: 1.375rem;
+	height: 1.375rem;
+	border-radius: 0.25rem;
+	box-shadow: inset 0 0 0 1.5px currentColor;
+}
+
+.hc-here {
+	display: inline-block;
+	border-radius: 0.25rem;
+	background: var(--app-text);
+	color: var(--app-bg);
+	font-weight: 700;
+	padding: 0.2rem 0.55rem;
+}
+
+.hc-link {
+	display: inline-flex;
+	min-height: 2.75rem;
+	align-items: center;
+	font-weight: 600;
+	text-decoration: underline;
+	text-decoration-thickness: 1.5px;
+	text-underline-offset: 0.22em;
+}
+
+.hc-link:hover {
+	text-decoration-thickness: 3px;
+}
+
+/* Free and Pro table */
+
+.hc-matrix th,
+.hc-matrix td {
+	border-top: 1px solid var(--app-line);
+	padding-block: 0.95rem;
+	vertical-align: top;
+}
+
+.hc-matrix thead th {
+	border-top: 0;
+	padding-block: 0 0.75rem;
+	vertical-align: bottom;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.hc-hero,
+	.hc-seg,
+	.hc-knob,
+	.hc-button,
+	.hc-row-button,
+	.hc-option .hc-strip,
+	.hc-ruler[data-glide] .hc-marker {
+		transition: none;
+	}
+
+	.hc-layer[data-wipe] {
+		animation-duration: 1ms;
+	}
+}
