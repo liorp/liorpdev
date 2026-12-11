@@ -1,0 +1,273 @@
+/* Acreage's own styles: its display face, the field textures and the demo's moving parts. */
+
+@font-face {
+	font-family: "Besley Variable";
+	font-style: normal;
+	font-display: swap;
+	font-weight: 400 900;
+	src: url("./fonts/besley-latin-wght-normal.woff2") format("woff2-variations");
+	unicode-range:
+		U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+		U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+		U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Georgia sized to Besley's width, so the headline does not jump when the font arrives. */
+@font-face {
+	font-family: "Besley Fallback";
+	src: local("Georgia Bold"), local("Georgia-Bold"), local("Georgia");
+	size-adjust: 109%;
+	ascent-override: 88%;
+	descent-override: 24%;
+	line-gap-override: 0%;
+}
+
+.ac-page {
+	--ac-tape: #ff7a1a;
+	--ac-card: #fbf8ec;
+	--ac-card-ink: #141a14;
+	--ac-card-muted: #4a5247;
+	--ac-card-action: #1f6b3a;
+	font-variant-numeric: lining-nums;
+}
+
+.ac-page ::selection {
+	background: var(--ac-tape);
+	color: #1c0e02;
+}
+
+.ac-page :focus-visible {
+	outline: 3px solid var(--app-text);
+	outline-offset: 3px;
+	border-radius: 4px;
+}
+
+.ac-page a {
+	text-underline-offset: 0.2em;
+}
+
+.ac-page p,
+.ac-page li,
+.ac-page figcaption {
+	text-wrap: pretty;
+}
+
+/* ---- Field textures: crop rows seen from above, at a few percent of contrast ---------------- */
+
+.ac-rows-corn {
+	background-image: repeating-linear-gradient(
+		90deg,
+		rgb(0 0 0 / 0.1) 0 2px,
+		transparent 2px 7px
+	);
+}
+
+.ac-rows-wheat {
+	background-image: repeating-linear-gradient(
+		-24deg,
+		transparent 0 13px,
+		rgb(110 70 0 / 0.1) 13px 16px
+	);
+}
+
+.ac-rows-soil {
+	background-image: repeating-linear-gradient(
+		4deg,
+		rgb(0 0 0 / 0.14) 0 3px,
+		transparent 3px 9px
+	);
+}
+
+/* ---- Hero ----------------------------------------------------------------------------------- */
+
+/* One screen tall: headline, land and readout all show before any scrolling. */
+.ac-hero {
+	min-height: clamp(38rem, calc(100svh - 4rem), 60rem);
+}
+
+/* Short laptop screens: pull the column in so the readout stays above the fold. */
+@media (min-width: 64rem) and (max-height: 50rem) {
+	.ac-hero {
+		padding-top: 2rem;
+		padding-bottom: 1.5rem;
+	}
+
+	.ac-hero h1 {
+		font-size: clamp(3rem, 8.2vh, 3.75rem);
+	}
+
+	.ac-hero .ac-cta {
+		margin-top: 1.25rem;
+	}
+}
+
+.ac-stage {
+	touch-action: pan-y pinch-zoom;
+	cursor: crosshair;
+	-webkit-tap-highlight-color: transparent;
+}
+
+.ac-stage:focus-visible {
+	outline: 3px solid #fff;
+	outline-offset: -5px;
+	border-radius: 0;
+}
+
+.ac-handle {
+	position: absolute;
+	top: -22px;
+	left: -22px;
+	width: 44px;
+	height: 44px;
+	display: grid;
+	place-items: center;
+	touch-action: none;
+	cursor: grab;
+	border-radius: 999px;
+	-webkit-tap-highlight-color: transparent;
+}
+
+.ac-handle:active {
+	cursor: grabbing;
+}
+
+.ac-handle > span {
+	width: 18px;
+	height: 18px;
+	border-radius: 999px;
+	background: #fff;
+	box-shadow:
+		0 0 0 3.5px var(--ac-tape),
+		0 3px 8px 2px rgb(0 0 0 / 0.45);
+	transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ac-handle:hover > span,
+.ac-handle[data-selected="true"] > span {
+	transform: scale(1.25);
+}
+
+.ac-handle[data-close="true"] > span {
+	box-shadow:
+		0 0 0 3.5px var(--ac-tape),
+		0 0 0 7px #fff,
+		0 3px 8px 4px rgb(0 0 0 / 0.45);
+}
+
+.ac-handle[data-selected="true"] > span {
+	background: var(--ac-tape);
+	box-shadow:
+		0 0 0 3.5px #fff,
+		0 3px 8px 2px rgb(0 0 0 / 0.45);
+}
+
+.ac-page .ac-handle:focus-visible {
+	outline: 3px solid #fff;
+	outline-offset: -4px;
+	border-radius: 999px;
+}
+
+.ac-side {
+	position: absolute;
+	top: 0;
+	left: 0;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: rgb(12 14 12 / 0.86);
+	color: #fff;
+	font-size: 0.75rem;
+	font-weight: 600;
+	line-height: 1.35;
+	white-space: nowrap;
+	font-variant-numeric: tabular-nums;
+	pointer-events: none;
+}
+
+/* The readout, set like the result card in the app. */
+.ac-card {
+	background: var(--ac-card);
+	color: var(--ac-card-ink);
+	border-radius: 1.375rem;
+	box-shadow:
+		0 1px 0 rgb(255 255 255 / 0.6) inset,
+		0 18px 40px -14px rgb(4 16 10 / 0.6),
+		0 3px 8px -2px rgb(4 16 10 / 0.35);
+}
+
+.ac-page .ac-card :focus-visible {
+	outline-color: var(--ac-card-action);
+}
+
+.ac-figure {
+	font-family: var(--app-font-display);
+	font-weight: 700;
+	/* Besley's tabular figures do not follow the weight axis, so the figure stays proportional. */
+	font-variant-numeric: lining-nums;
+	letter-spacing: -0.015em;
+	line-height: 1;
+}
+
+.ac-action {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	min-height: 2.75rem;
+	padding: 0 0.75rem;
+	border-radius: 0.625rem;
+	color: var(--ac-card-action);
+	font-weight: 600;
+	font-size: 0.9375rem;
+	transition: background-color 140ms ease-out;
+}
+
+.ac-action:hover:not(:disabled) {
+	background: rgb(31 107 58 / 0.1);
+}
+
+.ac-action:disabled {
+	color: #7d857a;
+	cursor: default;
+}
+
+.ac-chip {
+	background: rgb(10 24 17 / 0.78);
+	color: #f5ecd2;
+}
+
+/* ---- Below the hero ------------------------------------------------------------------------- */
+
+.ac-corner {
+	display: grid;
+	place-items: center;
+	width: 2.25rem;
+	height: 2.25rem;
+	border-radius: 999px;
+	background: #fff;
+	color: #1c0e02;
+	box-shadow:
+		0 0 0 4px var(--ac-tape),
+		0 6px 14px -4px rgb(60 40 0 / 0.5);
+	font-family: var(--app-font-display);
+	font-weight: 700;
+	font-size: 1rem;
+	font-variant-numeric: lining-nums;
+}
+
+.ac-dot {
+	width: 0.875rem;
+	height: 0.875rem;
+	border-radius: 999px;
+	background: #fff;
+	box-shadow: 0 0 0 3px var(--ac-tape);
+}
+
+.ac-phone {
+	box-shadow:
+		0 30px 50px -28px rgb(50 32 0 / 0.7),
+		0 8px 16px -8px rgb(50 32 0 / 0.4);
+}
+
+.ac-lot {
+	border: 2.5px solid var(--ac-tape);
+	background: rgb(255 122 26 / 0.16);
+}

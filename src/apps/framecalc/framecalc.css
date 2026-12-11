@@ -1,0 +1,278 @@
+/* Offcut's page: the pieces Tailwind utilities do not cover. Plain CSS on the theme variables. */
+
+/* A stand-in sized like Big Shoulders Display, so the headline keeps its line breaks while the
+   real face loads. */
+@font-face {
+	font-family: "Offcut Display Fallback";
+	src: local("Arial Bold"), local("Arial-BoldMT"), local("Arial");
+	font-weight: 100 900;
+	size-adjust: 78%;
+	ascent-override: 118%;
+	descent-override: 30%;
+	line-gap-override: 0%;
+}
+
+.oc-page :is(p, li, figcaption) {
+	text-wrap: pretty;
+}
+
+.oc-page ::selection {
+	background: #f4c04e;
+	color: #1e2126;
+}
+
+.oc-page :is(a, button, [tabindex]):focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 3px;
+	border-radius: 4px;
+}
+
+/* The readout takes the keyboard. Show that it has it, however it was focused. */
+.oc-page [data-calc-zone][tabindex]:focus {
+	outline: 1.5px solid rgb(255 255 255 / 0.55);
+	outline-offset: 10px;
+	border-radius: 10px;
+}
+
+.oc-page [data-calc-zone][tabindex]:focus-visible {
+	outline: 2px solid #fff;
+	outline-offset: 10px;
+	border-radius: 10px;
+}
+
+/* ---------- The tape ---------- */
+
+.oc-tape {
+	--ink: #1e2126;
+	--amber: #f4c04e;
+	--crayon: #b3261e;
+	font-family: var(--app-font-display);
+	color: #fff;
+}
+
+.oc-blade {
+	position: absolute;
+	inset: 0;
+	/* A lit top edge and a shaded bottom edge, as on the icon. */
+	background:
+		linear-gradient(#f9d580, #f9d580) top / 100% 2px no-repeat,
+		linear-gradient(#d9a640, #d9a640) bottom / 100% 6px no-repeat,
+		var(--amber);
+	box-shadow: 0 12px 16px -8px rgb(6 18 60 / 0.5);
+}
+
+/* Ticks hang from the top edge: inch, half, quarter, eighth, sixteenth. */
+.oc-ticks {
+	position: absolute;
+	inset: 0;
+	background-image:
+		linear-gradient(90deg, var(--ink) 0 2px, transparent 2px),
+		linear-gradient(90deg, var(--ink) 0 2px, transparent 2px),
+		linear-gradient(90deg, var(--ink) 0 1.5px, transparent 1.5px),
+		linear-gradient(90deg, var(--ink) 0 1px, transparent 1px),
+		linear-gradient(90deg, var(--ink) 0 1px, transparent 1px);
+	background-size:
+		var(--in) 46%,
+		calc(var(--in) / 2) 36%,
+		calc(var(--in) / 4) 27%,
+		calc(var(--in) / 8) 19%,
+		calc(var(--in) / 16) 12%;
+	background-repeat: repeat-x;
+}
+
+.oc-num {
+	position: absolute;
+	bottom: 10%;
+	transform: translateX(-50%);
+	color: var(--ink);
+	font-size: calc(var(--in) * 0.4);
+	font-weight: 760;
+	line-height: 1;
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+}
+
+.oc-foot,
+.oc-stud {
+	padding: 0.07em 0.2em 0.03em;
+	border-radius: 3px;
+	margin-bottom: -0.03em;
+}
+
+.oc-foot {
+	background: var(--ink);
+	color: var(--amber);
+}
+
+.oc-foot span {
+	font-size: 0.6em;
+	margin-left: 0.06em;
+}
+
+.oc-stud {
+	background: var(--crayon);
+	color: #fff3d4;
+}
+
+.oc-diamond {
+	position: absolute;
+	top: 33%;
+	width: 7px;
+	height: 7px;
+	background: var(--ink);
+	transform: translateX(-50%) rotate(45deg);
+}
+
+.oc-hook-lip {
+	position: absolute;
+	left: -9px;
+	top: -7px;
+	bottom: -7px;
+	width: 10px;
+	border-radius: 2px;
+	background: linear-gradient(90deg, #a9afb8, #e6e9ed 45%, #c2c7cf);
+	box-shadow: 0 6px 10px -4px rgb(6 18 60 / 0.5);
+}
+
+.oc-hook-plate {
+	position: absolute;
+	left: 0;
+	top: 34%;
+	bottom: 14%;
+	width: calc(var(--in) * 0.36);
+	border-radius: 0 4px 4px 0;
+	background: #cdd2d8;
+	box-shadow: inset 0 0 0 1px rgb(30 33 38 / 0.2);
+}
+
+.oc-hook-plate::before,
+.oc-hook-plate::after {
+	content: "";
+	position: absolute;
+	left: 50%;
+	width: 7px;
+	height: 7px;
+	margin-left: -3.5px;
+	border-radius: 50%;
+	background: #6b717b;
+}
+
+.oc-hook-plate::before {
+	top: 20%;
+}
+
+.oc-hook-plate::after {
+	bottom: 20%;
+}
+
+/* The pencil line at the mark while a number is being typed. */
+.oc-line {
+	width: 2px;
+	background: var(--crayon);
+}
+
+/* The white pencil line in the kerf, as on the app icon. */
+.oc-kerf {
+	top: -14px;
+	bottom: -22px;
+	width: 3px;
+	border-radius: 2px;
+	background: #fff;
+	transform-origin: 50% 0;
+	animation: oc-kerf 300ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+@keyframes oc-kerf {
+	from {
+		transform: scaleY(0);
+	}
+}
+
+/* "=" cuts the blade at the mark. The offcut slides off the kerf and drops. */
+.oc-offcut {
+	overflow: hidden;
+	transform-origin: 0 50%;
+	transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.oc-offcut.is-cut {
+	transform: translate(7px, 8px) rotate(0.55deg);
+}
+
+/* ---------- The calculator ---------- */
+
+.oc-key {
+	transition:
+		transform 90ms cubic-bezier(0.16, 1, 0.3, 1),
+		filter 90ms linear;
+	touch-action: manipulation;
+	-webkit-tap-highlight-color: transparent;
+	user-select: none;
+}
+
+@media (hover: hover) {
+	.oc-key:hover {
+		filter: brightness(0.95);
+	}
+}
+
+.oc-key:active,
+.oc-key[data-active="true"] {
+	transform: scale(0.94);
+	filter: brightness(0.9);
+}
+
+.oc-chips {
+	scrollbar-width: none;
+}
+
+.oc-chips::-webkit-scrollbar {
+	display: none;
+}
+
+.oc-reject {
+	animation: oc-reject 220ms cubic-bezier(0.36, 0.07, 0.19, 0.97);
+}
+
+@keyframes oc-reject {
+	25% {
+		transform: translateX(-5px);
+	}
+	60% {
+		transform: translateX(4px);
+	}
+	85% {
+		transform: translateX(-2px);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.oc-offcut,
+	.oc-key {
+		transition: none;
+	}
+
+	.oc-reject,
+	.oc-kerf {
+		animation: none;
+	}
+}
+
+/* ---------- Shared sections, fitted to a condensed display face ---------- */
+
+/* Big Shoulders reads small at body size. Give the app name and footer headings more size, and
+   set the price labels in the body face. */
+.oc-page header a.font-app-display {
+	font-size: 1.625rem;
+	font-weight: 700;
+	letter-spacing: 0.01em;
+}
+
+.oc-page footer h2 {
+	font-size: 1.375rem;
+	font-weight: 700;
+}
+
+.oc-page #price dt {
+	font-family: var(--app-font-body);
+}

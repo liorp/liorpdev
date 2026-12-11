@@ -6,15 +6,19 @@
 - Tooling lives at the root: `vite.config.ts` for bundling, `tsconfig.json` for TypeScript settings, and `biome.json` for lint/format rules.
 
 ## Build, Test, and Development Commands
-Use `pnpm` to stay aligned with the existing lockfile.
+Use `bun` (the lockfile is `bun.lock`).
 
 ```sh
-pnpm dev       # Vite dev server with HMR
-pnpm build     # Type-check via tsc, then Vite production bundle
-pnpm preview   # Serve the built bundle locally
-pnpm lint      # Biome static analysis (format + lint checks)
-pnpm format    # Apply Biome formatting
+bun run dev        # Vite dev server with HMR
+bun run build      # Type-check via tsc, then Vite production bundle
+bun run preview    # Serve the built bundle locally
+bun run check      # Biome static analysis (format + lint checks)
+bun run check:fix  # Apply Biome formatting and safe fixes
 ```
+
+## App Landing Pages
+- `/<slug>/` pages for the apps are separate Vite entries: `<slug>/index.html` loads `src/apps/<slug>/main.tsx`. Shared tokens, theme and components are in `src/apps/shared/`, Magic UI components in `src/components/magicui/`, generated data in `src/apps/data.gen.ts`.
+- Read `docs/landings.md` before touching them. A page agent edits only `src/apps/<slug>/` and `<slug>/index.html`.
 
 ## Coding Style & Naming Conventions
 - Language stack: React 19 + TypeScript + Vite. Favor functional components and hooks.
@@ -28,4 +32,4 @@ pnpm format    # Apply Biome formatting
 
 ## Commit & Pull Request Guidelines
 - Recent history favors short conventional prefixes (`feat:`, `fix:`, `chore:`). Write imperative, concise subjects (≈50 chars) and keep scope narrow.
-- For PRs: include a brief summary of intent, mention affected routes/components, add before/after screenshots for UI changes, and list manual checks (e.g., `pnpm lint`, `pnpm build`). Link related issues when relevant.
+- For PRs: include a brief summary of intent, mention affected routes/components, add before/after screenshots for UI changes, and list manual checks (e.g., `bun run check`, `bun run build`). Link related issues when relevant.

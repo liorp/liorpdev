@@ -1,0 +1,389 @@
+/*
+ * Evade's own styles: the face the app ships, the hero field and the speed lanes.
+ * Shared tokens (--app-*) come from the page theme. Tailwind utilities live in ../shared/app.css.
+ */
+
+@font-face {
+	font-family: "Barlow Condensed";
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+	src: url("./fonts/barlow-condensed-latin-700-normal.woff2") format("woff2");
+}
+
+/* Each band sets its own accent, so these follow the band: yellow on the field, black on yellow. */
+::selection {
+	background: var(--app-accent);
+	color: var(--app-on-accent);
+}
+
+:focus-visible {
+	outline: 3px solid var(--app-accent);
+	outline-offset: 3px;
+}
+
+html {
+	scrollbar-color: #343431 #0a0a0b;
+}
+
+/* ---------- Hero: the field ---------- */
+
+.ev-hero {
+	position: relative;
+	isolation: isolate;
+	display: flex;
+	flex-direction: column;
+	min-height: calc(100svh - 4rem);
+}
+
+.ev-copy-wrap {
+	padding-block: clamp(2rem, 7vw, 3rem) 2rem;
+}
+
+.ev-h1 {
+	max-width: 9.5em;
+	font-size: clamp(3.5rem, 2.2rem + 6vw, 6rem);
+	line-height: 0.92;
+	letter-spacing: -0.01em;
+}
+
+.ev-field {
+	position: relative;
+	flex: 1 1 auto;
+	min-height: 24rem;
+	overflow: hidden;
+	--ev-ground: var(--app-surface);
+	border-block: 1px solid var(--app-line);
+	background: var(--ev-ground);
+	scroll-margin-top: 4rem;
+	/* On a very wide screen the field stops growing, so shapes still cross it in the app's time. */
+	width: 100%;
+	max-width: 120rem;
+	margin-inline: auto;
+	touch-action: pan-y;
+	user-select: none;
+	-webkit-user-select: none;
+	-webkit-touch-callout: none;
+}
+
+.ev-canvas {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+}
+
+@media (min-width: 48rem) {
+	.ev-hero {
+		display: block;
+		min-height: 0;
+	}
+
+	/* The copy sits on the field. It steps back while a run is on. */
+	.ev-copy-wrap {
+		position: absolute;
+		inset: 0;
+		z-index: 10;
+		display: flex;
+		align-items: center;
+		padding-block: 0;
+		pointer-events: none;
+		transition: opacity 400ms cubic-bezier(0.16, 1, 0.3, 1);
+	}
+
+	.ev-copy {
+		max-width: 46%;
+		pointer-events: auto;
+	}
+
+	.ev-hero[data-mode="playing"] .ev-copy-wrap,
+	.ev-hero[data-frozen] .ev-copy-wrap {
+		opacity: 0.1;
+	}
+
+	.ev-field {
+		height: min(calc(100svh - 6rem), 52rem);
+		min-height: 34rem;
+		--ev-ground: var(--app-bg);
+		border-top: 0;
+	}
+}
+
+@media (min-width: 120.0625rem) {
+	.ev-field {
+		border-inline: 1px solid var(--app-line);
+	}
+}
+
+/* The player. A real button: hold it to play. */
+.ev-disc {
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 20;
+	width: calc(72px * var(--s, 1));
+	aspect-ratio: 1;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: #00ffaa;
+	cursor: grab;
+	touch-action: none;
+	transform: translate3d(
+		calc(var(--hx, 50vw) - 50%),
+		calc(var(--hy, 12rem) - 50%),
+		0
+	);
+	transition: transform 500ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ev-field[data-live] .ev-disc {
+	cursor: grabbing;
+	transition: none;
+}
+
+.ev-disc:disabled {
+	cursor: default;
+}
+
+.ev-disc:focus-visible {
+	outline: 3px solid #ffd400;
+	outline-offset: 6px;
+}
+
+/* A ring that leaves the player while it waits to be held. */
+.ev-disc::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	border: 2px solid #00ffaa;
+	border-radius: 50%;
+	opacity: 0;
+	animation: ev-ring 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.ev-field[data-live] .ev-disc::after,
+.ev-field[data-still] .ev-disc::after {
+	animation: none;
+}
+
+@keyframes ev-ring {
+	from {
+		opacity: 0.9;
+		transform: scale(1);
+	}
+	to {
+		opacity: 0;
+		transform: scale(1.5);
+	}
+}
+
+.ev-prompt {
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 15;
+	width: 17rem;
+	text-align: center;
+	pointer-events: none;
+	transform: translate3d(
+		calc(var(--hx, 50vw) - 50%),
+		calc(var(--hy, 12rem) + 36px * var(--s, 1) + 1.75rem),
+		0
+	);
+	transition: opacity 200ms ease-out;
+}
+
+.ev-field[data-live] .ev-prompt {
+	opacity: 0;
+}
+
+.ev-prompt-title {
+	display: inline-block;
+	padding: 0.1em 0.5em;
+	background: var(--ev-ground);
+	font-family: var(--app-font-display);
+	font-size: 1.5rem;
+	font-weight: 700;
+	line-height: 1.1;
+}
+
+.ev-keys,
+.ev-prompt-note {
+	margin-top: 0.5rem;
+	color: var(--app-muted);
+	font-size: 0.9375rem;
+	line-height: 1.4;
+	text-wrap: balance;
+}
+
+/* The keyboard instructions show for someone who reaches the player with the keyboard. */
+.ev-keys {
+	opacity: 0;
+}
+
+.ev-disc:focus-visible ~ .ev-prompt .ev-keys {
+	opacity: 1;
+}
+
+.ev-play-anyway {
+	min-height: 2.75rem;
+	margin-top: 0.75rem;
+	padding: 0 1.25rem;
+	background: var(--app-accent);
+	color: var(--app-on-accent);
+	font-weight: 600;
+	pointer-events: auto;
+	cursor: pointer;
+}
+
+.ev-play-anyway:focus-visible {
+	outline: 3px solid var(--app-text);
+	outline-offset: 3px;
+}
+
+/* Score, as the app shows it: at the top of the field, large when the run is over. */
+.ev-hud {
+	position: absolute;
+	top: 1.25rem;
+	left: 0;
+	z-index: 15;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 20rem;
+	text-align: center;
+	pointer-events: none;
+	opacity: 0;
+	transform: translate3d(calc(var(--hx, 50vw) - 50%), 0, 0);
+	transition: opacity 200ms ease-out;
+}
+
+.ev-hero[data-mode="playing"] .ev-hud,
+.ev-hero[data-mode="over"] .ev-hud {
+	opacity: 1;
+}
+
+.ev-score {
+	font-family: var(--app-font-display);
+	font-size: 3rem;
+	font-weight: 700;
+	font-variant-numeric: tabular-nums;
+	line-height: 1;
+}
+
+.ev-score[data-x3]::after {
+	content: " x3";
+	color: #44ff44;
+	font-size: 0.5em;
+}
+
+.ev-hero[data-mode="over"] .ev-score {
+	font-size: clamp(4.5rem, 3rem + 6vw, 6rem);
+	line-height: 0.9;
+}
+
+.ev-meta {
+	display: flex;
+	gap: 1rem;
+	justify-content: center;
+	min-height: 1.4em;
+	margin-top: 0.25rem;
+	color: var(--app-muted);
+	font-size: 0.9375rem;
+	font-variant-numeric: tabular-nums;
+}
+
+.ev-time {
+	min-width: 3.2em;
+	color: var(--app-text);
+}
+
+.ev-hero[data-mode="over"] .ev-time,
+.ev-best:empty {
+	display: none;
+}
+
+.ev-best[data-new] {
+	color: var(--app-accent);
+}
+
+.ev-reason {
+	color: var(--app-text);
+	font-size: 0.9375rem;
+	line-height: 1.4;
+}
+
+/* ---------- Speed lanes ---------- */
+
+.ev-lane-track {
+	position: relative;
+	height: 3.5rem;
+	container-type: inline-size;
+}
+
+.ev-lane-track::before,
+.ev-lane-line {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: 0;
+	width: 100%;
+	height: 2px;
+	margin-top: -1px;
+}
+
+.ev-lane-track::before {
+	background: var(--app-line);
+}
+
+/* How far each tier gets in the same time: the app's speeds, 112, 196 and 308 points a second. */
+.ev-lane-line {
+	background: var(--app-text);
+	transform: scaleX(var(--reach));
+	transform-origin: left;
+}
+
+.ev-lane-runner {
+	position: absolute;
+	top: 50%;
+	left: 0;
+	display: flex;
+	gap: 0.5rem;
+	margin-top: -1.375rem;
+	transform: translateX(calc((100cqw - 100%) * var(--reach)));
+}
+
+.ev-lanes[data-run] .ev-lane-line {
+	animation: ev-lane-line 1.6s linear both;
+}
+
+.ev-lanes[data-run] .ev-lane-runner {
+	animation: ev-lane-runner 1.6s linear both;
+}
+
+@keyframes ev-lane-line {
+	from {
+		transform: scaleX(0);
+	}
+}
+
+@keyframes ev-lane-runner {
+	from {
+		transform: translateX(0);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.ev-disc,
+	.ev-copy-wrap,
+	.ev-hud,
+	.ev-prompt {
+		transition: none;
+	}
+
+	.ev-lanes[data-run] .ev-lane-line,
+	.ev-lanes[data-run] .ev-lane-runner {
+		animation: none;
+	}
+}
