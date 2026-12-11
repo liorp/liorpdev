@@ -1,9 +1,8 @@
 export { MatrixRain } from "./MatrixRain";
 export {
-	AppsListing,
 	AsciiArt,
 	CommandLine,
-	ProjectEntry,
+	Listing,
 	Prompt,
 	SectionHeader,
 	SkillTag,
