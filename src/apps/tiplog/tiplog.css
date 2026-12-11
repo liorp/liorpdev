@@ -1,0 +1,172 @@
+/* Cashout page only. Loaded after ../shared/app.css from main.tsx. Every class starts with tl-. */
+
+/* Besley (SIL Open Font License, see fonts/OFL.txt). Latin subset, weights 400 to 900. */
+@font-face {
+	font-family: "Besley Variable";
+	font-style: normal;
+	font-display: swap;
+	font-weight: 400 900;
+	src: url("./fonts/besley-latin-wght-normal.woff2") format("woff2-variations");
+	unicode-range:
+		U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+		U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+		U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.tl-page {
+	/* Inks that the shared palette has no slot for. All are 4.5:1 or better on the paper. */
+	--tl-ink: #0f5a37;
+	--tl-red: #b3382f;
+	--tl-blank: #fbf7ea;
+	--tl-rule: #5a8a6b;
+	--tl-cash: #b7780a;
+	--tl-card: #2f6fdb;
+	--tl-out: #c2413a;
+	--tl-wage: #6b5fb5;
+	--tl-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tl-page ::selection {
+	background: #f2b53a;
+	color: #1d1503;
+}
+
+.tl-page :focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 3px;
+}
+
+/* A sheet of paper on the counter: a soft shadow under it and a torn lower edge, as on the app icon. */
+.tl-sheet {
+	position: relative;
+	isolation: isolate;
+}
+
+.tl-sheet-shadow {
+	position: absolute;
+	inset: 1.5rem 0.75rem -0.5rem;
+	z-index: -1;
+	background: rgb(2 14 9 / 0.55);
+	filter: blur(22px);
+	transform: translateY(14px);
+}
+
+.tl-torn {
+	height: 10px;
+	background: var(--app-bg);
+	--tl-teeth:
+		conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg)
+		50% / 20px 100%;
+	-webkit-mask: var(--tl-teeth);
+	mask: var(--tl-teeth);
+}
+
+/* Figures: the display face with lining figures for totals, the mono face for what is typed. */
+.tl-figure {
+	font-family: var(--app-font-display);
+	font-variant-numeric: lining-nums;
+	font-feature-settings: "lnum";
+}
+
+/* The rolling figure. Each digit is a column of 0 to 9 that slides to its place. */
+.tl-roll {
+	display: inline-flex;
+	align-items: baseline;
+	line-height: 1.1;
+	white-space: nowrap;
+}
+
+.tl-roll-col {
+	display: inline-block;
+	height: 1.1em;
+	overflow: hidden;
+	text-align: center;
+}
+
+.tl-roll-strip {
+	display: flex;
+	flex-direction: column;
+	transition: transform 0.7s var(--tl-ease);
+	will-change: transform;
+}
+
+.tl-roll-strip > span {
+	display: block;
+	height: 1.1em;
+}
+
+/* A blank on the form. 16px or larger so iOS does not zoom when it takes focus. */
+.tl-blank {
+	width: 100%;
+	min-height: 2.75rem;
+	border: 1px solid var(--tl-rule);
+	border-radius: 0.25rem;
+	background: var(--tl-blank);
+	color: var(--app-text);
+	caret-color: var(--tl-ink);
+	font-family: var(--app-font-mono);
+	font-size: 1.0625rem;
+	font-variant-numeric: tabular-nums;
+	text-align: right;
+	padding: 0.5rem 0.75rem;
+}
+
+.tl-blank:hover {
+	border-color: var(--tl-ink);
+}
+
+.tl-blank:focus-visible {
+	outline: none;
+	border-color: var(--tl-ink);
+	box-shadow: 0 0 0 3px rgb(23 120 74 / 0.28);
+}
+
+.tl-blank[aria-invalid="true"] {
+	border-color: var(--tl-red);
+	color: var(--tl-red);
+}
+
+.tl-blank[aria-invalid="true"]:focus-visible {
+	box-shadow: 0 0 0 3px rgb(179 56 47 / 0.25);
+}
+
+/* The live day in the week row pulses once when its amount changes. */
+@keyframes tl-settle {
+	from {
+		transform: scale(1.06);
+	}
+	to {
+		transform: scale(1);
+	}
+}
+
+.tl-settle {
+	animation: tl-settle 0.45s var(--tl-ease);
+}
+
+/* The check prints in on load: one move, then it stays put. */
+@keyframes tl-feed {
+	from {
+		opacity: 0;
+		transform: translateY(1.25rem);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+.tl-feed {
+	animation: tl-feed 0.8s var(--tl-ease) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.tl-roll-strip {
+		transition: none;
+	}
+
+	.tl-settle,
+	.tl-feed {
+		animation: none;
+	}
+}

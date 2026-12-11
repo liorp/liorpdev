@@ -1,4 +1,8 @@
-import { mountPlaceholder } from "../shared/placeholder";
+// Entry for /acreage/ (loaded by /acreage/index.html).
+import "../shared/app.css";
+import "@fontsource-variable/public-sans";
+import "./acreage.css";
+import { mount } from "../shared";
+import { AcreagePage } from "./AcreagePage";
 
-// Placeholder. Replace with this app's own page (see docs/landings.md).
-mountPlaceholder("acreage");
+mount(<AcreagePage />);

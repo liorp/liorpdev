@@ -6,4 +6,8 @@ export function mount(page: ReactNode) {
 	const el = document.getElementById("root");
 	if (!el) throw new Error("No #root element in the entry HTML");
 	createRoot(el).render(<StrictMode>{page}</StrictMode>);
+	// The sections do not exist until React mounts, so the browser's own jump to #hash finds nothing.
+	const id = decodeURIComponent(location.hash.slice(1));
+	if (id)
+		requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
 }

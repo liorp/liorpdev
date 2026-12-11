@@ -2360,7 +2360,12 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Free users can watch a short ad to use voice follow for one session."
+									"text": "Script tools in the editor: Tighten shortens a script and keeps its meaning. Split into lines breaks it into short lines and keeps every word. They run on your iPhone with Apple Intelligence, and your script is not sent anywhere. You see the result before it replaces your script."
+								}
+							],
+							[
+								{
+									"text": "Free users can watch a short ad to use voice follow or a script tool once."
 								}
 							]
 						]
@@ -2409,7 +2414,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "New phone or reinstalled the app? Tap Restore Purchases in Settings with the same Apple Account."
+									"text": "On a new phone or after reinstalling the app, tap Restore Purchases in Settings with the same Apple Account."
 								}
 							],
 							[
@@ -2777,7 +2782,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Tap the big figure to switch between acres, hectares, square feet and square metres. Tap the perimeter to switch length units. Defaults are in Settings."
+									"text": "Tap the big figure to switch between acres, hectares, square feet and square meters. Tap the perimeter to switch length units. Defaults are in Settings."
 								}
 							],
 							[
@@ -2864,7 +2869,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "The result depends on where you place the points. Imagery can be a few metres off. It may be years old."
+									"text": "The result depends on where you place the points. Imagery can be a few meters off. It may be years old."
 								}
 							],
 							[

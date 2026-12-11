@@ -1,4 +1,8 @@
-import { mountPlaceholder } from "../shared/placeholder";
+// Entry for /cuecard/ (loaded by /cuecard/index.html).
+import "../shared/app.css";
+// This page's fonts (self-hosted in ./fonts) and the hero prompter's styles.
+import "./cuecard.css";
+import { mount } from "../shared";
+import { CuecardPage } from "./CuecardPage";
 
-// Placeholder. Replace with this app's own page (see docs/landings.md).
-mountPlaceholder("cuecard");
+mount(<CuecardPage />);

@@ -1,4 +1,11 @@
-import { mountPlaceholder } from "../shared/placeholder";
+// Entry for /tiplog/ (loaded by /tiplog/index.html).
+import "../shared/app.css";
+// Archivo for text and Martian Mono for typed figures, both self-hosted. Besley, the display
+// face, is declared in tiplog.css from ./fonts.
+import "@fontsource-variable/archivo";
+import "@fontsource-variable/martian-mono";
+import "./tiplog.css";
+import { mount } from "../shared";
+import { TiplogPage } from "./TiplogPage";
 
-// Placeholder. Replace with this app's own page (see docs/landings.md).
-mountPlaceholder("tiplog");
+mount(<TiplogPage />);
