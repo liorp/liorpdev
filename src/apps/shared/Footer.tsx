@@ -1,5 +1,5 @@
 import { cn } from "@/lib/utils";
-import { type AppData, otherApps, supportEmail } from "./data";
+import { type AppData, otherApps } from "./data";
 import { type Theme, themed } from "./theme";
 
 type Props = { app: AppData; theme: Theme; className?: string };
@@ -41,8 +41,8 @@ export function Footer({ app, theme, className }: Props) {
 							</a>
 						</li>
 						<li>
-							<a className={linkClass} href={`mailto:${supportEmail}`}>
-								{supportEmail}
+							<a className={linkClass} href={`mailto:${app.supportEmail}`}>
+								{app.supportEmail}
 							</a>
 						</li>
 					</ul>
