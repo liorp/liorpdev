@@ -4,10 +4,12 @@ import {
 	CommandLine,
 	MatrixRain,
 	ProjectEntry,
+	SectionHeader,
 	SkillTag,
 	TerminalLine,
 } from "./component";
 import {
+	apps,
 	CMD_CAT,
 	CMD_CONNECT,
 	CMD_NEOFETCH,
@@ -19,7 +21,13 @@ import {
 	TIMING,
 	TYPING_SPEED,
 } from "./const";
-import { useDraggable, useKonami, useResizable, useTerminalSize } from "./hook";
+import {
+	SkipContext,
+	useDraggable,
+	useKonami,
+	useResizable,
+	useTerminalSize,
+} from "./hook";
 import { getCommandOutput, highlightCommand } from "./util";
 
 declare global {
@@ -38,7 +46,12 @@ const App = () => {
 	const [isMinimized] = useState(false);
 	const [isMaximized, setIsMaximized] = useState(false);
 	const [isHidden] = useState(false);
-	const [animationComplete, setAnimationComplete] = useState(false);
+	// Skip shows the whole typed sequence at once. Reduced motion starts skipped.
+	const [skipped, setSkipped] = useState(
+		() => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+	);
+	const [typingDone, setTypingDone] = useState(false);
+	const animationComplete = skipped || typingDone;
 	const [userInput, setUserInput] = useState("");
 	const [commandHistory, setCommandHistory] = useState<HistoryEntry[]>([]);
 	const [historyIndex, setHistoryIndex] = useState(-1);
@@ -166,9 +179,19 @@ const App = () => {
 	};
 
 	useEffect(() => {
-		const timer = setTimeout(() => setAnimationComplete(true), TIMING.cursor);
+		if (skipped) return;
+		const timer = setTimeout(() => setTypingDone(true), TIMING.cursor);
 		return () => clearTimeout(timer);
-	}, []);
+	}, [skipped]);
+
+	useEffect(() => {
+		if (animationComplete) return;
+		const handleEscape = (e: KeyboardEvent) => {
+			if (e.key === "Escape") setSkipped(true);
+		};
+		window.addEventListener("keydown", handleEscape);
+		return () => window.removeEventListener("keydown", handleEscape);
+	}, [animationComplete]);
 
 	useEffect(() => {
 		const interval = setInterval(() => setFooterTime(new Date()), 1000);
@@ -188,7 +211,7 @@ const App = () => {
 	});
 
 	return (
-		<>
+		<SkipContext value={skipped}>
 			<div className="profile-behind">
 				<img src="/profile-photo.webp" alt="Lior Polak" />
 			</div>
@@ -278,6 +301,17 @@ const App = () => {
 								lior@dev:~ -- bash -- {terminalSize.cols}x{terminalSize.rows}
 							</div>
 						</div>
+
+						{!animationComplete && (
+							<button
+								type="button"
+								className="skill-tag absolute top-1 right-3 cursor-pointer"
+								onClick={() => setSkipped(true)}
+								aria-label="Skip typing animation"
+							>
+								skip<span className="hidden md:inline"> [esc]</span>
+							</button>
+						)}
 
 						<div
 							ref={terminalBodyRef}
@@ -399,6 +433,24 @@ const App = () => {
 									delay={TIMING.projectsOutput + projects.length * 50}
 								/>
 							</div>
+
+							<TerminalLine
+								delay={TIMING.projectsOutput + (projects.length + 1) * 50}
+							>
+								<SectionHeader>Apps</SectionHeader>
+								<div className="command-output grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-1">
+									{apps.map((app, index) => (
+										<ProjectEntry
+											key={app.name}
+											name={app.name}
+											description={app.description}
+											url={app.url}
+											icon={app.icon}
+											delay={index * 50}
+										/>
+									))}
+								</div>
+							</TerminalLine>
 
 							<CommandLine
 								command={CMD_CONNECT}
@@ -532,7 +584,7 @@ const App = () => {
 					</div>
 				</div>
 			</div>
-		</>
+		</SkipContext>
 	);
 };
 

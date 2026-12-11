@@ -1,9 +1,10 @@
-import { useEffect, useState } from "react";
+import { useReveal } from "../../hook";
 
 type ProjectEntryProps = {
 	name: string;
 	description: string;
 	url?: string;
+	icon?: string;
 	delay?: number;
 	onClick?: () => void;
 };
@@ -12,28 +13,35 @@ export const ProjectEntry = ({
 	name,
 	description,
 	url,
+	icon,
 	delay = 0,
 	onClick,
 }: ProjectEntryProps) => {
-	const [visible, setVisible] = useState(delay === 0);
-
-	useEffect(() => {
-		if (delay > 0) {
-			const timer = setTimeout(() => setVisible(true), delay);
-			return () => clearTimeout(timer);
-		}
-	}, [delay]);
+	const visible = useReveal(delay);
 
 	if (!visible) return null;
+
+	const indent = icon ? "ml-8" : "ml-6";
+	const external = url?.startsWith("http");
 
 	const content = (
 		<>
 			<div className="flex items-center gap-3">
-				<span className="text-[#00ff41]">{">"}</span>
+				{icon ? (
+					<img
+						src={icon}
+						alt=""
+						width={20}
+						height={20}
+						className="size-5 shrink-0 rounded-[5px]"
+					/>
+				) : (
+					<span className="text-[#00ff41]">{">"}</span>
+				)}
 				<span className="project-name">{name}</span>
 			</div>
-			<div className="project-desc ml-6">{description}</div>
-			{url && <div className="project-link ml-6 mt-1">{url}</div>}
+			<div className={`project-desc ${indent}`}>{description}</div>
+			{url && <div className={`project-link ${indent} mt-1`}>{url}</div>}
 		</>
 	);
 
@@ -41,8 +49,8 @@ export const ProjectEntry = ({
 		return (
 			<a
 				href={url}
-				target="_blank"
-				rel="noreferrer"
+				target={external ? "_blank" : undefined}
+				rel={external ? "noreferrer" : undefined}
 				className="project-entry block"
 			>
 				{content}

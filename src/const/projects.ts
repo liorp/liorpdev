@@ -2,6 +2,7 @@ export type Project = {
 	name: string;
 	description: string;
 	url: string;
+	icon?: string;
 };
 
 export const projects: Project[] = [
@@ -34,6 +35,53 @@ export const projects: Project[] = [
 		name: "cmprsr",
 		description: "Learn compression algorithms - interactive visualizations",
 		url: "https://cmprsr.liorp.dev/",
+	},
+];
+
+// iOS apps with a page on this site (/<slug>/). A short list kept here because
+// src/apps/data.gen.ts would add every store listing to the home bundle.
+export const apps: Project[] = [
+	{
+		name: "Evade",
+		description: "A fast arcade dodging game for quick runs.",
+		url: "/evade/",
+		icon: "/evade/icon.png",
+	},
+	{
+		name: "TaleMe",
+		description: "A party word game. Each player sees only the last word.",
+		url: "/taleme/",
+		icon: "/taleme/icon.png",
+	},
+	{
+		name: "Offcut",
+		description: "A feet, inch and fraction calculator for builders.",
+		url: "/framecalc/",
+		icon: "/framecalc/icon.png",
+	},
+	{
+		name: "Cashout",
+		description: "A tip log for servers that shows what you earn per hour.",
+		url: "/tiplog/",
+		icon: "/tiplog/icon.png",
+	},
+	{
+		name: "HeatCheck",
+		description: "The WBGT heat forecast and practice guidance for coaches.",
+		url: "/heatcheck/",
+		icon: "/heatcheck/icon.png",
+	},
+	{
+		name: "Cuecard",
+		description: "A teleprompter that keeps your script beside the lens.",
+		url: "/cuecard/",
+		icon: "/cuecard/icon.png",
+	},
+	{
+		name: "Acreage",
+		description: "Measure land area by tapping its corners on a map.",
+		url: "/acreage/",
+		icon: "/acreage/icon.png",
 	},
 ];
 

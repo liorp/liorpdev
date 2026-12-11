@@ -1,4 +1,5 @@
-import { type ReactNode, useEffect, useState } from "react";
+import type { ReactNode } from "react";
+import { useReveal } from "../../hook";
 
 type TerminalLineProps = {
 	children: ReactNode;
@@ -6,14 +7,7 @@ type TerminalLineProps = {
 };
 
 export const TerminalLine = ({ children, delay = 0 }: TerminalLineProps) => {
-	const [visible, setVisible] = useState(delay === 0);
-
-	useEffect(() => {
-		if (delay > 0) {
-			const timer = setTimeout(() => setVisible(true), delay);
-			return () => clearTimeout(timer);
-		}
-	}, [delay]);
+	const visible = useReveal(delay);
 
 	if (!visible) return null;
 
