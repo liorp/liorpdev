@@ -3,25 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TaleMe – Support</title>
-<meta name="description" content="Help and support for TaleMe: Pass the Word.">
+<title>TaleMe: Pass the Word</title>
+<meta name="description" content="Write a story blind. Write a story together, one hidden sentence at a time.">
+<meta property="og:title" content="TaleMe: Pass the Word">
+<meta property="og:description" content="Write a story blind. Write a story together, one hidden sentence at a time.">
+<meta property="og:image" content="https://liorp.dev/taleme/s1.jpg">
+<link rel="canonical" href="https://liorp.dev/taleme/">
+<link rel="icon" href="icon.png">
 <style>
-:root{color-scheme:dark}
-body{margin:0;background:#0a0a0b;color:#ece6d6;font:16px/1.6 system-ui,-apple-system,sans-serif}
-main{max-width:720px;margin:0 auto;padding:48px 20px 80px}
-h1{font-size:44px;line-height:1;letter-spacing:.02em;text-transform:uppercase;margin:0 0 8px}
-h2{font-size:20px;text-transform:uppercase;letter-spacing:.04em;color:#ffd400;margin:40px 0 8px}
-a{color:#ffd400}
-.muted{color:#9a958a}
-nav a{margin-right:16px}
-li{margin:4px 0}
+:root{color-scheme:dark;--a:#ff7ab6}
+body{margin:0;background:#0a0a0b;color:#ece6d6;font:17px/1.6 system-ui,-apple-system,sans-serif}
+main{max-width:880px;margin:0 auto;padding:32px 20px 80px}
+nav{font-size:15px;margin-bottom:48px} nav a{margin-right:16px;color:#9a958a}
+a{color:var(--a)}
+.hero{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.hero img{width:112px;height:112px;border-radius:25px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.05;margin:0 0 6px;letter-spacing:-.02em}
+.sub{font-size:20px;color:#c9c2b0;margin:0}
+.pitch{font-size:20px;max-width:640px;margin:28px 0}
+.btn{display:inline-block;background:var(--a);color:#0a0a0b;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:14px}
+.soon{display:inline-block;border:1px solid #3a372f;color:#c9c2b0;padding:13px 21px;border-radius:14px}
+.shots{display:flex;gap:16px;overflow-x:auto;margin:40px -20px;padding:0 20px 12px;scroll-snap-type:x mandatory}
+.shots img{height:520px;width:auto;border-radius:28px;border:1px solid #26241f;scroll-snap-align:center}
+h2{font-size:24px;margin:56px 0 10px;color:var(--a)}
+h3{font-size:18px;margin:28px 0 4px}
+li{margin:6px 0} .muted{color:#9a958a;font-size:15px}
+table{border-collapse:collapse} td{padding:6px 24px 6px 0;border-bottom:1px solid #26241f} td:first-child{font-weight:700;white-space:nowrap}
+footer{margin-top:64px;padding-top:20px;border-top:1px solid #26241f;font-size:15px;color:#9a958a} footer a{margin-right:16px}
+@media(max-width:520px){.shots img{height:420px}}
 </style>
 </head>
 <body><main>
-<nav><a href="/">liorp.dev</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
-<h1>TaleMe</h1>
-<p class="muted">Pass the Word: a story game for friends, on one phone or online.</p>
-
+<nav><a href="/">liorp.dev</a><a href="/support/">Support</a><a href="/privacy/#taleme">Privacy</a><a href="/terms/">Terms</a></nav>
+<div class="hero"><img src="icon.png" alt=""><div><h1>TaleMe</h1><p class="sub">Write a story blind</p></div></div>
+<p class="pitch">Write a story together, one hidden sentence at a time.</p>
+<span class="soon">Coming to the App Store</span>
+<div class="shots"><img src="s1.jpg" alt="TaleMe: Pass the Word screenshot 1" loading="lazy"><img src="s2.jpg" alt="TaleMe: Pass the Word screenshot 2" loading="lazy"><img src="s3.jpg" alt="TaleMe: Pass the Word screenshot 3" loading="lazy"><img src="s4.jpg" alt="TaleMe: Pass the Word screenshot 4" loading="lazy"></div>
+<h2>What it does</h2>
+<p>TaleMe is a party word game for 1 to 5 players. Each player writes one sentence, and the next player sees only its last word. After ten turns, the full story is revealed line by line with each author&#x27;s name.</p>
+<h3>Pass and Play</h3>
+<ul><li>Pass one phone around the table with no account or internet connection.</li><li>Write a sentence using the single word clue, then hand the phone to the next player.</li><li>After ten sentences, reveal and share the finished story.</li></ul>
+<h3>Play Online with Friends</h3>
+<ul><li>Create a private room and send an invite link to people you know.</li><li>Each player writes on their own phone. Hidden sentences stay on the server until the story ends.</li><li>Rooms are invite-only, with no public feed or matchmaking.</li><li>Report or block any player, and delete your guest account at any time.</li></ul>
+<p>Free to play.</p>
+<h2>Price</h2><table><tr><td>Free</td><td>With ads</td></tr><tr><td>$2.99</td><td>Remove Ads, one time</td></tr></table><p class="muted">US prices. Pro and Remove Ads both turn ads off.</p>
+<div id="support">
 <h2>How to play</h2>
 <ul>
 <li>One to five players take turns writing one sentence each. The next writer sees only the final word of the previous sentence.</li>
@@ -43,4 +69,6 @@ li{margin:4px 0}
 
 <h2>Contact</h2>
 <p>Email <a href="mailto:yellows_drivels.3o@icloud.com">yellows_drivels.3o@icloud.com</a> with your device model and app version. See also <a href="/support/">general support</a>, the <a href="/privacy/#taleme">Privacy Policy</a> and the <a href="/terms/">Terms of Use</a>.</p>
+</div>
+<footer><a href="/privacy/#taleme">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="/support/">Support</a><a href="mailto:yellows_drivels.3o@icloud.com">yellows_drivels.3o@icloud.com</a><br>© 2026 Lior Polak</footer>
 </main></body></html>
