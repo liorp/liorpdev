@@ -10,6 +10,7 @@ export const CMD_NEOFETCH = "neofetch --ascii";
 export const CMD_CAT = "cat about.txt";
 export const CMD_SKILLS = "ls -la ./skills/";
 export const CMD_PROJECTS = "ls -la ./projects/";
+export const CMD_APPS = "ls -la ~/apps";
 export const CMD_CONNECT = "ls -la ./connect/";
 
 const t1 = 100;
@@ -21,6 +22,8 @@ const t6 = t5 + getCommandDuration(CMD_SKILLS) + CMD_OUTPUT_DELAY;
 const t7 = t6 + SECTION_DELAY;
 const t8 = t7 + getCommandDuration(CMD_PROJECTS) + CMD_OUTPUT_DELAY;
 const t9 = t8 + SECTION_DELAY;
+const t10 = t9 + getCommandDuration(CMD_APPS) + CMD_OUTPUT_DELAY;
+const t11 = t10 + SECTION_DELAY;
 
 export const TIMING = {
 	lastLogin: 0,
@@ -37,9 +40,12 @@ export const TIMING = {
 	projectsCmd: t6,
 	projectsTypingDelay: SECTION_DELAY,
 	projectsOutput: t8,
-	connectCmd: t8,
+	appsCmd: t8,
+	appsTypingDelay: SECTION_DELAY,
+	appsOutput: t10,
+	connectCmd: t10,
 	connectTypingDelay: SECTION_DELAY,
-	connectOutput: t9 + getCommandDuration(CMD_CONNECT) + CMD_OUTPUT_DELAY,
-	hint: t9 + getCommandDuration(CMD_CONNECT) + CMD_OUTPUT_DELAY + 100,
-	cursor: t9 + getCommandDuration(CMD_CONNECT) + CMD_OUTPUT_DELAY + 200,
+	connectOutput: t11 + getCommandDuration(CMD_CONNECT) + CMD_OUTPUT_DELAY,
+	hint: t11 + getCommandDuration(CMD_CONNECT) + CMD_OUTPUT_DELAY + 100,
+	cursor: t11 + getCommandDuration(CMD_CONNECT) + CMD_OUTPUT_DELAY + 200,
 };

@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { AppsListing } from "../component";
 import { LIOR_ASCII, skills } from "../const";
 
 export const getCommandOutput = (cmd: string): ReactNode => {
@@ -159,6 +160,15 @@ export const getCommandOutput = (cmd: string): ReactNode => {
 				</div>
 			</div>
 		);
+	}
+
+	if (
+		trimmed === "ls ~/apps" ||
+		trimmed === "ls ~/apps/" ||
+		trimmed === "ls -la ~/apps" ||
+		trimmed === "ls -la ~/apps/"
+	) {
+		return <AppsListing />;
 	}
 
 	if (
