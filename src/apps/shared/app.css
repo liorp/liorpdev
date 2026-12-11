@@ -100,6 +100,14 @@
 	--color-border: var(--app-line);
 	--color-input: var(--app-line);
 	--color-ring: var(--app-accent);
+	/* An answer in the support accordion, as its question opens. */
+	--animate-app-faq: app-faq 0.22s ease-out;
+	@keyframes app-faq {
+		from {
+			opacity: 0;
+			transform: translateY(-0.25rem);
+		}
+	}
 	--animate-shiny-text: shiny-text 8s infinite;
 	@keyframes shiny-text {
 		0%,

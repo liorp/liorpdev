@@ -36,6 +36,8 @@ export type AppData = {
 	screenshots: Screenshot[];
 	/** How to use the app, purchases and restore, refunds, contact. */
 	support: RichSection[];
+	/** The support text as questions and answers, without the contact section. Questions come from faq.json. */
+	faq: { q: string; a: Block[] }[];
 };
 export type Slug = "evade" | "taleme" | "framecalc" | "tiplog" | "heatcheck" | "cuecard" | "acreage";
 
@@ -281,6 +283,133 @@ export const apps: Record<Slug, AppData> = {
 							},
 							{
 								"text": "."
+							}
+						]
+					}
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "How do I play?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Touch anywhere and keep holding. Drag to move your player."
+								}
+							],
+							[
+								{
+									"text": "Lifting your finger ends the run."
+								}
+							],
+							[
+								{
+									"text": "Shapes chase you briefly, then fly straight off the screen. Each one you outlast scores points."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "What do boosters and debuffs do?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Collect boosters (shield, bonus points, score multiplier). Avoid debuffs, which make you bigger."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "What are diamonds for?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Earn diamonds every run and spend them in the shop on colors, shapes, trails and themes."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "Can I replay the tutorial?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "You can replay the intro tutorial any time from Settings."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I restore Remove Ads on a new device?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Remove Ads",
+								"bold": true
+							},
+							{
+								"text": " is a one-time purchase. To get it back on a new device, tap "
+							},
+							{
+								"text": "Restore Purchases",
+								"em": true
+							},
+							{
+								"text": " in Settings with the same Apple or Google account."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "Can I restore diamond packs?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Diamond packs",
+								"bold": true
+							},
+							{
+								"text": " are consumable and stored on your device. They can't be restored after deleting the app."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I get a refund?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Refunds are handled by Apple ("
+							},
+							{
+								"text": "reportaproblem.apple.com",
+								"href": "https://reportaproblem.apple.com"
+							},
+							{
+								"text": ") or Google Play."
 							}
 						]
 					}
@@ -568,6 +697,132 @@ export const apps: Record<Slug, AppData> = {
 							},
 							{
 								"text": "Terms of Use",
+								"href": "/terms/"
+							},
+							{
+								"text": "."
+							}
+						]
+					}
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "How do I play?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "One to five players take turns writing one sentence each. The next writer sees only the final word of the previous sentence."
+								}
+							],
+							[
+								{
+									"text": "After ten sentences, the whole story is revealed line by line, with who wrote each line. Share it or start another."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "Can I play online with friends?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Play pass-and-play on one device, or online in a room with friends. Online play creates an anonymous guest account, with no email or name needed."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I restore Remove Ads on a new device?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Remove Ads",
+								"bold": true
+							},
+							{
+								"text": " is a one-time purchase. To restore it on a new device, go to Account → "
+							},
+							{
+								"text": "Restore purchases",
+								"em": true
+							},
+							{
+								"text": " with the same Apple or Google account."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I get a refund?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Refunds are handled by Apple ("
+							},
+							{
+								"text": "reportaproblem.apple.com",
+								"href": "https://reportaproblem.apple.com"
+							},
+							{
+								"text": ") or Google Play."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I delete my account?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Account → Delete account erases every room you joined and signs you out. Pass-and-play stories on your device are removed when you delete the app."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I report or block a player?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Use "
+							},
+							{
+								"text": "Report",
+								"em": true
+							},
+							{
+								"text": " or "
+							},
+							{
+								"text": "Block",
+								"em": true
+							},
+							{
+								"text": " on any player in an online room. Reports are reviewed, and offending content and accounts are removed. Blocking a player erases the rooms you shared with them. Read the "
+							},
+							{
+								"text": "community rules",
 								"href": "/terms/"
 							},
 							{
@@ -1092,6 +1347,271 @@ export const apps: Record<Slug, AppData> = {
 					}
 				]
 			}
+		],
+		"faq": [
+			{
+				"q": "How do I enter feet, inches and fractions?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Type the number, then its unit: "
+								},
+								{
+									"text": "5 ft 3 in 7 /16",
+									"bold": true
+								},
+								{
+									"text": " enters 5′ 3 7/16″. The amber row holds the fraction denominators, /2 to /64. The blue row holds ft, in, mm, cm and m."
+								}
+							],
+							[
+								{
+									"text": "A bare number after feet or inches counts as inches. A number with no unit at all is a plain number (for multiplying, dividing or counting)."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I calculate an area or a volume?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Length × length gives an area, × a third length gives a volume. Length ÷ length gives a plain count, such as how many 16″ bays fit in 12′."
+								}
+							],
+							[
+								{
+									"text": "Calculations run left to right as you enter them, like a handheld calculator."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I change units or fraction precision?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Each result lists its conversions underneath. Tap one to show results that way. Set fraction precision and default units in Settings."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How does the tape work?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The tape keeps your results. Tap a line to reuse its value. Long-press a line to copy or delete it. Share the whole tape from the tape header or Settings."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do the trade tools work?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Rafter & Triangle",
+									"bold": true
+								},
+								{
+									"text": ": fill any two of rise, run, diagonal and pitch (inches of rise per 12 of run)."
+								}
+							],
+							[
+								{
+									"text": "Stairs",
+									"bold": true
+								},
+								{
+									"text": ": total rise from finished floor to finished floor, maximum riser (7 3/4″ by default) and tread depth. Always check your local building code."
+								}
+							],
+							[
+								{
+									"text": "Board Feet",
+									"bold": true
+								},
+								{
+									"text": ", "
+								},
+								{
+									"text": "Concrete",
+									"bold": true
+								},
+								{
+									"text": " and "
+								},
+								{
+									"text": "Studs & Plates",
+									"bold": true
+								},
+								{
+									"text": ": bare numbers use the unit shown in each tool's note. Type ′ ″ ft in mm or m to use another unit."
+								}
+							],
+							[
+								{
+									"text": "Tap a dimension in any result to send it to the calculator. Save results by name and export them as CSV."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "What is the difference between Offcut Pro and Remove Ads?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Offcut Pro",
+									"bold": true
+								},
+								{
+									"text": " adds the trade tools and turns ads off. Buy it once with "
+								},
+								{
+									"text": "Pro Lifetime",
+									"em": true
+								},
+								{
+									"text": ", or subscribe with "
+								},
+								{
+									"text": "Pro Yearly",
+									"em": true
+								},
+								{
+									"text": " or "
+								},
+								{
+									"text": "Pro Monthly",
+									"em": true
+								},
+								{
+									"text": "."
+								}
+							],
+							[
+								{
+									"text": "Remove Ads",
+									"em": true
+								},
+								{
+									"text": " is a smaller one-time purchase. It turns ads off. The trade tools stay part of Pro."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I cancel a subscription?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Subscriptions renew until you cancel. Cancel in Settings › Apple Account › Subscriptions."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I restore my purchases?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "On a new or reset iPhone, tap "
+							},
+							{
+								"text": "Restore Purchases",
+								"em": true
+							},
+							{
+								"text": " in Settings. Use the same Apple Account. See the "
+							},
+							{
+								"text": "Terms of Use",
+								"href": "https://liorp.dev/terms/"
+							},
+							{
+								"text": "."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "Where do ads appear?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "The free version shows a banner ad on the Trades and Settings screens. The calculator screen has no ads."
+								}
+							],
+							[
+								{
+									"text": "A full-screen ad can appear after you clear a tape of 3 or more lines. It never appears the first time you use the app, and at most twice a day."
+								}
+							],
+							[
+								{
+									"text": "You can watch an ad to use a locked tool once. Any purchase turns ads off. Change ad privacy choices in Settings, where your region offers them."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I get a refund?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Refunds are handled by Apple ("
+							},
+							{
+								"text": "reportaproblem.apple.com",
+								"href": "https://reportaproblem.apple.com"
+							},
+							{
+								"text": ")."
+							}
+						]
+					}
+				]
+			}
 		]
 	},
 	"tiplog": {
@@ -1608,6 +2128,273 @@ export const apps: Record<Slug, AppData> = {
 					}
 				]
 			}
+		],
+		"faq": [
+			{
+				"q": "How do I log a shift?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Tap "
+								},
+								{
+									"text": "Log a shift",
+									"em": true
+								},
+								{
+									"text": ". The first time, enter your job's name and hourly wage. The wage is your base pay before tips."
+								}
+							],
+							[
+								{
+									"text": "Enter hours, cash tips, card tips and tip-out. Tip-out is what you paid to bussers, bar or hosts. Cashout subtracts it from your tips. Sales and a note are optional."
+								}
+							],
+							[
+								{
+									"text": "Next time, your last job and its usual hours fill in for you."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "What is Quick entry?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Quick entry is part of Cashout Pro. Type or dictate a sentence such as \"140 cash, 60 card, 5 hours, tipped out 20\". Tap "
+							},
+							{
+								"text": "Fill in from text",
+								"em": true
+							},
+							{
+								"text": " and check the fields before you tap Save. It runs on your iPhone with Apple Intelligence. What you type is not sent anywhere. It appears only on iPhones where Apple Intelligence is turned on."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "Can I track more than one job?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Add more jobs in Settings, under Jobs and wages. Each job has its own wage. A new wage applies to shifts you log after the change."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I edit or delete a shift?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Tap any shift to edit or delete it. Pick the day your pay week starts in Settings."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I back up my shifts?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Cashout works without an account. Your shifts are saved on your iPhone. They are included in your iPhone's iCloud or computer backup."
+								}
+							],
+							[
+								{
+									"text": "In Settings, "
+								},
+								{
+									"text": "Export Backup",
+									"em": true
+								},
+								{
+									"text": " saves one file with all your data. Keep it in Files, iCloud Drive or email."
+								}
+							],
+							[
+								{
+									"text": "In Settings, "
+								},
+								{
+									"text": "Import Backup",
+									"em": true
+								},
+								{
+									"text": " adds the shifts from a backup file. Shifts you already have stay as they are. Importing the same file twice is safe."
+								}
+							],
+							[
+								{
+									"text": "Deleting the app deletes its data. Export a backup first."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "What is free, and what does Cashout Pro add?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "The free version logs shifts, shows totals and the calendar, and makes backups. These have no limits."
+								}
+							],
+							[
+								{
+									"text": "Cashout Pro",
+									"bold": true
+								},
+								{
+									"text": " adds best day of the week, trend charts, income goals, CSV export for taxes and Quick entry. It also removes all ads."
+								}
+							],
+							[
+								{
+									"text": "Remove Ads",
+									"bold": true
+								},
+								{
+									"text": " costs $2.99, paid once. It removes ads and keeps the free features. It does not include Pro features."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How much does Cashout Pro cost?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Buy Pro once for $19.99, or subscribe for $9.99 a year or $1.99 a month. The yearly plan starts with a 7-day free trial for new subscribers."
+								}
+							],
+							[
+								{
+									"text": "Prices are in US dollars and vary by country. The app shows the price for your country."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I cancel a subscription?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Subscriptions renew automatically. Cancel at least 24 hours before the period ends to stop the next charge. Manage subscriptions in Settings on your iPhone, under your name and Subscriptions."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I restore my purchases?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "On a new phone, tap "
+							},
+							{
+								"text": "Restore Purchases",
+								"em": true
+							},
+							{
+								"text": " in Settings. Use the same Apple Account."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I get a refund?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Apple handles refunds at "
+							},
+							{
+								"text": "reportaproblem.apple.com",
+								"href": "https://reportaproblem.apple.com"
+							},
+							{
+								"text": "."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "Where do ads appear?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "The free version shows a banner on the shifts list."
+								}
+							],
+							[
+								{
+									"text": "After you save a shift, a full-screen ad may appear. This happens at most once a day and never in your first session."
+								}
+							],
+							[
+								{
+									"text": "On the Pro screen you can watch an ad to open Insights for 24 hours, or to use Quick entry once."
+								}
+							],
+							[
+								{
+									"text": "Change your ad privacy choices in Settings, under "
+								},
+								{
+									"text": "Privacy Choices",
+									"em": true
+								},
+								{
+									"text": ", where the law requires it. You can also use iOS Settings, under Privacy & Security and Tracking."
+								}
+							]
+						]
+					}
+				]
+			}
 		]
 	},
 	"heatcheck": {
@@ -2058,6 +2845,229 @@ export const apps: Record<Slug, AppData> = {
 					}
 				]
 			}
+		],
+		"faq": [
+			{
+				"q": "What does the HeatCheck number mean?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "HeatCheck shows the National Weather Service hourly Wet Bulb Globe Temperature (WBGT) forecast for the area around a place. The forecast covers a 2.5 km grid cell."
+								}
+							],
+							[
+								{
+									"text": "It is a forecast estimate. Turf, shade and wind at your field can change the real value. Measure on site if your policy requires it."
+								}
+							],
+							[
+								{
+									"text": "Always follow your school's, association's or employer's heat policy. HeatCheck does not give medical advice."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I choose my heat table?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "On first launch, pick the heat table your organisation uses. Choose the Korey Stringer Institute regional table (Category 1, 2 or 3) or the American College of Sports Medicine national table. You can change it in Settings."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I see the forecast for my field?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Allow location to see the forecast where you are. You can also tap the pin icon and search for your school or field."
+								}
+							],
+							[
+								{
+									"text": "The card shows this hour's WBGT, the category and the activity guidance from your table. The next 24 hours are below it. Tap an hour to see its guidance."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "Where do the thresholds come from?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Settings › Sources lists the source for every threshold. It also explains how readings between printed ranges are handled."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "Where does HeatCheck work?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "HeatCheck works in the United States and its territories where the National Weather Service publishes a WBGT forecast. For other places it says the place is outside coverage."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "What happens when I am offline?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "When you are offline or the weather service is down, HeatCheck shows the last forecast it downloaded. It also shows when it was downloaded."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "What does HeatCheck Pro add, and what does it cost?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Buy Pro once, or subscribe by month or year. Pro adds saved places for every field, the practice log with PDF and CSV export, and forecast alerts."
+								}
+							],
+							[
+								{
+									"text": "Prices in the US: Pro Yearly $9.99 a year with a 7-day free trial for new subscribers, Pro Monthly $2.99 a month, Pro Lifetime $19.99 once. Remove Ads costs $2.99 once and keeps Pro features locked. Every purchase removes ads."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I cancel a subscription?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Subscriptions renew automatically unless you cancel at least 24 hours before the period ends. Manage or cancel them in your Apple Account settings."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do forecast alerts work?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Forecast alerts use the last forecast the app downloaded. They refresh when you open the app or when iOS runs a background refresh. They can be out of date."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I restore my purchases?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "On a new iPhone, use "
+							},
+							{
+								"text": "Restore Purchases",
+								"em": true
+							},
+							{
+								"text": " in Settings with the same Apple Account."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "Where is my practice log stored?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Your practice log is stored only on your iPhone. Export it from the Log tab. Existing entries can always be exported, with or without Pro."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I get a refund?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Apple handles refunds at "
+							},
+							{
+								"text": "reportaproblem.apple.com",
+								"href": "https://reportaproblem.apple.com"
+							},
+							{
+								"text": "."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "Where do ads appear?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "The free version shows a banner ad on the Log and Settings screens. The reading screen has no ads."
+								}
+							],
+							[
+								{
+									"text": "On the Places screen you can watch an ad to see the reading for one more place once."
+								}
+							],
+							[
+								{
+									"text": "Where the law requires it, Google's consent message appears first. You can change your choice in Settings › Privacy choices."
+								}
+							]
+						]
+					}
+				]
+			}
 		]
 	},
 	"cuecard": {
@@ -2467,6 +3477,234 @@ export const apps: Record<Slug, AppData> = {
 							},
 							{
 								"text": "."
+							}
+						]
+					}
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "How do I add a script?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Tap the compose button to write a script, or paste one in. Tap the import button to open a text, Markdown or RTF file from Files."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I start and control the prompter?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Open a script and tap Prompt. Tap the screen to start or pause. Drag the text to move back or forward."
+								}
+							],
+							[
+								{
+									"text": "Change the speed and text size with the buttons at the bottom. Settings has margins, the countdown, the reading line and mirror mode."
+								}
+							],
+							[
+								{
+									"text": "Turn the phone sideways for longer lines."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "What is mirror mode for?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Mirror flips the text so it reads correctly in teleprompter glass."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "Can I use a Bluetooth keyboard or page turner?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "A Bluetooth keyboard or page turner works. Space starts and pauses. The arrow keys move the text."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "Where are my scripts stored?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Export all scripts as text files from Settings. Scripts are stored only on your iPhone."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How does voice follow work?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Voice follow listens as you read and scrolls to match. It waits when you pause and finds your place after an ad-lib."
+								}
+							],
+							[
+								{
+									"text": "Speech recognition runs on your iPhone. Audio is not sent anywhere. If your language has no on-device model, Cuecard tells you and you can keep using scroll mode."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "Can I record myself while I read?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Record films you with the front camera while the script scrolls. Videos save to Photos with no watermark."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "What do the script tools do?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Script tools in the editor: Tighten shortens a script and keeps its meaning. Split into lines breaks it into short lines and keeps every word. They run on your iPhone with Apple Intelligence, and your script is not sent anywhere. You see the result before it replaces your script."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "What does Cuecard Pro include?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Pro Lifetime",
+									"bold": true
+								},
+								{
+									"text": " is a one-time purchase. It includes voice follow, recording and no ads."
+								}
+							],
+							[
+								{
+									"text": "Remove Ads",
+									"bold": true
+								},
+								{
+									"text": " is a one-time purchase that removes ads only."
+								}
+							],
+							[
+								{
+									"text": "Free users can watch a short ad to use voice follow or a script tool once."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I cancel a subscription?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro Monthly",
+								"bold": true
+							},
+							{
+								"text": " and "
+							},
+							{
+								"text": "Pro Yearly",
+								"bold": true
+							},
+							{
+								"text": " are subscriptions with the same features. They renew automatically unless cancelled at least 24 hours before the end of the period. Manage or cancel them in Settings, your name, Subscriptions."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I restore my purchases?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "On a new phone or after reinstalling the app, tap Restore Purchases in Settings with the same Apple Account."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I get a refund?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Apple handles refunds at "
+							},
+							{
+								"text": "reportaproblem.apple.com",
+								"href": "https://reportaproblem.apple.com"
+							},
+							{
+								"text": "."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "Do I need an account?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Cuecard works without an account."
 							}
 						]
 					}
@@ -3022,6 +4260,313 @@ export const apps: Record<Slug, AppData> = {
 							},
 							{
 								"text": "."
+							}
+						]
+					}
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "How do I measure an area?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Search for an address, a place or coordinates (like "
+								},
+								{
+									"text": "42.07, -93.55",
+									"em": true
+								},
+								{
+									"text": "), or tap the arrow to jump to where you are."
+								}
+							],
+							[
+								{
+									"text": "In "
+								},
+								{
+									"text": "Area",
+									"bold": true
+								},
+								{
+									"text": " mode, tap each corner of your land. Area and perimeter update as you go."
+								}
+							],
+							[
+								{
+									"text": "Tap the first point (or "
+								},
+								{
+									"text": "Close",
+									"bold": true
+								},
+								{
+									"text": ") to close the shape. Drag any point to adjust it. Tap a point to select it and delete it."
+								}
+							],
+							[
+								{
+									"text": "Undo",
+									"bold": true
+								},
+								{
+									"text": " steps back through every change. Your current shape is kept automatically, even if you leave the app."
+								}
+							],
+							[
+								{
+									"text": "If the sides of your shape cross, Acreage warns you and offers "
+								},
+								{
+									"text": "Fix order",
+									"bold": true
+								},
+								{
+									"text": "."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I change units?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Tap the big figure to switch between acres, hectares, square feet and square meters. Tap the perimeter to switch length units. Defaults are in Settings."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I measure a distance?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Distance",
+								"bold": true
+							},
+							{
+								"text": " mode measures a line, such as a fence, ditch or driveway."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I walk a boundary?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Tap "
+								},
+								{
+									"text": "Walk",
+									"bold": true
+								},
+								{
+									"text": ", allow location while using the app, and walk the edge with the app open. Acreage does not record in the background."
+								}
+							],
+							[
+								{
+									"text": "Tap "
+								},
+								{
+									"text": "Mark corner",
+									"bold": true
+								},
+								{
+									"text": " at each corner for straighter sides, then "
+								},
+								{
+									"text": "Finish boundary",
+									"bold": true
+								},
+								{
+									"text": "."
+								}
+							],
+							[
+								{
+									"text": "Phone GPS is usually within 3 to 10 m in the open. It is worse under trees. Tapping corners on the imagery is often more accurate."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How accurate is the area?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Area is computed on the WGS84 ellipsoid. The calculation is within 0.01% at any latitude."
+								}
+							],
+							[
+								{
+									"text": "The result depends on where you place the points. Imagery can be a few meters off. It may be years old."
+								}
+							],
+							[
+								{
+									"text": "If each point is 1 to 3 m off, a 1-acre lot is usually off by 2 to 7%. A 10-acre field is off by 1 to 2%. A 100-acre farm is off by under 1%."
+								}
+							],
+							[
+								{
+									"text": "This is an estimate. Hire a surveyor for legal boundaries."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "What is free, and what does Acreage Pro add?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Measuring, units, search and 3 saved measurements are free. The free version shows a banner on the Saved list. It sometimes shows an ad after you save or share. Ads never appear while you measure."
+								}
+							],
+							[
+								{
+									"text": "Acreage Pro",
+									"bold": true
+								},
+								{
+									"text": " adds walk mode, unlimited saves with notes, picture, KML and GeoJSON export, and side lengths. It removes ads."
+								}
+							],
+							[
+								{
+									"text": "Remove Ads",
+									"bold": true
+								},
+								{
+									"text": " is a one-time purchase. It removes ads only."
+								}
+							],
+							[
+								{
+									"text": "On the Pro screen you can watch a short ad to walk one boundary or share one export."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I buy Pro or cancel a subscription?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Buy Pro once (Pro Lifetime), or subscribe by month or year. Subscriptions renew automatically. Cancel in Settings › Apple Account › Subscriptions at least 24 hours before the period ends."
+								}
+							],
+							[
+								{
+									"text": "Terms of Use",
+									"href": "https://liorp.dev/terms/"
+								},
+								{
+									"text": " · "
+								},
+								{
+									"text": "Privacy Policy",
+									"href": "https://liorp.dev/privacy/#acreage"
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I restore my purchases?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "On a new or reset iPhone, tap "
+							},
+							{
+								"text": "Restore Purchases",
+								"em": true
+							},
+							{
+								"text": " in Settings. Use the same Apple Account."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I get a refund?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Refunds are handled by Apple ("
+							},
+							{
+								"text": "reportaproblem.apple.com",
+								"href": "https://reportaproblem.apple.com"
+							},
+							{
+								"text": ")."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "Where are my measurements stored?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Works without an account. Measurements, names, notes and your location stay on your iPhone. Deleting the app deletes them. Use Share to keep a copy."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "Where do I change ad and analytics choices?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Ad and analytics choices: Settings › Privacy choices (shown in some regions), and iOS Settings › Privacy & Security › Tracking."
 							}
 						]
 					}
