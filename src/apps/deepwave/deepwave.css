@@ -1,0 +1,89 @@
+/* DeepWave page: the hero's night sky and the grid of sample nights. */
+.dw-hero {
+	background: radial-gradient(120% 90% at 70% 0%, #1b2550 0%, #0b1018 62%);
+}
+
+.dw-grid {
+	display: grid;
+	grid-template-columns: repeat(7, minmax(0, 1fr));
+	gap: 0.375rem;
+}
+
+.dw-night {
+	position: relative;
+	display: flex;
+	min-height: 4.75rem;
+	flex-direction: column;
+	justify-content: flex-end;
+	overflow: hidden;
+	border: 1px solid var(--app-line);
+	border-radius: 0.625rem;
+	background: #0f1622;
+	padding: 0;
+	cursor: pointer;
+	touch-action: manipulation;
+}
+
+.dw-night:hover {
+	border-color: #4c5f8a;
+}
+
+.dw-night:focus-visible {
+	outline: 2px solid var(--app-text);
+	outline-offset: 2px;
+}
+
+.dw-night[aria-pressed="true"] {
+	border-color: #f2a65a;
+}
+
+.dw-bar {
+	display: block;
+	width: 100%;
+	background: #7f9bff;
+	transform-origin: bottom;
+	animation: dw-rise 700ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+	transition: background-color 200ms;
+}
+
+.dw-night[aria-pressed="true"] .dw-bar {
+	background: #f2a65a;
+}
+
+.dw-minutes {
+	position: absolute;
+	inset: 0.3rem 0 auto;
+	font-size: 0.75rem;
+	font-variant-numeric: tabular-nums;
+	line-height: 1;
+	text-align: center;
+	color: var(--app-text);
+}
+
+@media (min-width: 640px) {
+	.dw-night {
+		min-height: 5.75rem;
+	}
+}
+
+@keyframes dw-rise {
+	from {
+		transform: scaleY(0);
+	}
+}
+
+.dw-rows > div {
+	border-top: 1px solid var(--app-line);
+}
+
+::selection {
+	background: #7f9bff;
+	color: #0b1018;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.dw-bar {
+		animation: none;
+		transition: none;
+	}
+}

@@ -41,7 +41,7 @@ export type AppData = {
 	/** The support text as questions and answers, without the contact section. Questions come from faq.json. */
 	faq: { q: string; a: Block[] }[];
 };
-export type Slug = "evade" | "taleme" | "framecalc" | "tiplog" | "heatcheck" | "cuecard" | "acreage";
+export type Slug = "evade" | "taleme" | "framecalc" | "tiplog" | "heatcheck" | "cuecard" | "acreage" | "deepwave";
 
 export const supportEmail = "support@liorp.dev";
 
@@ -4591,6 +4591,851 @@ export const apps: Record<Slug, AppData> = {
 							{
 								"text": "Ad and analytics choices: Settings › Privacy choices (shown in some regions), and iOS Settings › Privacy & Security › Tracking."
 							}
+						]
+					}
+				]
+			}
+		]
+	},
+	"deepwave": {
+		"slug": "deepwave",
+		"name": "DeepWave: Deep Sleep Trends",
+		"shortName": "DeepWave",
+		"subtitle": "Score, age and night messages",
+		"pitch": "Your deep sleep each night, a sleep score and a sleep age, from the watch you already wear. Every night is free to see.",
+		"description": [
+			{
+				"title": null,
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "DeepWave shows how much deep sleep you got each night, with a sleep score and a sleep age, from the watch you already wear."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "It reads the sleep your Apple Watch or tracker saved in Apple Health. No new hardware, no account, and every night is free to see."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Deep sleep, night by night",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Deep, core and REM minutes for every night, beside your own usual"
+								}
+							],
+							[
+								{
+									"text": "Trends over 14, 30 and 90 nights"
+								}
+							],
+							[
+								{
+									"text": "Bed time, wake time and time awake"
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Sleep score",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "One number from 0 to 100 for regularity, duration and continuity"
+								}
+							],
+							[
+								{
+									"text": "Based on Phillips 2017, Windred 2024, Hirshkowitz 2015 and Ohayon 2017"
+								}
+							],
+							[
+								{
+									"text": "Tap any part to see the minutes behind it"
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Sleep age",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "The age at which healthy sleepers in sleep labs are awake for the same share of the night as you"
+								}
+							],
+							[
+								{
+									"text": "Based on Boulos 2019 and Mitterling 2015"
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Tags and comparisons",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Tag an evening in one tap: late caffeine, alcohol, exercise, a late meal, or your own tag"
+								}
+							],
+							[
+								{
+									"text": "See your deep sleep on nights with a tag beside nights without it"
+								}
+							],
+							[
+								{
+									"text": "Run an experiment: the app picks the nights at random and shows the result"
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Night messages",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Your own words, played quietly while you sleep"
+								}
+							],
+							[
+								{
+									"text": "Write up to 5 messages or record them in your own voice"
+								}
+							],
+							[
+								{
+									"text": "Choose deep sleep, dreams (REM), or both. Based on Hu 2020 and Konkoly 2021"
+								}
+							],
+							[
+								{
+									"text": "Messages stop when the phone is moved or unlocked"
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Sounds",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Pink, white and brown noise with a sleep timer and a fade out"
+								}
+							],
+							[
+								{
+									"text": "Keeps playing with the screen off"
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "On your wrist and home screen",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Apple Watch app and complication with last night's deep sleep and score"
+								}
+							],
+							[
+								{
+									"text": "Home screen and Lock Screen widgets"
+								}
+							],
+							[
+								{
+									"text": "Morning notification and bedtime reminder, if you turn them on"
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Private",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Your sleep and heart data stay on your device"
+								}
+							],
+							[
+								{
+									"text": "No health data is sent to ads or analytics"
+								}
+							],
+							[
+								{
+									"text": "Works without an account. Export and import your log as a file"
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Free and pro",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Free, with no time limit: every night, the deep sleep trend, tags and comparisons, the sleep score, sounds, the watch app and widgets."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro adds sleep age, night messages, experiments, and trends for REM, core sleep, time asleep, time awake, heart rate, heart rate variability, breathing rate and wrist temperature. Pro removes ads. There is no free trial."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Remove Ads is a separate one-time purchase."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Every paper is listed with a link in Settings, under Sources. The sleep score and sleep age are estimates. DeepWave is a wellness app. It does not diagnose, treat or prevent any condition."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Subscription terms: Pro Monthly and Pro Yearly renew automatically at the price shown. Payment is charged to your Apple Account when you confirm the purchase. A subscription renews unless you cancel at least 24 hours before the end of the current period. Manage or cancel it in your Apple Account settings."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Terms of Use: "
+							},
+							{
+								"text": "https://liorp.dev/terms/",
+								"href": "https://liorp.dev/terms/"
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Privacy Policy: "
+							},
+							{
+								"text": "https://liorp.dev/privacy/#deepwave",
+								"href": "https://liorp.dev/privacy/#deepwave"
+							}
+						]
+					}
+				]
+			}
+		],
+		"prices": {
+			"removeAds": 2.99,
+			"monthly": 3.99,
+			"yearly": 14.99,
+			"lifetime": 29.99
+		},
+		"appStoreId": "6846098705",
+		"storeUrl": null,
+		"accent": "#7f9bff",
+		"supportEmail": "deepwave@liorp.dev",
+		"icon": "/deepwave/icon.png",
+		"screenshots": [],
+		"support": [
+			{
+				"title": "Where the numbers come from",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "DeepWave reads the sleep your watch or tracker saved in Apple Health on iPhone and iPad, or in Health Connect on Android. It needs a tracker that records sleep stages, such as an Apple Watch."
+								}
+							],
+							[
+								{
+									"text": "To connect, open the Sleep tab and tap Continue, then turn on Sleep in the list that appears. Heart rate, heart rate variability, breathing rate and wrist temperature are optional and are used by the Pro measures."
+								}
+							],
+							[
+								{
+									"text": "No tracker yet? Tap Show sample nights on the Sleep tab to see the app with 45 sample nights. Settings has Remove sample nights."
+								}
+							],
+							[
+								{
+									"text": "A night needs at least 3 hours of sleep to count. A nap is not a night."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Sleep score and sleep age",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "The sleep score is a number from 0 to 100 over your last 14 nights: regularity 40 points, duration 30 points and continuity 30 points. Based on Phillips 2017, Windred 2024, Hirshkowitz 2015 and Ohayon 2017. It appears after 7 nights."
+								}
+							],
+							[
+								{
+									"text": "Sleep age is the age at which healthy sleepers in sleep labs are awake for the same share of the night as you, over your last 30 nights. Based on Boulos 2019 and Mitterling 2015. It appears after 14 nights."
+								}
+							],
+							[
+								{
+									"text": "Both are estimates. Settings › Sources lists every paper with a link."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Tags and comparisons",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Tag an evening in one tap on the Sleep tab: late caffeine, alcohol, exercise, a late meal, or a tag you add yourself."
+								}
+							],
+							[
+								{
+									"text": "Compare shows your deep sleep on nights with a tag beside nights without it. A tag needs 5 nights with it and 5 without before the app shows a result."
+								}
+							],
+							[
+								{
+									"text": "An experiment picks which nights to use a tag, at random, over 10, 14 or 20 nights, and shows the result at the end."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Sounds and night messages",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Sounds plays pink, white or brown noise with a volume control and a sleep timer. It keeps playing with the screen off."
+								}
+							],
+							[
+								{
+									"text": "Night messages plays your own words quietly while you sleep. Write up to 5 messages, or record them in your own voice, and choose Deep sleep, Dreams (REM) or Both."
+								}
+							],
+							[
+								{
+									"text": "The times are estimated from your last 30 nights, so messages need 14 nights with sleep stages first."
+								}
+							],
+							[
+								{
+									"text": "Messages stop when the phone is moved or unlocked. They are never louder than the level you set, and you can test a message before the night."
+								}
+							],
+							[
+								{
+									"text": "In the morning the app asks whether you noticed a message. Compare then shows nights with messages beside nights without."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "DeepWave Pro",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Free, with no time limit: every night, the deep sleep trend, tags and their comparison, the sleep score, the three noises, export and import, reminders, and the watch app."
+								}
+							],
+							[
+								{
+									"text": "Pro adds sleep age, night messages, experiments, and trends and comparisons for REM, core sleep, time asleep, time awake, heart rate, heart rate variability, breathing rate and wrist temperature. Pro removes ads."
+								}
+							],
+							[
+								{
+									"text": "Prices in the US: Pro Yearly $14.99 a year, Pro Monthly $3.99 a month, Pro Lifetime $29.99 once. Remove Ads costs $2.99 once and keeps Pro features locked. There is no free trial, so nothing is charged that you did not choose."
+								}
+							],
+							[
+								{
+									"text": "Subscriptions renew automatically unless you cancel at least 24 hours before the period ends. Manage or cancel them in your Apple Account settings, or in Google Play under Payments and subscriptions."
+								}
+							],
+							[
+								{
+									"text": "On a new phone, use "
+								},
+								{
+									"text": "Restore Purchases",
+									"em": true
+								},
+								{
+									"text": " in Settings with the same Apple Account or Google account. A purchase made on iPhone does not carry to Android, or the other way round."
+								}
+							],
+							[
+								{
+									"text": "Apple handles refunds at "
+								},
+								{
+									"text": "reportaproblem.apple.com",
+									"href": "https://reportaproblem.apple.com"
+								},
+								{
+									"text": ". Google handles refunds in Google Play under your order history."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Your data",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Your sleep and heart data stay on your device. DeepWave has no account and no server, and it sends no health data to ads or analytics."
+								}
+							],
+							[
+								{
+									"text": "To move your tags and evening log to another device, use Settings › Export on one and Settings › Import on the other. Import merges the two logs."
+								}
+							],
+							[
+								{
+									"text": "Your messages and recordings stay on the device and are not in the export file."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Ads and privacy choices",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "The free version shows a banner ad on the Compare and Settings screens. The Sleep, Trends and Sounds screens have no ads."
+								}
+							],
+							[
+								{
+									"text": "At a Pro feature you can watch an ad to use it once: one Pro measure or the sleep age until you close the app, one experiment, or one night of messages."
+								}
+							],
+							[
+								{
+									"text": "Where the law requires it, Google's consent message appears first. You can change your choice in Settings › Privacy choices."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Contact",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Email "
+							},
+							{
+								"text": "deepwave@liorp.dev",
+								"href": "mailto:deepwave@liorp.dev"
+							},
+							{
+								"text": " with your device model and the version line from Settings (tap it to copy). You can also shake the phone to send feedback. See also "
+							},
+							{
+								"text": "general support",
+								"href": "/support/"
+							},
+							{
+								"text": ", the "
+							},
+							{
+								"text": "Privacy Policy",
+								"href": "/privacy/#deepwave"
+							},
+							{
+								"text": " and the "
+							},
+							{
+								"text": "Terms of Use",
+								"href": "/terms/"
+							},
+							{
+								"text": ". DeepWave is a wellness app. It does not diagnose, treat or prevent any condition."
+							}
+						]
+					}
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "Which watch or tracker do I need?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "DeepWave reads the sleep your watch or tracker saved in Apple Health on iPhone and iPad, or in Health Connect on Android. It needs a tracker that records sleep stages, such as an Apple Watch."
+								}
+							],
+							[
+								{
+									"text": "A night needs at least 3 hours of sleep to count. A nap is not a night."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I connect Apple Health or Health Connect?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "To connect, open the Sleep tab and tap Continue, then turn on Sleep in the list that appears. Heart rate, heart rate variability, breathing rate and wrist temperature are optional and are used by the Pro measures."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "Can I try it without a tracker?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "No tracker yet? Tap Show sample nights on the Sleep tab to see the app with 45 sample nights. Settings has Remove sample nights."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How is the sleep score computed?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The sleep score is a number from 0 to 100 over your last 14 nights: regularity 40 points, duration 30 points and continuity 30 points. Based on Phillips 2017, Windred 2024, Hirshkowitz 2015 and Ohayon 2017. It appears after 7 nights."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "What is sleep age?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Sleep age is the age at which healthy sleepers in sleep labs are awake for the same share of the night as you, over your last 30 nights. Based on Boulos 2019 and Mitterling 2015. It appears after 14 nights."
+								}
+							],
+							[
+								{
+									"text": "Both are estimates. Settings › Sources lists every paper with a link."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How do tags and comparisons work?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Tag an evening in one tap on the Sleep tab: late caffeine, alcohol, exercise, a late meal, or a tag you add yourself."
+								}
+							],
+							[
+								{
+									"text": "Compare shows your deep sleep on nights with a tag beside nights without it. A tag needs 5 nights with it and 5 without before the app shows a result."
+								}
+							],
+							[
+								{
+									"text": "An experiment picks which nights to use a tag, at random, over 10, 14 or 20 nights, and shows the result at the end."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "What are night messages?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Night messages plays your own words quietly while you sleep. Write up to 5 messages, or record them in your own voice, and choose Deep sleep, Dreams (REM) or Both."
+								}
+							],
+							[
+								{
+									"text": "The times are estimated from your last 30 nights, so messages need 14 nights with sleep stages first."
+								}
+							],
+							[
+								{
+									"text": "Messages stop when the phone is moved or unlocked. They are never louder than the level you set, and you can test a message before the night."
+								}
+							],
+							[
+								{
+									"text": "In the morning the app asks whether you noticed a message. Compare then shows nights with messages beside nights without."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "Does the noise keep playing with the screen off?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Sounds plays pink, white or brown noise with a volume control and a sleep timer. It keeps playing with the screen off."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "What is free, and what does Pro add?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Free, with no time limit: every night, the deep sleep trend, tags and their comparison, the sleep score, the three noises, export and import, reminders, and the watch app."
+								}
+							],
+							[
+								{
+									"text": "Pro adds sleep age, night messages, experiments, and trends and comparisons for REM, core sleep, time asleep, time awake, heart rate, heart rate variability, breathing rate and wrist temperature. Pro removes ads."
+								}
+							],
+							[
+								{
+									"text": "Prices in the US: Pro Yearly $14.99 a year, Pro Monthly $3.99 a month, Pro Lifetime $29.99 once. Remove Ads costs $2.99 once and keeps Pro features locked. There is no free trial, so nothing is charged that you did not choose."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I cancel a subscription?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Subscriptions renew automatically unless you cancel at least 24 hours before the period ends. Manage or cancel them in your Apple Account settings, or in Google Play under Payments and subscriptions."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I restore a purchase on a new phone?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "On a new phone, use "
+							},
+							{
+								"text": "Restore Purchases",
+								"em": true
+							},
+							{
+								"text": " in Settings with the same Apple Account or Google account. A purchase made on iPhone does not carry to Android, or the other way round."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I get a refund?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Apple handles refunds at "
+							},
+							{
+								"text": "reportaproblem.apple.com",
+								"href": "https://reportaproblem.apple.com"
+							},
+							{
+								"text": ". Google handles refunds in Google Play under your order history."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "Where is my sleep data stored?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Your sleep and heart data stay on your device. DeepWave has no account and no server, and it sends no health data to ads or analytics."
+								}
+							],
+							[
+								{
+									"text": "To move your tags and evening log to another device, use Settings › Export on one and Settings › Import on the other. Import merges the two logs."
+								}
+							],
+							[
+								{
+									"text": "Your messages and recordings stay on the device and are not in the export file."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "Where do ads appear, and how do I change my ad choices?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "The free version shows a banner ad on the Compare and Settings screens. The Sleep, Trends and Sounds screens have no ads."
+								}
+							],
+							[
+								{
+									"text": "At a Pro feature you can watch an ad to use it once: one Pro measure or the sleep age until you close the app, one experiment, or one night of messages."
+								}
+							],
+							[
+								{
+									"text": "Where the law requires it, Google's consent message appears first. You can change your choice in Settings › Privacy choices."
+								}
+							]
 						]
 					}
 				]
