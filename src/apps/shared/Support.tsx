@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
-import { type AppData, supportEmail } from "./data";
+import type { AppData } from "./data";
 import { RichText } from "./RichText";
 import { Section } from "./Section";
 import type { Theme } from "./theme";
@@ -30,7 +30,7 @@ export function Support({
 	className,
 }: Props) {
 	const contact = app.support.filter((section) =>
-		JSON.stringify(section).includes(supportEmail),
+		JSON.stringify(section).includes(app.supportEmail),
 	);
 	return (
 		<Section
@@ -53,8 +53,8 @@ export function Support({
 							<h3 className={cn("mb-3", heading)}>Contact</h3>
 							<p className="text-app-body text-app-muted">
 								Email{" "}
-								<a className="underline" href={`mailto:${supportEmail}`}>
-									{supportEmail}
+								<a className="underline" href={`mailto:${app.supportEmail}`}>
+									{app.supportEmail}
 								</a>{" "}
 								with your iPhone model and the app version.
 							</p>

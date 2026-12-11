@@ -32,6 +32,8 @@ export type AppData = {
 	/** null until Apple's lookup returns the app. Show "Coming to the App Store" until then. */
 	storeUrl: string | null;
 	accent: string;
+	/** This app's own support address. The shared pages use `supportEmail`. */
+	supportEmail: string;
 	icon: string | null;
 	screenshots: Screenshot[];
 	/** How to use the app, purchases and restore, refunds, contact. */
@@ -41,7 +43,7 @@ export type AppData = {
 };
 export type Slug = "evade" | "taleme" | "framecalc" | "tiplog" | "heatcheck" | "cuecard" | "acreage";
 
-export const supportEmail = "yellows_drivels.3o@icloud.com";
+export const supportEmail = "support@liorp.dev";
 
 export const apps: Record<Slug, AppData> = {
 	"evade": {
@@ -132,6 +134,7 @@ export const apps: Record<Slug, AppData> = {
 		"appStoreId": "6846003344",
 		"storeUrl": null,
 		"accent": "#ffd400",
+		"supportEmail": "evade@liorp.dev",
 		"icon": "/evade/icon.png",
 		"screenshots": [
 			{
@@ -257,8 +260,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Email "
 							},
 							{
-								"text": "yellows_drivels.3o@icloud.com",
-								"href": "mailto:yellows_drivels.3o@icloud.com"
+								"text": "evade@liorp.dev",
+								"href": "mailto:evade@liorp.dev"
 							},
 							{
 								"text": " with your device model and app version (shown at the bottom of Settings). See also "
@@ -527,6 +530,7 @@ export const apps: Record<Slug, AppData> = {
 		"appStoreId": "6846003859",
 		"storeUrl": null,
 		"accent": "#ff7ab6",
+		"supportEmail": "taleme@liorp.dev",
 		"icon": "/taleme/icon.png",
 		"screenshots": [
 			{
@@ -675,8 +679,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Email "
 							},
 							{
-								"text": "yellows_drivels.3o@icloud.com",
-								"href": "mailto:yellows_drivels.3o@icloud.com"
+								"text": "taleme@liorp.dev",
+								"href": "mailto:taleme@liorp.dev"
 							},
 							{
 								"text": " with your device model and app version. See also "
@@ -1075,6 +1079,7 @@ export const apps: Record<Slug, AppData> = {
 		"appStoreId": "6846024582",
 		"storeUrl": null,
 		"accent": "#ff9f1c",
+		"supportEmail": "offcut@liorp.dev",
 		"icon": "/framecalc/icon.png",
 		"screenshots": [
 			{
@@ -1316,8 +1321,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Email "
 							},
 							{
-								"text": "yellows_drivels.3o@icloud.com",
-								"href": "mailto:yellows_drivels.3o@icloud.com"
+								"text": "offcut@liorp.dev",
+								"href": "mailto:offcut@liorp.dev"
 							},
 							{
 								"text": " with your device model and app version (shown at the bottom of Settings). See also "
@@ -1852,6 +1857,7 @@ export const apps: Record<Slug, AppData> = {
 		"appStoreId": "6846025073",
 		"storeUrl": null,
 		"accent": "#3ddc84",
+		"supportEmail": "cashout@liorp.dev",
 		"icon": "/tiplog/icon.png",
 		"screenshots": [
 			{
@@ -2097,8 +2103,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Email "
 							},
 							{
-								"text": "yellows_drivels.3o@icloud.com",
-								"href": "mailto:yellows_drivels.3o@icloud.com"
+								"text": "cashout@liorp.dev",
+								"href": "mailto:cashout@liorp.dev"
 							},
 							{
 								"text": ". Include your device model and the app version from the bottom of Settings. See also "
@@ -2617,6 +2623,7 @@ export const apps: Record<Slug, AppData> = {
 		"appStoreId": "6846025098",
 		"storeUrl": null,
 		"accent": "#ff6b35",
+		"supportEmail": "heatcheck@liorp.dev",
 		"icon": "/heatcheck/icon.png",
 		"screenshots": [
 			{
@@ -2683,7 +2690,14 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Allow location to see the forecast where you are. You can also tap the pin icon and search for your school or field."
+									"text": "Allow location to see the forecast where you are. You can also tap "
+								},
+								{
+									"text": "Places",
+									"bold": true
+								},
+								{
+									"text": " and search for your school or field."
 								}
 							],
 							[
@@ -2814,8 +2828,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Email "
 							},
 							{
-								"text": "yellows_drivels.3o@icloud.com",
-								"href": "mailto:yellows_drivels.3o@icloud.com"
+								"text": "heatcheck@liorp.dev",
+								"href": "mailto:heatcheck@liorp.dev"
 							},
 							{
 								"text": " with your device model and app version (shown at the bottom of Settings). See also "
@@ -2893,7 +2907,14 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Allow location to see the forecast where you are. You can also tap the pin icon and search for your school or field."
+									"text": "Allow location to see the forecast where you are. You can also tap "
+								},
+								{
+									"text": "Places",
+									"bold": true
+								},
+								{
+									"text": " and search for your school or field."
 								}
 							],
 							[
@@ -3274,6 +3295,7 @@ export const apps: Record<Slug, AppData> = {
 		"appStoreId": "6846025416",
 		"storeUrl": null,
 		"accent": "#4da3ff",
+		"supportEmail": "cuecard@liorp.dev",
 		"icon": "/cuecard/icon.png",
 		"screenshots": [
 			{
@@ -3458,8 +3480,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Email "
 							},
 							{
-								"text": "yellows_drivels.3o@icloud.com",
-								"href": "mailto:yellows_drivels.3o@icloud.com"
+								"text": "cuecard@liorp.dev",
+								"href": "mailto:cuecard@liorp.dev"
 							},
 							{
 								"text": " with your iPhone model and the app version from the bottom of Settings. See the "
@@ -3939,6 +3961,7 @@ export const apps: Record<Slug, AppData> = {
 		"appStoreId": "6846025501",
 		"storeUrl": null,
 		"accent": "#8ad06b",
+		"supportEmail": "acreage@liorp.dev",
 		"icon": "/acreage/icon.png",
 		"screenshots": [
 			{
@@ -4071,14 +4094,14 @@ export const apps: Record<Slug, AppData> = {
 									"text": "Tap "
 								},
 								{
-									"text": "Mark corner",
+									"text": "Corner",
 									"bold": true
 								},
 								{
-									"text": " at each corner for straighter sides, then "
+									"text": " at each corner for straighter sides, then tap "
 								},
 								{
-									"text": "Finish boundary",
+									"text": "Finish",
 									"bold": true
 								},
 								{
@@ -4234,8 +4257,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Email "
 							},
 							{
-								"text": "yellows_drivels.3o@icloud.com",
-								"href": "mailto:yellows_drivels.3o@icloud.com"
+								"text": "acreage@liorp.dev",
+								"href": "mailto:acreage@liorp.dev"
 							},
 							{
 								"text": " with your device model and app version (shown at the bottom of Settings). See also "
@@ -4387,14 +4410,14 @@ export const apps: Record<Slug, AppData> = {
 									"text": "Tap "
 								},
 								{
-									"text": "Mark corner",
+									"text": "Corner",
 									"bold": true
 								},
 								{
-									"text": " at each corner for straighter sides, then "
+									"text": " at each corner for straighter sides, then tap "
 								},
 								{
-									"text": "Finish boundary",
+									"text": "Finish",
 									"bold": true
 								},
 								{
