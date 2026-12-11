@@ -12,7 +12,6 @@ export type Prices = {
 	removeAds?: number;
 	monthly?: number;
 	yearly?: number;
-	lifetime?: number;
 	yearlyTrialDays?: number;
 };
 export type Screenshot = { src: string; width: number; height: number; caption: string | null };
@@ -843,7 +842,7 @@ export const apps: Record<Slug, AppData> = {
 		"name": "Offcut: Feet Inch Calculator",
 		"shortName": "Offcut",
 		"subtitle": "Fractions for framing & trades",
-		"pitch": "Feet, inches and fractions to 1/64, with exact math. The calculator is free and works offline. Buy Pro once, or subscribe by month or year.",
+		"pitch": "Feet, inches and fractions to 1/64, with exact math. The calculator is free and works offline. Subscribe to Pro by month or year.",
 		"description": [
 			{
 				"title": null,
@@ -1001,11 +1000,6 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Pro Lifetime: $19.99, paid once."
-								}
-							],
-							[
-								{
 									"text": "Pro Yearly: $9.99 a year. New subscribers can get a 7-day free trial. The app shows the trial terms before you confirm."
 								}
 							],
@@ -1038,7 +1032,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Pro Yearly and Pro Monthly renew automatically at the price shown in the app until you cancel. Payment is charged to your Apple Account when you confirm the purchase. A free trial, if offered, turns into the paid plan when it ends. A subscription renews unless you turn off auto-renew at least 24 hours before the current period ends. Your account is charged for renewal within 24 hours before the period ends. Manage or cancel subscriptions in Settings › Apple Account › Subscriptions. Pro Lifetime and Remove Ads are one-time purchases."
+								"text": "Pro Yearly and Pro Monthly renew automatically at the price shown in the app until you cancel. Payment is charged to your Apple Account when you confirm the purchase. A free trial, if offered, turns into the paid plan when it ends. A subscription renews unless you turn off auto-renew at least 24 hours before the current period ends. Your account is charged for renewal within 24 hours before the period ends. Manage or cancel subscriptions in Settings › Apple Account › Subscriptions. Remove Ads is a one-time purchase."
 							}
 						]
 					},
@@ -1073,7 +1067,6 @@ export const apps: Record<Slug, AppData> = {
 			"removeAds": 2.99,
 			"monthly": 2.99,
 			"yearly": 9.99,
-			"lifetime": 19.99,
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846024582",
@@ -1223,14 +1216,7 @@ export const apps: Record<Slug, AppData> = {
 									"bold": true
 								},
 								{
-									"text": " adds the trade tools and turns ads off. Buy it once with "
-								},
-								{
-									"text": "Pro Lifetime",
-									"em": true
-								},
-								{
-									"text": ", or subscribe with "
+									"text": " adds the trade tools and turns ads off. Subscribe with "
 								},
 								{
 									"text": "Pro Yearly",
@@ -1495,14 +1481,7 @@ export const apps: Record<Slug, AppData> = {
 									"bold": true
 								},
 								{
-									"text": " adds the trade tools and turns ads off. Buy it once with "
-								},
-								{
-									"text": "Pro Lifetime",
-									"em": true
-								},
-								{
-									"text": ", or subscribe with "
+									"text": " adds the trade tools and turns ads off. Subscribe with "
 								},
 								{
 									"text": "Pro Yearly",
@@ -1781,11 +1760,6 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Cashout Pro Lifetime: $19.99, paid once"
-								}
-							],
-							[
-								{
 									"text": "Remove Ads: $2.99, paid once. Removes ads and keeps the free features."
 								}
 							]
@@ -1851,7 +1825,6 @@ export const apps: Record<Slug, AppData> = {
 			"removeAds": 2.99,
 			"monthly": 1.99,
 			"yearly": 9.99,
-			"lifetime": 19.99,
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846025073",
@@ -2006,7 +1979,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Buy Pro once for $19.99, or subscribe for $9.99 a year or $1.99 a month. The yearly plan starts with a 7-day free trial for new subscribers."
+									"text": "Subscribe to Pro for $9.99 a year or $1.99 a month. The yearly plan starts with a 7-day free trial for new subscribers."
 								}
 							],
 							[
@@ -2299,7 +2272,7 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Buy Pro once for $19.99, or subscribe for $9.99 a year or $1.99 a month. The yearly plan starts with a 7-day free trial for new subscribers."
+									"text": "Subscribe to Pro for $9.99 a year or $1.99 a month. The yearly plan starts with a 7-day free trial for new subscribers."
 								}
 							],
 							[
@@ -2552,11 +2525,6 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Pro Lifetime: $19.99 once."
-								}
-							],
-							[
-								{
 									"text": "Remove Ads: $2.99 once. Pro features stay locked."
 								}
 							]
@@ -2617,7 +2585,6 @@ export const apps: Record<Slug, AppData> = {
 			"removeAds": 2.99,
 			"monthly": 2.99,
 			"yearly": 9.99,
-			"lifetime": 19.99,
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846025098",
@@ -2742,12 +2709,12 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Buy Pro once, or subscribe by month or year. Pro adds saved places for every field, the practice log with PDF and CSV export, and forecast alerts."
+									"text": "Subscribe to Pro Monthly or Pro Yearly. Pro adds saved places for every field, the practice log with PDF and CSV export, and forecast alerts."
 								}
 							],
 							[
 								{
-									"text": "Prices in the US: Pro Yearly $9.99 a year with a 7-day free trial for new subscribers, Pro Monthly $2.99 a month, Pro Lifetime $19.99 once. Remove Ads costs $2.99 once and keeps Pro features locked. Every purchase removes ads."
+									"text": "Pro Yearly costs $9.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $2.99 a month. Remove Ads costs $2.99 once and removes ads only."
 								}
 							],
 							[
@@ -2973,12 +2940,12 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Buy Pro once, or subscribe by month or year. Pro adds saved places for every field, the practice log with PDF and CSV export, and forecast alerts."
+									"text": "Subscribe to Pro Monthly or Pro Yearly. Pro adds saved places for every field, the practice log with PDF and CSV export, and forecast alerts."
 								}
 							],
 							[
 								{
-									"text": "Prices in the US: Pro Yearly $9.99 a year with a 7-day free trial for new subscribers, Pro Monthly $2.99 a month, Pro Lifetime $19.99 once. Remove Ads costs $2.99 once and keeps Pro features locked. Every purchase removes ads."
+									"text": "Pro Yearly costs $9.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $2.99 a month. Remove Ads costs $2.99 once and removes ads only."
 								}
 							]
 						]
@@ -3223,17 +3190,12 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Pro Monthly: $3.99 a month"
-								}
-							],
-							[
-								{
 									"text": "Pro Yearly: $14.99 a year"
 								}
 							],
 							[
 								{
-									"text": "Pro Lifetime: $29.99 once"
+									"text": "Pro Monthly: $3.99 a month"
 								}
 							],
 							[
@@ -3255,7 +3217,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Subscriptions renew automatically at the price shown unless cancelled at least 24 hours before the end of the current period. Payment is charged to your Apple Account. Manage or cancel in Settings, your name, Subscriptions."
+								"text": "Subscriptions renew automatically at the price shown unless canceled at least 24 hours before the end of the current period. Payment is charged to your Apple Account. Manage or cancel in Settings, your name, Subscriptions."
 							}
 						]
 					},
@@ -3290,7 +3252,7 @@ export const apps: Record<Slug, AppData> = {
 			"removeAds": 3.99,
 			"monthly": 3.99,
 			"yearly": 14.99,
-			"lifetime": 29.99
+			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846025416",
 		"storeUrl": null,
@@ -3408,31 +3370,30 @@ export const apps: Record<Slug, AppData> = {
 				"title": "Purchases",
 				"blocks": [
 					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro Yearly costs $14.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $3.99 a month. Remove Ads costs $3.99 once and removes ads only."
+							}
+						]
+					},
+					{
 						"type": "list",
 						"items": [
 							[
 								{
-									"text": "Pro Lifetime",
-									"bold": true
-								},
-								{
-									"text": " is a one-time purchase. It includes voice follow, recording and no ads."
-								}
-							],
-							[
-								{
-									"text": "Pro Monthly",
+									"text": "Pro Yearly",
 									"bold": true
 								},
 								{
 									"text": " and "
 								},
 								{
-									"text": "Pro Yearly",
+									"text": "Pro Monthly",
 									"bold": true
 								},
 								{
-									"text": " are subscriptions with the same features. They renew automatically unless cancelled at least 24 hours before the end of the period. Manage or cancel them in Settings, your name, Subscriptions."
+									"text": " are subscriptions that include voice follow, recording, script tools and no ads. They renew automatically unless canceled at least 24 hours before the end of the period. Manage or cancel them in Settings, your name, Subscriptions."
 								}
 							],
 							[
@@ -3637,11 +3598,7 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Pro Lifetime",
-									"bold": true
-								},
-								{
-									"text": " is a one-time purchase. It includes voice follow, recording and no ads."
+									"text": "Pro Yearly costs $14.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $3.99 a month. Remove Ads costs $3.99 once and removes ads only."
 								}
 							],
 							[
@@ -3669,18 +3626,18 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Pro Monthly",
+								"text": "Pro Yearly",
 								"bold": true
 							},
 							{
 								"text": " and "
 							},
 							{
-								"text": "Pro Yearly",
+								"text": "Pro Monthly",
 								"bold": true
 							},
 							{
-								"text": " are subscriptions with the same features. They renew automatically unless cancelled at least 24 hours before the end of the period. Manage or cancel them in Settings, your name, Subscriptions."
+								"text": " are subscriptions that include voice follow, recording, script tools and no ads. They renew automatically unless canceled at least 24 hours before the end of the period. Manage or cancel them in Settings, your name, Subscriptions."
 							}
 						]
 					}
@@ -3903,14 +3860,6 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Pro Monthly and Pro Yearly are auto-renewing subscriptions."
 							}
 						]
-					},
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Pro Lifetime is a one-time purchase."
-							}
-						]
 					}
 				]
 			},
@@ -3956,7 +3905,7 @@ export const apps: Record<Slug, AppData> = {
 			"removeAds": 2.99,
 			"monthly": 4.99,
 			"yearly": 9.99,
-			"lifetime": 14.99
+			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846025501",
 		"storeUrl": null,
@@ -4043,7 +3992,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Tap the big figure to switch between acres, hectares, square feet and square meters. Tap the perimeter to switch length units. Defaults are in Settings."
+									"text": "Tap the big figure to switch between acres, hectares, square feet and square metres. Tap the perimeter to switch length units. Defaults are in Settings."
 								}
 							],
 							[
@@ -4169,7 +4118,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Buy Pro once (Pro Lifetime), or subscribe by month or year. Subscriptions renew automatically. Cancel in Settings › Apple Account › Subscriptions at least 24 hours before the period ends."
+									"text": "Pro Yearly costs $9.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $4.99 a month. Remove Ads costs $2.99 once and removes ads only. Subscriptions renew automatically. Cancel in Settings › Apple Account › Subscriptions at least 24 hours before the period ends."
 								}
 							],
 							[
@@ -4364,7 +4313,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Tap the big figure to switch between acres, hectares, square feet and square meters. Tap the perimeter to switch length units. Defaults are in Settings."
+								"text": "Tap the big figure to switch between acres, hectares, square feet and square metres. Tap the perimeter to switch length units. Defaults are in Settings."
 							}
 						]
 					}
@@ -4509,7 +4458,7 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Buy Pro once (Pro Lifetime), or subscribe by month or year. Subscriptions renew automatically. Cancel in Settings › Apple Account › Subscriptions at least 24 hours before the period ends."
+									"text": "Pro Yearly costs $9.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $4.99 a month. Remove Ads costs $2.99 once and removes ads only. Subscriptions renew automatically. Cancel in Settings › Apple Account › Subscriptions at least 24 hours before the period ends."
 								}
 							],
 							[

@@ -3,7 +3,7 @@
 //
 //   node scripts/shot.mjs http://localhost:5173/evade/ /tmp/evade-390.png            # 390x844 phone
 //   node scripts/shot.mjs http://localhost:5173/evade/ /tmp/evade-1440.png --desktop # 1440x900
-//   options: --width N --height N --full (whole page) --wait MS (default 1500) --reduced-motion
+//   options: --width N --height N --full (whole page) --wait MS (default 1500) --reduced-motion --price (scroll to Price after React mounts)
 //
 // Chrome's --window-size cannot go below 500 px wide, so this sets the viewport with the
 // DevTools device emulation instead. It prints console errors, uncaught exceptions, failed
@@ -127,6 +127,20 @@ try {
 	await page("Page.navigate", { url });
 	await loaded;
 	await new Promise((resolve) => setTimeout(resolve, option("wait", 1500)));
+
+	if (flag("price")) {
+		const { result } = await page("Runtime.evaluate", {
+			expression: `(() => {
+				const section = document.getElementById("price");
+				if (!section) return false;
+				scrollTo({ top: section.getBoundingClientRect().top + scrollY - 80, behavior: "instant" });
+				return true;
+			})()`,
+			returnByValue: true,
+		});
+		if (!result.value) throw new Error("Price section not found");
+		await new Promise((resolve) => setTimeout(resolve, 500));
+	}
 
 	const { result } = await page("Runtime.evaluate", {
 		expression:

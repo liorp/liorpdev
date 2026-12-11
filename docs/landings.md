@@ -118,7 +118,7 @@ All from `"../shared"`. All take `theme`, and `className` for local styling.
 | `Section` | The section rhythm: band, container, optional `title` and `intro`. Give the features one `id="features"`. |
 | `Steps` | 3. How it works: steps with `title`, `body`, `shot`. |
 | `FeatureGrid` | 4. Features with `tier: "free" \| "pro"`. |
-| `PriceTable` | 5. A whole section (`id="price"`). Lifetime is featured when the app sells it. |
+| `PriceTable` | 5. A whole section (`id="price"`). Pro Yearly is featured with its trial. |
 | `Support` | 6. A whole section (`id="support"`). The contact email and links are always visible. The rest is `app.faq` as a question accordion on native `<details>`, first one open. Apple reviews it. |
 | `Footer` | 7. Privacy, terms, support, email, the other six apps, copyright. |
 | `RichText`, `Runs` | Render generated paragraphs, lists, links. |

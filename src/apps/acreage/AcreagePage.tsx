@@ -227,12 +227,7 @@ export function AcreagePage() {
 				</Section>
 
 				{/* 5. Price and 6. Support are whole shared sections. */}
-				<PriceTable
-					app={app}
-					theme={soil}
-					intro="Buy Pro once, or subscribe by month or year."
-					className="ac-rows-soil"
-				/>
+				<PriceTable app={app} theme={soil} className="ac-rows-soil" />
 				<Support app={app} theme={gravel} />
 			</main>
 

@@ -69,13 +69,22 @@ export function DeepWavePage() {
 				<Section id="price" theme={theme} title="Price">
 					<dl className="dw-prices">
 						{priceRows(app).map((row) => (
-							<div key={row.id}>
-								<dt>{row.label}</dt>
+							<div
+								key={row.id}
+								style={
+									row.hero ? { borderColor: theme.palette.accent } : undefined
+								}
+							>
+								<dt
+									className={
+										row.hero ? "font-semibold text-app-text" : undefined
+									}
+								>
+									{row.label}
+								</dt>
 								<dd>{row.price}</dd>
-								{row.id === "yearly" && (
-									<dd className="text-app-small text-app-muted">
-										7-day free trial for new subscribers
-									</dd>
+								{row.hero && (
+									<dd className="text-app-small text-app-muted">{row.note}</dd>
 								)}
 							</div>
 						))}

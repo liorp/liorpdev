@@ -18,12 +18,7 @@ export function OffcutPage() {
 				{/* 4. Features */}
 				<Features />
 				{/* 5. Price */}
-				<PriceTable
-					app={app}
-					theme={birch}
-					intro="The calculator is free and works offline. Buy Pro once, or subscribe by month or year."
-					className="bg-app-surface"
-				/>
+				<PriceTable app={app} theme={birch} className="bg-app-surface" />
 				{/* 6. Support */}
 				<Support app={app} theme={birch} />
 			</main>
