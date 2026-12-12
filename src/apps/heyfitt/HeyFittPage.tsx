@@ -43,13 +43,13 @@ export function HeyFittPage() {
 					<div>
 						<AppBar app={app} />
 						<h1 className="hf-hero-h1 mt-3 sm:mt-6">
-							Meals beside
+							326K foods
 							<br />
-							<em>your workouts.</em>
+							<em>at zero bars</em>
 						</h1>
 						<p className="mt-5 max-w-sm text-lg leading-snug text-app-muted md:text-xl">
-							An offline workout and meal log for people who want food and
-							sessions on the same day. Search over 326,000 foods on your phone.
+							Track your protein and workout minutes in one offline daily log
+							without an account.
 						</p>
 						<div className="mt-6 flex flex-wrap items-center gap-5">
 							<a href="#demo" className="hf-demo-cta">
