@@ -1,6 +1,12 @@
 import { type ReactNode, useEffect } from "react";
 import { cn } from "@/lib/utils";
-import { type AppData, hasPro, type PriceRow } from "./data";
+import {
+	type AppData,
+	hasPro,
+	localDateString,
+	type PriceRow,
+	upcomingSale,
+} from "./data";
 import { Section } from "./Section";
 import type { Theme } from "./theme";
 import { usePriceRows } from "./usePriceRows";
@@ -75,6 +81,7 @@ export function PriceTable({
 }: Props) {
 	const rows = usePriceRows(app);
 	const sale = rows.some((row) => row.sale);
+	const upcoming = upcomingSale(app, localDateString(new Date()));
 	useSnowWind(sale);
 	return (
 		<Section
@@ -84,6 +91,16 @@ export function PriceTable({
 			intro={intro}
 			className={cn(className, sale && "sale-snow")}
 		>
+			{upcoming && !sale && (
+				<p className="mb-4 text-app-small text-app-muted">
+					{upcoming.label} starts{" "}
+					{new Date(`${upcoming.starts}T00:00:00`).toLocaleDateString("en-US", {
+						month: "long",
+						day: "numeric",
+					})}
+					.
+				</p>
+			)}
 			{hasPro(app) ? (
 				<dl className="grid gap-5 sm:grid-cols-2 sm:gap-8 lg:grid-cols-[1fr_1fr_1fr_1.35fr]">
 					{rows.map((row) => (
