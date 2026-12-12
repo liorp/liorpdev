@@ -57,7 +57,9 @@ export function TopBar({ app, theme, links = defaultLinks, className }: Props) {
 					</svg>
 					<span>
 						<strong className="font-semibold">
-							{offer.sale.label}: {offer.label} {offer.sale.percent}% off
+							{offer.sale.kind === "intro_offer_first_year"
+								? `${offer.sale.label}, ${offer.sale.percent}% off your first year of Pro`
+								: `${offer.sale.label}: ${offer.label} ${offer.sale.percent}% off`}
 						</strong>{" "}
 						{offer.sale.until}
 					</span>
