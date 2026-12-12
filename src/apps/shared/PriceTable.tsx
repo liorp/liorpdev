@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { type ReactNode, useEffect } from "react";
 import { cn } from "@/lib/utils";
 import { type AppData, hasPro, type PriceRow } from "./data";
 import { Section } from "./Section";
@@ -74,13 +74,15 @@ export function PriceTable({
 	className,
 }: Props) {
 	const rows = usePriceRows(app);
+	const sale = rows.some((row) => row.sale);
+	useSnowWind(sale);
 	return (
 		<Section
 			id="price"
 			theme={theme}
 			title={title}
 			intro={intro}
-			className={cn(className, rows.some((row) => row.sale) && "sale-snow")}
+			className={cn(className, sale && "sale-snow")}
 		>
 			{hasPro(app) ? (
 				<dl className="grid gap-5 sm:grid-cols-2 sm:gap-8 lg:grid-cols-[1fr_1fr_1fr_1.35fr]">
@@ -149,4 +151,29 @@ export function PriceTable({
 			</p>
 		</Section>
 	);
+}
+
+/** Pointer moves sideways over the sale section: the snow leans that way, then settles. Mouse and trackpad only. */
+function useSnowWind(on: boolean) {
+	useEffect(() => {
+		const el = on ? document.getElementById("price") : null;
+		if (!el || !matchMedia("(hover: hover) and (pointer: fine)").matches)
+			return;
+		let calm = 0;
+		const set = (wind: number) =>
+			el.style.setProperty("--wind", wind.toFixed(2));
+		const move = (event: PointerEvent) => {
+			set(Math.max(-1, Math.min(1, event.movementX / 12)));
+			clearTimeout(calm);
+			calm = window.setTimeout(() => set(0), 400);
+		};
+		const leave = () => set(0);
+		el.addEventListener("pointermove", move);
+		el.addEventListener("pointerleave", leave);
+		return () => {
+			clearTimeout(calm);
+			el.removeEventListener("pointermove", move);
+			el.removeEventListener("pointerleave", leave);
+		};
+	}, [on]);
 }
