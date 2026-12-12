@@ -411,7 +411,7 @@ export function Dial({ table, tenths, onTable, onTenths, intro }: Props) {
 							{table.title}
 						</h2>
 						<p className="mt-2 max-w-[38rem] text-app-body">{table.summary}</p>
-						<ul className="mt-5 border-b border-current/40">
+						<ul className="hc-rows mt-5 border-b border-current/40">
 							{table.bands.map((b, i) => {
 								const span = bandSpan(table, i);
 								const current = i === bandIndex;
@@ -429,7 +429,7 @@ export function Dial({ table, tenths, onTable, onTenths, intro }: Props) {
 											style={{ backgroundColor: severityFill[b.severity] }}
 										/>
 										<span className="hc-row-name font-semibold">{b.name}</span>
-										<span className="hc-label tabular-nums">
+										<span className="hc-label justify-self-end tabular-nums">
 											{b.name.includes(b.printedRange)
 												? null
 												: `${b.printedRange} °F`}
