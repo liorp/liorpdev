@@ -41,6 +41,19 @@ export const signal: Theme = {
 	},
 	fonts,
 	...square,
+	// Dark mode: the band goes black and the yellow moves into the type, lines and hazard edges.
+	dark: {
+		scheme: "dark",
+		palette: {
+			bg: "#14130B",
+			surface: "#201E10",
+			text: "#FFD400",
+			muted: "#D9CB84",
+			line: "#FFD400",
+			accent: "#FFD400",
+			onAccent: "#0A0A0B",
+		},
+	},
 };
 
 /** Bone as a whole band, for support. */
@@ -57,4 +70,17 @@ export const bone: Theme = {
 	},
 	fonts,
 	...square,
+	// Dark mode: bone in shadow, a warm graphite one step up from the field.
+	dark: {
+		scheme: "dark",
+		palette: {
+			bg: "#1A1A17",
+			surface: "#252522",
+			text: "#EDEDE6",
+			muted: "#A8A8A1",
+			line: "#3A3A36",
+			accent: "#FFD400",
+			onAccent: "#0A0A0B",
+		},
+	},
 };

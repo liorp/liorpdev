@@ -23,7 +23,27 @@
 	--tl-card: #2f6fdb;
 	--tl-out: #c2413a;
 	--tl-wage: #6b5fb5;
+	--tl-worked: #cfdcc0;
+	--tl-shadow: 14 58 41;
+	--tl-sheet-shadow: rgb(2 14 9 / 0.55);
 	--tl-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Night: the check is dark carbon paper, so the inks lift to read on it at 4.5:1 or better. */
+@media (prefers-color-scheme: dark) {
+	.tl-page {
+		--tl-ink: #8fd6a9;
+		--tl-red: #ff8f7f;
+		--tl-blank: #0d1c15;
+		--tl-rule: #4d7a61;
+		--tl-cash: #f2b53a;
+		--tl-card: #86aaff;
+		--tl-out: #ff8f7f;
+		--tl-wage: #c3b8ff;
+		--tl-worked: #2a4636;
+		--tl-shadow: 0 0 0;
+		--tl-sheet-shadow: rgb(0 0 0 / 0.7);
+	}
 }
 
 .tl-page ::selection {
@@ -46,7 +66,7 @@
 	position: absolute;
 	inset: 1.5rem 0.75rem -0.5rem;
 	z-index: -1;
-	background: rgb(2 14 9 / 0.55);
+	background: var(--tl-sheet-shadow);
 	filter: blur(22px);
 	transform: translateY(14px);
 }
@@ -204,11 +224,11 @@
 	box-shadow:
 		inset 0 0 0 0.6rem #e5a52c,
 		inset 0 0 0 0.75rem rgb(255 255 255 / 0.35),
-		0 18px 40px -14px rgb(14 58 41 / 0.4);
+		0 18px 40px -14px rgb(var(--tl-shadow) / 0.4);
 }
 
 .tl-phone {
 	box-shadow:
-		0 2px 4px rgb(14 58 41 / 0.18),
-		0 24px 48px -12px rgb(14 58 41 / 0.45);
+		0 2px 4px rgb(var(--tl-shadow) / 0.18),
+		0 24px 48px -12px rgb(var(--tl-shadow) / 0.45);
 }

@@ -72,6 +72,7 @@ export function BandStrip({
 						key={band.printedRange}
 						className="hc-seg absolute inset-y-0"
 						data-current={i === current || undefined}
+						data-severity={band.severity}
 						style={{
 							left: `${span.from * 100}%`,
 							width: `${(span.to - span.from) * 100}%`,

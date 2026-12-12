@@ -23,6 +23,9 @@
 }
 
 .ac-page {
+	--ac-wheat-row: rgb(110 70 0 / 0.1);
+	--ac-phone-shadow: rgb(50 32 0 / 0.7);
+	--ac-phone-shadow-near: rgb(50 32 0 / 0.4);
 	--ac-tape: #ff7a1a;
 	--ac-card: #fbf8ec;
 	--ac-card-ink: #141a14;
@@ -66,7 +69,7 @@
 	background-image: repeating-linear-gradient(
 		-24deg,
 		transparent 0 13px,
-		rgb(110 70 0 / 0.1) 13px 16px
+		var(--ac-wheat-row) 13px 16px
 	);
 }
 
@@ -268,11 +271,22 @@
 
 .ac-phone {
 	box-shadow:
-		0 30px 50px -28px rgb(50 32 0 / 0.7),
-		0 8px 16px -8px rgb(50 32 0 / 0.4);
+		0 30px 50px -28px var(--ac-phone-shadow),
+		0 8px 16px -8px var(--ac-phone-shadow-near);
 }
 
 .ac-lot {
 	border: 2.5px solid var(--ac-tape);
 	background: rgb(255 122 26 / 0.16);
+}
+
+/* ---- Dark mode: the wheat band turns to stubble at dusk (theme.ts), so its rows catch the
+   last light and the phones' shadows go from brown to black. ---------------------------------- */
+
+@media (prefers-color-scheme: dark) {
+	.ac-page {
+		--ac-wheat-row: rgb(236 190 90 / 0.07);
+		--ac-phone-shadow: rgb(0 0 0 / 0.75);
+		--ac-phone-shadow-near: rgb(0 0 0 / 0.5);
+	}
 }

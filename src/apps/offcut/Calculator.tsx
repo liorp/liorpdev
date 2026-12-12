@@ -168,10 +168,11 @@ type Spec = {
 };
 
 const styles: Record<Style, string> = {
-	digit: "bg-[#FFFDF8] text-[#1E2126] text-[1.375rem]",
-	op: "bg-[#191C22] text-white text-[1.5rem]",
-	unit: "bg-[#DDE7FA] text-[#1F4FB8] text-[1.0625rem]",
-	fraction: "bg-[#F5E3B8] text-[#6B4A00] text-[1.0625rem]",
+	// Key colours are custom properties in offcut.css, so they follow dark mode like the app.
+	digit: "bg-(--oc-digit) text-(--oc-digit-text) text-[1.375rem]",
+	op: "bg-(--oc-op) text-white text-[1.5rem]",
+	unit: "bg-(--oc-unit) text-(--oc-unit-text) text-[1.0625rem]",
+	fraction: "bg-(--oc-fraction) text-(--oc-fraction-text) text-[1.0625rem]",
 	equals: "bg-[#F4C04E] text-[#1E2126] text-[1.625rem]",
 };
 

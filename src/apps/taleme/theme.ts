@@ -35,7 +35,30 @@ export const vermilionTheme: Theme = {
 	...shape,
 };
 
-/** Reading sections: features, price, support. */
+/** The ink band in dark mode: the palette of inkTheme below. */
+const inkPalette = {
+	bg: ink,
+	surface: "#26221b",
+	text: paper,
+	muted: "#c5bfb1",
+	line: "#453f35",
+	accent: vermilion,
+	onAccent: ink,
+};
+
+/**
+ * The page shell and the top bar. Vermilion like the hero in light mode. In dark mode the bar
+ * turns to ink, so the bright band is the hero alone and does not follow the reader down.
+ */
+export const barTheme: Theme = {
+	...vermilionTheme,
+	dark: { scheme: "dark", palette: inkPalette },
+};
+
+/**
+ * Reading sections: features, price, support. In dark mode they are the dossier's carbon
+ * copy: paper-white type and rules on warm carbon black, with the same vermilion.
+ */
 export const paperTheme: Theme = {
 	scheme: "light",
 	palette: {
@@ -47,6 +70,16 @@ export const paperTheme: Theme = {
 		accent: vermilion,
 		onAccent: ink,
 	},
+	dark: {
+		scheme: "dark",
+		palette: {
+			bg: "#211d18",
+			surface: "#2b2620",
+			text: paper,
+			muted: "#c9c2b3",
+			line: "#4d463b",
+		},
+	},
 	fonts,
 	...shape,
 };
@@ -55,20 +88,16 @@ export const paperTheme: Theme = {
 export const tableTheme: Theme = {
 	...paperTheme,
 	palette: { ...paperTheme.palette, bg: "#f2efe6", surface: "#fbfaf6" },
+	dark: {
+		scheme: "dark",
+		palette: { ...paperTheme.dark?.palette, bg: "#1a1713", surface: "#211d18" },
+	},
 };
 
 /** How it works and the footer. */
 export const inkTheme: Theme = {
 	scheme: "dark",
-	palette: {
-		bg: ink,
-		surface: "#26221b",
-		text: paper,
-		muted: "#c5bfb1",
-		line: "#453f35",
-		accent: vermilion,
-		onAccent: ink,
-	},
+	palette: inkPalette,
 	fonts,
 	...shape,
 };

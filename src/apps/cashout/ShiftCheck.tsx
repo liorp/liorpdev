@@ -390,7 +390,7 @@ export function ShiftCheck({ className }: { className?: string }) {
 										"flex min-w-0 flex-col items-center rounded-app-sm py-1.5 text-center",
 										day.live
 											? "bg-app-accent text-app-on-accent"
-											: worked !== null && "bg-[#cfdcc0]",
+											: worked !== null && "bg-[var(--tl-worked)]",
 									)}
 								>
 									<span

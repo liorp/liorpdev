@@ -29,6 +29,19 @@ const theme = lightTheme(app.accent, {
 		accent: app.accent,
 		onAccent: "#fff",
 	},
+	// Night: the forest green of the sample-day band, cream type, the accent lifted to mint.
+	dark: {
+		scheme: "dark",
+		palette: {
+			bg: "#0a1814",
+			surface: "#11241d",
+			text: "#f3f1e4",
+			muted: "#a9c3b6",
+			line: "#284239",
+			accent: "#4fd1a8",
+			onAccent: "#04241b",
+		},
+	},
 });
 
 const entries = [
@@ -197,7 +210,7 @@ function HeyFitt() {
 						<div className="mt-6 flex flex-wrap items-center gap-5">
 							<a
 								href="#demo"
-								className="inline-flex min-h-12 items-center gap-4 rounded-full bg-[#003f30] px-6 font-semibold text-white hover:bg-app-accent"
+								className="inline-flex min-h-12 items-center gap-4 rounded-full bg-[#003f30] px-6 font-semibold text-white hover:bg-app-accent dark:bg-app-accent dark:text-app-on-accent dark:hover:bg-app-text"
 							>
 								Try a sample day <span aria-hidden="true">↓</span>
 							</a>

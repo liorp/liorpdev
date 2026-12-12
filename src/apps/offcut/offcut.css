@@ -165,9 +165,31 @@
 	bottom: 20%;
 }
 
-/* Motion on this page is slow and eases out. Nothing overshoots, shakes or cuts in. */
+/* Motion on this page is slow and eases out. Nothing overshoots, shakes or cuts in.
+   Key and badge colours are the app's own (Theme.swift), light and dark. */
 .oc-page {
 	--oc-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+	--oc-digit: #fffdf8;
+	--oc-digit-text: #1e2126;
+	--oc-op: #191c22;
+	--oc-unit: #dde7fa;
+	--oc-unit-text: #1f4fb8;
+	--oc-fraction: #f5e3b8;
+	--oc-fraction-text: #6b4a00;
+	--oc-badge: #1e2126;
+}
+
+@media (prefers-color-scheme: dark) {
+	.oc-page {
+		--oc-digit: #24282e;
+		--oc-digit-text: #f1eee8;
+		--oc-op: #3a414b;
+		--oc-unit: #1c2a44;
+		--oc-unit-text: #9dbdff;
+		--oc-fraction: #3a311d;
+		--oc-fraction-text: #f0c76a;
+		--oc-badge: #2b3038;
+	}
 }
 
 @keyframes oc-fade {

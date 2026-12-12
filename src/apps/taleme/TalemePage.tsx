@@ -11,7 +11,14 @@ import {
 	themed,
 } from "../shared";
 import { PassTheWord } from "./PassTheWord";
-import { app, inkTheme, paperTheme, tableTheme, vermilionTheme } from "./theme";
+import {
+	app,
+	barTheme,
+	inkTheme,
+	paperTheme,
+	tableTheme,
+	vermilionTheme,
+} from "./theme";
 
 /*
  * Real app screens, cut from the store screenshots in ~/Web/apps/taleme/store/screenshots
@@ -120,11 +127,11 @@ function FeatureCopy({
 
 export function TalemePage() {
 	return (
-		<Page theme={vermilionTheme} className="tm">
+		<Page theme={barTheme} className="tm">
 			{/* 1. Top bar */}
 			<TopBar
 				app={app}
-				theme={vermilionTheme}
+				theme={barTheme}
 				className="tm-topbar border-b-[2.5px] bg-app-bg backdrop-blur-none"
 			/>
 

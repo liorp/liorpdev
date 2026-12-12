@@ -27,6 +27,19 @@ export const paper: Theme = {
 		accent: "#17784a",
 		onAccent: "#ffffff",
 	},
+	// Night: the check turns to a dark green carbon with cream ink. Same green, lifted to read on it.
+	dark: {
+		scheme: "dark",
+		palette: {
+			bg: "#16291f",
+			surface: "#1d3328",
+			text: "#f1ead6",
+			muted: "#b2c6b4",
+			line: "#3a5747",
+			accent: "#45b07c",
+			onAccent: "#04170e",
+		},
+	},
 	fonts,
 	radius: "0.375rem",
 	buttonRadius: "0.375rem",
@@ -43,6 +56,14 @@ export const felt: Theme = {
 		line: "#2c5e48",
 		accent: "#f2b53a",
 		onAccent: "#1d1503",
+	},
+	// Night: the counter deepens so the dark check still lifts off it.
+	dark: {
+		palette: {
+			bg: "#051a11",
+			surface: "#0a2619",
+			line: "#1f4434",
+		},
 	},
 	fonts,
 	radius: "0.375rem",

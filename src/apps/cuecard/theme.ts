@@ -43,6 +43,19 @@ export const tally: Theme = {
 		accent: "#0a0a0b",
 		onAccent: ink,
 	},
+	/** The studio with the lights down: the tally lamp glows through a dark red field. */
+	dark: {
+		scheme: "dark",
+		palette: {
+			bg: "#2b0b08",
+			surface: "#3a120e",
+			text: ink,
+			muted: "#e6b9b2",
+			line: "#5e221c",
+			accent: tallyRed,
+			onAccent: "#0a0a0b",
+		},
+	},
 	fonts,
 	...shape,
 };
@@ -58,6 +71,19 @@ export const paper: Theme = {
 		line: "#a9adb0",
 		accent: "#c72921",
 		onAccent: "#ffffff",
+	},
+	/** The same seamless paper with the key light off: charcoal, warm white type. */
+	dark: {
+		scheme: "dark",
+		palette: {
+			bg: "#1b1c1d",
+			surface: "#25272a",
+			text: "#eceae6",
+			muted: "#a9adb0",
+			line: "#36393c",
+			accent: tallyRed,
+			onAccent: "#0a0a0b",
+		},
 	},
 	fonts,
 	...shape,

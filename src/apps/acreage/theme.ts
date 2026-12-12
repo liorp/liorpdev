@@ -48,6 +48,19 @@ export const wheat: Theme = {
 		accent: land.corn,
 		onAccent: straw,
 	},
+	/** Stubble at dusk: the same gold, burnt down to its shadow. */
+	dark: {
+		scheme: "dark",
+		palette: {
+			bg: "#30250e",
+			surface: "#3b2e13",
+			text: straw,
+			muted: "#dccb9e",
+			line: "#5e4a20",
+			accent: tape,
+			onAccent: ink,
+		},
+	},
 	fonts,
 	...shape,
 };
@@ -79,6 +92,19 @@ export const gravel: Theme = {
 		line: "#c6bfa8",
 		accent: land.corn,
 		onAccent: straw,
+	},
+	/** Wet gravel at night: grey-green stone, the straw type of the dark bands. */
+	dark: {
+		scheme: "dark",
+		palette: {
+			bg: "#1c1e19",
+			surface: "#262922",
+			text: "#ece5cf",
+			muted: "#b9bba8",
+			line: "#3a3d33",
+			accent: tape,
+			onAccent: ink,
+		},
 	},
 	fonts,
 	...shape,
