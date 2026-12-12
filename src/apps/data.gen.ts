@@ -50,7 +50,7 @@ export type AppData = {
 	/** The support text as questions and answers, without the contact section. Questions come from faq.json. */
 	faq: { q: string; a: Block[] }[];
 };
-export type Slug = "evade" | "taleme" | "offcut" | "cashout" | "heatcheck" | "cuecard" | "acreage" | "deepwave";
+export type Slug = "evade" | "taleme" | "offcut" | "cashout" | "heatcheck" | "cuecard" | "acreage" | "deepwave" | "heyfitt";
 
 export const supportEmail = "support@liorp.dev";
 
@@ -5577,6 +5577,426 @@ export const apps: Record<Slug, AppData> = {
 						"content": [
 							{
 								"text": "Banners appear on Compare and Settings. Rewarded ads grant one use of a Pro feature. Change consent in Settings, Privacy choices."
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	"heyfitt": {
+		"intent": "Offline workout and meal log",
+		"answer": "HeyFitt lets you plan workouts and log meals on your phone. Track minutes, protein and weight without an account.",
+		"tool": null,
+		"slug": "heyfitt",
+		"name": "HeyFitt: Workout & Meal Log",
+		"shortName": "HeyFitt",
+		"subtitle": "Track protein, weight and time",
+		"pitch": "Pick a workout, record a meal and see your daily totals. Your journal works offline.",
+		"description": [
+			{
+				"title": null,
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "HeyFitt helps you plan workouts and record meals on your phone."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Daily Log",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Track workout minutes, calories and protein."
+								}
+							],
+							[
+								{
+									"text": "Record weight in kilograms, water and mood."
+								}
+							],
+							[
+								{
+									"text": "Edit an entry in History or export your journal as CSV."
+								}
+							],
+							[
+								{
+									"text": "On supported phones, type a sentence to fill a draft. Check the details before saving."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Plan",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Choose strength, endurance or mobility."
+								}
+							],
+							[
+								{
+									"text": "Pick mixed, vegetarian or vegan meal ideas."
+								}
+							],
+							[
+								{
+									"text": "Open a suggestion and change the details to match your day."
+								}
+							]
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Your journal works offline without an account. You enter nutrition values yourself. HeyFitt is a personal log for general wellness."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "HeyFitt Pro",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Compare four weeks of activity and weight."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "US Prices",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Pro Yearly costs $9.99 a year. Eligible new subscribers get a 7-day free trial."
+								}
+							],
+							[
+								{
+									"text": "Pro Monthly costs $2.99 a month."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Subscription Terms",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro renews automatically until canceled. Apple charges your Apple Account when you confirm a paid subscription. A free trial converts to a paid yearly subscription unless canceled. Cancel at least 24 hours before the trial or billing period ends. Apple charges for renewal within 24 hours before the period ends. Manage or cancel in Settings under Apple Account, then Subscriptions."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Terms of Use: "
+							},
+							{
+								"text": "https://liorp.dev/terms/",
+								"href": "https://liorp.dev/terms/"
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Privacy Policy: "
+							},
+							{
+								"text": "https://liorp.dev/privacy/#heyfitt",
+								"href": "https://liorp.dev/privacy/#heyfitt"
+							}
+						]
+					}
+				]
+			}
+		],
+		"sale": null,
+		"prices": {
+			"monthly": 2.99,
+			"yearly": 9.99,
+			"yearlyTrialDays": 7
+		},
+		"appStoreId": null,
+		"storeUrl": null,
+		"accent": "#087961",
+		"supportEmail": "heyfitt@liorp.dev",
+		"icon": "/heyfitt/icon.png",
+		"screenshots": [
+			{
+				"src": "/heyfitt/s1.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": "See daily totals"
+			},
+			{
+				"src": "/heyfitt/s2.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": "Choose a plan"
+			},
+			{
+				"src": "/heyfitt/s3.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": "Record a meal"
+			},
+			{
+				"src": "/heyfitt/s4.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": "Review your journal"
+			}
+		],
+		"support": [
+			{
+				"title": "Contact",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Email "
+							},
+							{
+								"text": "heyfitt@liorp.dev",
+								"href": "mailto:heyfitt@liorp.dev"
+							},
+							{
+								"text": " with your phone model and app version. Leave out private journal details."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Plans",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Open Plan and select a goal and food preference. Tap a suggestion to edit it. Save only what you completed."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Daily totals",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Open Today to record a workout or meal. Use the amounts on your food label. Leave missing values blank."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "On-device entry",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Quick entry appears when your phone has a supported language model. Check the draft before saving. You can always enter details manually."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Journal",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Tap a record in History to edit or delete it. Export your journal before deleting the app. The CSV contains private information."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Purchases",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro lets you compare four weeks of activity and weight."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Open Settings and choose Restore Purchases. Use the same store account you used to pay."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Refunds",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Request a refund from "
+							},
+							{
+								"text": "Apple",
+								"href": "https://reportaproblem.apple.com/"
+							},
+							{
+								"text": " or "
+							},
+							{
+								"text": "Google Play",
+								"href": "https://support.google.com/googleplay/answer/2479637"
+							},
+							{
+								"text": "."
+							}
+						]
+					}
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "How do I choose a plan?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Open Plan and select a goal and food preference. Tap a suggestion to edit it. Save only what you completed."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I log a meal?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Open Today to record a workout or meal. Use the amounts on your food label. Leave missing values blank."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "Why is quick entry missing?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Quick entry appears when your phone has a supported language model. Check the draft before saving. You can always enter details manually."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I change or export a record?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Tap a record in History to edit or delete it. Export your journal before deleting the app. The CSV contains private information."
+							}
+						]
+					}
+				]
+			},
+			{
+				"q": "What does Pro include and how do I restore it?",
+				"a": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Pro lets you compare four weeks of activity and weight."
+								}
+							],
+							[
+								{
+									"text": "Open Settings and choose Restore Purchases. Use the same store account you used to pay."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"q": "How do I request a refund?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Request a refund from "
+							},
+							{
+								"text": "Apple",
+								"href": "https://reportaproblem.apple.com/"
+							},
+							{
+								"text": " or "
+							},
+							{
+								"text": "Google Play",
+								"href": "https://support.google.com/googleplay/answer/2479637"
+							},
+							{
+								"text": "."
 							}
 						]
 					}
