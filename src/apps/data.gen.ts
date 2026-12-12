@@ -5784,7 +5784,13 @@ export const apps: Record<Slug, AppData> = {
 				]
 			}
 		],
-		"sale": null,
+		"sale": {
+			"label": "Winter sale",
+			"ends": "2027-01-31",
+			"product": "yearly",
+			"regular": 9.99,
+			"price": 6.99
+		},
 		"prices": {
 			"monthly": 2.99,
 			"yearly": 9.99,
