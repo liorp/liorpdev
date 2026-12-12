@@ -116,7 +116,7 @@ export function TopBar({ app, theme, links = defaultLinks, className }: Props) {
 						))}
 					</nav>
 					<div className="ml-auto flex items-center gap-1 sm:ml-0">
-						<ThemeToggle />
+						{theme.dark && <ThemeToggle />}
 						<StoreButton app={app} theme={theme} size="sm" />
 					</div>
 				</div>

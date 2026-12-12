@@ -24,44 +24,8 @@
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#1d4631">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1d4631">
 <script>
-(() => {
-	try {
-		const t = localStorage.getItem("liorp_theme");
-		if (t !== "light" && t !== "dark") return;
-		document.documentElement.setAttribute("data-theme", t);
-		const metas = document.querySelectorAll('meta[name="theme-color"]');
-		let color = "";
-		for (const meta of metas) {
-			const media = meta.getAttribute("media") || "";
-			if (!meta.dataset.light && !meta.dataset.dark) {
-				if (media.includes("light")) meta.dataset.light = meta.content;
-				else if (media.includes("dark")) meta.dataset.dark = meta.content;
-				else {
-					meta.dataset.light = meta.content;
-					meta.dataset.dark = meta.content;
-				}
-			}
-			if (media.includes(t)) color = meta.content;
-		}
-		if (!color) {
-			for (const meta of metas) {
-				const next = t === "dark" ? meta.dataset.dark : meta.dataset.light;
-				if (next) {
-					color = next;
-					break;
-				}
-			}
-		}
-		if (color) {
-			for (const meta of metas) {
-				meta.content = color;
-				meta.removeAttribute("media");
-			}
-		}
-	} catch {
-		/* private mode */
-	}
-})();
+// ponytail: only data-theme before paint; ThemeToggle syncs theme-color on mount.
+try { const t = localStorage.getItem("liorp_theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}
 </script>
 <style>html{background:#1d4631}</style>
 </head>
