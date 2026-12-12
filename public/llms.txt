@@ -1,24 +1,26 @@
 # Lior Polak
 
-> Mobile apps and free web tools.
+> Mobile apps and free web tools by Lior Polak.
 
-## Pages
+## Apps
 
-- [Lior Polak](https://www.liorp.dev/)
+- [Evade](https://www.liorp.dev/evade/): Drag the green dot to stay alive in Evade. Each shape you dodge earns points.
+- [TaleMe](https://www.liorp.dev/taleme/): In TaleMe, 1 to 5 players take turns writing a story. Each writer sees only the last word of the previous sentence.
+- [Offcut](https://www.liorp.dev/offcut/): Offcut adds feet, inches and fractions on your phone. Tap a result to reuse it. Tap a conversion to switch units.
+  - Tool: [Feet and inches fraction calculator](https://www.liorp.dev/offcut/#tool)
+- [Cashout](https://www.liorp.dev/cashout/): Cashout logs shifts for servers, bartenders and delivery drivers. It shows hourly earnings after tip-out for each job.
+  - Tool: [Hourly wage calculator with tips](https://www.liorp.dev/cashout/#tool)
+- [HeatCheck](https://www.liorp.dev/heatcheck/): HeatCheck shows the hourly WBGT forecast from the National Weather Service. Your school’s heat table sets the activity category. The current reading is free.
+  - Tool: [WBGT calculator](https://www.liorp.dev/heatcheck/#tool)
+- [Cuecard](https://www.liorp.dev/cuecard/): Cuecard scrolls your script beside the camera lens. Set the speed or use Voice follow with Pro.
+  - Tool: [Online teleprompter](https://www.liorp.dev/cuecard/#tool)
+- [Acreage](https://www.liorp.dev/acreage/): Tap the corners of your land on a satellite map. Acreage shows acres, hectares and perimeter as you go. Measuring is free and works without an account.
+  - Tool: [Acreage calculator](https://www.liorp.dev/acreage/#tool)
+- [DeepWave](https://www.liorp.dev/deepwave/): DeepWave reads sleep stages from Apple Health or Health Connect. Compare last night’s deep sleep with your usual sleep.
+- [HeyFitt](https://www.liorp.dev/heyfitt/): HeyFitt lets you plan workouts and log meals on your phone. Track minutes, protein and weight without an account.
+
+## Site
+
 - [App support](https://www.liorp.dev/support/)
 - [Privacy policy](https://www.liorp.dev/privacy/)
 - [Terms of use](https://www.liorp.dev/terms/)
-- [Evade: Dodge the shapes game](https://www.liorp.dev/evade/)
-- [TaleMe: Pass the word story game](https://www.liorp.dev/taleme/)
-- [Offcut: Construction calculator app](https://www.liorp.dev/offcut/)
-- [Cashout: Tip tracker for servers](https://www.liorp.dev/cashout/)
-- [HeatCheck: WBGT forecast for coaches](https://www.liorp.dev/heatcheck/)
-- [Cuecard: Voice teleprompter app](https://www.liorp.dev/cuecard/)
-- [Acreage: Land measurement app](https://www.liorp.dev/acreage/)
-- [DeepWave: Deep sleep tracker](https://www.liorp.dev/deepwave/)
-- [HeyFitt: Offline workout and meal log](https://www.liorp.dev/heyfitt/)
-- [Feet and inches fraction calculator](https://www.liorp.dev/offcut/#tool)
-- [Hourly wage calculator with tips](https://www.liorp.dev/cashout/#tool)
-- [WBGT calculator](https://www.liorp.dev/heatcheck/#tool)
-- [Online teleprompter](https://www.liorp.dev/cuecard/#tool)
-- [Acreage calculator](https://www.liorp.dev/acreage/#tool)

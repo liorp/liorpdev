@@ -1,4 +1,5 @@
 import {
+	Answers,
 	Footer,
 	Page,
 	PhoneFrame,
@@ -102,6 +103,7 @@ export function HeyFittPage() {
 					theme={theme}
 					intro="Eligible new subscribers get seven days free on the yearly plan. Subscriptions renew automatically. Cancel at least 24 hours before the trial or billing period ends to avoid the next charge."
 				/>
+				<Answers app={app} theme={theme} />
 				<Support app={app} theme={theme} className="bg-app-surface" />
 			</main>
 			<Footer app={app} theme={theme} />

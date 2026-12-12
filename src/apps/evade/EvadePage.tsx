@@ -1,4 +1,12 @@
-import { Footer, Page, PriceTable, Section, Support, TopBar } from "../shared";
+import {
+	Answers,
+	Footer,
+	Page,
+	PriceTable,
+	Section,
+	Support,
+	TopBar,
+} from "../shared";
 import { Hero } from "./Hero";
 import { SpeedLanes } from "./Shapes";
 import { app, bone, signal, theme } from "./theme";
@@ -85,6 +93,7 @@ export function EvadePage() {
 					<SpeedLanes />
 				</Section>
 				<PriceTable app={app} theme={signal} className="ev-signal ev-price" />
+				<Answers app={app} theme={bone} />
 				<Support app={app} theme={bone} className="text-pretty" />
 			</main>
 			<Footer app={app} theme={theme} />

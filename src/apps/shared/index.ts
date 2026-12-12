@@ -1,3 +1,4 @@
+export { Answers } from "./Answers";
 export * from "./data";
 export { type Feature, FeatureGrid } from "./FeatureGrid";
 export { Footer } from "./Footer";

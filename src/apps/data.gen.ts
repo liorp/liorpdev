@@ -18,7 +18,13 @@ export type Screenshot = { src: string; width: number; height: number; caption: 
 export type AppData = {
 	slug: Slug;
 	intent: string;
+	/** Document title: primary phrase, pipe, app name. */
+	title: string;
+	/** Meta description, 140 to 160 characters. */
+	metaDescription: string;
 	answer: string;
+	/** Search questions with short direct answers for answer engines. */
+	questions: { q: string; a: string }[];
 	tool: {
 		title: string;
 		answer: string;
@@ -57,7 +63,27 @@ export const supportEmail = "support@liorp.dev";
 export const apps: Record<Slug, AppData> = {
 	"evade": {
 		"intent": "Dodge the shapes game",
+		"title": "Dodge the Shapes Game | Evade",
+		"metaDescription": "Evade is a dodge game for iPhone and Android. Drag the green dot clear of falling shapes, grab boosters, and climb your high score offline today.",
 		"answer": "Drag the green dot to stay alive in Evade. Each shape you dodge earns points.",
+		"questions": [
+			{
+				"q": "How do you play Evade?",
+				"a": "Touch and drag the green dot to dodge falling shapes. Points rise for every shape you avoid. Boosters help and debuffs hinder while diamonds unlock extras in the shop. Lifting your finger ends the run. The tutorial repeats from Settings if you want a refresher on the controls."
+			},
+			{
+				"q": "What is Evade on iPhone?",
+				"a": "Evade is a one-thumb dodge game. Shapes chase the green dot and you drag to stay clear. It runs offline after install, with optional Remove Ads as a one-time purchase. Diamond packs are separate. Support and privacy links sit on this page for App Store review."
+			},
+			{
+				"q": "How do boosters work in Evade?",
+				"a": "Collect boosters during a run to change how the green dot moves or how shapes behave for a short time. Debuffs do the opposite when you hit them. Read each pickup’s effect on the tutorial screen. Diamonds you earn can buy more help in the shop between runs."
+			},
+			{
+				"q": "Does Evade work offline?",
+				"a": "Yes. After you install Evade, play without a network. Scores and unlocks stay on the device. Purchases need a store connection to buy or restore Remove Ads and diamond packs. Use Restore Purchases on a new phone with the same Apple or Google account."
+			}
+		],
 		"tool": null,
 		"slug": "evade",
 		"name": "Evade: Dodge the Shapes",
@@ -470,7 +496,27 @@ export const apps: Record<Slug, AppData> = {
 	},
 	"taleme": {
 		"intent": "Pass the word story game",
+		"title": "Pass the Word Story Game | TaleMe",
+		"metaDescription": "TaleMe is a pass-the-word story game for 1 to 5 players. Each turn shows only the last word, then the finished story reveals line by line at the end.",
 		"answer": "In TaleMe, 1 to 5 players take turns writing a story. Each writer sees only the last word of the previous sentence.",
+		"questions": [
+			{
+				"q": "How does a pass the word story game work?",
+				"a": "Players take turns writing one sentence. TaleMe shows only the last word of the previous line, so each writer continues from that clue. After ten sentences the full story reveals line by line. One to five people can play pass-and-play on one phone."
+			},
+			{
+				"q": "Can I play TaleMe with friends in person?",
+				"a": "Yes. TaleMe is built for pass-and-play on one device. Hand the phone to the next writer after each sentence. Online rooms are not required for the local game. Report and block tools cover online play when you use an account with other players."
+			},
+			{
+				"q": "How many players can play TaleMe?",
+				"a": "One to five players can share a story on one phone. A solo player can write every line alone for practice. After ten sentences the reveal plays back the whole piece. Start a new round from the home screen when the group wants another story."
+			},
+			{
+				"q": "Is TaleMe free?",
+				"a": "Yes. You can play the pass-the-word game for free. Ads may appear in the free version. Remove Ads is a one-time purchase that turns them off. Refunds go through Apple or Google. Restore Purchases brings Remove Ads back on a new device."
+			}
+		],
 		"tool": null,
 		"slug": "taleme",
 		"name": "TaleMe: Pass the Word",
@@ -927,8 +973,28 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"offcut": {
-		"intent": "Construction calculator app",
+		"intent": "Feet and inches fraction calculator",
+		"title": "Feet Inch Fraction Calculator | Offcut",
+		"metaDescription": "Offcut is a feet and inches fraction calculator for construction. Add mixed lengths, convert units, and save a tape of results on your phone.",
 		"answer": "Offcut adds feet, inches and fractions on your phone. Tap a result to reuse it. Tap a conversion to switch units.",
+		"questions": [
+			{
+				"q": "How do I add feet and inches with fractions?",
+				"a": "Enter feet with ft, inches with in, then a fraction such as 7/16. Choose plus or minus and enter the next length the same way. Offcut carries every 12 inches into a foot and keeps the fraction exact. Tap a tape line to reuse a result in the next calculation."
+			},
+			{
+				"q": "How many inches are in a foot?",
+				"a": "One foot equals 12 inches. Offcut applies that rule whenever you add or subtract mixed lengths. Enter 5 ft 14 in and the result normalizes the extra inches into feet. Conversions under each answer also show millimeters, centimeters and meters for the same length."
+			},
+			{
+				"q": "How do I convert feet and inches to millimeters?",
+				"a": "Calculate the length in feet and inches, then tap the millimeter line under the result. Offcut lists conversions for every answer on the tape. On the phone, change default units in Settings if you work in metric most of the day. The free tool on this page shows the same conversions."
+			},
+			{
+				"q": "What is a feet and inches fraction calculator?",
+				"a": "It adds and subtracts imperial lengths with exact fractions instead of rounding to decimals. You enter feet, whole inches and a denominator from /2 to /64. Offcut keeps a tape of results you can share as text. Use the free browser tool here or the Offcut app on iPhone and Android."
+			}
+		],
 		"tool": {
 			"title": "Feet and inches fraction calculator",
 			"answer": "Add or subtract lengths in feet, inches and fractions of an inch. The calculator carries every 12 inches into a foot.",
@@ -940,11 +1006,11 @@ export const apps: Record<Slug, AppData> = {
 			"faq": [
 				{
 					"q": "How do I enter half an inch?",
-					"a": "Type 1 and tap /2."
+					"a": "Type 1 and tap /2. The calculator stores one half inch and carries into whole inches when the fraction reaches the next inch."
 				},
 				{
 					"q": "How do I calculate area?",
-					"a": "Multiply one length by another. Give each length a unit."
+					"a": "Multiply one length by another. Give each length a unit such as ft or in. Length times length returns an area you can convert under the result."
 				}
 			],
 			"phone": "Offcut works offline. Save your calculations on the tape and share them as text."
@@ -1677,8 +1743,28 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"cashout": {
-		"intent": "Tip tracker for servers",
+		"intent": "Hourly wage calculator with tips",
+		"title": "Hourly Wage with Tips Calculator | Cashout",
+		"metaDescription": "Cashout is a tip tracker for servers, bartenders and delivery drivers. Log hours, tips and tip-out to see your true hourly pay by job and week.",
 		"answer": "Cashout logs shifts for servers, bartenders and delivery drivers. It shows hourly earnings after tip-out for each job.",
+		"questions": [
+			{
+				"q": "How much do servers make an hour with tips?",
+				"a": "Add base pay to cash and card tips, subtract tip-out, then divide by hours worked. That hourly rate is what Cashout shows for each shift and job. Use the free calculator on this page for one shift, or log history in the app to compare weeks and roles."
+			},
+			{
+				"q": "How do I calculate hourly wage with tips?",
+				"a": "Enter hours and your base hourly wage. Add cash tips and card tips, then enter tip-out you shared. Cashout divides net earnings by hours for the true rate. Save the shift to track the same math across a week without rebuilding the numbers each time."
+			},
+			{
+				"q": "What is tip-out for servers?",
+				"a": "Tip-out is the share of tips you give coworkers such as bussers, bartenders or hosts. Enter that amount as tip-out so it leaves your hourly rate. Cashout keeps tip-out separate from the tips you take home. Your weekly total reflects only what you kept after sharing."
+			},
+			{
+				"q": "How do I track tips by shift?",
+				"a": "Tap Log a shift, pick the job, and enter hours, wages, tips and tip-out. Cashout stores each shift on the phone and totals the week. Add more jobs when you work more than one place. Pro adds Quick entry and longer history for busy weeks."
+			}
+		],
 		"tool": {
 			"title": "Hourly wage calculator with tips",
 			"answer": "Add your shift pay to your tips and subtract tip-out. Divide by hours worked to get your hourly earnings.",
@@ -1690,11 +1776,11 @@ export const apps: Record<Slug, AppData> = {
 			"faq": [
 				{
 					"q": "What counts as tip-out?",
-					"a": "Enter the tips you shared with coworkers during the shift."
+					"a": "Enter the tips you shared with coworkers during the shift. Tip-out lowers the hourly rate Cashout reports for that shift."
 				},
 				{
 					"q": "Does the hourly rate include wages?",
-					"a": "Yes. It includes base pay and the tips you kept."
+					"a": "Yes. The rate includes base pay plus the tips you kept after tip-out, divided by hours worked."
 				}
 			],
 			"phone": "Cashout saves your shift history. Track each job separately and back up your log."
@@ -2057,25 +2143,25 @@ export const apps: Record<Slug, AppData> = {
 				"src": "/cashout/s1.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Your tip log by week, month and year"
+				"caption": null
 			},
 			{
 				"src": "/cashout/s2.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Log hours, cash tips and card tips"
+				"caption": null
 			},
 			{
 				"src": "/cashout/s3.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Each day's earnings on one calendar"
+				"caption": null
 			},
 			{
 				"src": "/cashout/s4.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "See which shifts pay best with Pro"
+				"caption": null
 			}
 		],
 		"support": [
@@ -2597,8 +2683,28 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"heatcheck": {
-		"intent": "WBGT forecast for coaches",
+		"intent": "WBGT calculator for coaches",
+		"title": "WBGT Calculator for Coaches | HeatCheck",
+		"metaDescription": "HeatCheck shows the hourly WBGT forecast from the National Weather Service. Match your school's heat table and plan outdoor practice safely.",
 		"answer": "HeatCheck shows the hourly WBGT forecast from the National Weather Service. Your school’s heat table sets the activity category. The current reading is free.",
+		"questions": [
+			{
+				"q": "How do I calculate WBGT?",
+				"a": "In direct sun, WBGT equals 0.7 times natural wet bulb plus 0.2 times globe plus 0.1 times dry bulb. Without solar heat, use 0.7 times natural wet bulb plus 0.3 times globe. Enter sensor readings in the free calculator on this page, or read the NWS forecast in the HeatCheck app."
+			},
+			{
+				"q": "What does WBGT mean?",
+				"a": "WBGT stands for wet bulb globe temperature. It combines humidity, sun, wind and air temperature into one heat stress number. Coaches and athletic trainers use it with a heat table to set work and rest rules. HeatCheck maps the forecast to your chosen table for the next hours."
+			},
+			{
+				"q": "What WBGT is safe for practice?",
+				"a": "Safe limits depend on the heat table your school or league requires. Pick that table in HeatCheck, then read the category and activity guidance for each hour. Follow your organization’s written policy. HeatCheck does not give medical advice and a field reading can differ from the area forecast."
+			},
+			{
+				"q": "Where does the HeatCheck forecast come from?",
+				"a": "HeatCheck uses the National Weather Service hourly WBGT forecast for a 2.5 km grid cell near your place. It is a forecast estimate for that area. Turf, shade and wind at your field can change the real value. Measure on site when your policy requires a sensor reading."
+			}
+		],
 		"tool": {
 			"title": "WBGT calculator",
 			"answer": "In direct sun, WBGT = 0.7 × natural wet bulb + 0.2 × globe + 0.1 × dry bulb. Without solar heat, WBGT = 0.7 × natural wet bulb + 0.3 × globe.",
@@ -2610,11 +2716,11 @@ export const apps: Record<Slug, AppData> = {
 			"faq": [
 				{
 					"q": "What does WBGT mean?",
-					"a": "WBGT stands for wet bulb globe temperature."
+					"a": "WBGT stands for wet bulb globe temperature. It combines humidity, radiant heat and air temperature into one number used for heat policy."
 				},
 				{
 					"q": "Can I use air temperature alone?",
-					"a": "You also need natural wet bulb and globe temperatures. Measure on site if your policy requires it."
+					"a": "No. You also need natural wet bulb and globe temperatures for WBGT. Measure on site if your policy requires a sensor reading."
 				}
 			],
 			"phone": "HeatCheck shows hourly forecasts for your field. Pro adds alerts and a practice log."
@@ -3308,8 +3414,28 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"cuecard": {
-		"intent": "Voice teleprompter app",
+		"intent": "Online teleprompter",
+		"title": "Online Teleprompter | Cuecard",
+		"metaDescription": "Cuecard is a voice teleprompter for phone video. Paste a script, set scroll speed, mirror for glass, and use Voice follow with Pro on iPhone.",
 		"answer": "Cuecard scrolls your script beside the camera lens. Set the speed or use Voice follow with Pro.",
+		"questions": [
+			{
+				"q": "How does an online teleprompter work?",
+				"a": "Paste your script, set a scroll speed, and read while the text moves. Mirror mode flips the words for teleprompter glass. The free tool on this page runs in the browser. Cuecard on your phone adds scripts you save, Bluetooth controls, and Voice follow in Pro."
+			},
+			{
+				"q": "How do I mirror text for a teleprompter?",
+				"a": "Turn on mirror mode so the scrolling text reads correctly in reflective glass. Keep mirror off when you read from the phone screen facing you. Cuecard and the online tool both offer the toggle. Pair it with a comfortable speed before you record."
+			},
+			{
+				"q": "Can a teleprompter follow my voice?",
+				"a": "Cuecard Pro listens as you speak and advances the script with Voice follow. Speech recognition runs on the device for that feature. The free online teleprompter on this page scrolls at the speed you set. Upgrade in the app when you want voice-driven prompting."
+			},
+			{
+				"q": "What speed should I set on a teleprompter?",
+				"a": "Start near your natural speaking pace, then nudge slower if you rush. Faster speeds suit short lines you already know. Adjust while the prompter runs so the current line stays near the center. Save the speed with the script in Cuecard for the next take."
+			}
+		],
 		"tool": {
 			"title": "Online teleprompter",
 			"answer": "Paste your script and set the scrolling speed. Mirror the text for teleprompter glass or read it full screen.",
@@ -3321,11 +3447,11 @@ export const apps: Record<Slug, AppData> = {
 			"faq": [
 				{
 					"q": "When should I mirror my script?",
-					"a": "Mirror the text when reading its reflection in teleprompter glass."
+					"a": "Mirror the text when reading its reflection in teleprompter glass. Leave mirror off when the phone screen faces you directly."
 				},
 				{
 					"q": "Can the script follow my voice?",
-					"a": "The online teleprompter scrolls at the speed you set. Cuecard Pro adds Voice follow on your phone."
+					"a": "The online teleprompter scrolls at the speed you set. Cuecard Pro adds Voice follow on your phone for hands-free prompting."
 				}
 			],
 			"phone": "Cuecard Pro follows your voice and records video while you read."
@@ -3975,8 +4101,28 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"acreage": {
-		"intent": "Land measurement app",
+		"intent": "Acreage calculator",
+		"title": "Acreage Calculator | Acreage",
+		"metaDescription": "Acreage measures land on a satellite map. Tap field corners to see acres, hectares and perimeter for free, with GPS walk mode available in Pro.",
 		"answer": "Tap the corners of your land on a satellite map. Acreage shows acres, hectares and perimeter as you go. Measuring is free and works without an account.",
+		"questions": [
+			{
+				"q": "How many square feet are in an acre?",
+				"a": "One acre equals 43,560 square feet. For a rectangle, multiply length by width in feet, then divide by 43,560. The free acreage calculator on this page does that math. For irregular land, tap corners on the map in the Acreage app instead of assuming a rectangle."
+			},
+			{
+				"q": "How do I calculate acres from length and width?",
+				"a": "Enter length and width in feet for a rectangular plot. Multiply them for square feet, then divide by 43,560 for acres. The tool also shows perimeter. Hire a surveyor when you need legal boundaries. Map tapping in Acreage handles shapes that are not rectangles."
+			},
+			{
+				"q": "How do I measure land in acres on a map?",
+				"a": "Search for the place, then tap each corner of the field in order. Acreage updates acres, hectares and perimeter as you add points. Undo steps back if a tap lands wrong. Measuring is free and needs no account. Pro adds walking the boundary with GPS."
+			},
+			{
+				"q": "How accurate is a phone acreage calculator?",
+				"a": "Map taps follow the satellite imagery and mapping data on the device. Accuracy is fine for estimates and planning. It is not a legal survey. Walk mode in Pro uses GPS, which also varies outdoors. Hire a surveyor for deeds, disputes or official records."
+			}
+		],
 		"tool": {
 			"title": "Acreage calculator",
 			"answer": "Multiply length by width in feet for a rectangular plot. Divide the square feet by 43,560 to get acres.",
@@ -3988,11 +4134,11 @@ export const apps: Record<Slug, AppData> = {
 			"faq": [
 				{
 					"q": "How many square feet are in an acre?",
-					"a": "One acre equals 43,560 square feet."
+					"a": "One acre equals 43,560 square feet. Divide total square feet by 43,560 to convert to acres."
 				},
 				{
 					"q": "How do I measure an irregular plot?",
-					"a": "Tap the corners on the map in Acreage. Hire a surveyor for legal boundaries."
+					"a": "Tap the corners on the map in Acreage. Hire a surveyor for legal boundaries or official records."
 				}
 			],
 			"phone": "Tap corners on a satellite map in Acreage. With Pro, walk the boundary using GPS."
@@ -4860,7 +5006,27 @@ export const apps: Record<Slug, AppData> = {
 	},
 	"deepwave": {
 		"intent": "Deep sleep tracker",
+		"title": "Deep Sleep Tracker | DeepWave",
+		"metaDescription": "DeepWave is a deep sleep tracker that reads stages from Apple Health or Health Connect. Compare last night with your usual sleep pattern each morning.",
 		"answer": "DeepWave reads sleep stages from Apple Health or Health Connect. Compare last night’s deep sleep with your usual sleep.",
+		"questions": [
+			{
+				"q": "How do I track deep sleep?",
+				"a": "Connect Apple Health or Health Connect so DeepWave can read sleep stages from your wearable or phone. Open the app in the morning to see deep sleep minutes against your usual baseline. Tags help compare nights after late meals, travel or training. No account is required to view your history on the device."
+			},
+			{
+				"q": "What is a sleep score?",
+				"a": "DeepWave turns last night’s stages and duration into a sleep score you can compare across nights. The score sits beside deep sleep and other stage totals from Health. Use it as a personal trend, not a medical diagnosis. Sources and method notes live in the app’s sleep score help."
+			},
+			{
+				"q": "What does sleep age mean?",
+				"a": "Sleep age compares your recent sleep pattern with typical patterns for different ages. DeepWave shows it beside last night’s stages so you can see change over time. It is an estimate from your Health data. Talk to a clinician for medical questions about sleep disorders."
+			},
+			{
+				"q": "Does DeepWave need a wearable?",
+				"a": "DeepWave reads sleep you already store in Apple Health or Health Connect. A wearable or phone sleep tracker that writes those stages is enough. The app does not replace your tracker. It summarizes deep sleep, scores and tags once the Health data is available on the device."
+			}
+		],
 		"tool": null,
 		"slug": "deepwave",
 		"name": "DeepWave: Deep Sleep Trends",
@@ -5624,7 +5790,27 @@ export const apps: Record<Slug, AppData> = {
 	},
 	"heyfitt": {
 		"intent": "Offline workout and meal log",
+		"title": "Offline Workout and Meal Log | HeyFitt",
+		"metaDescription": "HeyFitt is an offline workout and meal log. Plan sessions, track protein and weight on your phone, and keep every entry without creating an account.",
 		"answer": "HeyFitt lets you plan workouts and log meals on your phone. Track minutes, protein and weight without an account.",
+		"questions": [
+			{
+				"q": "What is HeyFitt?",
+				"a": "HeyFitt is an offline workout and meal log for your phone. You plan sessions, log meals, and track protein, minutes and weight without creating an account. Data stays on the device until you export it. Pro unlocks more history and restore across phones through the App Store or Google Play."
+			},
+			{
+				"q": "How do I log workouts offline?",
+				"a": "Open today’s plan and mark each exercise as you finish it. HeyFitt stores the session on your phone, so logging works without a network. Enter sets, minutes or notes in the journal. Sync or export later when you have a connection if you want a backup outside the device."
+			},
+			{
+				"q": "Can I track protein without an account?",
+				"a": "Yes. Log meals and protein totals on the day view with no sign-up. HeyFitt keeps daily totals for protein and other macros you enter. Your journal stays on the phone. You can change or export records from the journal without creating a cloud profile."
+			},
+			{
+				"q": "Does HeyFitt work without the internet?",
+				"a": "Yes. Planning workouts and logging meals runs on the device. You do not need an account or a live connection for daily use. Purchases and restore need the store when you buy Pro. After that, the offline log keeps working the same way on the phone."
+			}
+		],
 		"tool": null,
 		"slug": "heyfitt",
 		"name": "HeyFitt: Workout & Meal Log",
