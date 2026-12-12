@@ -1770,6 +1770,14 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
+								"text": "Share an earnings card or your year in review."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
 								"text": "Browse daily earnings on a calendar."
 							}
 						]
@@ -1844,7 +1852,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Find your best day of the week by hourly rate."
+								"text": "Compare hourly rates across weekdays."
 							}
 						]
 					},
@@ -3412,7 +3420,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Record yourself with the front camera and microphone. Videos save to Photos without a watermark."
+									"text": "Record yourself with the front camera and microphone. Videos save to Photos without a watermark. You can add a Cuecard end card when sharing a copy."
 								}
 							],
 							[
@@ -4899,6 +4907,11 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
+									"text": "A yearly recap with your deep sleep trend and tag comparisons"
+								}
+							],
+							[
+								{
 									"text": "Bed time, wake time and time awake"
 								}
 							]
@@ -5027,16 +5040,11 @@ export const apps: Record<Slug, AppData> = {
 				]
 			},
 			{
-				"title": "On your wrist and Home Screen",
+				"title": "On your Home Screen",
 				"blocks": [
 					{
 						"type": "list",
 						"items": [
-							[
-								{
-									"text": "Apple Watch app and complication with last night's deep sleep and score"
-								}
-							],
 							[
 								{
 									"text": "Home screen and Lock Screen widgets"
@@ -5059,7 +5067,12 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Your sleep and heart data stay on your device"
+									"text": "Preview a tag finding or yearly recap before sharing the image"
+								}
+							],
+							[
+								{
+									"text": "DeepWave processes sleep and heart data on your device"
 								}
 							],
 							[
@@ -5083,7 +5096,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Free, with no time limit: every night, the deep sleep trend, tags and comparisons, the sleep score, sounds, writing and testing your messages, the watch app and widgets."
+								"text": "Free, with no time limit: every night, the deep sleep trend, tags and comparisons, the sleep score, sounds, writing and testing your messages and widgets."
 							}
 						]
 					},
@@ -5160,11 +5173,36 @@ export const apps: Record<Slug, AppData> = {
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846098705",
-		"storeUrl": null,
+		"storeUrl": "https://apps.apple.com/us/app/deepwave-deep-sleep-trends/id6846098705",
 		"accent": "#7f9bff",
 		"supportEmail": "deepwave@liorp.dev",
 		"icon": "/deepwave/icon.png",
-		"screenshots": [],
+		"screenshots": [
+			{
+				"src": "/deepwave/s1.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": "Your deep sleep, every night"
+			},
+			{
+				"src": "/deepwave/s2.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": "A sleep score from three parts"
+			},
+			{
+				"src": "/deepwave/s3.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": "Sleep age"
+			},
+			{
+				"src": "/deepwave/s4.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": "Tag evenings, compare nights"
+			}
+		],
 		"support": [
 			{
 				"title": "Connecting sleep",
