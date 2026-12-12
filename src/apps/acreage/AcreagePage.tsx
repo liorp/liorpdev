@@ -3,8 +3,8 @@ import {
 	Footer,
 	Page,
 	PhoneFrame,
+	PlanComparison,
 	PriceTable,
-	plain,
 	Section,
 	StoreButton,
 	Support,
@@ -38,17 +38,18 @@ const steps = [
 	},
 ];
 
-// Features: the two lists in the store description, word for word, in US spelling.
-const listOf = (title: string) =>
-	(
-		app.description
-			.find((section) => section.title === title)
-			?.blocks.flatMap((block) => (block.type === "list" ? block.items : [])) ??
-		[]
-	).map((item) => plain(item).replaceAll("metre", "meter"));
-
-const free = listOf("Free features");
-const pro = listOf("Acreage Pro");
+const features = [
+	{ label: "Satellite maps and address search", free: true },
+	{ label: "Area, perimeter and distance", free: true },
+	{ label: "Share figures and coordinates as text", free: true },
+	{ label: "Saved measurements", free: "3", pro: "Unlimited" },
+	{ label: "Names and notes for saved plots", free: false },
+	{ label: "Walk a boundary with GPS", free: false },
+	{ label: "Side lengths on the map", free: false },
+	{ label: "Satellite pictures with measurements", free: false },
+	{ label: "KML and GeoJSON export", free: false },
+	{ label: "Ad removal", free: false },
+];
 
 const out = [0.16, 1, 0.3, 1] as const;
 
@@ -134,59 +135,19 @@ export function AcreagePage() {
 					</div>
 				</Section>
 
-				{/* 4. Features: what is free, and the Pro lot. */}
 				<Section
 					id="features"
 					theme={corn}
-					title="Features"
-					intro="Measuring is free. Acreage Pro adds walk mode, exports and unlimited saves."
+					title="Free and Pro"
 					className="ac-rows-corn"
 				>
-					<div className="grid gap-x-12 gap-y-app-stack lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)_auto]">
+					<div className="grid items-start gap-app-stack lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)]">
 						<div>
-							<h3 className="font-app-display text-app-heading font-bold">
-								Free
-							</h3>
-							<ul className="mt-4 border-t border-app-line">
-								{free.map((line) => (
-									<li
-										key={line}
-										className="border-b border-app-line py-3 text-app-body"
-									>
-										{line}
-									</li>
-								))}
-							</ul>
+							<PlanComparison rows={features} theme={corn} />
+							<p className="mt-6 text-app-small text-app-muted">
+								When available, watch an ad for one GPS walk or export.
+							</p>
 						</div>
-
-						<div className="ac-lot relative self-start p-6 sm:p-7">
-							{[
-								"-top-2 -left-2",
-								"-top-2 -right-2",
-								"-bottom-2 -left-2",
-								"-right-2 -bottom-2",
-							].map((corner) => (
-								<span
-									key={corner}
-									aria-hidden="true"
-									className={`ac-dot absolute ${corner}`}
-								/>
-							))}
-							<h3 className="font-app-display text-app-heading font-bold">
-								Acreage Pro
-							</h3>
-							<ul className="mt-4 border-t border-white/20">
-								{pro.map((line) => (
-									<li
-										key={line}
-										className="border-b border-white/20 py-3 text-app-body last:border-b-0 last:pb-0"
-									>
-										{line}
-									</li>
-								))}
-							</ul>
-						</div>
-
 						<figure className="justify-self-center lg:justify-self-end">
 							<PhoneFrame
 								shot={distanceShot}
@@ -254,7 +215,7 @@ function Tolerance() {
 			<figcaption className="text-app-lead">
 				If each point is 1 to 3 m off:
 			</figcaption>
-			<div className="mt-10 grid grid-cols-[minmax(0,1fr)_9rem] sm:grid-cols-[minmax(0,22rem)_11rem]">
+			<div className="mt-10 grid grid-cols-[minmax(0,1fr)_7.5rem] sm:grid-cols-[minmax(0,22rem)_11rem]">
 				<div className="relative aspect-square">
 					{plots.map((plot) => (
 						<div
@@ -313,7 +274,7 @@ function Tolerance() {
 					))}
 				</ul>
 			</div>
-			<p className="mt-5 text-app-small text-app-muted">
+			<p className="mt-7 text-app-small text-app-muted">
 				The three plots are drawn to scale.
 			</p>
 		</figure>

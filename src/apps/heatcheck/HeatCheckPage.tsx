@@ -1,9 +1,9 @@
-import { CheckIcon } from "@radix-ui/react-icons";
 import { useEffect, useRef, useState } from "react";
 import {
 	Footer,
 	Page,
 	PhoneFrame,
+	PlanComparison,
 	PriceTable,
 	Section,
 	Support,
@@ -44,52 +44,41 @@ const steps = [
 ];
 
 // Free and Pro, from the store description.
-const matrix: { feature: string; detail?: string; free: boolean }[] = [
-	{ feature: "The WBGT for this hour, in large type", free: true },
+const matrix: { label: string; detail?: string; free: boolean }[] = [
+	{ label: "The WBGT for this hour, in large type", free: true },
 	{
-		feature: "The category and the activity guidance from the table you chose",
+		label: "The category and the activity guidance from the table you chose",
 		free: true,
 	},
 	{
-		feature: "The next 24 hours, hour by hour",
+		label: "The next 24 hours, hour by hour",
 		detail: "Tap an hour for its guidance.",
 		free: true,
 	},
 	{
-		feature: "KSI and ACSM tables",
+		label: "KSI and ACSM tables",
 		detail:
 			"Every threshold comes from the published table. The app shows the source for each one.",
 		free: true,
 	},
 	{
-		feature: "Saved places for every field and venue you coach at",
+		label: "Saved places for every field and venue you coach at",
 		free: false,
 	},
 	{
-		feature: "A practice log with time, WBGT, category and a note",
+		label: "A practice log with time, WBGT, category and a note",
 		detail: "Log the forecast or your own meter reading.",
 		free: false,
 	},
-	{ feature: "PDF and CSV export of the log", free: false },
+	{ label: "PDF and CSV export of the log", free: false },
 	{
-		feature:
+		label:
 			"A notification before the forecast rises into the category you choose",
 		free: false,
 	},
 ];
 
 const startTenths = 810;
-
-function Included({ yes, tier }: { yes: boolean; tier: string }) {
-	return yes ? (
-		<>
-			<CheckIcon aria-hidden="true" className="mx-auto size-6" />
-			<span className="sr-only">Included in {tier}</span>
-		</>
-	) : (
-		<span className="sr-only">Not in {tier}</span>
-	);
-}
 
 export function HeatCheckPage() {
 	// The demo opens on the table the screenshots show, on a Green reading of 81 °F. Unless the
@@ -184,41 +173,7 @@ export function HeatCheckPage() {
 				>
 					<div className="grid items-start gap-app-stack lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)]">
 						<div>
-							<table className="hc-matrix w-full border-b border-app-line text-left">
-								<thead>
-									<tr className="font-app-display text-app-body">
-										<th scope="col" className="font-bold">
-											Feature
-										</th>
-										<th scope="col" className="w-16 text-center font-bold">
-											Free
-										</th>
-										<th scope="col" className="w-16 text-center font-bold">
-											Pro
-										</th>
-									</tr>
-								</thead>
-								<tbody>
-									{matrix.map((row) => (
-										<tr key={row.feature}>
-											<th scope="row" className="pr-4 font-normal">
-												<span className="font-semibold">{row.feature}</span>
-												{row.detail && (
-													<span className="mt-1 block text-app-small text-app-muted">
-														{row.detail}
-													</span>
-												)}
-											</th>
-											<td>
-												<Included yes={row.free} tier="the free app" />
-											</td>
-											<td>
-												<Included yes tier="Pro" />
-											</td>
-										</tr>
-									))}
-								</tbody>
-							</table>
+							<PlanComparison rows={matrix} theme={theme} />
 							<div className="mt-8 max-w-app-text space-y-4 text-app-body text-app-muted">
 								<p>
 									The free version shows a banner ad on the Log and Settings

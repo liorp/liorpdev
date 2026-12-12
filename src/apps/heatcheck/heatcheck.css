@@ -344,21 +344,6 @@
 	text-decoration-thickness: 3px;
 }
 
-/* Free and Pro table */
-
-.hc-matrix th,
-.hc-matrix td {
-	border-top: 1px solid var(--app-line);
-	padding-block: 0.95rem;
-	vertical-align: top;
-}
-
-.hc-matrix thead th {
-	border-top: 0;
-	padding-block: 0 0.75rem;
-	vertical-align: bottom;
-}
-
 @media (prefers-reduced-motion: reduce) {
 	.hc-hero,
 	.hc-seg,

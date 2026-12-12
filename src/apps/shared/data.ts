@@ -20,13 +20,14 @@ export type PriceRow = {
 	id: "free" | "removeAds" | "monthly" | "yearly";
 	label: string;
 	price: string;
+	sale?: { regular: string; message: string };
 	note: string;
 	/** The option to feature. Pro Yearly. */
 	hero: boolean;
 };
 
 /** The app's price list as rows, cheapest commitment first. Wording follows COPY.md. */
-export function priceRows(app: AppData): PriceRow[] {
+export function priceRows(app: AppData, now = new Date()): PriceRow[] {
 	const p = app.prices;
 	const rows: PriceRow[] = [
 		{
@@ -63,5 +64,26 @@ export function priceRows(app: AppData): PriceRow[] {
 				: "Renews each year until you cancel.",
 			hero: true,
 		});
+	const sale = app.sale;
+	if (sale) {
+		// A date without a time parses as UTC. Use local midnight on the following day.
+		const lastDay = new Date(`${sale.ends}T00:00:00`);
+		const end = new Date(lastDay);
+		end.setDate(end.getDate() + 1);
+		const row = rows.find((r) => r.id === sale.product);
+		if (row && now < end) {
+			row.price = usd(sale.price) + (row.id === "yearly" ? " a year" : "");
+			row.sale = {
+				regular: usd(sale.regular),
+				message:
+					sale.label +
+					" until " +
+					lastDay.toLocaleDateString("en-US", {
+						month: "long",
+						day: "numeric",
+					}),
+			};
+		}
+	}
 	return rows;
 }

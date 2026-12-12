@@ -371,8 +371,8 @@ export function Hero({
 							Heat table
 						</legend>
 						<p className="mt-2 max-w-[30rem] text-app-body">
-							Pick the table your school or association uses. The bars show
-							where each one puts its categories on the same scale.
+							Pick your school’s or association’s table. Bars show each table’s
+							categories on one scale.
 						</p>
 						<div className="mt-5 grid">
 							{tables.map((option) => (

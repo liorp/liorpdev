@@ -61,7 +61,7 @@ const groups = app.description
 			block.type === "list" ? block.items.map(plain) : [],
 		),
 	}));
-const [passAndPlay, online, nameThisStory] = groups;
+const [passAndPlay, online, ...otherFeatures] = groups;
 
 /**
  * One app screen. `cut` shows only its upper part, with a torn lower edge: "phone" does that
@@ -96,9 +96,15 @@ function ShotFrame({
 	);
 }
 
-function FeatureCopy({ group }: { group: (typeof groups)[number] }) {
+function FeatureCopy({
+	group,
+	className,
+}: {
+	group: (typeof groups)[number];
+	className?: string;
+}) {
 	return (
-		<div>
+		<div className={className}>
 			<h3 className="font-app-display">
 				{group.title}
 				<span className="tm-tag">Free</span>
@@ -227,17 +233,13 @@ export function TalemePage() {
 							cut="always"
 						/>
 					</div>
-					<div className="tm-feature tm-feature-c">
-						<h3 className="font-app-display">
-							{nameThisStory.title}
-							<span className="tm-tag">Free</span>
-						</h3>
-						<ul className="tm-list text-app-body">
-							{nameThisStory.items.map((item) => (
-								<li key={item}>{item}</li>
-							))}
-						</ul>
-					</div>
+					{otherFeatures.map((group) => (
+						<FeatureCopy
+							key={group.title}
+							group={group}
+							className="tm-feature tm-feature-c"
+						/>
+					))}
 				</Section>
 
 				{/* 5. Price and 6. Support: the shared sections */}

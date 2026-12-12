@@ -53,7 +53,7 @@ export const birch: Theme = {
 	...shape,
 };
 
-/** The Pro panel and the footer: the graphite of the operator keys. */
+/** The trade tool screenshots and footer: the graphite of the operator keys. */
 export const graphite: Theme = {
 	scheme: "dark",
 	palette: {
