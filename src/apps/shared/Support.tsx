@@ -1,11 +1,10 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import { trackFaqOpen } from "./analytics";
-import type { AppData, Block, Inline, PriceRow } from "./data";
+import type { AppData } from "./data";
 import { RichText } from "./RichText";
 import { Section } from "./Section";
 import type { Theme } from "./theme";
-import { usePriceRows } from "./usePriceRows";
 
 type Props = {
 	app: AppData;
@@ -15,29 +14,14 @@ type Props = {
 	className?: string;
 };
 
-// Some support answers quote the yearly price in the middle of a sentence.
-function answer(blocks: Block[], yearly?: PriceRow): Block[] {
-	if (!yearly?.sale) return blocks;
-	const regular = `${yearly.sale.regular} a year`;
-	const update = (runs: Inline[]) =>
-		runs.map((run) => ({
-			...run,
-			text: run.text.replaceAll(regular, yearly.price),
-		}));
-	return blocks.map((block) =>
-		block.type === "p"
-			? { ...block, content: update(block.content) }
-			: { ...block, items: block.items.map(update) },
-	);
-}
-
 const heading = "font-app-display text-app-heading font-semibold";
 
 /**
- * Section 6 of every page (id="support"). Apple reviews this URL as the app's support page, so
- * the contact email is always on the page, outside the accordion. The rest of the app's support
- * text is a list of questions (app.faq, built by site_build.py from faq.json) on native
- * <details>, so it works with the keyboard, a screen reader, in-page search and no JavaScript.
+ * Section 6 of every page (id="support"), and the page's only question list. Apple reviews this URL
+ * as the app's support page, so the contact email is always on the page, outside the accordion.
+ * The accordion holds only the few questions picked in faq.json (_pages.<slug>.questions); the full
+ * support FAQ lives on /support/#<slug>, linked below it, so pages don't turn into a wall of Q&A.
+ * Native <details>: works with the keyboard, a screen reader, in-page search and no JavaScript.
  * The first question starts open. Opening one leaves the others as they are.
  */
 export function Support({
@@ -47,7 +31,6 @@ export function Support({
 	intro,
 	className,
 }: Props) {
-	const yearly = usePriceRows(app).find((row) => row.id === "yearly");
 	const contact = app.support.filter((section) =>
 		JSON.stringify(section).includes(app.supportEmail),
 	);
@@ -84,7 +67,7 @@ export function Support({
 					)}
 				</div>
 				<div className="app-faq border-t border-app-line">
-					{app.faq.map((item, i) => (
+					{app.questions.map((item, i) => (
 						<details
 							key={item.q}
 							open={i === 0}
@@ -105,12 +88,19 @@ export function Support({
 									<span className="absolute inset-y-2 left-1/2 w-0.5 -translate-x-1/2 bg-current group-open:scale-y-0 motion-safe:transition-transform motion-safe:duration-200" />
 								</span>
 							</summary>
-							<RichText
-								blocks={answer(item.a, yearly)}
-								className="max-w-app-text pb-6 text-app-muted motion-safe:group-open:animate-app-faq"
-							/>
+							<p className="max-w-app-text pb-6 text-pretty text-app-body text-app-muted motion-safe:group-open:animate-app-faq">
+								{item.a}
+							</p>
 						</details>
 					))}
+					<p className="pt-5">
+						<a
+							className="font-semibold underline underline-offset-4"
+							href={`/support/#${app.slug}`}
+						>
+							All {app.shortName} questions
+						</a>
+					</p>
 				</div>
 			</div>
 		</Section>

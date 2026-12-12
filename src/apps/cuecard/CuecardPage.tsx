@@ -1,5 +1,4 @@
 import {
-	Answers,
 	AppBar,
 	Footer,
 	Page,
@@ -87,7 +86,6 @@ export function CuecardPage() {
 					theme={glass}
 					className="border-t border-app-line"
 				/>
-				<Answers app={app} theme={glass} />
 				<Support app={app} theme={paper} className="cue-on-paper" />
 			</main>
 

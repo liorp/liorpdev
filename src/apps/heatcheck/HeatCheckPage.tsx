@@ -1,6 +1,5 @@
 import { useState } from "react";
 import {
-	Answers,
 	AppBar,
 	Footer,
 	heroShot,
@@ -213,7 +212,6 @@ export function HeatCheckPage() {
 					<ToolControls />
 				</ToolSection>
 				<PriceTable app={app} theme={theme} className="bg-app-surface" />
-				<Answers app={app} theme={theme} />
 				<Support app={app} theme={theme} />
 			</main>
 
