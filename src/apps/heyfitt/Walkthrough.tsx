@@ -60,7 +60,7 @@ export function Walkthrough() {
 				))}
 			</div>
 			{/* All three phones share one grid cell, so every screenshot is loaded before it is picked.
-			    The picked one fades in; the others wait just off to the side they come from, in step order. */}
+			    Picking a step crossfades to its screen. */}
 			<div className="mx-auto grid w-[min(62vw,15rem)] md:order-first">
 				{screens.map(({ title, shot }, i) => (
 					<div
@@ -68,13 +68,8 @@ export function Walkthrough() {
 						aria-hidden={i !== index}
 						inert={i !== index}
 						className={cn(
-							"[grid-area:1/1] motion-safe:transition-[opacity,translate,scale] motion-safe:duration-300 motion-safe:ease-out",
-							i === index
-								? "opacity-100"
-								: cn(
-										"scale-[.97] opacity-0",
-										i < index ? "-translate-x-6" : "translate-x-6",
-									),
+							"[grid-area:1/1] motion-safe:transition-opacity motion-safe:duration-300 motion-safe:ease-out",
+							i === index ? "opacity-100" : "opacity-0",
 						)}
 					>
 						<PhoneFrame
