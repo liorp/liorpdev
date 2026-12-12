@@ -1,4 +1,6 @@
 import { Fragment, useEffect, useRef, useState } from "react";
+import { ThemeToggle } from "./apps/shared/ThemeToggle";
+import { applyTheme } from "./apps/shared/themePreference";
 import { CommandLine, MatrixRain, Prompt, TerminalLine } from "./component";
 import { cursorDelay, intro, KNOWN_COMMANDS, TYPING_SPEED } from "./const";
 import {
@@ -26,6 +28,19 @@ type HistoryEntry = {
 };
 
 const App = () => {
+	useEffect(() => {
+		const sync = () => applyTheme();
+		const system = matchMedia("(prefers-color-scheme: dark)");
+		system.addEventListener("change", sync);
+		window.addEventListener("storage", sync);
+		window.addEventListener("pageshow", sync);
+		return () => {
+			system.removeEventListener("change", sync);
+			window.removeEventListener("storage", sync);
+			window.removeEventListener("pageshow", sync);
+		};
+	}, []);
+
 	const [showEasterEgg, setShowEasterEgg] = useState(false);
 	const [isMinimized, setIsMinimized] = useState(false);
 	const [isMaximized, setIsMaximized] = useState(false);
@@ -152,7 +167,7 @@ const App = () => {
 				setCommandHistory([]);
 			} else if (output === "__HISTORY__") {
 				const historyOutput = (
-					<div className="text-[#888]">
+					<div className="text-(--term-muted)">
 						{commandHistory.map((entry, i) => (
 							<div key={i}>
 								{i + 1} {entry.command}
@@ -370,15 +385,18 @@ const App = () => {
 								onClick={handleMaximize}
 								aria-label="Maximize"
 							/>
-							<div className="terminal-title truncate pr-[64px]">
+							<div className="terminal-title truncate pr-[104px]">
 								lior@dev:~ -- zsh -- {terminalSize.cols}x{terminalSize.rows}
 							</div>
 						</div>
 
+						<div className="terminal-theme">
+							<ThemeToggle />
+						</div>
 						{!isMinimized && (
 							<button
 								type="button"
-								className="skill-tag absolute top-1 right-3 min-h-6 min-w-11 cursor-pointer"
+								className="skill-tag absolute top-[10px] right-[52px] min-h-6 min-w-11 cursor-pointer"
 								onClick={animationComplete ? replay : () => setSkipped(true)}
 								aria-label={
 									animationComplete
@@ -402,7 +420,7 @@ const App = () => {
 							onClick={handleTerminalClick}
 						>
 							<div key={replayKey}>
-								<span className="text-[#8a8a8a]">
+								<span className="text-(--term-muted)">
 									Last login: {currentDate} {currentTime} on ttys001
 								</span>
 								{intro.map(({ command, delay, typingDelay, outputDelay }) => (
@@ -420,7 +438,7 @@ const App = () => {
 									</Fragment>
 								))}
 								<TerminalLine delay={cursorDelay - 100}>
-									<div className="mt-6 text-[#949494] text-xs">
+									<div className="mt-6 text-(--term-muted) text-xs">
 										hint: type 'help' for commands · tab to complete · try the
 										konami code
 									</div>
@@ -429,11 +447,11 @@ const App = () => {
 							{showEasterEgg && (
 								<TerminalLine>
 									<div className="mt-4 p-4 border border-[#ff3333] bg-[#ff333310]">
-										<span className="text-[#ff3333]">
+										<span className="text-(--term-red)">
 											[ACHIEVEMENT UNLOCKED]
 										</span>
 										<br />
-										<span className="text-[#888]">
+										<span className="text-(--term-muted)">
 											You found the secret! You're clearly someone who pays
 											attention to details.
 										</span>
@@ -505,7 +523,7 @@ const App = () => {
 					{isHidden ? (
 						<button
 							type="button"
-							className="absolute rounded-full border border-[#00ff41] bg-black/90 px-5 py-2 cursor-pointer hover:bg-[#10361b] focus-visible:outline-2"
+							className="absolute rounded-full border border-(--term-green) bg-(--term-bg) px-5 py-2 cursor-pointer hover:bg-[#00ff4114] focus-visible:outline-2"
 							onClick={() => {
 								setIsMinimized(false);
 								setIsHidden(false);
@@ -514,9 +532,9 @@ const App = () => {
 							$ open terminal
 						</button>
 					) : (
-						<div className="text-center mt-8 text-[#949494] text-xs">
-							<span className="text-[#a3a3a3]">{">"}</span> Crafted with{" "}
-							<span className="text-[#ff3333]">{"<3"}</span> using React +
+						<div className="text-center mt-8 text-(--term-muted) text-xs">
+							<span className="text-(--term-muted)">{">"}</span> Crafted with{" "}
+							<span className="text-(--term-red)">{"<3"}</span> using React +
 							TypeScript
 						</div>
 					)}
