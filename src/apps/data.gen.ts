@@ -18,6 +18,8 @@ export type Screenshot = { src: string; width: number; height: number; caption: 
 export type AppData = {
 	slug: Slug;
 	intent: string;
+	/** The page <title>: the hook, then the search phrase. */
+	title: string;
 	answer: string;
 	tool: {
 		title: string;
@@ -56,8 +58,9 @@ export const supportEmail = "support@liorp.dev";
 
 export const apps: Record<Slug, AppData> = {
 	"evade": {
-		"intent": "Dodge the shapes game",
-		"answer": "Drag the green dot to stay alive in Evade. Each shape you dodge earns points.",
+		"intent": "Slip through the gap",
+		"title": "Slip Through the Gap | Evade Dodge the Shapes Game",
+		"answer": "Evade is a one-finger arcade game for players who chase high scores by dragging through gaps.",
 		"tool": null,
 		"slug": "evade",
 		"name": "Evade: Dodge the Shapes",
@@ -469,8 +472,9 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"taleme": {
-		"intent": "Pass the word story game",
-		"answer": "In TaleMe, 1 to 5 players take turns writing a story. Each writer sees only the last word of the previous sentence.",
+		"intent": "You only see the last word",
+		"title": "You Only See the Last Word | TaleMe Story Game",
+		"answer": "TaleMe is a pass-the-word story game for 1 to 5 players on one phone or in a private online room.",
 		"tool": null,
 		"slug": "taleme",
 		"name": "TaleMe: Pass the Word",
@@ -927,8 +931,9 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"offcut": {
-		"intent": "Construction calculator app",
-		"answer": "Offcut adds feet, inches and fractions on your phone. Tap a result to reuse it. Tap a conversion to switch units.",
+		"intent": "Fractions that match your tape",
+		"title": "Fractions That Match Your Tape | Offcut Feet Inch Calc",
+		"answer": "Offcut is a feet and inches calculator for carpenters and DIY builders who cut from a tape measure.",
 		"tool": {
 			"title": "Feet and inches fraction calculator",
 			"answer": "Add or subtract lengths in feet, inches and fractions of an inch. The calculator carries every 12 inches into a foot.",
@@ -1671,8 +1676,9 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"cashout": {
-		"intent": "Tip tracker for servers",
-		"answer": "Cashout logs shifts for servers, bartenders and delivery drivers. It shows hourly earnings after tip-out for each job.",
+		"intent": "Your hourly rate after tip-out",
+		"title": "Your Hourly Rate After Tip-Out | Cashout Tip Tracker",
+		"answer": "Cashout is a tip log for servers, bartenders and delivery drivers who track hourly pay after tip-out.",
 		"tool": {
 			"title": "Hourly wage calculator with tips",
 			"answer": "Add your shift pay to your tips and subtract tip-out. Divide by hours worked to get your hourly earnings.",
@@ -2591,8 +2597,9 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"heatcheck": {
-		"intent": "WBGT forecast for coaches",
-		"answer": "HeatCheck shows the hourly WBGT forecast from the National Weather Service. Your school’s heat table sets the activity category. The current reading is free.",
+		"intent": "Plan 4 PM practice by noon",
+		"title": "Plan 4 PM Practice by Noon | HeatCheck WBGT Calculator",
+		"answer": "HeatCheck shows coaches and athletic trainers the NWS WBGT forecast under their school’s heat table.",
 		"tool": {
 			"title": "WBGT calculator",
 			"answer": "In direct sun, WBGT = 0.7 × natural wet bulb + 0.2 × globe + 0.1 × dry bulb. Without solar heat, WBGT = 0.7 × natural wet bulb + 0.3 × globe.",
@@ -3296,8 +3303,9 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"cuecard": {
-		"intent": "Voice teleprompter app",
-		"answer": "Cuecard scrolls your script beside the camera lens. Set the speed or use Voice follow with Pro.",
+		"intent": "Your script waits for you",
+		"title": "Your Script Waits for You | Cuecard Teleprompter",
+		"answer": "Cuecard is a teleprompter for people who read to a camera or a room, with optional voice follow on iPhone.",
 		"tool": {
 			"title": "Online teleprompter",
 			"answer": "Paste your script and set the scrolling speed. Mirror the text for teleprompter glass or read it full screen.",
@@ -3957,8 +3965,9 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"acreage": {
-		"intent": "Land measurement app",
-		"answer": "Tap the corners of your land on a satellite map. Acreage shows acres, hectares and perimeter as you go. Measuring is free and works without an account.",
+		"intent": "Tap the corners. See the acres",
+		"title": "Tap Corners, See Acres | Acreage Land Calculator",
+		"answer": "Acreage helps farmers and landowners estimate field size and fence length on a satellite map.",
 		"tool": {
 			"title": "Acreage calculator",
 			"answer": "Multiply length by width in feet for a rectangular plot. Divide the square feet by 43,560 to get acres.",
@@ -4835,8 +4844,9 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"deepwave": {
-		"intent": "Deep sleep tracker",
-		"answer": "DeepWave reads sleep stages from Apple Health or Health Connect. Compare last night’s deep sleep with your usual sleep.",
+		"intent": "Find what costs you deep sleep",
+		"title": "Find What Costs You Deep Sleep | DeepWave Sleep Tracker",
+		"answer": "DeepWave reads sleep stages from Apple Health or Health Connect for people who want to know what moves their deep sleep.",
 		"tool": null,
 		"slug": "deepwave",
 		"name": "DeepWave: Deep Sleep Trends",
@@ -5599,8 +5609,9 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"heyfitt": {
-		"intent": "Offline workout and meal log",
-		"answer": "HeyFitt lets you plan workouts and log meals on your phone. Track minutes, protein and weight without an account.",
+		"intent": "Meals beside your workouts",
+		"title": "Meals Beside Your Workouts | HeyFitt Offline Log",
+		"answer": "HeyFitt is an offline workout and meal log for people who want food and sessions on the same day.",
 		"tool": null,
 		"slug": "heyfitt",
 		"name": "HeyFitt: Workout & Meal Log",
