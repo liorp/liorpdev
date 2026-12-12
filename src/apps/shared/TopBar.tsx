@@ -80,10 +80,10 @@ export function TopBar({ app, theme, links = defaultLinks, className }: Props) {
 					),
 				)}
 			>
-				<div className="mx-auto flex h-16 max-w-app items-center gap-4 px-app-gutter">
+				<div className="mx-auto flex h-16 max-w-app items-center justify-between gap-3 px-app-gutter sm:gap-4">
 					<a
 						href={`/${app.slug}/`}
-						className="flex min-h-11 items-center gap-2.5 font-app-display text-app-body font-semibold"
+						className="flex min-h-11 shrink-0 items-center gap-2.5 font-app-display text-app-body font-semibold"
 					>
 						{app.icon && (
 							<img
@@ -91,33 +91,38 @@ export function TopBar({ app, theme, links = defaultLinks, className }: Props) {
 								alt=""
 								width={32}
 								height={32}
-								className="size-8 rounded-[22%]"
+								className="size-8 shrink-0 rounded-[22%]"
 							/>
 						)}
 						{app.shortName}
 					</a>
-					<nav
-						aria-label="On this page"
-						className="ml-auto hidden items-center gap-7 text-app-small text-app-muted sm:flex"
-					>
-						{app.tool && (
-							<a className="hidden hover:text-app-text md:inline" href="#tool">
-								{app.slug === "cuecard" ? "Prompter" : "Calculator"}
-							</a>
-						)}
-						{links.map((link) => (
-							<a
-								key={link.href}
-								href={link.href}
-								className="hover:text-app-text"
-							>
-								{link.label}
-							</a>
-						))}
-					</nav>
-					<div className="ml-auto flex items-center gap-1 sm:ml-0">
-						{theme.dark && <ThemeToggle />}
-						<StoreButton app={app} theme={theme} size="sm" />
+					<div className="flex min-w-0 shrink items-center gap-2 sm:gap-3">
+						<nav
+							aria-label="On this page"
+							className="hidden items-center gap-7 text-app-small text-app-muted sm:flex"
+						>
+							{app.tool && (
+								<a
+									className="hidden hover:text-app-text md:inline"
+									href="#tool"
+								>
+									{app.slug === "cuecard" ? "Prompter" : "Calculator"}
+								</a>
+							)}
+							{links.map((link) => (
+								<a
+									key={link.href}
+									href={link.href}
+									className="hover:text-app-text"
+								>
+									{link.label}
+								</a>
+							))}
+						</nav>
+						<div className="flex shrink-0 items-center gap-2">
+							{theme.dark && <ThemeToggle />}
+							<StoreButton app={app} theme={theme} size="sm" />
+						</div>
 					</div>
 				</div>
 			</header>

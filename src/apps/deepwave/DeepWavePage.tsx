@@ -10,6 +10,7 @@ import {
 } from "../shared";
 import { Hero } from "./Hero";
 import { Night } from "./Night";
+import { NightMessages } from "./NightMessages";
 import { app, theme } from "./theme";
 
 const features = [
@@ -32,11 +33,8 @@ const features = [
 const gallery = [
 	{
 		title: "Set tonight before you sleep",
-		body: "Wear your watch to bed. Set a timer for pink noise or record a message. Pro can play your words quietly while you sleep.",
-		shots: [
-			["06-sounds", "Pink noise with a 30-minute timer"],
-			["05-messages", "Night messages scheduled for deep sleep and REM"],
-		],
+		body: "Wear your watch to bed. Set a timer for pink noise. Start a session when you are ready to sleep.",
+		shots: [["06-sounds", "Pink noise with a 30-minute timer"]],
 	},
 	{
 		title: "See what last night cost you",
@@ -62,6 +60,7 @@ export function DeepWavePage() {
 			<TopBar app={app} theme={theme} />
 			<main id="main">
 				<Night />
+				<NightMessages />
 				<ol className="mx-auto max-w-app px-app-gutter">
 					{gallery.map(({ title, body, shots }) => (
 						<li
@@ -76,7 +75,13 @@ export function DeepWavePage() {
 									{body}
 								</p>
 							</div>
-							<div className="grid grid-cols-2 items-start gap-4 sm:max-w-lg sm:gap-6">
+							<div
+								className={
+									shots.length === 1
+										? "sm:max-w-xs"
+										: "grid grid-cols-2 items-start gap-4 sm:max-w-lg sm:gap-6"
+								}
+							>
 								{shots.map(([file, alt]) => (
 									<a
 										key={file}
