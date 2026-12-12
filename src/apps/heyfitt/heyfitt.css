@@ -1,0 +1,99 @@
+/* HeyFitt page: hero type, sample-day band, and dark-mode tweaks Tailwind does not cover. */
+@reference "../shared/app.css";
+
+.hf-page :is(p, li, figcaption) {
+	text-wrap: pretty;
+}
+
+.hf-page ::selection {
+	background: #087961;
+	color: #fff;
+}
+
+.hf-page {
+	@variant app-dark {
+		& ::selection {
+			background: #4fd1a8;
+			color: #04241b;
+		}
+	}
+}
+
+.hf-page :is(a, button, [tabindex]):focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 3px;
+	border-radius: 4px;
+}
+
+.hf-hero-h1 {
+	font-size: clamp(3.05rem, 7.1vw, 5.8rem);
+	font-weight: 800;
+	line-height: 0.94;
+	letter-spacing: -0.065em;
+}
+
+.hf-hero-h1 em {
+	font-family: ui-serif, Georgia, "Times New Roman", serif;
+	font-style: italic;
+	font-weight: 400;
+	letter-spacing: -0.055em;
+	color: var(--app-accent);
+}
+
+.hf-demo-cta {
+	display: inline-flex;
+	min-height: 3rem;
+	align-items: center;
+	gap: 1rem;
+	border-radius: 9999px;
+	background: #003f30;
+	padding-inline: 1.5rem;
+	font-weight: 600;
+	color: #fff;
+}
+
+.hf-demo-cta:hover {
+	background: var(--app-accent);
+}
+
+.hf-page {
+	@variant app-dark {
+		& .hf-demo-cta {
+			background: var(--app-accent);
+			color: var(--app-on-accent);
+		}
+
+		& .hf-demo-cta:hover {
+			background: var(--app-text);
+			color: var(--app-bg);
+		}
+	}
+}
+
+.hf-day {
+	background: #003f30;
+	color: #fbfaf3;
+}
+
+.hf-day-figure {
+	color: #e1fb94;
+	font-size: clamp(2.5rem, 5vw, 4.5rem);
+	line-height: 1;
+	letter-spacing: -0.02em;
+}
+
+.hf-day label:hover {
+	color: #e1fb94;
+}
+
+.hf-day input[type="checkbox"] {
+	accent-color: #e1fb94;
+}
+
+.hf-walk button[aria-pressed="true"] {
+	color: var(--app-accent);
+}
+
+.hf-walk button:hover {
+	color: var(--app-accent);
+}
