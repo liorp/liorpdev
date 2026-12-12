@@ -266,24 +266,35 @@
 	}
 }
 
+/* Wind for the sale snow, -1 (left) to 1 (right). PriceTable sets it from the pointer; registered so it eases. */
+@property --wind {
+	syntax: "<number>";
+	inherits: true;
+	initial-value: 0;
+}
+
 @media (prefers-reduced-motion: no-preference) {
 	.sale-snow {
 		position: relative;
 		isolation: isolate;
 		overflow: clip;
+		transition: --wind 0.9s ease-out;
 	}
 
 	.sale-snow::before,
 	.sale-snow::after {
 		content: "";
 		position: absolute;
-		inset: -240px -32px 0;
+		/* Wider and taller than the section, so a tilted layer still covers every corner. */
+		inset: -50% -35% -20%;
 		z-index: -1;
 		pointer-events: none;
 		background: currentColor;
 		mask: url("./snow.svg") repeat;
 		opacity: 0.26;
 		animation: sale-fall 10s linear infinite;
+		/* rotate composes with the animated transform: the fall leans with the wind. */
+		rotate: calc(var(--wind) * -25deg);
 	}
 
 	.sale-snow::after {
