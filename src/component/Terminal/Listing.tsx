@@ -1,6 +1,6 @@
 import type { Project } from "../../const";
 
-const META = "hidden whitespace-nowrap text-[#666] @[72rem]:block";
+const META = "hidden whitespace-nowrap text-[#8a8a8a] @[72rem]:block";
 const ROW =
 	"col-span-full -mx-2 grid min-h-[44px] grid-cols-subgrid content-center px-2 py-1.5 hover:bg-[#00ff4114] pointer-fine:min-h-0 @xl:pointer-fine:py-0.5";
 
@@ -28,7 +28,9 @@ export const Listing = ({ entries }: { entries: Project[] }) => {
 	return (
 		<div className="command-output @container">
 			<div className="grid grid-cols-[auto_auto_1fr] gap-x-3 @xl:grid-cols-[auto_minmax(10ch,auto)_minmax(11ch,auto)_1fr] @[72rem]:grid-cols-[repeat(5,auto)_minmax(10ch,auto)_minmax(11ch,auto)_1fr] @[72rem]:gap-x-4">
-				<div className="col-span-full text-[#666]">total {entries.length}</div>
+				<div className="col-span-full text-[#8a8a8a]">
+					total {entries.length}
+				</div>
 				{entries.map((entry) => {
 					const { mode, file, title } = describe(entry);
 					const external = entry.url?.startsWith("http");

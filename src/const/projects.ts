@@ -132,7 +132,11 @@ export type SocialLink = {
 };
 
 export const socialLinks: SocialLink[] = [
-	{ name: "GitHub", url: "https://github.com/liorpdev", icon: "gh" },
-	{ name: "LinkedIn", url: "https://linkedin.com/in/liorpolak", icon: "in" },
-	{ name: "Twitter", url: "https://twitter.com/liorpdev", icon: "tw" },
+	{ name: "GitHub", url: "https://github.com/liorp", icon: "gh" },
+	{
+		name: "LinkedIn",
+		url: "https://www.linkedin.com/in/lior-pollak/",
+		icon: "in",
+	},
+	{ name: "X", url: "https://x.com/LiorPollak", icon: "x" },
 ];

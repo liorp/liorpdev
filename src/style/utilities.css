@@ -53,3 +53,12 @@
 		border-radius: var(--crt-curve);
 	}
 }
+
+@media (prefers-reduced-motion: reduce) {
+	.crt-flicker,
+	main .status-dot,
+	main .glitch:hover,
+	main .cursor {
+		animation: none;
+	}
+}
