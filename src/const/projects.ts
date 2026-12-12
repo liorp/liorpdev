@@ -103,6 +103,12 @@ export const apps: Project[] = [
 		url: "/deepwave/",
 		icon: "/deepwave/icon.png",
 	},
+	{
+		name: "HeyFitt",
+		description: "Plan workouts and record meals offline.",
+		url: "/heyfitt/",
+		icon: "/heyfitt/icon.png",
+	},
 ];
 
 export const skills = [
