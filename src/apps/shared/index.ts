@@ -5,6 +5,7 @@ export { type FontPairing, pairings, systemFonts } from "./fonts";
 export { mount } from "./mount";
 export { Page } from "./Page";
 export { PhoneFrame } from "./PhoneFrame";
+export { PlanComparison } from "./PlanComparison";
 export { PriceTable } from "./PriceTable";
 export { RichText, Runs } from "./RichText";
 export { Section } from "./Section";

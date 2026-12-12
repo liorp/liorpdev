@@ -1,9 +1,10 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
-import type { AppData } from "./data";
+import type { AppData, Block, Inline, PriceRow } from "./data";
 import { RichText } from "./RichText";
 import { Section } from "./Section";
 import type { Theme } from "./theme";
+import { usePriceRows } from "./usePriceRows";
 
 type Props = {
 	app: AppData;
@@ -12,6 +13,22 @@ type Props = {
 	intro?: ReactNode;
 	className?: string;
 };
+
+// Some support answers quote the yearly price in the middle of a sentence.
+function answer(blocks: Block[], yearly?: PriceRow): Block[] {
+	if (!yearly?.sale) return blocks;
+	const regular = `${yearly.sale.regular} a year`;
+	const update = (runs: Inline[]) =>
+		runs.map((run) => ({
+			...run,
+			text: run.text.replaceAll(regular, yearly.price),
+		}));
+	return blocks.map((block) =>
+		block.type === "p"
+			? { ...block, content: update(block.content) }
+			: { ...block, items: block.items.map(update) },
+	);
+}
 
 const heading = "font-app-display text-app-heading font-semibold";
 
@@ -29,6 +46,7 @@ export function Support({
 	intro,
 	className,
 }: Props) {
+	const yearly = usePriceRows(app).find((row) => row.id === "yearly");
 	const contact = app.support.filter((section) =>
 		JSON.stringify(section).includes(app.supportEmail),
 	);
@@ -80,7 +98,7 @@ export function Support({
 								</span>
 							</summary>
 							<RichText
-								blocks={item.a}
+								blocks={answer(item.a, yearly)}
 								className="max-w-app-text pb-6 text-app-muted motion-safe:group-open:animate-app-faq"
 							/>
 						</details>

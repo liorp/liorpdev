@@ -171,7 +171,7 @@ export function Night() {
 		};
 		const tick = (now: number) => {
 			if (last)
-				progress.current = Math.min(1, progress.current + (now - last) / 6500);
+				progress.current = Math.min(1, progress.current + (now - last) / 3000);
 			last = now;
 			paint();
 			if (progress.current < 1) frame = requestAnimationFrame(tick);
@@ -219,12 +219,15 @@ export function Night() {
 		<section className="dw-night-hero">
 			<div className="dw-head mx-auto max-w-app px-app-gutter">
 				<h1>
-					Your night.
+					Explore your
 					<br />
-					<span>In focus.</span>
+					<span>deep sleep.</span>
 				</h1>
 				<div>
-					<p>See sleep stages. Play your words overnight.</p>
+					<p>
+						DeepWave reads your watch data from Apple Health. See how last night
+						compares with your usual sleep.
+					</p>
 					<StoreButton app={app} theme={theme} />
 				</div>
 			</div>
@@ -240,7 +243,7 @@ export function Night() {
 						</strong>
 						<span>Deep sleep</span>
 					</div>
-					<div className="dw-score">
+					<div>
 						<strong>{readout.score}</strong>
 						<span>14-night score</span>
 					</div>
@@ -299,6 +302,9 @@ export function Night() {
 					</output>
 					<span>{clock(totalMinutes)}</span>
 				</div>
+				<p className="mt-6 text-center text-app-small text-app-muted">
+					Drag to explore a sample night.
+				</p>
 			</div>
 		</section>
 	);

@@ -1,0 +1,31 @@
+import assert from "node:assert/strict";
+import { apps, priceRows } from "../src/apps/shared/data.ts";
+
+for (const [app, product, regular, discounted] of [
+	[apps.offcut, "yearly", "$9.99 a year", "$6.99 a year"],
+	[apps.evade, "removeAds", "$2.99", "$1.99"],
+]) {
+	for (const [date, active] of [
+		["2027-01-30T12:00", true],
+		["2027-01-31T23:59:59", true],
+		["2027-02-01T00:00", false],
+	]) {
+		const rows = priceRows(app, new Date(date));
+		assert.equal(
+			rows.find((row) => row.id === product)?.price,
+			active ? discounted : regular,
+		);
+		assert.deepEqual(
+			rows.filter((row) => row.sale).map((row) => row.sale),
+			active
+				? [
+						{
+							regular: regular.split(" ")[0],
+							message: "Winter sale until January 31",
+						},
+					]
+				: [],
+		);
+	}
+}
+console.log("12 price assertions passed across 6 local date cases.");

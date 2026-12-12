@@ -55,7 +55,6 @@ html {
 	--ev-ground: var(--app-surface);
 	border-block: 1px solid var(--app-line);
 	background: var(--ev-ground);
-	scroll-margin-top: 4rem;
 	/* On a very wide screen the field stops growing, so shapes still cross it in the app's time. */
 	width: 100%;
 	max-width: 120rem;
@@ -385,5 +384,69 @@ html {
 	.ev-lanes[data-run] .ev-lane-line,
 	.ev-lanes[data-run] .ev-lane-runner {
 		animation: none;
+	}
+}
+
+.ev-h1 span {
+	display: table;
+	margin: 0.24em 0 0.32em;
+	padding: 0 0.18em 0.22em;
+	transform: rotate(-4deg);
+	background: var(--app-accent);
+	color: var(--app-on-accent);
+}
+
+.ev-moves {
+	display: grid;
+	gap: 3.5rem;
+}
+
+.ev-moves li {
+	width: min(84%, 19rem);
+	margin-inline: auto;
+}
+
+.ev-moves img {
+	padding: 0.75rem;
+	background: #0a0a0b;
+	transform: rotate(-2deg);
+}
+
+.ev-moves li:nth-child(even) img {
+	transform: rotate(2deg);
+}
+
+.ev-price dl > div {
+	padding-block: 1.5rem;
+}
+
+.ev-price dt,
+.ev-price dd:first-of-type {
+	font-family: var(--app-font-display);
+	font-size: clamp(1.5rem, 1rem + 2vw, 2.25rem);
+	line-height: 1.15;
+}
+
+@media (min-width: 48rem) {
+	.ev-moves {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: clamp(2rem, 4vw, 4rem);
+	}
+	.ev-moves li {
+		width: 100%;
+	}
+	.ev-moves li:nth-child(2) {
+		margin-top: 3rem;
+	}
+	.ev-moves li:nth-child(3) {
+		margin-top: 6rem;
+	}
+	.ev-price > div {
+		display: grid;
+		grid-template-columns: 2fr 3fr;
+		column-gap: 3rem;
+	}
+	.ev-price header {
+		grid-row: span 2;
 	}
 }

@@ -284,7 +284,7 @@
 /* ---------- Shared sections, fitted to a condensed display face ---------- */
 
 /* Big Shoulders reads small at body size. Give the app name and footer headings more size, and
-   set the price labels in the body face. */
+   set the price rows in the body face. */
 .oc-page header a.font-app-display {
 	font-size: 1.625rem;
 	font-weight: 700;
@@ -296,6 +296,6 @@
 	font-weight: 700;
 }
 
-.oc-page #price dt {
+.oc-page #price :is(dt, dd) {
 	font-family: var(--app-font-body);
 }

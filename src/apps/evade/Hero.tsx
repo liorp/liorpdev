@@ -43,10 +43,10 @@ const RESTING: {
 	narrow: [number, number];
 }[] = [
 	{ shape: "triangle", r: 66, wide: [0.9, 0.2], narrow: [0.85, 0.17] },
-	{ shape: "diamond", r: 52, wide: [0.57, 0.82], narrow: [0.13, 0.8] },
+	{ shape: "diamond", r: 52, wide: [0.55, 0.84], narrow: [0.13, 0.51] },
 	{ shape: "hexagon", r: 30, wide: [0.56, 0.26], narrow: [0.17, 0.23] },
-	{ shape: "star", r: 26, wide: [0.87, 0.8], narrow: [0.88, 0.8] },
-	{ shape: "square", r: 21, wide: [0.68, 0.93], narrow: [0.09, 0.52] },
+	{ shape: "star", r: 26, wide: [0.91, 0.84], narrow: [0.88, 0.8] },
+	{ shape: "square", r: 21, wide: [0.68, 0.93], narrow: [0.09, 0.8] },
 	{ shape: "circle", r: 22, wide: [0.97, 0.5], narrow: [0.93, 0.47] },
 ];
 
@@ -161,12 +161,16 @@ export function Hero() {
 				for (const [i, shape] of RESTING.entries()) {
 					const [fx, fy] = sim.wide ? shape.wide : shape.narrow;
 					const t = sim.restTime / 1000;
-					const reach = 20 * sim.scale;
+					const reach = 14 * sim.scale;
+					// Leave room for the whole drift on small screens.
+					const pad = shape.r * sim.scale + reach + 8;
+					const x = Math.max(pad, Math.min(sim.w - pad, fx * sim.w));
+					const y = Math.max(pad, Math.min(sim.h - pad, fy * sim.h));
 					drawShape(
 						ctx,
 						shape.shape,
-						fx * sim.w + Math.sin(t / (1.7 + i * 0.3) + i * 2) * reach,
-						fy * sim.h + Math.cos(t / (2.4 - i * 0.15) + i) * reach,
+						x + Math.sin(t / (1.7 + i * 0.3) + i * 2) * reach,
+						y + Math.cos(t / (2.4 - i * 0.15) + i) * reach,
 						shape.r * sim.scale,
 						shapeColor(shape.shape, 0),
 						resting,
@@ -209,7 +213,7 @@ export function Hero() {
 			sim.wide = window.matchMedia("(min-width: 48rem)").matches;
 			sim.home = sim.wide
 				? { x: sim.w * 0.72, y: sim.h * 0.52 }
-				: { x: sim.w * 0.5, y: sim.h * 0.56 };
+				: { x: sim.w * 0.5, y: sim.h * 0.51 };
 			field.style.setProperty("--s", String(sim.scale));
 			field.style.setProperty("--hx", `${sim.home.x}px`);
 			field.style.setProperty("--hy", `${sim.home.y}px`);
@@ -455,10 +459,11 @@ export function Hero() {
 				<div className="mx-auto w-full max-w-app px-app-gutter">
 					<div className="ev-copy">
 						<h1 className="ev-h1 text-balance font-app-display font-bold">
-							Hold, drag and dodge shapes.
+							Dodge the <span>shapes.</span>
 						</h1>
 						<p className="mt-5 max-w-[26rem] text-pretty text-app-lead text-app-muted">
-							Evade is a fast arcade dodging game for quick runs under a minute.
+							Drag the green dot to stay alive. Each shape you dodge earns
+							points.
 						</p>
 						<StoreButton app={app} theme={theme} className="mt-8" />
 					</div>
@@ -468,6 +473,7 @@ export function Hero() {
 			{/* The context menu is off here so a long press does not interrupt a run. */}
 			<div
 				ref={fieldRef}
+				id="play"
 				className="ev-field"
 				data-still={still || undefined}
 				onContextMenu={(event) => event.preventDefault()}
@@ -523,7 +529,7 @@ export function Hero() {
 					) : (
 						<>
 							<p className="ev-prompt-title">
-								{mode === "over" ? "Hold to play again" : "Hold and drag"}
+								{mode === "over" ? "Hold to play again" : "Hold to play"}
 							</p>
 							<p id="ev-keys" className="ev-keys">
 								Press Space to start. Move with the arrow keys. Press Escape to

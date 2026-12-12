@@ -1,10 +1,8 @@
 import {
-	type Inline,
 	PhoneFrame,
-	Runs,
+	PlanComparison,
 	type Screenshot,
 	Section,
-	themed,
 } from "../shared";
 import { app, birch, graphite } from "./theme";
 
@@ -101,73 +99,34 @@ export function HowItWorks() {
 
 /* ---------- 4. Features: what is free, what is Pro. Straight from the store listing ---------- */
 
-const listed = (title: string): Inline[][] =>
-	app.description
-		.find((section) => section.title === title)
-		?.blocks.flatMap((block) => (block.type === "list" ? block.items : [])) ??
-	[];
-
-const freeGroups = ["Entering dimensions", "Conversions", "History tape"];
+const features = [
+	{
+		label: "Feet, inches and exact fractions",
+		detail: "Set rounding from 1/2 to 1/64 inch.",
+		free: true,
+	},
+	{ label: "Area and volume", free: true },
+	{ label: "Imperial and metric conversions", free: true },
+	{ label: "Reuse or share the calculation tape", free: true },
+	{ label: "Rafter and stair calculations", free: false },
+	{ label: "Board feet and lumber cost", free: false },
+	{ label: "Concrete volume and bag counts", free: false },
+	{ label: "Stud and plate counts", free: false },
+	{ label: "Named results and CSV export", free: false },
+	{ label: "Ad removal", free: false },
+];
 
 export function Features() {
-	const pro = listed("Offcut Pro");
 	return (
-		<Section
-			id="features"
-			theme={birch}
-			title="Features"
-			intro="The calculator is free. Offcut Pro adds five trade tools and saved results."
-			className="pt-0"
-		>
-			<h3 className="font-app-display text-[1.75rem] leading-tight font-bold">
-				Free
-			</h3>
-			<div className="mt-5 grid gap-x-app-gap gap-y-10 md:grid-cols-3">
-				{freeGroups.map((title) => (
-					<div key={title} className="border-t-2 border-app-text pt-4">
-						<h4 className="text-app-body font-semibold">{title}</h4>
-						<ul className="mt-3 divide-y divide-app-line text-app-body text-app-muted">
-							{listed(title).map((item, i) => (
-								<li key={i} className="py-3 first:pt-0">
-									<Runs runs={item} />
-								</li>
-							))}
-						</ul>
-					</div>
-				))}
-			</div>
-
-			<div
-				{...themed(
-					graphite,
-					"mt-app-stack grid grid-cols-[minmax(0,1fr)] gap-10 rounded-app-lg bg-app-bg p-7 text-app-text sm:p-10 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16 lg:p-14",
-				)}
-			>
+		<Section id="features" theme={birch} title="Free and Pro" className="pt-0">
+			<div className="grid items-start gap-app-stack lg:grid-cols-[minmax(0,1fr)_auto]">
 				<div>
-					<h3 className="font-app-display text-app-title font-bold">
-						Offcut Pro
-					</h3>
-					<p className="mt-3 max-w-[30rem] text-app-lead text-app-muted">
-						Trade tools and saved results, with ads turned off.
+					<PlanComparison rows={features} theme={birch} />
+					<p className="mt-6 text-app-small text-app-muted">
+						When available, watch an ad to use a trade tool once.
 					</p>
-					<ul className="mt-8 grid gap-x-10 text-app-body sm:grid-cols-2">
-						{pro.map((item, i) => (
-							<li
-								key={i}
-								className="grid grid-cols-[auto_1fr] gap-3 border-t border-app-line py-3.5"
-							>
-								<span
-									aria-hidden="true"
-									className="mt-[0.3em] h-[0.9em] w-0.5 bg-app-accent"
-								/>
-								<span>
-									<Runs runs={item} />
-								</span>
-							</li>
-						))}
-					</ul>
 				</div>
-				<div className="flex items-start justify-center gap-4 sm:gap-6">
+				<div className="flex items-start justify-center gap-5 sm:gap-7 lg:pt-10">
 					<figure className="w-1/2 max-w-[13rem] lg:w-[13rem]">
 						<PhoneFrame
 							shot={rafterShot}

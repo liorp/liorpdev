@@ -27,6 +27,7 @@ export type AppData = {
 	/** The store description, split at its headings. */
 	description: RichSection[];
 	prices: Prices;
+	sale: { label: string; ends: string; product: "yearly" | "removeAds"; regular: number; price: number } | null;
 	appStoreId: string;
 	/** null until Apple's lookup returns the app. Show "Coming to the App Store" until then. */
 	storeUrl: string | null;
@@ -47,10 +48,10 @@ export const supportEmail = "support@liorp.dev";
 export const apps: Record<Slug, AppData> = {
 	"evade": {
 		"slug": "evade",
-		"name": "Evade: Shape Dodging",
+		"name": "Evade: Dodge the Shapes",
 		"shortName": "Evade",
 		"subtitle": "Quick Reflex Survival",
-		"pitch": "Hold, drag and dodge shapes in fast 30-second arcade runs.",
+		"pitch": "Drag to dodge six shapes and earn diamonds for cosmetics.",
 		"description": [
 			{
 				"title": null,
@@ -59,7 +60,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Evade is a fast arcade dodging game for quick runs under a minute."
+								"text": "Evade is an arcade game for players who enjoy dodging shapes."
 							}
 						]
 					},
@@ -67,7 +68,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Hold your finger on the screen and drag to move. Dodge six shapes flying in from the edges: circles, diamonds, triangles, squares, hexagons and stars, each moving at its own speed. Lifting your finger ends the run."
+								"text": "Hold and drag to move. Six shapes move at three speeds. Lift your finger to end the run."
 							}
 						]
 					}
@@ -81,52 +82,88 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Shapes arrive in the first second and speed up as you survive"
+									"text": "Collect shields, bonus points and 3x score multipliers."
 								}
 							],
 							[
 								{
-									"text": "Boosters: shields, bonus points and 3x score multipliers"
+									"text": "Avoid red octagons that make your player bigger."
 								}
 							],
 							[
 								{
-									"text": "Debuffs that enlarge your hitbox"
+									"text": "Earn 1 diamond for every 100 points."
 								}
 							],
 							[
 								{
-									"text": "Earn diamonds on every run to unlock colors, shapes, trails, glows and themes"
+									"text": "Spend diamonds on colors, shapes, trails, glows and themes."
 								}
 							],
 							[
 								{
-									"text": "Left- and right-handed layouts"
+									"text": "Choose a left-handed or right-handed layout."
 								}
 							],
 							[
 								{
-									"text": "Short intro tutorial, replayable any time"
+									"text": "Play with touch, a keyboard or a controller."
 								}
 							],
 							[
 								{
-									"text": "Works without an account"
+									"text": "Play as a guest. Sign in with Google to sync progress."
 								}
 							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Price",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Evade is free to play with ads. Remove Ads is an optional one-time purchase that turns off all ads. You can restore it in Settings. Optional packs contain 100, 500 or 1,500 diamonds. Each pack is a consumable purchase. The store shows your local price before you buy."
+							}
 						]
 					},
 					{
 						"type": "p",
 						"content": [
 							{
-								"text": "Evade is free to play. Earn diamonds through gameplay to unlock cosmetics."
+								"text": "Terms "
+							},
+							{
+								"text": "https://liorp.dev/terms/",
+								"href": "https://liorp.dev/terms/"
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Privacy "
+							},
+							{
+								"text": "https://liorp.dev/privacy/#evade",
+								"href": "https://liorp.dev/privacy/#evade"
 							}
 						]
 					}
 				]
 			}
 		],
+		"sale": {
+			"label": "Winter sale",
+			"ends": "2027-01-31",
+			"product": "removeAds",
+			"regular": 2.99,
+			"price": 1.99
+		},
 		"prices": {
 			"removeAds": 2.99
 		},
@@ -447,7 +484,7 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Pass one phone around the table with no account or internet connection."
+									"text": "Pass a phone or tablet around the table with no account or internet connection."
 								}
 							],
 							[
@@ -477,7 +514,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Each player writes on their own phone. Hidden sentences stay on the server until the story ends."
+									"text": "Each player writes on their own device. Hidden sentences stay on the server until the story ends."
 								}
 							],
 							[
@@ -487,7 +524,37 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Report or block any player, and delete your guest account at any time."
+									"text": "Report or block any player, and delete your account and joined rooms in Account."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Accounts",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Guest play stays available."
+								}
+							],
+							[
+								{
+									"text": "Sign in with Apple on iPhone or iPad, or Google on iOS, Android and web."
+								}
+							],
+							[
+								{
+									"text": "Add Google sign-in to an Apple account before moving to Android."
+								}
+							],
+							[
+								{
+									"text": "Recover online rooms on another device. Local stories stay on the device."
 								}
 							]
 						]
@@ -523,6 +590,13 @@ export const apps: Record<Slug, AppData> = {
 				]
 			}
 		],
+		"sale": {
+			"label": "Winter sale",
+			"ends": "2027-01-31",
+			"product": "removeAds",
+			"regular": 2.99,
+			"price": 1.99
+		},
 		"prices": {
 			"removeAds": 2.99
 		},
@@ -842,7 +916,7 @@ export const apps: Record<Slug, AppData> = {
 		"name": "Offcut: Feet Inch Calculator",
 		"shortName": "Offcut",
 		"subtitle": "Fractions for framing & trades",
-		"pitch": "Feet, inches and fractions to 1/64, with exact math. The calculator is free and works offline. Subscribe to Pro by month or year.",
+		"pitch": "Calculate a cut in feet and inches. Tap a result to reuse it, or switch to metric. The free calculator works offline.",
 		"description": [
 			{
 				"title": null,
@@ -851,86 +925,51 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Offcut is a feet-inch-fraction calculator for carpenters, framers and DIY builders."
+								"text": "Offcut calculates feet, inches and fractions for carpenters, framers and DIY builders."
 							}
 						]
 					}
 				]
 			},
 			{
-				"title": "Entering dimensions",
+				"title": "Calculator",
 				"blocks": [
 					{
 						"type": "list",
 						"items": [
 							[
 								{
-									"text": "Enter 5 ft 3 7/16 in in five taps. A fraction row (/2 to /64) and a unit row (ft, in, mm, cm, m) sit above the number keys."
+									"text": "Enter 5 ft 3 7/16 in with six taps."
 								}
 							],
 							[
 								{
-									"text": "Add, subtract, multiply and divide dimensions."
+									"text": "Add, subtract, multiply and divide measurements with exact fractions."
 								}
 							],
 							[
 								{
-									"text": "Length × length gives square feet. Multiply by a depth to get cubic yards."
+									"text": "Set rounding from 1/2 to 1/64 inch."
 								}
 							],
 							[
 								{
-									"text": "12 ft ÷ 16 in gives 9 bays."
+									"text": "Multiply length by width for area. Multiply by depth for volume."
 								}
 							],
 							[
 								{
-									"text": "The math uses exact fractions. Set rounding from 1/2 to 1/64."
-								}
-							]
-						]
-					}
-				]
-			},
-			{
-				"title": "Conversions",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Each result shows feet-inch, inches, decimal feet, yards, mm, cm and m."
+									"text": "Divide 12 ft by 16 in to count 9 bays."
 								}
 							],
 							[
 								{
-									"text": "Tap a conversion to make it the main readout."
+									"text": "Switch between imperial and metric units by tapping a conversion."
 								}
 							],
 							[
 								{
-									"text": "Areas show in sq ft, sq yd and m². Volumes show in cu yd, cu ft, m³ and liters."
-								}
-							]
-						]
-					}
-				]
-			},
-			{
-				"title": "History tape",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Every calculation goes on a scrolling tape."
-								}
-							],
-							[
-								{
-									"text": "Tap a line to put its result back into the calculator."
+									"text": "Tap a result on the tape to reuse it."
 								}
 							],
 							[
@@ -938,6 +977,14 @@ export const apps: Record<Slug, AppData> = {
 									"text": "Share the tape as text."
 								}
 							]
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Calculations work offline and stay on your device. Offcut works without an account. The calculator is free. Free users may see ads on Trades and Settings. When available, watch an ad to use a tool once."
+							}
 						]
 					}
 				]
@@ -950,27 +997,27 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Rafter and right triangle: rise, run, diagonal, pitch and angle from any two."
+									"text": "Rafter & Triangle. Enter two of rise, run, diagonal and pitch to calculate the rest."
 								}
 							],
 							[
 								{
-									"text": "Stairs: riser count and height, treads, total run and stringer length."
+									"text": "Stairs. Find riser height, tread count, total run and stringer length."
 								}
 							],
 							[
 								{
-									"text": "Board feet with cost."
+									"text": "Board Feet. Calculate lumber volume and cost."
 								}
 							],
 							[
 								{
-									"text": "Concrete yards and bag counts."
+									"text": "Concrete. Estimate cubic yards and bags for slabs or columns."
 								}
 							],
 							[
 								{
-									"text": "Studs and plates at 12, 16, 19.2 or 24 in on center."
+									"text": "Studs & Plates. Count studs and plate boards for a wall."
 								}
 							],
 							[
@@ -980,12 +1027,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Pro turns ads off."
-								}
-							],
-							[
-								{
-									"text": "You can watch a short ad to use a trade tool once."
+									"text": "Pro turns off ads."
 								}
 							]
 						]
@@ -993,46 +1035,38 @@ export const apps: Record<Slug, AppData> = {
 				]
 			},
 			{
-				"title": "Prices",
+				"title": "US Prices",
 				"blocks": [
 					{
 						"type": "list",
 						"items": [
 							[
 								{
-									"text": "Pro Yearly: $9.99 a year. New subscribers can get a 7-day free trial. The app shows the trial terms before you confirm."
+									"text": "Pro Yearly costs $9.99 a year. Eligible new subscribers get a 7-day free trial."
 								}
 							],
 							[
 								{
-									"text": "Pro Monthly: $2.99 a month."
+									"text": "Pro Monthly costs $2.99 a month."
 								}
 							],
 							[
 								{
-									"text": "Remove Ads: $2.99, paid once. It turns ads off. The trade tools stay part of Pro."
+									"text": "Remove Ads costs $2.99 once. Trade tools and saved results require Pro."
 								}
 							]
-						]
-					},
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Your calculations stay on your iPhone. Offcut works without an account. The free version shows ads on the Trades and Settings screens. The calculator screen has no ads."
-							}
 						]
 					}
 				]
 			},
 			{
-				"title": "Subscription terms",
+				"title": "Subscription Terms",
 				"blocks": [
 					{
 						"type": "p",
 						"content": [
 							{
-								"text": "Pro Yearly and Pro Monthly renew automatically at the price shown in the app until you cancel. Payment is charged to your Apple Account when you confirm the purchase. A free trial, if offered, turns into the paid plan when it ends. A subscription renews unless you turn off auto-renew at least 24 hours before the current period ends. Your account is charged for renewal within 24 hours before the period ends. Manage or cancel subscriptions in Settings › Apple Account › Subscriptions. Remove Ads is a one-time purchase."
+								"text": "Pro renews automatically until canceled. Apple charges your Apple Account when you confirm a paid subscription. A free trial converts to a paid yearly subscription unless canceled. Cancel at least 24 hours before the trial or billing period ends. Apple charges for renewal within 24 hours before the period ends. Manage or cancel in Settings under Apple Account, then Subscriptions."
 							}
 						]
 					},
@@ -1063,6 +1097,13 @@ export const apps: Record<Slug, AppData> = {
 				]
 			}
 		],
+		"sale": {
+			"label": "Winter sale",
+			"ends": "2027-01-31",
+			"product": "yearly",
+			"regular": 9.99,
+			"price": 6.99
+		},
 		"prices": {
 			"removeAds": 2.99,
 			"monthly": 2.99,
@@ -1603,7 +1644,7 @@ export const apps: Record<Slug, AppData> = {
 		"name": "Cashout: Server Tip Log",
 		"shortName": "Cashout",
 		"subtitle": "Shift income & hourly earnings",
-		"pitch": "Log a shift in about 10 seconds. See what you earn per hour. Works without an account. Your shifts stay on your iPhone.",
+		"pitch": "See what you earn per hour after tip-out. Track each job separately and back up your shifts without an account.",
 		"description": [
 			{
 				"title": null,
@@ -1612,78 +1653,126 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Cashout is a tip log for servers, bartenders and delivery drivers. Log each shift's hours, cash tips, card tips and tip-out. See what you earn per hour."
+								"text": "Cashout tracks tips and hourly earnings for servers, bartenders and delivery drivers."
 							}
 						]
 					}
 				]
 			},
 			{
-				"title": "Log a shift",
+				"title": "Log a Shift",
 				"blocks": [
 					{
 						"type": "p",
 						"content": [
 							{
-								"text": "Your job and usual hours fill in for you. Type your tips and tap Save. It takes about 10 seconds."
+								"text": "Enter your hours, cash tips, card tips and tip-out."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Add sales and notes if you want."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Check the details and tap Save."
 							}
 						]
 					}
 				]
 			},
 			{
-				"title": "Free features",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Totals for the week, month or year: wages, cash tips, card tips, tip-out and tips kept"
-								}
-							],
-							[
-								{
-									"text": "Your hourly rate, with wages and tips counted together"
-								}
-							],
-							[
-								{
-									"text": "A calendar with each day's earnings"
-								}
-							],
-							[
-								{
-									"text": "Several jobs, each with its own hourly wage"
-								}
-							],
-							[
-								{
-									"text": "Optional sales and notes, with tips as a share of sales"
-								}
-							],
-							[
-								{
-									"text": "Pick the day your pay week starts"
-								}
-							],
-							[
-								{
-									"text": "Backup files you can export and import at any time"
-								}
-							]
-						]
-					}
-				]
-			},
-			{
-				"title": "Your data",
+				"title": "Free Features",
 				"blocks": [
 					{
 						"type": "p",
 						"content": [
 							{
-								"text": "Cashout works without an account. Shifts are saved on your iPhone and included in your iPhone backup. Export a backup file to Files, iCloud Drive or email. Import it on any iPhone. Importing adds shifts and keeps the ones you have."
+								"text": "See weekly, monthly and yearly totals."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Check your hourly rate with wages and tips combined."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Browse daily earnings on a calendar."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Track multiple jobs with different hourly wages."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "See tips as a percentage of sales."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Choose the first day of your workweek."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Your Data",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Cashout saves shifts on your iPhone without an account."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Export a backup file from Settings."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Import a backup to add shifts without deleting existing entries."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Cashout does not give tax advice."
 							}
 						]
 					}
@@ -1693,38 +1782,59 @@ export const apps: Record<Slug, AppData> = {
 				"title": "Cashout Pro",
 				"blocks": [
 					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Best day of the week, by hourly rate"
-								}
-							],
-							[
-								{
-									"text": "Weekly and monthly trend charts"
-								}
-							],
-							[
-								{
-									"text": "Weekly and monthly income goals"
-								}
-							],
-							[
-								{
-									"text": "CSV export of every shift by year, for your records or tax preparer"
-								}
-							],
-							[
-								{
-									"text": "Quick entry: type or dictate a shift in one sentence, such as \"140 cash, 60 card, 5 hours\". Cashout fills in the form for you to check. It runs on your iPhone with Apple Intelligence. What you type is not sent anywhere."
-								}
-							],
-							[
-								{
-									"text": "All ads removed"
-								}
-							]
+						"type": "p",
+						"content": [
+							{
+								"text": "Find your best day of the week by hourly rate."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Compare weekly and monthly trends."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Set weekly and monthly income goals."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Export a year of shifts as a CSV file."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Use Quick entry on supported iPhones with Apple Intelligence."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Type a shift in one sentence and check the form before saving."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Both Pro plans remove ads."
+							}
 						]
 					}
 				]
@@ -1736,7 +1846,23 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "The free version shows a banner on the shifts list. It may show a full-screen ad after you save a shift, at most once a day and never in your first session. You can watch an ad to open Insights for 24 hours, or to use Quick entry once."
+								"text": "The free version shows banner ads. Full-screen ads are limited to one per day after your first session."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Watch a rewarded ad for 24 hours of Insights."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Other rewards include one use of Quick entry, income goals or CSV export."
 							}
 						]
 					}
@@ -1746,23 +1872,27 @@ export const apps: Record<Slug, AppData> = {
 				"title": "Prices",
 				"blocks": [
 					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Cashout Pro Yearly: $9.99 a year, with a 7-day free trial for new subscribers"
-								}
-							],
-							[
-								{
-									"text": "Cashout Pro Monthly: $1.99 a month"
-								}
-							],
-							[
-								{
-									"text": "Remove Ads: $2.99, paid once. Removes ads and keeps the free features."
-								}
-							]
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro Yearly costs $9.99 a year after a 7-day free trial for eligible new subscribers."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro Monthly costs $1.99 a month."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Remove Ads costs $2.99 once and includes only the free features."
+							}
 						]
 					},
 					{
@@ -1772,25 +1902,41 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Prices are in US dollars and vary by country."
 							}
 						]
-					},
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Cashout keeps a record of what you enter. It does not give tax advice."
-							}
-						]
 					}
 				]
 			},
 			{
-				"title": "Subscription terms",
+				"title": "Subscription Terms",
 				"blocks": [
 					{
 						"type": "p",
 						"content": [
 							{
-								"text": "Payment is charged to your Apple Account when you confirm the purchase. A subscription renews automatically at the same price unless you turn off auto-renew at least 24 hours before the current period ends. Your account is charged for renewal within 24 hours before the period ends. If you start a free trial, any unused part of it ends when you buy a subscription. Manage or cancel subscriptions in your Apple Account settings."
+								"text": "Apple charges your Apple Account when you confirm a purchase or when your free trial ends."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Subscriptions renew automatically unless canceled at least 24 hours before renewal."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Apple charges for renewal within 24 hours before the current period ends."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Manage or cancel subscriptions in your Apple Account settings."
 							}
 						]
 					},
@@ -1821,6 +1967,13 @@ export const apps: Record<Slug, AppData> = {
 				]
 			}
 		],
+		"sale": {
+			"label": "Winter sale",
+			"ends": "2027-01-31",
+			"product": "yearly",
+			"regular": 9.99,
+			"price": 6.99
+		},
 		"prices": {
 			"removeAds": 2.99,
 			"monthly": 1.99,
@@ -1843,7 +1996,7 @@ export const apps: Record<Slug, AppData> = {
 				"src": "/cashout/s2.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Log a server shift in 10 seconds"
+				"caption": "Log hours, cash tips and card tips"
 			},
 			{
 				"src": "/cashout/s3.jpg",
@@ -2581,6 +2734,13 @@ export const apps: Record<Slug, AppData> = {
 				]
 			}
 		],
+		"sale": {
+			"label": "Winter sale",
+			"ends": "2027-01-31",
+			"product": "yearly",
+			"regular": 9.99,
+			"price": 6.99
+		},
 		"prices": {
 			"removeAds": 2.99,
 			"monthly": 2.99,
@@ -3063,7 +3223,7 @@ export const apps: Record<Slug, AppData> = {
 		"name": "Cuecard: Voice Teleprompter",
 		"shortName": "Cuecard",
 		"subtitle": "Autocue for video & speeches",
-		"pitch": "Read to the camera with your script beside the lens. Mirror mode and any text size are free. Pro adds voice follow and recording.",
+		"pitch": "Read beside the camera lens. Set your pace or mirror the text for teleprompter glass. Pro adds Voice follow and recording.",
 		"description": [
 			{
 				"title": null,
@@ -3072,66 +3232,66 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Cuecard is a teleprompter for iPhone. It is for people who talk to a camera or a room."
-							}
-						]
-					},
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Write a script, paste one in, or import a text file from Files. Tap Prompt and the text scrolls beside your camera. Tap the screen to pause. Drag to go back."
+								"text": "Cuecard helps presenters read scripts beside the camera. Tap Prompt, then Play to scroll. Tap the text to pause. Drag to find your place."
 							}
 						]
 					}
 				]
 			},
 			{
-				"title": "Free features",
+				"title": "Free Features",
 				"blocks": [
 					{
 						"type": "list",
 						"items": [
 							[
 								{
-									"text": "Text size, scroll speed and side margins you can change"
+									"text": "Write a script, paste text or import a file from Files."
 								}
 							],
 							[
 								{
-									"text": "A reading line near the top keeps your eyes close to the lens"
+									"text": "Adjust text size, speed and side margins."
 								}
 							],
 							[
 								{
-									"text": "Countdown before you start"
+									"text": "Set the reading line near the lens."
 								}
 							],
 							[
 								{
-									"text": "Mirror mode for teleprompter glass"
+									"text": "Choose a countdown before you start."
 								}
 							],
 							[
 								{
-									"text": "Portrait and landscape"
+									"text": "Mirror text for teleprompter glass."
 								}
 							],
 							[
 								{
-									"text": "Bluetooth keyboards and page turners work"
+									"text": "Read in portrait or landscape."
 								}
 							],
 							[
 								{
-									"text": "Export every script as a text file"
+									"text": "Control scrolling with a Bluetooth keyboard or page turner."
 								}
 							],
 							[
 								{
-									"text": "Works without an account"
+									"text": "Export your scripts as text files."
 								}
 							]
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Cuecard works without an account. Scripts stay on your iPhone until you export or share them."
+							}
 						]
 					}
 				]
@@ -3144,22 +3304,22 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Voice follow: the script scrolls as you speak. It waits when you pause and finds your place after an ad-lib."
+									"text": "Voice follow scrolls as you speak and waits when you pause."
 								}
 							],
 							[
 								{
-									"text": "Recording: film yourself with the front camera while you read. Videos save to Photos with no watermark."
+									"text": "Record yourself with the front camera and microphone. Videos save to Photos without a watermark."
 								}
 							],
 							[
 								{
-									"text": "Script tools: Tighten a script or split it into short lines. This runs on your iPhone. Your script is not sent anywhere. Needs a device with Apple Intelligence."
+									"text": "Tighten a script or split it into short lines. Review the result before replacing your text."
 								}
 							],
 							[
 								{
-									"text": "No ads"
+									"text": "Read and edit without ads."
 								}
 							]
 						]
@@ -3168,7 +3328,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Voice follow uses speech recognition on your iPhone. Audio is not sent anywhere. If your language has no on-device model, Cuecard tells you and scroll mode keeps working."
+								"text": "Voice follow uses speech recognition on your iPhone. If your language is unavailable, you can still use Scroll. Script tools require Apple Intelligence and run on your iPhone."
 							}
 						]
 					},
@@ -3176,48 +3336,45 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "The free version shows ads on the script list and sometimes after a prompting session. Ads never appear while you read or record. You can watch a short ad to use voice follow or a script tool once."
+								"text": "The free version shows ads on Scripts and after some sessions. Ads stay out of the prompter. When available, a short ad gives you one use of Voice follow or a script tool."
 							}
 						]
 					}
 				]
 			},
 			{
-				"title": "Prices",
+				"title": "US Prices",
 				"blocks": [
 					{
 						"type": "list",
 						"items": [
 							[
 								{
-									"text": "Pro Yearly: $14.99 a year"
+									"text": "Pro Yearly costs $14.99 a year. When the App Store offers the trial, eligible new subscribers get 7 days free, then pay $14.99 a year."
 								}
 							],
 							[
 								{
-									"text": "Pro Monthly: $3.99 a month"
+									"text": "Pro Monthly costs $3.99 a month."
 								}
 							],
 							[
 								{
-									"text": "Remove Ads: $3.99 once"
+									"text": "Remove Ads costs $3.99 once. It removes ads only."
 								}
 							]
 						]
-					},
+					}
+				]
+			},
+			{
+				"title": "Subscription Terms",
+				"blocks": [
 					{
 						"type": "p",
 						"content": [
 							{
-								"text": "Prices may differ by country and are shown in the app before you buy."
-							}
-						]
-					},
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Subscriptions renew automatically at the price shown unless canceled at least 24 hours before the end of the current period. Payment is charged to your Apple Account. Manage or cancel in Settings, your name, Subscriptions."
+								"text": "The App Store shows your local price and trial terms before purchase. Apple charges your Apple Account. Subscriptions renew automatically unless canceled at least 24 hours before the current period ends. To manage or cancel, open Settings on your iPhone. Tap your name, then Subscriptions."
 							}
 						]
 					},
@@ -3248,6 +3405,13 @@ export const apps: Record<Slug, AppData> = {
 				]
 			}
 		],
+		"sale": {
+			"label": "Winter sale",
+			"ends": "2027-01-31",
+			"product": "yearly",
+			"regular": 14.99,
+			"price": 9.99
+		},
 		"prices": {
 			"removeAds": 3.99,
 			"monthly": 3.99,
@@ -3407,12 +3571,12 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "On a new phone or after reinstalling the app, tap Restore Purchases in Settings with the same Apple Account."
+									"text": "On a new phone or after reinstalling the app, tap Restore Purchases in Settings with the same Apple Account or Google Account."
 								}
 							],
 							[
 								{
-									"text": "Apple handles refunds at "
+									"text": "Apple handles App Store refunds at "
 								},
 								{
 									"text": "reportaproblem.apple.com",
@@ -3650,7 +3814,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "On a new phone or after reinstalling the app, tap Restore Purchases in Settings with the same Apple Account."
+								"text": "On a new phone or after reinstalling the app, tap Restore Purchases in Settings with the same Apple Account or Google Account."
 							}
 						]
 					}
@@ -3663,7 +3827,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Apple handles refunds at "
+								"text": "Apple handles App Store refunds at "
 							},
 							{
 								"text": "reportaproblem.apple.com",
@@ -3739,12 +3903,12 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Area in acres, hectares, square feet and square metres."
+									"text": "Area in acres, hectares, square feet and square meters."
 								}
 							],
 							[
 								{
-									"text": "Perimeter in feet, metres, miles and kilometres."
+									"text": "Perimeter in feet, meters, miles and kilometers."
 								}
 							],
 							[
@@ -3823,7 +3987,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Area is computed on the WGS84 ellipsoid, the model of the Earth that GPS uses. The calculation is within 0.01% at any latitude. Imagery can be a few metres off. Phone GPS is usually within 3 to 10 metres. The app shows what that means for your plot. This is an estimate. Hire a surveyor for legal boundaries."
+								"text": "Area is computed on the WGS84 ellipsoid, the model of the Earth that GPS uses. The calculation is within 0.01% at any latitude. Imagery can be a few meters off. Phone GPS is usually within 3 to 10 meters. The app shows what that means for your plot. This is an estimate. Hire a surveyor for legal boundaries."
 							}
 						]
 					}
@@ -3901,6 +4065,13 @@ export const apps: Record<Slug, AppData> = {
 				]
 			}
 		],
+		"sale": {
+			"label": "Winter sale",
+			"ends": "2027-01-31",
+			"product": "yearly",
+			"regular": 9.99,
+			"price": 6.99
+		},
 		"prices": {
 			"removeAds": 2.99,
 			"monthly": 4.99,
@@ -3992,7 +4163,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Tap the big figure to switch between acres, hectares, square feet and square metres. Tap the perimeter to switch length units. Defaults are in Settings."
+									"text": "Tap the big figure to switch between acres, hectares, square feet and square meters. Tap the perimeter to switch length units. Defaults are in Settings."
 								}
 							],
 							[
@@ -4313,7 +4484,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Tap the big figure to switch between acres, hectares, square feet and square metres. Tap the perimeter to switch length units. Defaults are in Settings."
+								"text": "Tap the big figure to switch between acres, hectares, square feet and square meters. Tap the perimeter to switch length units. Defaults are in Settings."
 							}
 						]
 					}
@@ -4617,7 +4788,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Tap any part to see the minutes behind it"
+									"text": "Open Sleep score to see each part"
 								}
 							]
 						]
@@ -4720,7 +4891,7 @@ export const apps: Record<Slug, AppData> = {
 				]
 			},
 			{
-				"title": "On your wrist and home screen",
+				"title": "On your wrist and Home Screen",
 				"blocks": [
 					{
 						"type": "list",
@@ -4770,13 +4941,13 @@ export const apps: Record<Slug, AppData> = {
 				]
 			},
 			{
-				"title": "Free and pro",
+				"title": "Free and Pro",
 				"blocks": [
 					{
 						"type": "p",
 						"content": [
 							{
-								"text": "Free, with no time limit: every night, the deep sleep trend, tags and comparisons, the sleep score, sounds, the watch app and widgets."
+								"text": "Free, with no time limit: every night, the deep sleep trend, tags and comparisons, the sleep score, sounds, writing and testing your messages, the watch app and widgets."
 							}
 						]
 					},
@@ -4784,7 +4955,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Pro adds sleep age, night messages, experiments, and trends for REM, core sleep, time asleep, time awake, heart rate, heart rate variability, breathing rate and wrist temperature. Pro removes ads. Pro Yearly starts with a 7-day free trial for new subscribers."
+								"text": "Pro adds sleep age, night messages played overnight, experiments, and trends for REM, core sleep, time asleep, time awake, heart rate, heart rate variability, breathing rate and wrist temperature. Pro removes ads."
 							}
 						]
 					},
@@ -4792,7 +4963,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Remove Ads is a separate one-time purchase."
+								"text": "US prices: Pro Yearly $14.99 a year with a 7-day free trial for new subscribers, Pro Monthly $3.99 a month. Remove Ads is a separate one-time purchase of $2.99."
 							}
 						]
 					},
@@ -4839,6 +5010,13 @@ export const apps: Record<Slug, AppData> = {
 				]
 			}
 		],
+		"sale": {
+			"label": "Winter sale",
+			"ends": "2027-01-31",
+			"product": "yearly",
+			"regular": 14.99,
+			"price": 9.99
+		},
 		"prices": {
 			"removeAds": 2.99,
 			"monthly": 3.99,

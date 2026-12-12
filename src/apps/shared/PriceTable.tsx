@@ -1,8 +1,9 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
-import { type AppData, hasPro, priceRows } from "./data";
+import { type AppData, hasPro, type PriceRow } from "./data";
 import { Section } from "./Section";
 import type { Theme } from "./theme";
+import { usePriceRows } from "./usePriceRows";
 
 type Props = {
 	app: AppData;
@@ -11,6 +12,29 @@ type Props = {
 	intro?: ReactNode;
 	className?: string;
 };
+
+function PriceAmount({ row }: { row: PriceRow }) {
+	return (
+		<>
+			{row.price}
+			{row.sale && (
+				<s className="ml-2 font-app-body text-app-small font-normal text-app-muted">
+					{row.sale.regular}
+				</s>
+			)}
+		</>
+	);
+}
+
+function SaleLabel({ row }: { row: PriceRow }) {
+	return (
+		row.sale && (
+			<dd className="col-span-full mt-2 text-app-small font-semibold">
+				{row.sale.message}
+			</dd>
+		)
+	);
+}
 
 /**
  * Section 5 of every page (id="price"). Prices come from pricing.json through data.gen.ts.
@@ -24,7 +48,7 @@ export function PriceTable({
 	intro,
 	className,
 }: Props) {
-	const rows = priceRows(app);
+	const rows = usePriceRows(app);
 	return (
 		<Section
 			id="price"
@@ -34,12 +58,12 @@ export function PriceTable({
 			className={className}
 		>
 			{hasPro(app) ? (
-				<dl className="grid grid-cols-2 gap-6 lg:grid-cols-4 lg:gap-8">
+				<dl className="grid gap-5 sm:grid-cols-2 sm:gap-8 lg:grid-cols-[1fr_1fr_1fr_1.35fr]">
 					{rows.map((row) => (
 						<div
 							key={row.id}
 							className={cn(
-								"border-t border-app-line pt-4",
+								"border-t border-app-line pt-4 max-sm:grid max-sm:grid-cols-[1fr_auto] max-sm:items-baseline max-sm:gap-x-2",
 								row.hero && "border-app-accent",
 							)}
 						>
@@ -51,16 +75,17 @@ export function PriceTable({
 							>
 								{row.label}
 							</dt>
-							<dd className="mt-2 font-app-display text-[clamp(1rem,1.6vw,1.8rem)] tabular-nums">
-								{row.price}
+							<dd className="sm:mt-2 font-app-display text-[clamp(1rem,1.55vw,1.5rem)] tabular-nums">
+								<PriceAmount row={row} />
 							</dd>
+							<SaleLabel row={row} />
 							{row.id === "removeAds" && (
-								<dd className="mt-1 text-app-small text-app-muted">
+								<dd className="col-span-full mt-1 text-app-small text-app-muted">
 									One-time purchase
 								</dd>
 							)}
 							{row.hero && (
-								<dd className="mt-1 text-app-small text-app-muted">
+								<dd className="col-span-full mt-1 text-app-small text-app-muted">
 									{row.note}
 								</dd>
 							)}
@@ -73,14 +98,15 @@ export function PriceTable({
 						{rows.map((row) => (
 							<div
 								key={row.id}
-								className="grid grid-cols-[1fr_auto] gap-x-6 gap-y-1 py-4"
+								className="grid grid-cols-[1fr_auto] gap-x-6 gap-y-1 py-5"
 							>
 								<dt className="font-app-display text-app-body font-semibold">
 									{row.label}
 								</dt>
 								<dd className="text-right text-app-body font-semibold tabular-nums">
-									{row.price}
+									<PriceAmount row={row} />
 								</dd>
+								<SaleLabel row={row} />
 								<dd className="col-span-2 text-app-small text-app-muted">
 									{row.note}
 								</dd>
@@ -89,7 +115,7 @@ export function PriceTable({
 					</dl>
 				</div>
 			)}
-			<p className="mt-6 max-w-app-text text-app-small text-app-muted">
+			<p className="mt-6 max-w-app-text text-pretty text-app-small text-app-muted">
 				US prices. The app shows your local price before you buy.
 				{hasPro(app) && " Pro and Remove Ads both turn ads off."}
 			</p>

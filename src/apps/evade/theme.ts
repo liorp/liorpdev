@@ -11,7 +11,7 @@ const fonts = {
 };
 const square = { radius: "0px", buttonRadius: "0px" };
 
-/** The field: the hero, how it works, features, the top bar and the footer. */
+/** The field: the hero, shape race, top bar and footer. */
 export const theme: Theme = {
 	scheme: "dark",
 	palette: {
@@ -27,7 +27,7 @@ export const theme: Theme = {
 	...square,
 };
 
-/** Signal yellow as a whole band, for the price. */
+/** Signal yellow as a whole band, for gameplay and price. */
 export const signal: Theme = {
 	scheme: "light",
 	palette: {
