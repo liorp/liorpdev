@@ -37,11 +37,11 @@ export function NightMessages() {
 						<span> (meta-analysis of targeted memory reactivation)</span>
 					</p>
 				</div>
-				<div className="grid min-w-0 grid-cols-[minmax(0,1fr)_minmax(6.25rem,9.5rem)] items-end gap-3 sm:gap-5">
+				<div className="grid min-w-0 grid-cols-1 items-end gap-5 sm:grid-cols-[minmax(0,1fr)_minmax(6.25rem,9.5rem)] sm:gap-5">
 					<MessageWave />
 					<a
 						href="/deepwave/05-messages.webp"
-						className="w-full rounded-[12%/5.5%] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-app-accent"
+						className="mx-auto hidden w-[min(100%,11rem)] rounded-[12%/5.5%] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-app-accent sm:mx-0 sm:block sm:w-full"
 					>
 						<img
 							src="/deepwave/05-messages.webp"

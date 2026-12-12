@@ -35,7 +35,15 @@ export function paintNight({
 	reducedMotion,
 	cueLabel = "Your words",
 }: NightPaint) {
-	const x = (m: number) => 60 + (m / totalMinutes) * (width - 80);
+	const narrow = width < 280;
+	const left = 60;
+	const right = 20;
+	const chipW = narrow ? 64 : 92;
+	const chipH = narrow ? 16 : 24;
+	const chipPad = narrow ? 8 : 15;
+	const labelSize = narrow ? 9 : 12;
+	const chipLift = narrow ? 42 : 40;
+	const x = (m: number) => left + (m / totalMinutes) * (width - left - right);
 	const y = (stage: Stage) => 38 + stages.indexOf(stage) * ((height - 94) / 3);
 	ctx.clearRect(0, 0, width, height);
 	for (let i = 0; i < 42; i++) {
@@ -46,10 +54,10 @@ export function paintNight({
 		ctx.strokeStyle = i === 3 ? "#374B7E" : "#263145";
 		ctx.lineWidth = 1;
 		ctx.beginPath();
-		ctx.moveTo(60, y(stage));
-		ctx.lineTo(width - 20, y(stage));
+		ctx.moveTo(left, y(stage));
+		ctx.lineTo(width - right, y(stage));
 		ctx.stroke();
-		ctx.font = "12px Figtree Variable, sans-serif";
+		ctx.font = `${narrow ? 10 : 12}px Figtree Variable, sans-serif`;
 		ctx.fillStyle = stageInk[i];
 		ctx.fillText(stage, 0, y(stage) + 4);
 	});
@@ -94,29 +102,41 @@ export function paintNight({
 	ctx.shadowBlur = 0;
 	for (const { minute: m, stage } of messageCues) {
 		if (minute < m) continue;
-		const cx = Math.min(width - 96, Math.max(63, x(m) - 20));
+		const anchor = x(m);
+		const cx = Math.min(
+			width - right - chipW,
+			Math.max(left, anchor - chipW / 2),
+		);
 		ctx.globalAlpha = Math.min(1, (minute - m) / 12);
 		const elapsed = Math.min(1, progress / 0.76) * totalMinutes - m;
 		const pulse =
 			!reducedMotion && !scrubbing && elapsed > 0 && elapsed < 36
 				? Math.sin((elapsed / 36) * Math.PI)
 				: 0;
+		const top = Math.max(6, y(stage) - chipLift - pulse * 2);
 		ctx.shadowColor = "#B8CEFF";
 		ctx.shadowBlur = pulse * 24;
 		ctx.fillStyle = `rgba(${34 + pulse * 36},${46 + pulse * 42},${76 + pulse * 60},1)`;
 		ctx.beginPath();
 		ctx.roundRect(
 			cx - pulse * 3,
-			y(stage) - 32 - pulse * 2,
-			92 + pulse * 6,
-			24 + pulse * 4,
-			12,
+			top,
+			chipW + pulse * 6,
+			chipH + pulse * 4,
+			narrow ? 8 : 12,
 		);
 		ctx.fill();
 		ctx.fillStyle = "#E3E9FF";
-		ctx.font = "12px Figtree Variable, sans-serif";
-		ctx.fillText(cueLabel, cx + 15, y(stage) - 16);
+		ctx.font = `${labelSize}px Figtree Variable, sans-serif`;
+		ctx.fillText(cueLabel, cx + chipPad, top + chipH * 0.72);
 		ctx.globalAlpha = 1;
 		ctx.shadowBlur = 0;
+		// Stem from chip down to the cue point so the chip stays off the curve.
+		ctx.strokeStyle = "rgba(183, 206, 255, 0.5)";
+		ctx.lineWidth = 1;
+		ctx.beginPath();
+		ctx.moveTo(cx + chipW / 2, top + chipH + pulse * 2);
+		ctx.lineTo(anchor, y(stage) - (stage === "Deep" ? 4 : 2));
+		ctx.stroke();
 	}
 }

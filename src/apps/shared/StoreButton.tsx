@@ -21,6 +21,24 @@ export function StoreButton({ app, theme, size = "md", className }: Props) {
 			? "min-h-11 px-4 text-app-label"
 			: "min-h-13 px-7 text-app-body",
 	);
+	const label =
+		size === "sm" ? (
+			<>
+				<span className="sm:hidden">App Store</span>
+				<span className="hidden sm:inline">Download on the App Store</span>
+			</>
+		) : (
+			"Download on the App Store"
+		);
+	const pending =
+		size === "sm" ? (
+			<>
+				<span className="sm:hidden">Coming soon</span>
+				<span className="hidden sm:inline">Coming to the App Store</span>
+			</>
+		) : (
+			"Coming to the App Store"
+		);
 	if (!app.storeUrl)
 		return (
 			<span
@@ -29,7 +47,7 @@ export function StoreButton({ app, theme, size = "md", className }: Props) {
 					cn(shape, "border border-app-line text-app-muted", className),
 				)}
 			>
-				Coming to the App Store
+				{pending}
 			</span>
 		);
 	return (
@@ -44,7 +62,7 @@ export function StoreButton({ app, theme, size = "md", className }: Props) {
 				),
 			)}
 		>
-			Download on the App Store
+			{label}
 		</a>
 	);
 }

@@ -239,13 +239,13 @@
 }
 @media (max-width: 639px) {
 	.dw-message-wave {
-		padding: 0.65rem 0.45rem 0.5rem;
+		padding: 0.7rem 0.55rem 0.55rem;
 	}
 	.dw-message-wave > canvas {
-		height: 168px;
+		height: 200px;
 	}
 	.dw-message-wave-caption {
-		margin-left: 40px;
+		margin-left: 44px;
 		font-size: 0.65rem;
 	}
 	.dw-message-wave-caption > span:nth-child(2) {
