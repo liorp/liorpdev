@@ -63,7 +63,7 @@ export const supportEmail = "support@liorp.dev";
 export const apps: Record<Slug, AppData> = {
 	"evade": {
 		"intent": "Slip through the gap",
-		"title": "Slip Through the Gap | Evade Dodge the Shapes Game",
+		"title": "Evade Dodge the Shapes Game | Slip Through the Gap",
 		"metaDescription": "Slip through the gap. Keep the run. Evade is a one-finger dodge game with six shapes at three speeds, boosters and offline high scores to beat.",
 		"answer": "Evade is a one-finger arcade game for players who chase high scores by dragging through gaps.",
 		"questions": [
@@ -496,7 +496,7 @@ export const apps: Record<Slug, AppData> = {
 	},
 	"taleme": {
 		"intent": "You only see the last word",
-		"title": "You Only See the Last Word | TaleMe Story Game",
+		"title": "TaleMe Story Game | You Only See the Last Word",
 		"metaDescription": "You only see the last word. Friends write a story turn by turn, then read the whole thing aloud after 10 turns together on one phone or online.",
 		"answer": "TaleMe is a pass-the-word story game for 1 to 5 players on one phone or in a private online room.",
 		"questions": [
@@ -974,7 +974,7 @@ export const apps: Record<Slug, AppData> = {
 	},
 	"offcut": {
 		"intent": "Fractions that match your tape",
-		"title": "Fractions That Match Your Tape | Offcut Feet Inch Calc",
+		"title": "Offcut Feet Inch Calc | Fractions That Match Your Tape",
 		"metaDescription": "Fractions that match your tape. Carpenters and DIY builders add feet and inches, divide walls into bays and reuse tape results offline today.",
 		"answer": "Offcut is a feet and inches calculator for carpenters and DIY builders who cut from a tape measure.",
 		"questions": [
@@ -1738,7 +1738,7 @@ export const apps: Record<Slug, AppData> = {
 	},
 	"cashout": {
 		"intent": "Your hourly rate after tip-out",
-		"title": "Your Hourly Rate After Tip-Out | Cashout Tip Tracker",
+		"title": "Cashout Tip Tracker | Your Hourly Rate After Tip-Out",
 		"metaDescription": "Your hourly rate after tip-out. Servers, bartenders and drivers log wages and tips by shift, then compare days before taking another shift today.",
 		"answer": "Cashout is a tip log for servers, bartenders and delivery drivers who track hourly pay after tip-out.",
 		"questions": [
@@ -2678,7 +2678,7 @@ export const apps: Record<Slug, AppData> = {
 	},
 	"heatcheck": {
 		"intent": "Plan 4 PM practice by noon",
-		"title": "Plan 4 PM Practice by Noon | HeatCheck WBGT Calculator",
+		"title": "HeatCheck WBGT Calculator | Plan 4 PM Practice by Noon",
 		"metaDescription": "Plan 4 PM practice by noon. Coaches see hourly WBGT from the National Weather Service matched to their KSI or ACSM heat table before practice.",
 		"answer": "HeatCheck shows coaches and athletic trainers the NWS WBGT forecast under their school’s heat table.",
 		"questions": [
@@ -3403,7 +3403,7 @@ export const apps: Record<Slug, AppData> = {
 	},
 	"cuecard": {
 		"intent": "Your script waits for you",
-		"title": "Your Script Waits for You | Cuecard Teleprompter",
+		"title": "Cuecard Teleprompter | Your Script Waits for You",
 		"metaDescription": "Your script waits for you. Presenters scroll beside the lens for free, or use Voice follow with Pro so pauses keep their place while you talk.",
 		"answer": "Cuecard is a teleprompter for people who read to a camera or a room, with optional voice follow on iPhone.",
 		"questions": [
@@ -4084,7 +4084,7 @@ export const apps: Record<Slug, AppData> = {
 	},
 	"acreage": {
 		"intent": "Tap the corners. See the acres",
-		"title": "Tap Corners, See Acres | Acreage Land Calculator",
+		"title": "Acreage Land Calculator | Tap Corners, See Acres",
 		"metaDescription": "Tap the corners. See the acres. Farmers and landowners measure field size and fence length on a satellite map for free, without any account.",
 		"answer": "Acreage helps farmers and landowners estimate field size and fence length on a satellite map.",
 		"questions": [
@@ -4982,7 +4982,7 @@ export const apps: Record<Slug, AppData> = {
 	},
 	"deepwave": {
 		"intent": "Find what costs you deep sleep",
-		"title": "Find What Costs You Deep Sleep | DeepWave Sleep Tracker",
+		"title": "DeepWave Sleep Tracker | Find What Costs You Deep Sleep",
 		"metaDescription": "Find what costs you deep sleep. Tag late caffeine and compare nights. Apple Watch users get free history, a sleep score and minute-level differences.",
 		"answer": "DeepWave reads sleep stages from Apple Health or Health Connect for people who want to know what moves their deep sleep.",
 		"questions": [
@@ -5766,7 +5766,7 @@ export const apps: Record<Slug, AppData> = {
 	},
 	"heyfitt": {
 		"intent": "Meals beside your workouts",
-		"title": "Meals Beside Your Workouts | HeyFitt Offline Log",
+		"title": "HeyFitt Offline Log | Meals Beside Your Workouts",
 		"metaDescription": "Meals beside your workouts. Search over 326,000 foods offline, then log calories, protein and training minutes in one journal without an account.",
 		"answer": "HeyFitt is an offline workout and meal log for people who want food and sessions on the same day.",
 		"questions": [
