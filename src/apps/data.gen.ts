@@ -1148,7 +1148,7 @@ export const apps: Record<Slug, AppData> = {
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846024582",
-		"storeUrl": null,
+		"storeUrl": "https://apps.apple.com/us/app/offcut-feet-inch-calculator/id6846024582",
 		"accent": "#ff9f1c",
 		"supportEmail": "offcut@liorp.dev",
 		"icon": "/offcut/icon.png",
@@ -2837,7 +2837,7 @@ export const apps: Record<Slug, AppData> = {
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846025098",
-		"storeUrl": null,
+		"storeUrl": "https://apps.apple.com/us/app/heatcheck-wbgt-for-coaches/id6846025098",
 		"accent": "#ff6b35",
 		"supportEmail": "heatcheck@liorp.dev",
 		"icon": "/heatcheck/icon.png",
@@ -3530,7 +3530,7 @@ export const apps: Record<Slug, AppData> = {
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846025416",
-		"storeUrl": null,
+		"storeUrl": "https://apps.apple.com/us/app/cuecard-voice-teleprompter/id6846025416",
 		"accent": "#4da3ff",
 		"supportEmail": "cuecard@liorp.dev",
 		"icon": "/cuecard/icon.png",
