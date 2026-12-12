@@ -5,6 +5,7 @@ import {
 	type ReactNode,
 	useCallback,
 	useEffect,
+	useId,
 	useMemo,
 	useRef,
 	useState,
@@ -625,10 +626,11 @@ function MirrorIcon() {
 
 /** The front camera the script sits beside. Drawn, small, and still. */
 function Lens() {
+	const id = useId();
 	return (
 		<svg className="cue-lens" viewBox="0 0 64 64" aria-hidden="true">
 			<defs>
-				<radialGradient id="cue-lens-glass" cx="38%" cy="34%" r="70%">
+				<radialGradient id={id} cx="38%" cy="34%" r="70%">
 					<stop offset="0" stopColor="#2a3a52" />
 					<stop offset="0.55" stopColor="#0d131d" />
 					<stop offset="1" stopColor="#020305" />
@@ -636,7 +638,7 @@ function Lens() {
 			</defs>
 			<circle cx="32" cy="32" r="31" fill="#0c0c0c" stroke="#3b3a36" />
 			<circle cx="32" cy="32" r="24.5" fill="#050505" stroke="#262522" />
-			<circle cx="32" cy="32" r="17" fill="url(#cue-lens-glass)" />
+			<circle cx="32" cy="32" r="17" fill={`url(#${id})`} />
 			<circle cx="32" cy="32" r="8" fill="#010102" stroke="#1c2738" />
 			<ellipse
 				cx="25.5"

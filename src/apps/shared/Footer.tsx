@@ -27,7 +27,7 @@ export function Footer({ app, theme, className }: Props) {
 					<ul className="mt-2">
 						{app.tool && (
 							<li>
-								<a className={linkClass} href={app.tool.path}>
+								<a className={linkClass} href="#tool">
 									{app.tool.title}
 								</a>
 							</li>

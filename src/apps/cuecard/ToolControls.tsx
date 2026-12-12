@@ -1,8 +1,11 @@
 import { EnterFullScreenIcon, ExitFullScreenIcon } from "@radix-ui/react-icons";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { useToolCore } from "../shared/useToolCore";
 import { Prompter } from "./Prompter";
+import { loadCore } from "./rules";
 
 export default function ToolControls() {
+	useToolCore(loadCore);
 	const root = useRef<HTMLDivElement>(null);
 	const [full, setFull] = useState(false);
 	const [text, setText] = useState("");

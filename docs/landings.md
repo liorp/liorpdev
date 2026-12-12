@@ -35,15 +35,17 @@ The home page (`index.html`, `src/main.tsx`, `src/index.css`) and the static pag
 
 ### Free web tools
 
-Each tool has a separate entry at `/<slug>/<search-phrase>/`. The factory reads
-`faq.json` under `_pages.<slug>` for the app introduction and optional tool.
-Run the generator after changes to the listing, copy, prices or sales.
-It refreshes the static metadata, FAQs, sitemap, robots.txt and llms.txt.
-Keep font preloads outside the generated blocks. Store social images in
-`public/<slug>/share.jpg` and `public/<slug>/tool.jpg`.
+Each free tool is a section on its app page at `/<slug>/#tool`. Place the controls in
+`shared/ToolSection.tsx` via its children after the hero or features. The tool title is
+the search phrase (H2), followed by the direct answer, controls, steps and questions.
+Reserve room for results and use `useToolCore` to defer WASM until the section enters view.
 
-Vite discovers nested entries automatically. Each loads `src/apps/<slug>/tool.tsx`,
-which mounts the controls inside `shared/ToolPage.tsx`. The checked-in WASM modules
+The factory reads `faq.json` under `_pages.<slug>` for the introduction and optional tool.
+Run the generator after changes to the listing, copy, prices or sales. It refreshes
+the app's canonical metadata, JSON-LD, FAQs, sitemap, robots.txt and llms.txt.
+Keep font preloads outside the generated blocks and the share image in `public/<slug>/share.jpg`.
+
+The checked-in WASM modules
 keep the site build independent of the native repos. After a core change, rebuild
 with wasm-pack and the app checkout at `~/Web/apps/<slug>/core`. Run from the site root.
 

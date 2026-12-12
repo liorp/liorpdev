@@ -6,7 +6,7 @@
 		"dev": "bun --bun vite",
 		"build": "bun --bun tsc && bun --bun vite build",
 		"preview": "bun --bun vite preview",
-		"check": "biome check . && bun scripts/check-prices.mjs",
+		"check": "biome check . && bun scripts/check-prices.mjs && bun scripts/check-tools.mjs",
 		"check:fix": "biome check --write ."
 	},
 	"dependencies": {

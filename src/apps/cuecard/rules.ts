@@ -1,13 +1,9 @@
-import init from "./scroll.wasm?init";
-
 // Use the same timing while the core loads or if WebAssembly is disabled.
 let core: WebAssembly.Exports | undefined;
-init().then(
-	(instance) => {
-		core = instance.exports;
-	},
-	() => {},
-);
+export async function loadCore() {
+	const { default: init } = await import("./scroll.wasm?init");
+	core = (await init()).exports;
+}
 
 export function scrollStep(
 	offset: number,
