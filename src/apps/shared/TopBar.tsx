@@ -2,6 +2,7 @@ import { cn } from "@/lib/utils";
 import type { AppData } from "./data";
 import { StoreButton } from "./StoreButton";
 import { type Theme, themed } from "./theme";
+import { usePriceRows } from "./usePriceRows";
 
 type Props = {
 	app: AppData;
@@ -19,49 +20,102 @@ const defaultLinks = [
 
 /** Section 1 of every page: app name, anchors, store button. Sticks to the top. */
 export function TopBar({ app, theme, links = defaultLinks, className }: Props) {
+	const offer = usePriceRows(app).find((row) => row.sale);
 	return (
-		<header
-			{...themed(
-				theme,
-				cn(
-					"sticky top-0 z-40 border-b border-app-line bg-app-bg/85 text-app-text backdrop-blur-md",
-					className,
-				),
-			)}
-		>
-			<div className="mx-auto flex h-16 max-w-app items-center gap-4 px-app-gutter">
+		<>
+			<header
+				{...themed(
+					theme,
+					cn(
+						"sticky top-0 z-40 border-b border-app-line bg-app-bg/85 text-app-text backdrop-blur-md",
+						className,
+					),
+				)}
+			>
+				<div className="mx-auto flex h-16 max-w-app items-center gap-4 px-app-gutter">
+					<a
+						href={`/${app.slug}/`}
+						className="flex min-h-11 items-center gap-2.5 font-app-display text-app-body font-semibold"
+					>
+						{app.icon && (
+							<img
+								src={app.icon}
+								alt=""
+								width={32}
+								height={32}
+								className="size-8 rounded-[22%]"
+							/>
+						)}
+						{app.shortName}
+					</a>
+					<nav
+						aria-label="On this page"
+						className="ml-auto hidden items-center gap-7 text-app-small text-app-muted sm:flex"
+					>
+						{links.map((link) => (
+							<a
+								key={link.href}
+								href={link.href}
+								className="hover:text-app-text"
+							>
+								{link.label}
+							</a>
+						))}
+					</nav>
+					<StoreButton
+						app={app}
+						theme={theme}
+						size="sm"
+						className="ml-auto sm:ml-0"
+					/>
+				</div>
+			</header>
+			{offer?.sale && (
 				<a
-					href={`/${app.slug}/`}
-					className="flex min-h-11 items-center gap-2.5 font-app-display text-app-body font-semibold"
-				>
-					{app.icon && (
-						<img
-							src={app.icon}
-							alt=""
-							width={32}
-							height={32}
-							className="size-8 rounded-[22%]"
-						/>
+					href="#price"
+					{...themed(
+						theme,
+						"flex min-h-11 items-center justify-center gap-3 bg-app-accent px-3 py-2 text-center font-app-body text-sm text-app-on-accent hover:underline underline-offset-4",
 					)}
-					{app.shortName}
-				</a>
-				<nav
-					aria-label="On this page"
-					className="ml-auto hidden items-center gap-7 text-app-small text-app-muted sm:flex"
 				>
-					{links.map((link) => (
-						<a key={link.href} href={link.href} className="hover:text-app-text">
-							{link.label}
-						</a>
-					))}
-				</nav>
-				<StoreButton
-					app={app}
-					theme={theme}
-					size="sm"
-					className="ml-auto sm:ml-0"
-				/>
-			</div>
-		</header>
+					<svg
+						aria-hidden="true"
+						viewBox="0 0 24 24"
+						className="size-6 shrink-0"
+						fill="none"
+						stroke="currentColor"
+						strokeWidth="1.7"
+						strokeLinecap="round"
+						strokeLinejoin="round"
+					>
+						{[0, 60, 120].map((angle) => (
+							<path
+								key={angle}
+								transform={`rotate(${angle} 12 12)`}
+								d="M12 1v22M9 3l3 3 3-3M9 21l3-3 3 3"
+							/>
+						))}
+					</svg>
+					<span>
+						<strong className="block sm:inline">
+							{offer.sale.label}: {offer.label} {offer.sale.percent}% off
+						</strong>{" "}
+						{offer.sale.until}
+					</span>
+					<svg
+						aria-hidden="true"
+						viewBox="0 0 20 20"
+						className="size-5 shrink-0"
+						fill="none"
+						stroke="currentColor"
+						strokeWidth="1.8"
+						strokeLinecap="round"
+						strokeLinejoin="round"
+					>
+						<path d="M10 3v14m-6-6 6 6 6-6" />
+					</svg>
+				</a>
+			)}
+		</>
 	);
 }

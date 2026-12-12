@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240">
+  <defs><g id="flake" stroke="black" stroke-width="1.5" stroke-linecap="round" fill="none">
+    <path id="arm" d="M0-9V9M-2.5-7 0-4.5 2.5-7M-2.5 7 0 4.5 2.5 7"/>
+    <use href="#arm" transform="rotate(60)"/>
+    <use href="#arm" transform="rotate(120)"/>
+  </g></defs>
+  <use href="#flake" transform="translate(73 48) rotate(16)"/>
+  <use href="#flake" transform="translate(288 177) scale(.66)"/>
+  <circle cx="24" cy="136" r="2"/>
+  <circle cx="137" cy="86" r="1.5"/>
+  <circle cx="206" cy="21" r="2.5"/>
+  <circle cx="224" cy="140" r="1"/>
+  <circle cx="165" cy="215" r="2"/>
+  <circle cx="305" cy="63" r="1.5"/>
+  <circle cx="331" cy="119" r="2"/>
+  <circle cx="90" cy="182" r="2.5"/>
+</svg>
