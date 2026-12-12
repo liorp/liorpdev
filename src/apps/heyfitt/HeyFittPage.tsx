@@ -42,15 +42,13 @@ export function HeyFittPage() {
 				>
 					<div>
 						<h1 className="hf-hero-h1">
-							Meals.
+							Meals beside
 							<br />
-							Workouts.
-							<br />
-							<em>One journal.</em>
+							<em>your workouts.</em>
 						</h1>
 						<p className="mt-5 max-w-sm text-lg leading-snug text-app-muted md:text-xl">
-							Log workouts and search over 326,000 foods offline. Your journal
-							stays on your phone.
+							An offline workout and meal log for people who want food and
+							sessions on the same day. Search over 326,000 foods on your phone.
 						</p>
 						<div className="mt-6 flex flex-wrap items-center gap-5">
 							<a href="#demo" className="hf-demo-cta">

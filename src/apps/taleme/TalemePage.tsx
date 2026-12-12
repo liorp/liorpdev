@@ -31,7 +31,7 @@ const shotSize = { width: 560, height: 1219 };
 // How it works. Wording from the store listing and the app's own "How to play" text.
 const steps: { title: string; body: string; shot: Shot; tilt: string }[] = [
 	{
-		title: "Write one sentence",
+		title: "Write from one word",
 		body: "Write a sentence using the single word clue. The rest of the story stays hidden.",
 		shot: {
 			src: "/taleme/step-write.jpg",
@@ -40,7 +40,7 @@ const steps: { title: string; body: string; shot: Shot; tilt: string }[] = [
 		tilt: "-2deg",
 	},
 	{
-		title: "Hand the phone over",
+		title: "Pass with one word showing",
 		body: "Pass it to the next player. They see only your last word.",
 		shot: {
 			src: "/taleme/step-pass.jpg",
@@ -50,7 +50,7 @@ const steps: { title: string; body: string; shot: Shot; tilt: string }[] = [
 		tilt: "1.6deg",
 	},
 	{
-		title: "Reveal the story",
+		title: "Read it aloud together",
 		body: "After ten sentences, the whole story is revealed line by line, with who wrote each line.",
 		shot: {
 			src: "/taleme/step-reveal.jpg",

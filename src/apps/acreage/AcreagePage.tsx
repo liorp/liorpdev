@@ -22,19 +22,19 @@ const [areaShot, walkShot, distanceShot, shareShot] = app.screenshots;
 // How it works. The wording comes from the app's own "How to measure" text and the listing.
 const steps = [
 	{
-		title: "Tap each corner",
+		title: "Corners become acres",
 		body: "Search an address or jump to your location. In Area mode, tap each corner of your land. Area and perimeter update as you go.",
 		shot: areaShot,
 		alt: "Acreage with a six-corner field marked on a satellite map. The card reads 124.77 acres and a perimeter of 10,043 ft.",
 	},
 	{
-		title: "Walk the boundary",
+		title: "Walk for fence length",
 		body: "With Pro, tap Walk and walk the edge with the app open. Tap Corner at each corner for straighter sides.",
 		shot: walkShot,
 		alt: "Acreage recording a GPS walk along a fence line. The panel reads 5,703 ft walked and 72.02 acres so far.",
 	},
 	{
-		title: "Save and share",
+		title: "Keep three plots free",
 		body: "Save the measurement on your iPhone. Share the figures and coordinates as text. Pro adds a picture, KML and GeoJSON.",
 		shot: shareShot,
 		alt: "The Share screen in Acreage, with a picture of the field and rows for PNG, KML, GeoJSON and text.",

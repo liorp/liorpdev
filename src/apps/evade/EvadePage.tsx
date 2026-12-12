@@ -16,19 +16,19 @@ const moves = [
 	{
 		shot: tutorial,
 		alt: "The tutorial shows a circle, a diamond and a triangle.",
-		title: "Keep holding",
+		title: "Finger down to live",
 		body: "Drag to steer. Lift your finger and the run ends.",
 	},
 	{
 		shot: play,
 		alt: "The green dot dodges a hexagon on the way to a 3x booster.",
-		title: "Grab the green 3x",
+		title: "Catch a 3x booster",
 		body: "You get triple points for five seconds.",
 	},
 	{
 		shot: playLater,
 		alt: "Stars close in on the green dot above a red pickup.",
-		title: "Duck the stars",
+		title: "Slip the next gap",
 		body: "Watch for stars after 20 seconds. They move faster than diamonds.",
 	},
 ];

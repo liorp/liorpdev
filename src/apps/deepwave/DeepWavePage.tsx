@@ -31,7 +31,7 @@ const features = [
 
 const gallery = [
 	{
-		title: "Settle in for the night",
+		title: "Set tonight before you sleep",
 		body: "Wear your watch to bed. Set a timer for pink noise or record a message. Pro can play your words quietly while you sleep.",
 		shots: [
 			["06-sounds", "Pink noise with a 30-minute timer"],
@@ -39,7 +39,7 @@ const gallery = [
 		],
 	},
 	{
-		title: "Look back in the morning",
+		title: "See what last night cost you",
 		body: "See how much deep sleep you got. Your sleep score reflects your schedule, sleep duration and time awake.",
 		shots: [
 			["01-sleep", "A night with 65 minutes of deep sleep"],
@@ -47,7 +47,7 @@ const gallery = [
 		],
 	},
 	{
-		title: "Compare nights",
+		title: "Late coffee versus the rest",
 		body: "Follow your deep sleep over 14, 30 or 90 nights. Tag evenings when you had caffeine late. Compare those nights with the rest.",
 		shots: [
 			["02-trends", "Deep sleep over 14 nights"],

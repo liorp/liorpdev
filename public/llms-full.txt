@@ -4,7 +4,7 @@ Mobile apps and free web tools. Developer: Lior Polak.
 
 ## Evade: Dodge the Shapes
 
-Evade is a dodge game for iPhone and Android. Drag the green dot clear of falling shapes, grab boosters, and climb your high score offline today.
+Slip through the gap. Keep the run. Evade is a one-finger dodge game with six shapes at three speeds, boosters and offline high scores to beat.
 
 Page: https://www.liorp.dev/evade/
 
@@ -63,7 +63,7 @@ Refunds are handled by Apple (reportaproblem.apple.com) or Google Play.
 
 ## TaleMe: Pass the Word
 
-TaleMe is a pass-the-word story game for 1 to 5 players. Each turn shows only the last word, then the finished story reveals line by line at the end.
+You only see the last word. Friends write a story turn by turn, then read the whole thing aloud after 10 turns together on one phone or online.
 
 Page: https://www.liorp.dev/taleme/
 
@@ -124,7 +124,7 @@ Use Report or Block on any player in an online room. Reports are reviewed, and o
 
 ## Offcut: Feet Inch Calculator
 
-Offcut is a feet and inches fraction calculator for construction. Add mixed lengths, convert units, and save a tape of results on your phone.
+Fractions that match your tape. Carpenters and DIY builders add feet and inches, divide walls into bays and reuse tape results offline today.
 
 Page: https://www.liorp.dev/offcut/
 
@@ -226,7 +226,7 @@ Multiply one length by another. Give each length a unit such as ft or in. Length
 
 ## Cashout: Server Tip Log
 
-Cashout is a tip tracker for servers, bartenders and delivery drivers. Log hours, tips and tip-out to see your true hourly pay by job and week.
+Your hourly rate after tip-out. Servers, bartenders and drivers log wages and tips by shift, then compare days before taking another shift today.
 
 Page: https://www.liorp.dev/cashout/
 
@@ -344,7 +344,7 @@ Yes. The rate includes base pay plus the tips you kept after tip-out, divided by
 
 ## HeatCheck: WBGT for Coaches
 
-HeatCheck shows the hourly WBGT forecast from the National Weather Service. Match your school's heat table and plan outdoor practice safely.
+Plan 4 PM practice by noon. Coaches see hourly WBGT from the National Weather Service matched to their KSI or ACSM heat table before practice.
 
 Page: https://www.liorp.dev/heatcheck/
 
@@ -450,7 +450,7 @@ No. You also need natural wet bulb and globe temperatures for WBGT. Measure on s
 
 ## Cuecard: Voice Teleprompter
 
-Cuecard is a voice teleprompter for phone video. Paste a script, set scroll speed, mirror for glass, and use Voice follow with Pro on iPhone.
+Your script waits for you. Presenters scroll beside the lens for free, or use Voice follow with Pro so pauses keep their place while you talk.
 
 Page: https://www.liorp.dev/cuecard/
 
@@ -563,9 +563,11 @@ The online teleprompter scrolls at the speed you set. Cuecard Pro adds Voice fol
 
 ## Acreage: Land Area Measure
 
-Acreage measures land on a satellite map. Tap field corners to see acres, hectares and perimeter for free, with GPS walk mode available in Pro.
+Tap the corners. See the acres. Farmers and landowners measure field size and fence length on a satellite map for free, without any account.
 
 Page: https://www.liorp.dev/acreage/
+
+Download: https://apps.apple.com/us/app/acreage-land-area-measure/id6846025501
 
 ### Features
 Acreage measures land area and perimeter on a satellite map. It is for landowners, farmers, fencers, landscapers and roofers.
@@ -667,7 +669,7 @@ Tap the corners on the map in Acreage. Hire a surveyor for legal boundaries or o
 
 ## DeepWave: Deep Sleep Trends
 
-DeepWave is a deep sleep tracker that reads stages from Apple Health or Health Connect. Compare last night with your usual sleep pattern each morning.
+Find what costs you deep sleep. Tag late caffeine and compare nights. Apple Watch users get free history, a sleep score and minute-level differences.
 
 Page: https://www.liorp.dev/deepwave/
 
@@ -761,7 +763,7 @@ Banners appear on Compare and Settings. Rewarded ads grant one use of a Pro feat
 
 ## HeyFitt: Workout & Meal Log
 
-HeyFitt is an offline workout and meal log. Plan sessions, track protein and weight on your phone, and keep every entry without creating an account.
+Meals beside your workouts. Search over 326,000 foods offline, then log calories, protein and training minutes in one journal without an account.
 
 Page: https://www.liorp.dev/heyfitt/
 

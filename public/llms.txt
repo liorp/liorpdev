@@ -4,20 +4,20 @@
 
 ## Apps
 
-- [Evade](https://www.liorp.dev/evade/): Drag the green dot to stay alive in Evade. Each shape you dodge earns points.
-- [TaleMe](https://www.liorp.dev/taleme/): In TaleMe, 1 to 5 players take turns writing a story. Each writer sees only the last word of the previous sentence.
-- [Offcut](https://www.liorp.dev/offcut/): Offcut adds feet, inches and fractions on your phone. Tap a result to reuse it. Tap a conversion to switch units.
+- [Evade](https://www.liorp.dev/evade/): Evade is a one-finger arcade game for players who chase high scores by dragging through gaps.
+- [TaleMe](https://www.liorp.dev/taleme/): TaleMe is a pass-the-word story game for 1 to 5 players on one phone or in a private online room.
+- [Offcut](https://www.liorp.dev/offcut/): Offcut is a feet and inches calculator for carpenters and DIY builders who cut from a tape measure.
   - Tool: [Feet and inches fraction calculator](https://www.liorp.dev/offcut/#tool)
-- [Cashout](https://www.liorp.dev/cashout/): Cashout logs shifts for servers, bartenders and delivery drivers. It shows hourly earnings after tip-out for each job.
+- [Cashout](https://www.liorp.dev/cashout/): Cashout is a tip log for servers, bartenders and delivery drivers who track hourly pay after tip-out.
   - Tool: [Hourly wage calculator with tips](https://www.liorp.dev/cashout/#tool)
-- [HeatCheck](https://www.liorp.dev/heatcheck/): HeatCheck shows the hourly WBGT forecast from the National Weather Service. Your school’s heat table sets the activity category. The current reading is free.
+- [HeatCheck](https://www.liorp.dev/heatcheck/): HeatCheck shows coaches and athletic trainers the NWS WBGT forecast under their school’s heat table.
   - Tool: [WBGT calculator](https://www.liorp.dev/heatcheck/#tool)
-- [Cuecard](https://www.liorp.dev/cuecard/): Cuecard scrolls your script beside the camera lens. Set the speed or use Voice follow with Pro.
+- [Cuecard](https://www.liorp.dev/cuecard/): Cuecard is a teleprompter for people who read to a camera or a room, with optional voice follow on iPhone.
   - Tool: [Online teleprompter](https://www.liorp.dev/cuecard/#tool)
-- [Acreage](https://www.liorp.dev/acreage/): Tap the corners of your land on a satellite map. Acreage shows acres, hectares and perimeter as you go. Measuring is free and works without an account.
+- [Acreage](https://www.liorp.dev/acreage/): Acreage helps farmers and landowners estimate field size and fence length on a satellite map.
   - Tool: [Acreage calculator](https://www.liorp.dev/acreage/#tool)
-- [DeepWave](https://www.liorp.dev/deepwave/): DeepWave reads sleep stages from Apple Health or Health Connect. Compare last night’s deep sleep with your usual sleep.
-- [HeyFitt](https://www.liorp.dev/heyfitt/): HeyFitt lets you plan workouts and log meals on your phone. Track minutes, protein and weight without an account.
+- [DeepWave](https://www.liorp.dev/deepwave/): DeepWave reads sleep stages from Apple Health or Health Connect for people who want to know what moves their deep sleep.
+- [HeyFitt](https://www.liorp.dev/heyfitt/): HeyFitt is an offline workout and meal log for people who want food and sessions on the same day.
 
 ## Site
 

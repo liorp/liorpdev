@@ -23,17 +23,17 @@ const [prompter, , controls, library] = app.screenshots;
 // How it works. The wording is the app's own "How to use it" text and the store description.
 const steps: Step[] = [
 	{
-		title: "Write or paste a script",
+		title: "Drop in your draft",
 		body: "Tap the compose button to write a script, or paste one in. Tap the import button to open a text, Markdown or RTF file from Files.",
 		shot: library,
 	},
 	{
-		title: "Tap Prompt",
+		title: "Read beside the lens",
 		body: "The text scrolls beside your camera. A reading line near the top keeps your eyes close to the lens. Tap the screen to pause. Drag to go back.",
 		shot: prompter,
 	},
 	{
-		title: "Set speed, size and mirror",
+		title: "Your script waits on pause",
 		body: "Change the speed and text size with the buttons at the bottom. Mirror flips the text so it reads correctly in teleprompter glass.",
 		shot: controls,
 	},

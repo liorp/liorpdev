@@ -62,10 +62,10 @@ export const supportEmail = "support@liorp.dev";
 
 export const apps: Record<Slug, AppData> = {
 	"evade": {
-		"intent": "Dodge the shapes game",
-		"title": "Dodge the Shapes Game | Evade",
-		"metaDescription": "Evade is a dodge game for iPhone and Android. Drag the green dot clear of falling shapes, grab boosters, and climb your high score offline today.",
-		"answer": "Drag the green dot to stay alive in Evade. Each shape you dodge earns points.",
+		"intent": "Slip through the gap",
+		"title": "Slip Through the Gap | Evade Dodge the Shapes Game",
+		"metaDescription": "Slip through the gap. Keep the run. Evade is a one-finger dodge game with six shapes at three speeds, boosters and offline high scores to beat.",
+		"answer": "Evade is a one-finger arcade game for players who chase high scores by dragging through gaps.",
 		"questions": [
 			{
 				"q": "How do you play Evade?",
@@ -495,10 +495,10 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"taleme": {
-		"intent": "Pass the word story game",
-		"title": "Pass the Word Story Game | TaleMe",
-		"metaDescription": "TaleMe is a pass-the-word story game for 1 to 5 players. Each turn shows only the last word, then the finished story reveals line by line at the end.",
-		"answer": "In TaleMe, 1 to 5 players take turns writing a story. Each writer sees only the last word of the previous sentence.",
+		"intent": "You only see the last word",
+		"title": "You Only See the Last Word | TaleMe Story Game",
+		"metaDescription": "You only see the last word. Friends write a story turn by turn, then read the whole thing aloud after 10 turns together on one phone or online.",
+		"answer": "TaleMe is a pass-the-word story game for 1 to 5 players on one phone or in a private online room.",
 		"questions": [
 			{
 				"q": "How does a pass the word story game work?",
@@ -973,10 +973,10 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"offcut": {
-		"intent": "Feet and inches fraction calculator",
-		"title": "Feet Inch Fraction Calculator | Offcut",
-		"metaDescription": "Offcut is a feet and inches fraction calculator for construction. Add mixed lengths, convert units, and save a tape of results on your phone.",
-		"answer": "Offcut adds feet, inches and fractions on your phone. Tap a result to reuse it. Tap a conversion to switch units.",
+		"intent": "Fractions that match your tape",
+		"title": "Fractions That Match Your Tape | Offcut Feet Inch Calc",
+		"metaDescription": "Fractions that match your tape. Carpenters and DIY builders add feet and inches, divide walls into bays and reuse tape results offline today.",
+		"answer": "Offcut is a feet and inches calculator for carpenters and DIY builders who cut from a tape measure.",
 		"questions": [
 			{
 				"q": "How do I add feet and inches with fractions?",
@@ -1743,10 +1743,10 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"cashout": {
-		"intent": "Hourly wage calculator with tips",
-		"title": "Hourly Wage with Tips Calculator | Cashout",
-		"metaDescription": "Cashout is a tip tracker for servers, bartenders and delivery drivers. Log hours, tips and tip-out to see your true hourly pay by job and week.",
-		"answer": "Cashout logs shifts for servers, bartenders and delivery drivers. It shows hourly earnings after tip-out for each job.",
+		"intent": "Your hourly rate after tip-out",
+		"title": "Your Hourly Rate After Tip-Out | Cashout Tip Tracker",
+		"metaDescription": "Your hourly rate after tip-out. Servers, bartenders and drivers log wages and tips by shift, then compare days before taking another shift today.",
+		"answer": "Cashout is a tip log for servers, bartenders and delivery drivers who track hourly pay after tip-out.",
 		"questions": [
 			{
 				"q": "How much do servers make an hour with tips?",
@@ -2683,10 +2683,10 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"heatcheck": {
-		"intent": "WBGT calculator for coaches",
-		"title": "WBGT Calculator for Coaches | HeatCheck",
-		"metaDescription": "HeatCheck shows the hourly WBGT forecast from the National Weather Service. Match your school's heat table and plan outdoor practice safely.",
-		"answer": "HeatCheck shows the hourly WBGT forecast from the National Weather Service. Your school’s heat table sets the activity category. The current reading is free.",
+		"intent": "Plan 4 PM practice by noon",
+		"title": "Plan 4 PM Practice by Noon | HeatCheck WBGT Calculator",
+		"metaDescription": "Plan 4 PM practice by noon. Coaches see hourly WBGT from the National Weather Service matched to their KSI or ACSM heat table before practice.",
+		"answer": "HeatCheck shows coaches and athletic trainers the NWS WBGT forecast under their school’s heat table.",
 		"questions": [
 			{
 				"q": "How do I calculate WBGT?",
@@ -3414,10 +3414,10 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"cuecard": {
-		"intent": "Online teleprompter",
-		"title": "Online Teleprompter | Cuecard",
-		"metaDescription": "Cuecard is a voice teleprompter for phone video. Paste a script, set scroll speed, mirror for glass, and use Voice follow with Pro on iPhone.",
-		"answer": "Cuecard scrolls your script beside the camera lens. Set the speed or use Voice follow with Pro.",
+		"intent": "Your script waits for you",
+		"title": "Your Script Waits for You | Cuecard Teleprompter",
+		"metaDescription": "Your script waits for you. Presenters scroll beside the lens for free, or use Voice follow with Pro so pauses keep their place while you talk.",
+		"answer": "Cuecard is a teleprompter for people who read to a camera or a room, with optional voice follow on iPhone.",
 		"questions": [
 			{
 				"q": "How does an online teleprompter work?",
@@ -4101,10 +4101,10 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"acreage": {
-		"intent": "Acreage calculator",
-		"title": "Acreage Calculator | Acreage",
-		"metaDescription": "Acreage measures land on a satellite map. Tap field corners to see acres, hectares and perimeter for free, with GPS walk mode available in Pro.",
-		"answer": "Tap the corners of your land on a satellite map. Acreage shows acres, hectares and perimeter as you go. Measuring is free and works without an account.",
+		"intent": "Tap the corners. See the acres",
+		"title": "Tap Corners, See Acres | Acreage Land Calculator",
+		"metaDescription": "Tap the corners. See the acres. Farmers and landowners measure field size and fence length on a satellite map for free, without any account.",
+		"answer": "Acreage helps farmers and landowners estimate field size and fence length on a satellite map.",
 		"questions": [
 			{
 				"q": "How many square feet are in an acre?",
@@ -4366,7 +4366,7 @@ export const apps: Record<Slug, AppData> = {
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846025501",
-		"storeUrl": null,
+		"storeUrl": "https://apps.apple.com/us/app/acreage-land-area-measure/id6846025501",
 		"accent": "#8ad06b",
 		"supportEmail": "acreage@liorp.dev",
 		"icon": "/acreage/icon.png",
@@ -5005,10 +5005,10 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"deepwave": {
-		"intent": "Deep sleep tracker",
-		"title": "Deep Sleep Tracker | DeepWave",
-		"metaDescription": "DeepWave is a deep sleep tracker that reads stages from Apple Health or Health Connect. Compare last night with your usual sleep pattern each morning.",
-		"answer": "DeepWave reads sleep stages from Apple Health or Health Connect. Compare last night’s deep sleep with your usual sleep.",
+		"intent": "Find what costs you deep sleep",
+		"title": "Find What Costs You Deep Sleep | DeepWave Sleep Tracker",
+		"metaDescription": "Find what costs you deep sleep. Tag late caffeine and compare nights. Apple Watch users get free history, a sleep score and minute-level differences.",
+		"answer": "DeepWave reads sleep stages from Apple Health or Health Connect for people who want to know what moves their deep sleep.",
 		"questions": [
 			{
 				"q": "How do I track deep sleep?",
@@ -5789,10 +5789,10 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"heyfitt": {
-		"intent": "Offline workout and meal log",
-		"title": "Offline Workout and Meal Log | HeyFitt",
-		"metaDescription": "HeyFitt is an offline workout and meal log. Plan sessions, track protein and weight on your phone, and keep every entry without creating an account.",
-		"answer": "HeyFitt lets you plan workouts and log meals on your phone. Track minutes, protein and weight without an account.",
+		"intent": "Meals beside your workouts",
+		"title": "Meals Beside Your Workouts | HeyFitt Offline Log",
+		"metaDescription": "Meals beside your workouts. Search over 326,000 foods offline, then log calories, protein and training minutes in one journal without an account.",
+		"answer": "HeyFitt is an offline workout and meal log for people who want food and sessions on the same day.",
 		"questions": [
 			{
 				"q": "What is HeyFitt?",
