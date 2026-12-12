@@ -30,7 +30,7 @@ export function StoreButton({
 	className,
 }: Props) {
 	const shape = cn(
-		"inline-flex items-center justify-center whitespace-nowrap rounded-app-button font-app-body font-semibold",
+		"app-btn-motion inline-flex items-center justify-center whitespace-nowrap rounded-app-button font-app-body font-semibold",
 		size === "sm"
 			? "min-h-11 px-4 text-app-label"
 			: "min-h-13 px-7 text-app-body",

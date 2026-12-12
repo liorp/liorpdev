@@ -12,6 +12,7 @@ import {
 	useState,
 } from "react";
 import { cn } from "@/lib/utils";
+import { EaseText } from "../shared/motion";
 import {
 	type AreaUnit,
 	areaOrder,
@@ -704,7 +705,7 @@ export function FieldDemo({ children, cta, className }: Props) {
 							data-readout="area"
 							onClick={() => setAreaUnit(nextArea)}
 						>
-							{formatArea(f.area, areaUnit)}
+							<EaseText value={formatArea(f.area, areaUnit)} />
 						</button>
 						<button
 							type="button"
@@ -714,7 +715,7 @@ export function FieldDemo({ children, cta, className }: Props) {
 							onClick={() => setLengthUnit(nextLength)}
 						>
 							{f.hasArea ? "Perimeter" : "Length"}{" "}
-							{formatLength(f.length, lengthUnit)}
+							<EaseText value={formatLength(f.length, lengthUnit)} />
 						</button>
 					</div>
 					<p

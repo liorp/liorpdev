@@ -1,5 +1,5 @@
-import { useRef } from "react";
-import { AppBar, StoreButton, themed } from "../shared";
+import { type CSSProperties, useRef } from "react";
+import { AppBar, HeroEnter, StoreButton, themed } from "../shared";
 import { Keypad, Readout } from "./Calculator";
 import { shownValue } from "./calc/engine";
 import { entryIsEmpty } from "./calc/entry";
@@ -42,13 +42,23 @@ export function Hero() {
 			onKeyDown={calc.onKeyDown}
 		>
 			<div className={`${columns} items-end gap-y-3 pt-6 sm:pt-10 lg:pt-12`}>
-				<div>
-					<AppBar app={app} />
-					<h1 className="mt-3 text-balance font-app-display text-[clamp(2.7rem,1.6rem+5.1vw,5.75rem)] leading-[0.94] font-extrabold sm:mt-6">
+				<HeroEnter>
+					<div className="app-hero-item" style={{ "--i": 0 } as CSSProperties}>
+						<AppBar app={app} />
+					</div>
+					<h1
+						className="app-hero-item mt-3 text-balance font-app-display text-[clamp(2.7rem,1.6rem+5.1vw,5.75rem)] leading-[0.94] font-extrabold sm:mt-6"
+						style={{ "--i": 1 } as CSSProperties}
+					>
 						{app.intent}
 					</h1>
-					<p className="mt-4 text-pretty text-app-lead">{app.answer}</p>
-				</div>
+					<p
+						className="app-hero-item mt-4 text-pretty text-app-lead"
+						style={{ "--i": 2 } as CSSProperties}
+					>
+						{app.answer}
+					</p>
+				</HeroEnter>
 				<Readout
 					ref={anchor}
 					calc={calc}
@@ -75,7 +85,7 @@ export function Hero() {
 						<button
 							type="button"
 							onClick={calc.replay}
-							className="inline-flex min-h-13 items-center justify-center rounded-app-button border border-white px-6 text-app-body font-semibold hover:bg-white/15"
+							className="app-btn-motion inline-flex min-h-13 items-center justify-center rounded-app-button border border-white px-6 text-app-body font-semibold hover:bg-white/15"
 						>
 							Run the example
 						</button>

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { cn } from "@/lib/utils";
-import { Section } from "../shared";
+import { EaseText, Section } from "../shared";
 import { nights, type TagId, tags, weekdays } from "./nights";
 import {
 	compareValues,
@@ -31,7 +31,7 @@ function Stat({
 		<div>
 			<dt className="text-app-small text-app-muted">{label}</dt>
 			<dd className="mt-1 font-app-display text-[1.75rem] leading-none font-semibold tabular-nums">
-				{minutes == null ? "No nights" : duration(minutes)}
+				<EaseText value={minutes == null ? "No nights" : duration(minutes)} />
 			</dd>
 			<dd className="mt-1 text-app-small text-app-muted">
 				{count} {count === 1 ? "night" : "nights"}
@@ -140,11 +140,15 @@ export function Hero() {
 				aria-live="polite"
 				className="mt-4 min-h-[3.25rem] text-pretty text-app-body font-semibold"
 			>
-				{result.difference == null || result.verdict === "notEnough"
-					? comparisonSentence(tag.name, result)
-					: result.verdict === "noClearDifference"
-						? verdictLabel.noClearDifference
-						: `${roundHalfEven(Math.abs(result.difference))} min ${result.difference > 0 ? "more" : "less"} deep sleep.`}
+				<EaseText
+					value={
+						result.difference == null || result.verdict === "notEnough"
+							? comparisonSentence(tag.name, result)
+							: result.verdict === "noClearDifference"
+								? verdictLabel.noClearDifference
+								: `${roundHalfEven(Math.abs(result.difference))} min ${result.difference > 0 ? "more" : "less"} deep sleep.`
+					}
+				/>
 			</p>
 
 			<div className="mt-4 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-t border-app-line pt-4">

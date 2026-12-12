@@ -1,7 +1,9 @@
 import { motion, useReducedMotion } from "motion/react";
+import type { CSSProperties } from "react";
 import {
 	AppBar,
 	Footer,
+	HeroEnter,
 	Page,
 	PhoneFrame,
 	PlanComparison,
@@ -70,13 +72,26 @@ export function AcreagePage() {
 						<StoreButton app={app} theme={corn} className="w-full lg:w-auto" />
 					}
 				>
-					<AppBar app={app} />
-					<h1 className="mt-3 max-w-[12em] text-balance font-app-display text-[clamp(2.375rem,1.55rem+3.6vw,4.375rem)] leading-[1.02] font-bold tracking-[-0.02em] sm:mt-6">
-						{app.intent}
-					</h1>
-					<p className="mt-3 max-w-[31rem] text-pretty text-app-body text-app-muted sm:text-app-lead lg:mt-6">
-						{app.answer}
-					</p>
+					<HeroEnter>
+						<div
+							className="app-hero-item"
+							style={{ "--i": 0 } as CSSProperties}
+						>
+							<AppBar app={app} />
+						</div>
+						<h1
+							className="app-hero-item mt-3 max-w-[12em] text-balance font-app-display text-[clamp(2.375rem,1.55rem+3.6vw,4.375rem)] leading-[1.02] font-bold tracking-[-0.02em] sm:mt-6"
+							style={{ "--i": 1 } as CSSProperties}
+						>
+							{app.intent}
+						</h1>
+						<p
+							className="app-hero-item mt-3 max-w-[31rem] text-pretty text-app-body text-app-muted sm:text-app-lead lg:mt-6"
+							style={{ "--i": 2 } as CSSProperties}
+						>
+							{app.answer}
+						</p>
+					</HeroEnter>
 				</FieldDemo>
 
 				{/* 3. How it works: three corners on one boundary line. */}

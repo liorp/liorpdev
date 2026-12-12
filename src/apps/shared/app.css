@@ -285,6 +285,194 @@
 	initial-value: 0;
 }
 
+/* ---------- Shared micro-motion (reveal, hero enter, hover/press, crossfade) ---------- */
+:root {
+	--app-motion-ease: cubic-bezier(0.16, 1, 0.3, 1);
+	--app-motion-fast: 160ms;
+	--app-motion: 280ms;
+	--app-motion-slow: 360ms;
+}
+
+/* Scroll reveal: visible by default; JS adds data-pending then data-in. */
+.app-reveal[data-pending] {
+	opacity: 0;
+	transform: translateY(0.75rem);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.app-reveal[data-in] {
+		opacity: 1;
+		transform: none;
+		transition:
+			opacity var(--app-motion) var(--app-motion-ease) var(--reveal-delay, 0ms),
+			transform var(--app-motion) var(--app-motion-ease)
+			var(--reveal-delay, 0ms);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.app-reveal[data-pending] {
+		transform: none;
+	}
+	.app-reveal[data-in] {
+		opacity: 1;
+		transition: opacity var(--app-motion-fast) ease;
+	}
+}
+
+/* Hero stagger: children with .app-hero-item and --i. */
+.app-hero-enter[data-pending] .app-hero-item {
+	opacity: 0;
+	transform: translateY(0.6rem);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.app-hero-enter[data-in] .app-hero-item {
+		opacity: 1;
+		transform: none;
+		transition:
+			opacity var(--app-motion-slow) var(--app-motion-ease)
+			calc(var(--i, 0) * 70ms),
+			transform var(--app-motion-slow) var(--app-motion-ease)
+			calc(var(--i, 0) * 70ms);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.app-hero-enter[data-pending] .app-hero-item {
+		transform: none;
+	}
+	.app-hero-enter[data-in] .app-hero-item {
+		opacity: 1;
+		transition: opacity var(--app-motion-fast) ease;
+	}
+}
+
+/* Store / accent buttons: hover lift on a child surface, press scale. */
+.app-btn-motion {
+	transition:
+		transform var(--app-motion-fast) var(--app-motion-ease),
+		filter var(--app-motion-fast) ease,
+		background-color var(--app-motion-fast) ease,
+		box-shadow var(--app-motion-fast) ease;
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+	.app-btn-motion:hover {
+		filter: brightness(1.06);
+	}
+	.app-btn-motion:active {
+		transform: scale(0.98);
+		transition-duration: 90ms;
+	}
+}
+
+/* Price rows and feature cards: quiet hover, no layout shift. */
+.app-row-motion {
+	transition: background-color var(--app-motion-fast) ease;
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+	.app-row-motion:hover {
+		background-color: color-mix(in srgb, var(--app-surface) 70%, transparent);
+	}
+}
+
+.app-card-motion .app-card-surface {
+	transition:
+		transform var(--app-motion) var(--app-motion-ease),
+		box-shadow var(--app-motion) ease;
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+	.app-card-motion:hover .app-card-surface {
+		transform: translateY(-2px);
+	}
+}
+
+/* FAQ open marker already animates; smooth summary press. */
+.app-faq summary {
+	transition: color var(--app-motion-fast) ease;
+}
+
+/* Crossfade stack: panes marked with data-pane; active matches parent data-active. */
+.app-crossfade {
+	display: grid;
+}
+.app-crossfade > [data-pane] {
+	grid-area: 1 / 1;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity var(--crossfade-ms, var(--app-motion))
+		var(--app-motion-ease);
+}
+.app-crossfade > [data-pane].is-active {
+	opacity: 1;
+	pointer-events: auto;
+}
+
+.app-crossfade[data-reduced] > [data-pane] {
+	transition: none;
+}
+
+/* Text value swap (results, category labels). */
+.app-ease-text {
+	display: inline-grid;
+	vertical-align: baseline;
+}
+.app-ease-text > * {
+	grid-area: 1 / 1;
+}
+.app-ease-text-leave {
+	opacity: 0;
+	transition: opacity var(--app-motion) var(--app-motion-ease);
+}
+.app-ease-text-enter {
+	opacity: 1;
+	animation: app-ease-in var(--app-motion) var(--app-motion-ease);
+}
+@keyframes app-ease-in {
+	from {
+		opacity: 0;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.app-ease-text-enter {
+		animation: none;
+	}
+	.app-ease-text-leave {
+		transition: none;
+	}
+	.app-btn-motion,
+	.app-card-motion .app-card-surface,
+	.app-row-motion {
+		transition: none;
+	}
+}
+
+/* Steps crossfade layout: one phone, step list selects the shot. */
+.app-steps-crossfade {
+	display: grid;
+	gap: var(--spacing-app-stack);
+}
+@media (min-width: 48rem) {
+	.app-steps-crossfade {
+		grid-template-columns: minmax(0, 1fr) minmax(12rem, 18rem);
+		align-items: center;
+		gap: var(--spacing-app-gap);
+	}
+}
+.app-steps-crossfade [data-step] {
+	transition: color var(--app-motion-fast) ease;
+}
+.app-steps-crossfade [data-step][aria-current="step"] {
+	color: var(--app-text);
+}
+.app-steps-crossfade [data-step]:not([aria-current="step"]) {
+	color: var(--app-muted);
+}
+
 @media (prefers-reduced-motion: no-preference) {
 	.sale-snow {
 		position: relative;

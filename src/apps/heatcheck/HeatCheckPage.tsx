@@ -7,6 +7,7 @@ import {
 	PhoneFrame,
 	PlanComparison,
 	PriceTable,
+	Reveal,
 	Section,
 	StoreButton,
 	Support,
@@ -143,30 +144,32 @@ export function HeatCheckPage() {
 				<Section theme={theme} title="How it works" className="pb-0">
 					<ol className="grid gap-x-app-gap gap-y-app-stack md:grid-cols-3">
 						{steps.map((step, i) => (
-							<li key={step.title} className="flex flex-col">
-								<div className="flex-1 pb-8">
-									<p
-										aria-hidden="true"
-										className="grid size-10 place-items-center rounded-full bg-app-accent font-app-display text-app-body font-bold text-app-on-accent"
-									>
-										{i + 1}
-									</p>
-									<h3 className="mt-5 font-app-display text-app-heading font-bold">
-										<span className="sr-only">Step {i + 1}: </span>
-										{step.title}
-									</h3>
-									<p className="mt-2 max-w-[26rem] text-app-body text-app-muted">
-										{step.body}
-									</p>
-								</div>
-								<div className="max-h-[24rem] overflow-hidden rounded-t-app-lg bg-app-surface px-6 pt-8 md:max-h-[27rem] lg:px-8 lg:pt-10">
-									<PhoneFrame
-										shot={step.shot}
-										alt={step.alt}
-										theme={theme}
-										className="mx-auto max-w-[16.5rem] lg:max-w-[18rem]"
-									/>
-								</div>
+							<li key={step.title}>
+								<Reveal delay={i * 70} className="flex flex-col">
+									<div className="flex-1 pb-8">
+										<p
+											aria-hidden="true"
+											className="grid size-10 place-items-center rounded-full bg-app-accent font-app-display text-app-body font-bold text-app-on-accent"
+										>
+											{i + 1}
+										</p>
+										<h3 className="mt-5 font-app-display text-app-heading font-bold">
+											<span className="sr-only">Step {i + 1}: </span>
+											{step.title}
+										</h3>
+										<p className="mt-2 max-w-[26rem] text-app-body text-app-muted">
+											{step.body}
+										</p>
+									</div>
+									<div className="max-h-[24rem] overflow-hidden rounded-t-app-lg bg-app-surface px-6 pt-8 md:max-h-[27rem] lg:px-8 lg:pt-10">
+										<PhoneFrame
+											shot={step.shot}
+											alt={step.alt}
+											theme={theme}
+											className="mx-auto max-w-[16.5rem] lg:max-w-[18rem]"
+										/>
+									</div>
+								</Reveal>
 							</li>
 						))}
 					</ol>

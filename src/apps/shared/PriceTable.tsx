@@ -90,7 +90,7 @@ export function PriceTable({
 						<div
 							key={row.id}
 							className={cn(
-								"relative border-t border-app-line pt-4 max-sm:grid max-sm:grid-cols-[1fr_auto] max-sm:items-baseline max-sm:gap-x-2",
+								"app-row-motion relative border-t border-app-line pt-4 max-sm:grid max-sm:grid-cols-[1fr_auto] max-sm:items-baseline max-sm:gap-x-2",
 								row.hero && "border-app-accent",
 								row.sale && "max-sm:mt-2 max-sm:pt-5",
 							)}
@@ -126,7 +126,7 @@ export function PriceTable({
 						{rows.map((row) => (
 							<div
 								key={row.id}
-								className="relative grid grid-cols-[1fr_auto] gap-x-6 gap-y-1 py-5"
+								className="app-row-motion relative grid grid-cols-[1fr_auto] gap-x-6 gap-y-1 py-5"
 							>
 								<dt className="font-app-display text-app-body font-semibold">
 									{row.label}

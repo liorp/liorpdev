@@ -8,6 +8,7 @@ import {
 	PhoneFrame,
 	PlanComparison,
 	PriceTable,
+	Reveal,
 	Section,
 	StoreButton,
 	Support,
@@ -102,6 +103,7 @@ export function CashoutPage() {
 				<Sheet className="mt-2 lg:mt-4">
 					<Section
 						theme={paper}
+						reveal={false}
 						className="overflow-x-clip pt-[clamp(2rem,1rem+3vw,3.5rem)] pb-[clamp(2.5rem,1rem+4vw,3.5rem)]"
 					>
 						<div className="grid items-center gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
@@ -158,28 +160,29 @@ export function CashoutPage() {
 						{steps.map((step, i) => (
 							<li
 								key={step.title}
-								className={cn(
-									"grid grid-cols-[minmax(0,9.5rem)_minmax(0,1fr)] items-center gap-5 md:flex md:flex-col md:items-start md:gap-7",
-									i === 1 && "md:pt-12",
-									i === 2 && "md:pt-24",
-								)}
+								className={cn(i === 1 && "md:pt-12", i === 2 && "md:pt-24")}
 							>
-								<PhoneFrame
-									shot={step.shot}
-									alt={step.alt}
-									theme={felt}
-									bezel="#06150e"
-									className="md:max-w-[17rem]"
-								/>
-								<div>
-									<h3 className="font-app-display text-app-heading font-semibold">
-										<span className="text-app-accent">{i + 1}.</span>{" "}
-										{step.title}
-									</h3>
-									<p className="mt-2 max-w-[36ch] text-pretty text-app-body text-app-muted">
-										{step.body}
-									</p>
-								</div>
+								<Reveal
+									delay={i * 70}
+									className="grid grid-cols-[minmax(0,9.5rem)_minmax(0,1fr)] items-center gap-5 md:flex md:flex-col md:items-start md:gap-7"
+								>
+									<PhoneFrame
+										shot={step.shot}
+										alt={step.alt}
+										theme={felt}
+										bezel="#06150e"
+										className="md:max-w-[17rem]"
+									/>
+									<div>
+										<h3 className="font-app-display text-app-heading font-semibold">
+											<span className="text-app-accent">{i + 1}.</span>{" "}
+											{step.title}
+										</h3>
+										<p className="mt-2 max-w-[36ch] text-pretty text-app-body text-app-muted">
+											{step.body}
+										</p>
+									</div>
+								</Reveal>
 							</li>
 						))}
 					</ol>

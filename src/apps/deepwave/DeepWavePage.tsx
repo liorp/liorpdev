@@ -1,8 +1,11 @@
+import { useState } from "react";
 import {
+	Crossfade,
 	Footer,
 	Page,
 	PlanComparison,
 	PriceTable,
+	Reveal,
 	Section,
 	Support,
 	TopBar,
@@ -11,6 +14,48 @@ import { Hero } from "./Hero";
 import { Night } from "./Night";
 import { NightMessages } from "./NightMessages";
 import { app, theme } from "./theme";
+
+function GalleryCrossfade({ shots }: { shots: readonly string[][] }) {
+	const [active, setActive] = useState(0);
+	return (
+		<div className="sm:max-w-xs">
+			<Crossfade activeKey={String(active)}>
+				{shots.map(([file, alt], i) => (
+					<a
+						key={file}
+						data-pane={String(i)}
+						href={`/deepwave/${file}.webp`}
+						className="rounded-[12%/5.5%] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-app-accent"
+					>
+						<img
+							src={`/deepwave/${file}.webp`}
+							width={552}
+							height={1200}
+							alt={alt}
+							loading="lazy"
+							className="w-full rounded-[12%/5.5%] border border-app-line shadow-xl"
+						/>
+					</a>
+				))}
+			</Crossfade>
+			<div className="mt-4 flex gap-2">
+				{shots.map(([file], i) => (
+					<button
+						key={file}
+						type="button"
+						aria-label={`Show screenshot ${i + 1}`}
+						aria-pressed={i === active}
+						className="app-btn-motion size-2.5 rounded-full bg-app-line aria-pressed:bg-app-accent"
+						onClick={() => setActive(i)}
+						onMouseEnter={() => {
+							if (matchMedia("(hover: hover)").matches) setActive(i);
+						}}
+					/>
+				))}
+			</div>
+		</div>
+	);
+}
 
 const features = [
 	{ label: "Every night and your sleep score", free: true },
@@ -61,43 +106,39 @@ export function DeepWavePage() {
 				<Night />
 				<NightMessages />
 				<ol className="mx-auto max-w-app px-app-gutter">
-					{gallery.map(({ title, body, shots }) => (
-						<li
-							key={title}
-							className="grid items-center gap-8 border-t border-app-line py-14 md:grid-cols-2 md:gap-16 md:py-20 md:even:[&>div:first-child]:order-last"
-						>
-							<div className="max-w-md">
-								<h2 className="font-app-display text-balance text-app-title font-medium">
-									{title}
-								</h2>
-								<p className="mt-4 text-pretty text-app-lead text-app-muted">
-									{body}
-								</p>
-							</div>
-							<div
-								className={
-									shots.length === 1
-										? "sm:max-w-xs"
-										: "grid grid-cols-2 items-start gap-4 sm:max-w-lg sm:gap-6"
-								}
+					{gallery.map(({ title, body, shots }, index) => (
+						<li key={title} className="border-t border-app-line py-14 md:py-20">
+							<Reveal
+								className={`grid items-center gap-8 md:grid-cols-2 md:gap-16 ${
+									index % 2 === 1 ? "md:[&>div:first-child]:order-last" : ""
+								}`}
 							>
-								{shots.map(([file, alt]) => (
+								<div className="max-w-md">
+									<h2 className="font-app-display text-balance text-app-title font-medium">
+										{title}
+									</h2>
+									<p className="mt-4 text-pretty text-app-lead text-app-muted">
+										{body}
+									</p>
+								</div>
+								{shots.length === 1 ? (
 									<a
-										key={file}
-										href={`/deepwave/${file}.webp`}
-										className="rounded-[12%/5.5%] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-app-accent even:mt-8"
+										href={`/deepwave/${shots[0][0]}.webp`}
+										className="rounded-[12%/5.5%] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-app-accent sm:max-w-xs"
 									>
 										<img
-											src={`/deepwave/${file}.webp`}
+											src={`/deepwave/${shots[0][0]}.webp`}
 											width={552}
 											height={1200}
-											alt={alt}
+											alt={shots[0][1]}
 											loading="lazy"
 											className="w-full rounded-[12%/5.5%] border border-app-line shadow-xl"
 										/>
 									</a>
-								))}
-							</div>
+								) : (
+									<GalleryCrossfade shots={shots} />
+								)}
+							</Reveal>
 						</li>
 					))}
 				</ol>

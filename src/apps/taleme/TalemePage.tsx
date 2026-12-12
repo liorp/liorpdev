@@ -5,6 +5,7 @@ import {
 	Page,
 	PriceTable,
 	plain,
+	Reveal,
 	Section,
 	StoreButton,
 	Support,
@@ -196,18 +197,22 @@ export function TalemePage() {
 								className="tm-step"
 								style={{ "--i": i } as CSSProperties}
 							>
-								<ShotFrame shot={step.shot} tilt={step.tilt} cut="phone" />
-								<div className="tm-step-copy">
-									<span className="tm-token" aria-hidden="true">
-										{i + 1}
-									</span>
-									<div>
-										<h3 className="font-app-display text-app-heading">
-											{step.title}
-										</h3>
-										<p className="text-app-body text-app-muted">{step.body}</p>
+								<Reveal delay={i * 80}>
+									<ShotFrame shot={step.shot} tilt={step.tilt} cut="phone" />
+									<div className="tm-step-copy">
+										<span className="tm-token" aria-hidden="true">
+											{i + 1}
+										</span>
+										<div>
+											<h3 className="font-app-display text-app-heading">
+												{step.title}
+											</h3>
+											<p className="text-app-body text-app-muted">
+												{step.body}
+											</p>
+										</div>
 									</div>
-								</div>
+								</Reveal>
 							</li>
 						))}
 					</ol>
