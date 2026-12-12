@@ -425,7 +425,7 @@ HeatCheck works in the United States and its territories where the National Weat
 When you are offline or the weather service is down, HeatCheck shows the last forecast it downloaded. It also shows when it was downloaded.
 
 **What does HeatCheck Pro add, and what does it cost?**
-Subscribe to Pro Monthly or Pro Yearly. Pro adds saved places for every field, the practice log with PDF and CSV export, and forecast alerts. Pro Yearly costs $6.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $2.99 a month. Remove Ads costs $2.99 once and removes ads only.
+Subscribe to Pro Monthly or Pro Yearly. Pro adds saved places for every field, the practice log with PDF and CSV export, and forecast alerts. Pro Yearly costs $9.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $2.99 a month. Remove Ads costs $2.99 once and removes ads only.
 
 **How do I cancel a subscription?**
 Subscriptions renew automatically unless you cancel at least 24 hours before the period ends. Manage or cancel them in your Apple Account settings.
@@ -538,7 +538,7 @@ Record films you with the front camera while the script scrolls. Videos save to 
 Script tools in the editor: Tighten shortens a script and keeps its meaning. Split into lines breaks it into short lines and keeps every word. They run on your iPhone with Apple Intelligence, and your script is not sent anywhere. You see the result before it replaces your script.
 
 **How much does Cuecard Pro cost?**
-Pro Yearly costs $9.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $3.99 a month. Remove Ads costs $3.99 once and removes ads only. Free users can watch a short ad to use voice follow or a script tool once.
+Pro Yearly costs $14.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $3.99 a month. Remove Ads costs $3.99 once and removes ads only. Free users can watch a short ad to use voice follow or a script tool once.
 
 **What does Remove Ads include?**
 Remove Ads is a one-time purchase that removes ads only.
@@ -650,7 +650,7 @@ Area is computed on the WGS84 ellipsoid. The calculation is within 0.01% at any 
 Measuring, units, search and 3 saved measurements are free. The free version shows a banner on the Saved list. It sometimes shows an ad after you save or share. Ads never appear while you measure. Acreage Pro adds walk mode, unlimited saves with notes, picture, KML and GeoJSON export, and side lengths. It removes ads. Remove Ads is a one-time purchase. It removes ads only. On the Pro screen you can watch a short ad to walk one boundary or share one export.
 
 **How do I buy Pro or cancel a subscription?**
-Pro Yearly costs $6.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $4.99 a month. Remove Ads costs $2.99 once and removes ads only. Subscriptions renew automatically. Cancel in Settings › Apple Account › Subscriptions at least 24 hours before the period ends. Terms of Use · Privacy Policy
+Pro Yearly costs $9.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $4.99 a month. Remove Ads costs $2.99 once and removes ads only. Subscriptions renew automatically. Cancel in Settings › Apple Account › Subscriptions at least 24 hours before the period ends. Terms of Use · Privacy Policy
 
 **How do I restore my purchases?**
 On a new or reset iPhone, tap Restore Purchases in Settings. Use the same Apple Account.

@@ -67,11 +67,7 @@ export function AcreagePage() {
 				{/* 2. Hero: the land, the headline on the corn, and the readout. */}
 				<FieldDemo
 					cta={
-						<StoreButton
-							app={app}
-							theme={corn}
-							className="w-full bg-app-bg lg:w-auto lg:bg-app-bg/70"
-						/>
+						<StoreButton app={app} theme={corn} className="w-full lg:w-auto" />
 					}
 				>
 					<h1 className="max-w-[12em] text-balance font-app-display text-[clamp(2.375rem,1.55rem+3.6vw,4.375rem)] leading-[1.02] font-bold tracking-[-0.02em]">
