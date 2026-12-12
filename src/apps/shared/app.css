@@ -198,37 +198,39 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-	.sale-snow circle {
-		animation: sale-fall 3s linear infinite -1s;
+	.sale-snow {
+		position: relative;
+		isolation: isolate;
+		overflow: clip;
 	}
 
-	.sale-snow circle:nth-child(even) {
-		animation-duration: 4.5s;
-		animation-delay: -3s;
+	.sale-snow::before,
+	.sale-snow::after {
+		content: "";
+		position: absolute;
+		inset: -240px -32px 0;
+		z-index: -1;
+		pointer-events: none;
+		background: currentColor;
+		mask: url("./snow.svg") repeat;
+		opacity: 0.26;
+		animation: sale-fall 10s linear infinite;
 	}
 
-	.sale-snow circle:nth-child(3) {
-		animation-delay: -2.5s;
-	}
-
-	.sale-snow circle:last-child {
-		animation-delay: -0.5s;
+	.sale-snow::after {
+		mask-position: 125px 45px;
+		mask-size: 180px 120px;
+		opacity: 0.17;
+		animation-duration: 16s;
+		animation-delay: -6s;
 	}
 
 	@keyframes sale-fall {
-		0%,
-		100% {
-			opacity: 0;
-		}
-		25%,
-		75% {
-			opacity: 0.65;
-		}
 		50% {
-			transform: translate(3px, 16px);
+			transform: translate(24px, 120px);
 		}
 		100% {
-			transform: translate(-2px, 32px);
+			transform: translateY(240px);
 		}
 	}
 }

@@ -29,21 +29,14 @@ function PriceAmount({ row }: { row: PriceRow }) {
 function SaleLabel({ row }: { row: PriceRow }) {
 	return (
 		row.sale && (
-			<dd className="col-span-full mt-2 flex items-center gap-2 text-app-small font-semibold">
-				<span className="max-w-full shrink-0">{row.sale.message}</span>
+			<dd className="col-span-full mt-2 text-app-small font-semibold">
+				{row.sale.label} {row.sale.until}
 				<svg
 					aria-hidden="true"
-					className="pointer-events-none -my-2 w-16 min-w-0"
-					viewBox="0 0 64 32"
+					className="pointer-events-none absolute -right-1 -top-5 w-9 rotate-12"
+					viewBox="15 -3 36 32"
 				>
-					<g className="sale-snow motion-reduce:hidden" fill="currentColor">
-						<circle cx="5" r="1.5" />
-						<circle cx="14" r="1" />
-						<circle cx="51" r="1.5" />
-						<circle cx="58" r="1" />
-					</g>
 					<g
-						transform="rotate(12 32 16)"
 						fill="#fffaf0"
 						stroke="#171721"
 						strokeWidth="1.5"
@@ -51,16 +44,16 @@ function SaleLabel({ row }: { row: PriceRow }) {
 					>
 						<path
 							fill="var(--app-accent)"
-							d="M19 22Q23 2 35 3Q44 3 46 14L38 10L41 22Z"
+							d="M19 22Q22 -2 35 -2Q45 -2 46 12L38 8L42 22Z"
 						/>
 						<path
 							fill="#171721"
 							opacity=".22"
 							stroke="none"
-							d="M32 21L38 10L41 22Z"
+							d="M32 21L38 8L42 22Z"
 						/>
 						<rect x="16" y="19" width="28" height="8" rx="4" />
-						<circle cx="46" cy="14" r="4.5" />
+						<circle cx="46" cy="12" r="4.25" />
 					</g>
 				</svg>
 			</dd>
@@ -87,7 +80,7 @@ export function PriceTable({
 			theme={theme}
 			title={title}
 			intro={intro}
-			className={className}
+			className={cn(className, rows.some((row) => row.sale) && "sale-snow")}
 		>
 			{hasPro(app) ? (
 				<dl className="grid gap-5 sm:grid-cols-2 sm:gap-8 lg:grid-cols-[1fr_1fr_1fr_1.35fr]">
@@ -95,8 +88,9 @@ export function PriceTable({
 						<div
 							key={row.id}
 							className={cn(
-								"border-t border-app-line pt-4 max-sm:grid max-sm:grid-cols-[1fr_auto] max-sm:items-baseline max-sm:gap-x-2",
+								"relative border-t border-app-line pt-4 max-sm:grid max-sm:grid-cols-[1fr_auto] max-sm:items-baseline max-sm:gap-x-2",
 								row.hero && "border-app-accent",
+								row.sale && "max-sm:mt-2 max-sm:pt-5",
 							)}
 						>
 							<dt
@@ -130,7 +124,7 @@ export function PriceTable({
 						{rows.map((row) => (
 							<div
 								key={row.id}
-								className="grid grid-cols-[1fr_auto] gap-x-6 gap-y-1 py-5"
+								className="relative grid grid-cols-[1fr_auto] gap-x-6 gap-y-1 py-5"
 							>
 								<dt className="font-app-display text-app-body font-semibold">
 									{row.label}
