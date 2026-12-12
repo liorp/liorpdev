@@ -285,9 +285,14 @@
 	opacity: 0.4;
 }
 
+/* Both tables share one row height, so their rows sit on the same lines. */
+.hc-page {
+	--hc-row-h: 4rem;
+}
+
 .hc-option {
 	display: grid;
-	min-height: 3.25rem;
+	height: var(--hc-row-h);
 	grid-template-columns: 1.375rem minmax(7.5rem, 9.5rem) minmax(0, 1fr);
 	align-items: center;
 	gap: 0.875rem;
@@ -329,11 +334,27 @@
 .hc-row {
 	display: grid;
 	width: 100%;
-	min-height: 3.25rem;
-	grid-template-columns: 1.375rem minmax(0, 1fr) auto minmax(4.5rem, auto);
+	height: 100%;
+	grid-column: 1 / -1;
+	grid-template-columns: subgrid;
 	align-items: center;
 	gap: 0.875rem;
 	text-align: left;
+}
+
+/* Rows share the list's columns, so ranges and actions line up across rows. */
+.hc-rows {
+	display: grid;
+	grid-template-columns: 1.375rem minmax(0, 1fr) auto auto;
+	column-gap: 0.875rem;
+}
+
+.hc-rows > li {
+	/* Border-box height, borders included, like .hc-option. */
+	height: var(--hc-row-h);
+	display: grid;
+	grid-column: 1 / -1;
+	grid-template-columns: subgrid;
 }
 
 .hc-row-button {
