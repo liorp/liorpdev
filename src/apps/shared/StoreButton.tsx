@@ -35,6 +35,24 @@ export function StoreButton({
 			? "min-h-11 px-4 text-app-label"
 			: "min-h-13 px-7 text-app-body",
 	);
+	const label =
+		size === "sm" ? (
+			<>
+				<span className="sm:hidden">App Store</span>
+				<span className="hidden sm:inline">Download on the App Store</span>
+			</>
+		) : (
+			"Download on the App Store"
+		);
+	const pending =
+		size === "sm" ? (
+			<>
+				<span className="sm:hidden">Coming soon</span>
+				<span className="hidden sm:inline">Coming to the App Store</span>
+			</>
+		) : (
+			"Coming to the App Store"
+		);
 	const storeUrl = app.storeUrl;
 	if (!storeUrl)
 		return (
@@ -44,7 +62,7 @@ export function StoreButton({
 					cn(shape, "border border-app-line text-app-muted", className),
 				)}
 			>
-				Coming to the App Store
+				{pending}
 			</span>
 		);
 	return (
@@ -64,7 +82,7 @@ export function StoreButton({
 				),
 			)}
 		>
-			Download on the App Store
+			{label}
 		</a>
 	);
 }
