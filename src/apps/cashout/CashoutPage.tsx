@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import {
 	Footer,
+	heroShot,
 	Page,
 	PhoneFrame,
 	PlanComparison,
@@ -19,6 +20,11 @@ import { app, felt, paper } from "./theme";
 
 // public/cashout/s1.jpg to s4.jpg: shifts and totals, the Log Shift sheet, calendar, Insights.
 const [totalsShot, logShot, calendarShot, insightsShot] = app.screenshots;
+const totalsAlt =
+	"The Shifts screen for the week of Dec 6 to Dec 12, 2026: earned $538.70, $21.55 per hour, 25 hours, tips kept $445.00";
+// public/cashout/hero.webp is the current store screenshot 01-week.png.
+const heroAlt =
+	"Cashout's Shifts screen for the week of Dec 6 to Dec 12, 2026: earned $718.29, $22.45 per hour, 32 hours, tips kept $608.00";
 
 // How it works. The wording is the store listing's and the app's support text.
 const steps = [
@@ -32,7 +38,7 @@ const steps = [
 		title: "See your totals",
 		body: "Check wages and tips by week, month or year. Your hourly rate includes both.",
 		shot: totalsShot,
-		alt: "The Shifts screen for the week of Dec 6 to Dec 12: earned $487.58, $18.40 per hour, 26.5 hours, tips kept $389.00",
+		alt: totalsAlt,
 	},
 	{
 		title: "Look back by day",
@@ -91,34 +97,70 @@ export function CashoutPage() {
 			<TopBar app={app} theme={felt} />
 
 			<main id="main">
-				{/* 2. Hero: the check you fill in. */}
+				{/* 2. Hero: the app on the check paper, with the gold coin from its icon behind the phone. */}
 				<Sheet className="mt-2 lg:mt-4">
 					<Section
 						theme={paper}
-						className="pt-[clamp(2rem,1rem+3vw,3.25rem)] pb-[clamp(1.25rem,0.5rem+3vw,3rem)]"
+						className="overflow-x-clip pt-[clamp(2rem,1rem+3vw,3.5rem)] pb-[clamp(2.5rem,1rem+4vw,3.5rem)]"
 					>
-						<div className="grid gap-x-12 gap-y-5 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-end">
-							<h1
-								className={cn(
-									"text-balance font-app-display text-app-hero font-bold",
-									ink,
-								)}
-							>
-								{app.intent}
-							</h1>
+						<div className="grid items-center gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
 							<div>
-								<p className="max-w-app-text text-pretty text-app-lead text-app-muted">
+								<p className="hidden items-center gap-3 font-semibold text-app-body sm:flex">
+									{app.icon && (
+										<img
+											src={app.icon}
+											width={40}
+											height={40}
+											alt=""
+											className="size-10 rounded-[22%]"
+										/>
+									)}
+									<span className={ink}>Cashout for iPhone</span>
+								</p>
+								<h1
+									className={cn(
+										"text-balance font-app-display text-app-hero font-bold sm:mt-6",
+										ink,
+									)}
+								>
+									{app.intent}
+								</h1>
+								<p className="mt-5 max-w-app-text text-pretty text-app-lead text-app-muted">
 									{app.answer}
 								</p>
-								<StoreButton app={app} theme={paper} className="mt-5" />
+								<StoreButton app={app} theme={paper} className="mt-7" />
+							</div>
+							<div className="tl-feed relative isolate mx-auto w-full max-w-[15.5rem] sm:max-w-[17rem] lg:mr-12 lg:max-w-[18.5rem]">
+								<div aria-hidden="true" className="tl-coin" />
+								<PhoneFrame
+									shot={heroShot(app)}
+									alt={heroAlt}
+									theme={paper}
+									priority
+									island
+									bezel="#06150e"
+									className="tl-phone max-w-none"
+								/>
 							</div>
 						</div>
-						<ShiftCheck className="tl-feed mt-[clamp(1.75rem,1rem+2.5vw,2.5rem)]" />
-						<p className="mt-5 text-pretty text-app-small text-app-muted">
-							Cashout does not give tax advice.
-						</p>
 					</Section>
 				</Sheet>
+
+				{/* The check you fill in, below the fold. */}
+				<Section
+					theme={felt}
+					title="Work out one shift"
+					intro="Type your hours, wage and tips. The check shows what the shift paid per hour."
+				>
+					<Sheet className="w-full">
+						<div className="bg-app-bg px-[clamp(1rem,0.25rem+3vw,2.5rem)] py-[clamp(1rem,0.25rem+3vw,2.5rem)] text-app-text">
+							<ShiftCheck />
+							<p className="mt-5 text-pretty text-app-small text-app-muted">
+								Cashout does not give tax advice.
+							</p>
+						</div>
+					</Sheet>
+				</Section>
 
 				{/* 3. How it works: the phones lie on the counter. */}
 				<Section id="how" theme={felt} title="How it works">

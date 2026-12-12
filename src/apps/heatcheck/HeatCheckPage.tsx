@@ -1,24 +1,21 @@
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import {
 	Footer,
+	heroShot,
 	Page,
 	PhoneFrame,
 	PlanComparison,
 	PriceTable,
 	Section,
+	StoreButton,
 	Support,
 	TopBar,
 } from "../shared";
 import { ToolSection } from "../shared/ToolSection";
-import { Hero } from "./Hero";
+import { BandStrip, Dial } from "./Dial";
 import ToolControls from "./ToolControls";
-import {
-	classify,
-	type GuidelineTableID,
-	severityFill,
-	tableById,
-} from "./tables";
-import { app, categoryTheme, theme } from "./theme";
+import { type GuidelineTableID, tableById } from "./tables";
+import { app, theme } from "./theme";
 
 // public/heatcheck/s1.jpg to s4.jpg: this hour, the next 24 hours, the practice log, the table picker.
 const [nowShot, hourlyShot, logShot, tableShot] = app.screenshots;
@@ -93,45 +90,63 @@ export function HeatCheckPage() {
 	);
 	const [tenths, setTenths] = useState(intro ? intro.from : startTenths);
 	const table = tableById(tableId);
-	const severity = classify(table, tenths / 10).severity;
-
-	// The top bar and the browser chrome wear the category colour while the hero is under them.
-	const heroRef = useRef<HTMLElement>(null);
-	const [overHero, setOverHero] = useState(true);
-	useEffect(() => {
-		const hero = heroRef.current;
-		if (!hero) return;
-		const observer = new IntersectionObserver(
-			([entry]) => setOverHero(entry.isIntersecting),
-			{ rootMargin: "-64px 0px 0px 0px" },
-		);
-		observer.observe(hero);
-		return () => observer.disconnect();
-	}, []);
-	useEffect(() => {
-		document
-			.querySelector('meta[name="theme-color"]')
-			?.setAttribute(
-				"content",
-				overHero ? severityFill[severity] : theme.palette.bg,
-			);
-	}, [overHero, severity]);
 
 	return (
 		<Page theme={theme} className="hc-page">
-			<TopBar
-				app={app}
-				theme={overHero ? categoryTheme(severity) : theme}
-				className="bg-app-bg transition-colors duration-300 motion-reduce:transition-none"
-			/>
+			<TopBar app={app} theme={theme} className="bg-app-bg" />
 
 			<main id="main">
-				<Hero
+				{/* The app on the field, over the KSI Category 3 bands the screenshot reads from. */}
+				<section className="relative isolate overflow-x-clip">
+					<div
+						aria-hidden="true"
+						className="hc-stripes absolute inset-x-app-gutter inset-y-0 -z-10"
+					/>
+					<div className="mx-auto grid max-w-app items-center gap-x-app-gap gap-y-10 px-app-gutter pt-[clamp(2rem,1rem+3vw,3.5rem)] pb-[clamp(3rem,1.5rem+4vw,4.5rem)] lg:grid-cols-12">
+						<div className="lg:col-span-7">
+							<p className="hidden items-center gap-3 font-semibold text-app-body sm:flex">
+								{app.icon && (
+									<img
+										src={app.icon}
+										width={40}
+										height={40}
+										alt=""
+										className="size-10 rounded-[22%]"
+									/>
+								)}
+								HeatCheck for iPhone
+							</p>
+							<h1 className="hc-hero-h1 max-w-[16ch] text-balance font-app-display font-extrabold sm:mt-6">
+								{app.intent}
+							</h1>
+							<p className="mt-5 max-w-[34rem] text-pretty text-app-lead text-app-muted">
+								{app.answer}
+							</p>
+							<StoreButton app={app} theme={theme} className="mt-7" />
+						</div>
+						<div className="relative mx-auto w-full max-w-[15.5rem] sm:max-w-[17rem] lg:col-span-5 lg:max-w-[18.5rem]">
+							<div aria-hidden="true" className="hc-hero-glow absolute -z-10" />
+							<PhoneFrame
+								shot={heroShot(app)}
+								alt="HeatCheck at Lakeside High practice field: WBGT this hour 91°F, Red, KSI Cat 3, with the table’s guidance and the next 24 hours"
+								theme={theme}
+								priority
+								island
+								className="hc-hero-phone max-w-none"
+							/>
+						</div>
+					</div>
+					<BandStrip
+						table={tableById("ksiCategory3")}
+						className="hc-hero-bands absolute inset-x-0 bottom-0 h-2.5"
+					/>
+				</section>
+
+				<Dial
 					table={table}
 					tenths={tenths}
 					onTable={setTableId}
 					onTenths={setTenths}
-					heroRef={heroRef}
 					intro={intro}
 				/>
 
