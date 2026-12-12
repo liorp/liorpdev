@@ -1,33 +1,58 @@
-import { Footer, Page, priceRows, RichText, Section, TopBar } from "../shared";
+import {
+	Footer,
+	Page,
+	PlanComparison,
+	PriceTable,
+	Section,
+	Support,
+	TopBar,
+} from "../shared";
 import { Hero } from "./Hero";
 import { Night } from "./Night";
 import { app, theme } from "./theme";
 
 const features = [
-	["Deep sleep", "Beside your usual.", "Free"],
-	[
-		"Sleep score",
-		"Sleep rhythm.",
-		"Free",
-		"Phillips 2017",
-		"10.1038/s41598-017-03171-4",
-	],
-	[
-		"Sleep age",
-		"Age from awake time.",
-		"Pro",
-		"Boulos 2019",
-		"10.1016/S2213-2600(19)30057-8",
-	],
-	[
-		"Night messages",
-		"Words during deep sleep or REM.",
-		"Pro",
-		"Hu 2020",
-		"10.1037/bul0000223",
-	],
-	["Sounds", "Noise with timer.", "Free"],
-	["Experiments", "Randomized night comparisons.", "Pro"],
+	{ label: "Every night and your sleep score", free: true },
+	{ label: "Deep sleep trends", free: true },
+	{ label: "Tags and comparisons", free: true },
+	{ label: "Sounds and sleep timer", free: true },
+	{ label: "Apple Watch app and widgets", free: true },
+	{ label: "Write and test messages", free: true },
+	{ label: "Play messages overnight", free: false },
+	{ label: "Sleep age", free: false },
+	{ label: "Experiments", free: false },
+	{
+		label: "Extra trends, including REM and heart rate",
+		free: false,
+	},
+	{ label: "Remove ads", free: false },
+];
+
+const gallery = [
+	{
+		title: "Settle in for the night",
+		body: "Wear your watch to bed. Set a timer for pink noise or record a message. Pro can play your words quietly while you sleep.",
+		shots: [
+			["06-sounds", "Pink noise with a 30-minute timer"],
+			["05-messages", "Night messages scheduled for deep sleep and REM"],
+		],
+	},
+	{
+		title: "Look back in the morning",
+		body: "See how much deep sleep you got. Your sleep score reflects your schedule, sleep duration and time awake.",
+		shots: [
+			["01-sleep", "A night with 65 minutes of deep sleep"],
+			["04-score", "Sleep score with regularity, duration and continuity"],
+		],
+	},
+	{
+		title: "Compare nights",
+		body: "Follow your deep sleep over 14, 30 or 90 nights. Tag evenings when you had caffeine late. Compare those nights with the rest.",
+		shots: [
+			["02-trends", "Deep sleep over 14 nights"],
+			["03-compare", "Deep sleep with and without late caffeine"],
+		],
+	},
 ];
 
 export function DeepWavePage() {
@@ -36,91 +61,72 @@ export function DeepWavePage() {
 			<TopBar app={app} theme={theme} />
 			<main id="main">
 				<Night />
-				<ol className="dw-steps mx-auto max-w-app px-app-gutter">
-					<li>Wear watch</li>
-					<li>Tag evening</li>
-					<li>Compare nights</li>
+				<ol className="mx-auto max-w-app px-app-gutter">
+					{gallery.map(({ title, body, shots }) => (
+						<li
+							key={title}
+							className="grid items-center gap-8 border-t border-app-line py-14 md:grid-cols-2 md:gap-16 md:py-20 md:even:[&>div:first-child]:order-last"
+						>
+							<div className="max-w-md">
+								<h2 className="font-app-display text-balance text-app-title font-medium">
+									{title}
+								</h2>
+								<p className="mt-4 text-pretty text-app-lead text-app-muted">
+									{body}
+								</p>
+							</div>
+							<div className="grid grid-cols-2 items-start gap-4 sm:max-w-lg sm:gap-6">
+								{shots.map(([file, alt]) => (
+									<a
+										key={file}
+										href={`/deepwave/${file}.webp`}
+										className="rounded-[12%/5.5%] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-app-accent even:mt-8"
+									>
+										<img
+											src={`/deepwave/${file}.webp`}
+											width={552}
+											height={1200}
+											alt={alt}
+											loading="lazy"
+											className="w-full rounded-[12%/5.5%] border border-app-line shadow-xl"
+										/>
+									</a>
+								))}
+							</div>
+						</li>
+					))}
 				</ol>
 				<Hero />
 				<Section
 					id="features"
 					theme={theme}
-					title="Features"
+					title="Free and Pro"
 					className="bg-app-surface"
+					intro="Your sleep data stays on your device. You can use DeepWave without an account."
 				>
-					<dl className="dw-features">
-						{features.map(([name, body, tier, source, doi]) => (
-							<div key={name}>
-								<dt>
-									{name}
-									<small>{tier}</small>
-								</dt>
-								<dd>
-									{body}
-									{source && <a href={`https://doi.org/${doi}`}>{source}</a>}
-								</dd>
-							</div>
-						))}
-					</dl>
+					<PlanComparison rows={features} theme={theme} />
 					<p className="mt-8 text-app-small text-app-muted">
-						On-device data. No account.
+						DeepWave gives wellness estimates. It does not diagnose or treat
+						conditions.
 					</p>
+					<div className="mt-4 flex flex-wrap gap-x-6 gap-y-3 text-app-small text-app-muted underline underline-offset-4">
+						<a href="https://doi.org/10.1038/s41598-017-03171-4">
+							Sleep regularity (Phillips, 2017)
+						</a>
+						<a href="https://doi.org/10.1016/S2213-2600(19)30057-8">
+							Sleep age (Boulos, 2019)
+						</a>
+						<a href="https://doi.org/10.1037/bul0000223">
+							Night messages (Hu, 2020)
+						</a>
+					</div>
 				</Section>
-				<Section id="price" theme={theme} title="Price">
-					<dl className="dw-prices">
-						{priceRows(app).map((row) => (
-							<div
-								key={row.id}
-								style={
-									row.hero ? { borderColor: theme.palette.accent } : undefined
-								}
-							>
-								<dt
-									className={
-										row.hero ? "font-semibold text-app-text" : undefined
-									}
-								>
-									{row.label}
-								</dt>
-								<dd>{row.price}</dd>
-								{row.hero && (
-									<dd className="text-app-small text-app-muted">{row.note}</dd>
-								)}
-							</div>
-						))}
-					</dl>
-					<p className="mt-6 text-app-small text-app-muted">
-						Subscriptions renew until cancelled.
-					</p>
-				</Section>
-				<Section
-					id="support"
+				<PriceTable
+					app={app}
 					theme={theme}
-					title="Support"
-					className="bg-app-surface"
-				>
-					<div className="dw-contact">
-						<a href={`mailto:${app.supportEmail}`}>{app.supportEmail}</a>
-						<nav>
-							<a href="/support/">Support</a>
-							<a href="/privacy/#deepwave">Privacy</a>
-							<a href="/terms/">Terms</a>
-						</nav>
-						<p>Wellness estimates. No diagnosis or treatment.</p>
-					</div>
-					<div className="dw-faq mt-10">
-						<h3 className="sr-only">FAQ</h3>
-						{app.faq.map((item) => (
-							<details key={item.q}>
-								<summary>
-									{item.q}
-									<span aria-hidden="true">+</span>
-								</summary>
-								<RichText blocks={item.a} className="pb-6 text-app-muted" />
-							</details>
-						))}
-					</div>
-				</Section>
+					intro="Subscriptions renew until you cancel."
+				/>
+				<Support app={app} theme={theme} className="bg-app-surface" />
 			</main>
 			<Footer app={app} theme={theme} />
 		</Page>

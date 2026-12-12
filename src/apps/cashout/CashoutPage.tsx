@@ -1,12 +1,11 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import {
-	type Block,
 	Footer,
 	Page,
 	PhoneFrame,
+	PlanComparison,
 	PriceTable,
-	plain,
 	Section,
 	StoreButton,
 	Support,
@@ -29,7 +28,7 @@ const steps = [
 	},
 	{
 		title: "See your totals",
-		body: "Totals for the week, month or year show wages, cash tips, card tips, tip-out and tips kept. Your hourly rate counts wages and tips together.",
+		body: "Check wages and tips by week, month or year. Your hourly rate includes both.",
 		shot: totalsShot,
 		alt: "The Shifts screen for the week of Dec 6 to Dec 12: earned $487.58, $18.40 per hour, 26.5 hours, tips kept $389.00",
 	},
@@ -41,36 +40,23 @@ const steps = [
 	},
 ];
 
-const section = (title: string): Block[] =>
-	app.description.find((s) => s.title === title)?.blocks ?? [];
-
-/** A list from the store description as lines: the first sentence, then the rest as a note. */
-const lines = (title: string) =>
-	section(title)
-		.flatMap((block) => (block.type === "list" ? block.items : []))
-		.map((item) => {
-			const text = plain(item);
-			const stop = text.indexOf(". ");
-			return stop === -1
-				? { title: text, note: undefined }
-				: { title: text.slice(0, stop), note: text.slice(stop + 2) };
-		});
-
-const free = lines("Free features");
-const pro = lines("Cashout Pro");
-
-// "Your data" in the store description: the first sentence is the claim, the rest explains it.
-const dataText = section("Your data")
-	.map((block) => (block.type === "p" ? plain(block.content) : ""))
-	.join(" ");
-const dataStop = dataText.indexOf(". ");
-const dataClaim = dataText.slice(0, dataStop + 1);
-const dataRest = dataText.slice(dataStop + 2);
-
-// The line the store description ends its prices with. It goes under the check, as on a receipt.
-const taxNote = section("Prices")
-	.map((block) => (block.type === "p" ? plain(block.content) : ""))
-	.find((text) => text.includes("tax advice"));
+const features = [
+	{ label: "Shift log for multiple jobs", free: true },
+	{ label: "Weekly, monthly and yearly totals", free: true },
+	{ label: "Hourly rate with wages and tips", free: true },
+	{ label: "Calendar of daily earnings", free: true },
+	{ label: "Backup and restore", free: true },
+	{ label: "Best day by hourly rate", free: false },
+	{ label: "Weekly and monthly trends and income goals", free: false },
+	{ label: "CSV export for a year of shifts", free: false },
+	{
+		label: "Quick entry",
+		detail:
+			"Describe a shift in one sentence on iPhones with Apple Intelligence.",
+		free: false,
+	},
+	{ label: "Ad removal", free: false },
+];
 
 const ink = "text-[var(--tl-ink)]";
 
@@ -92,41 +78,6 @@ function Sheet({
 			<div aria-hidden="true" className="tl-sheet-shadow" />
 			{children}
 			<div aria-hidden="true" className="tl-torn" />
-		</div>
-	);
-}
-
-function FeatureList({
-	title,
-	items,
-}: {
-	title: string;
-	items: { title: string; note?: string }[];
-}) {
-	return (
-		<div>
-			<h3
-				className={cn(
-					"border-b-[1.5px] border-[var(--tl-ink)] pb-3 font-app-display text-app-heading font-bold",
-					ink,
-				)}
-			>
-				{title}
-			</h3>
-			<ul>
-				{items.map((item) => (
-					<li key={item.title} className="border-b border-app-line py-3.5">
-						<p className="text-pretty text-app-body font-medium">
-							{item.title}
-						</p>
-						{item.note && (
-							<p className="mt-1.5 text-pretty text-app-small text-app-muted">
-								{item.note}
-							</p>
-						)}
-					</li>
-				))}
-			</ul>
 		</div>
 	);
 }
@@ -156,17 +107,15 @@ export function CashoutPage() {
 							<div>
 								<p className="max-w-app-text text-pretty text-app-lead text-app-muted">
 									Cashout is a tip log for servers, bartenders and delivery
-									drivers. Log a shift in about 10 seconds.
+									drivers. Enter your hours, tips and tip-out.
 								</p>
 								<StoreButton app={app} theme={paper} className="mt-5" />
 							</div>
 						</div>
 						<ShiftCheck className="tl-feed mt-[clamp(1.75rem,1rem+2.5vw,2.5rem)]" />
-						{taxNote && (
-							<p className="mt-4 text-pretty text-app-small text-app-muted">
-								{taxNote}
-							</p>
-						)}
+						<p className="mt-5 text-pretty text-app-small text-app-muted">
+							Cashout does not give tax advice.
+						</p>
 					</Section>
 				</Sheet>
 
@@ -204,39 +153,42 @@ export function CashoutPage() {
 				</Section>
 
 				<Sheet className="mb-app-section">
-					{/* 4. Features: free and Pro, as two columns of a ledger. */}
 					<Section
 						id="features"
 						theme={paper}
-						title={<span className={ink}>Features</span>}
-						intro="The free version logs shifts, shows totals and the calendar, and makes backups. These have no limits."
+						title={<span className={ink}>Free and Pro</span>}
 					>
-						<div className="grid gap-app-stack md:grid-cols-2 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_15.5rem]">
-							<FeatureList title="Free" items={free} />
-							<FeatureList title="Cashout Pro" items={pro} />
+						<div className="grid items-start gap-app-stack lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)]">
+							<div>
+								<PlanComparison rows={features} theme={paper} />
+								<p className="mt-6 max-w-app-text text-app-small text-app-muted">
+									Watch an ad for 24 hours of Insights. Other rewards include
+									one use of Quick entry, goals or CSV export.
+								</p>
+							</div>
 							<PhoneFrame
 								shot={insightsShot}
 								alt="The Insights screen in Cashout Pro: weekly and monthly goals, best day of the week by hourly rate, and a weekly trend chart"
 								theme={paper}
-								className="mx-auto md:col-span-2 lg:col-span-1"
+								className="mx-auto lg:mr-0"
 							/>
 						</div>
 
-						{dataStop !== -1 && (
-							<div className="mt-app-section grid gap-x-12 gap-y-4 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-end">
-								<h3
-									className={cn(
-										"text-balance font-app-display text-app-title font-bold",
-										ink,
-									)}
-								>
-									{dataClaim}
-								</h3>
-								<p className="max-w-app-text text-pretty text-app-body text-app-muted">
-									{dataRest}
-								</p>
-							</div>
-						)}
+						<div className="mt-app-section grid gap-x-12 gap-y-4 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-end">
+							<h3
+								className={cn(
+									"text-balance font-app-display text-app-title font-bold",
+									ink,
+								)}
+							>
+								Cashout works without an account.
+							</h3>
+							<p className="max-w-app-text text-pretty text-app-body text-app-muted">
+								Cashout saves shifts on your iPhone. Export a backup file from
+								Settings. Import a backup to add shifts without deleting
+								existing entries.
+							</p>
+						</div>
 					</Section>
 
 					{/* 5. Price and 6. Support, each below a perforation. */}

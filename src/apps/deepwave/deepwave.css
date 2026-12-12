@@ -8,7 +8,7 @@
 .dw-night {
 	position: relative;
 	display: flex;
-	min-height: 4.75rem;
+	height: 4.75rem;
 	flex-direction: column;
 	justify-content: flex-end;
 	overflow: hidden;
@@ -48,7 +48,7 @@
 
 @media (min-width: 640px) {
 	.dw-night {
-		min-height: 5.75rem;
+		height: 5.75rem;
 	}
 }
 
@@ -72,17 +72,17 @@
 
 .dw-night-hero {
 	padding-top: clamp(2.5rem, 6vw, 5rem);
-	background: #0b1018;
+	background: linear-gradient(#0b1018, #141e39 72%, #0b1018);
 }
 .dw-head {
 	display: flex;
 	align-items: end;
 	justify-content: space-between;
-	gap: 3rem;
+	gap: clamp(1.5rem, 4vw, 3rem);
 }
 .dw-head h1 {
 	font-family: var(--app-font-display);
-	font-size: clamp(3.6rem, 7.3vw, 6rem);
+	font-size: clamp(2.8rem, 7vw, 6rem);
 	font-weight: 500;
 	line-height: 0.98;
 	letter-spacing: -0.035em;
@@ -91,7 +91,7 @@
 	color: #9cb5ff;
 }
 .dw-head > div {
-	max-width: 21rem;
+	max-width: min(23rem, 48%);
 	padding-bottom: 0.4rem;
 }
 .dw-head p {
@@ -101,7 +101,7 @@
 }
 .dw-observatory {
 	padding-top: 3rem;
-	padding-bottom: 2rem;
+	padding-bottom: 3rem;
 }
 .dw-night-stats {
 	display: grid;
@@ -131,12 +131,7 @@
 	color: #aebbd0;
 	margin-top: 0.4rem;
 }
-.dw-score {
-	padding-left: 0;
-}
-.dw-score strong {
-	position: relative;
-}
+
 .dw-scrubber {
 	touch-action: pan-y;
 	cursor: crosshair;
@@ -163,122 +158,10 @@
 .dw-time output {
 	color: #f2f5f9;
 }
-.dw-steps {
-	display: flex;
-	justify-content: space-between;
-	gap: 1rem;
-	padding-top: 2rem;
-	padding-bottom: 2rem;
-	border-block: 1px solid #2a3446;
-	color: #aebbd0;
-	counter-reset: step;
-}
-.dw-steps li {
-	counter-increment: step;
-}
-.dw-steps li::before {
-	content: counter(step) " / ";
-	color: #9cb5ff;
-}
-.dw-hero {
-	background: #0b1018;
-}
-.dw-hero > div > div {
-	max-width: 48rem;
-	margin: auto;
-	background: transparent;
-	padding: 0;
-	border: 0;
-}
-.dw-features {
-	display: grid;
-	grid-template-columns: 1fr 1fr;
-	column-gap: 5rem;
-}
-.dw-features > div {
-	border-top: 1px solid #2a3446;
-	padding: 1.25rem 0;
-}
-.dw-features dt {
-	font-family: var(--app-font-display);
-	font-size: 1.5rem;
-	display: flex;
-	align-items: baseline;
-	gap: 0.8rem;
-}
-.dw-features small {
-	font-family: var(--app-font-body);
-	font-size: 0.7rem;
-	color: #aebbd0;
-}
-.dw-features dd {
-	color: #aebbd0;
-	font-size: 0.95rem;
-	margin-top: 0.3rem;
-}
-.dw-features a {
-	display: block;
-	width: fit-content;
-	margin-top: 0.5rem;
-	font-size: 0.75rem;
-	text-decoration: underline;
-	text-underline-offset: 3px;
-}
-.dw-prices {
-	display: grid;
-	grid-template-columns: repeat(4, 1fr);
-	gap: 2rem;
-}
-.dw-prices > div {
-	border-top: 1px solid #53699c;
-	padding-top: 1rem;
-}
-.dw-prices dt {
-	color: #aebbd0;
-	font-size: 0.9rem;
-}
-.dw-prices dd:first-of-type {
-	font-family: var(--app-font-display);
-	font-size: clamp(1.35rem, 2vw, 1.8rem);
-	margin-top: 0.6rem;
-}
-.dw-contact {
-	font-size: 0.9rem;
-	color: #aebbd0;
-}
-.dw-contact > a {
-	font-size: 1.2rem;
-	color: #f2f5f9;
-}
-.dw-contact nav {
-	display: flex;
-	gap: 1.5rem;
-	margin: 1rem 0;
-}
-.dw-contact a {
-	text-decoration: underline;
-	text-underline-offset: 4px;
-}
-.dw-faq details {
-	border-top: 1px solid #2a3446;
-}
-.dw-faq summary {
-	min-height: 60px;
-	padding: 1rem 0;
-	cursor: pointer;
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: 1rem;
-	list-style: none;
-}
-.dw-faq summary::-webkit-details-marker {
-	display: none;
-}
-.dw-faq details[open] summary span {
-	transform: rotate(45deg);
-}
 @media (max-width: 639px) {
+	.dw-head h1 {
+		font-size: min(15vw, 4.5rem);
+	}
 	.dw-head {
 		display: block;
 	}
@@ -294,55 +177,17 @@
 		padding-top: 1.5rem;
 	}
 	.dw-night-stats {
-		grid-template-columns: repeat(3, minmax(0, 1fr));
-		gap: 1.5rem;
+		gap: 0.5rem;
 		height: 82px;
 	}
 	.dw-night-stats strong {
 		font-size: 2.75rem;
-	}
-	.dw-night-stats span {
-		font-size: 0.7rem;
-	}
-	.dw-score {
-		padding-left: 0;
-	}
-	.dw-score strong {
-		padding-left: 0;
-		font-size: 2.75rem;
-		line-height: 1;
-	}
-	.dw-score span {
-		margin-top: 0.25rem;
 	}
 	.dw-scrubber {
 		margin-top: 0.5rem;
 	}
 	.dw-scrubber > canvas {
 		height: 230px;
-	}
-	.dw-steps {
-		font-size: 0.75rem;
-		gap: 0.8rem;
-	}
-	.dw-steps li::before {
-		display: block;
-		margin-bottom: 0.5rem;
-	}
-	.dw-features {
-		column-gap: 1.5rem;
-	}
-	.dw-features dt {
-		font-size: 1.25rem;
-		gap: 0.4rem;
-		flex-wrap: wrap;
-	}
-	.dw-features dd {
-		font-size: 0.875rem;
-	}
-	.dw-prices {
-		grid-template-columns: 1fr 1fr;
-		gap: 1.5rem;
 	}
 }
 
