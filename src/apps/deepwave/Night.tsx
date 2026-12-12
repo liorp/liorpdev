@@ -147,12 +147,14 @@ export function Night() {
 				<div className="app-hero-enter dw-headline min-w-0">
 					<AppBar app={app} className="mb-3 text-[#E3E9FF] sm:mb-5" />
 					<h1>
-						{app.intent.slice(0, app.intent.lastIndexOf(" "))}{" "}
-						<span>{app.intent.split(" ").at(-1)}</span>
+						See all nights for&nbsp;<span>free</span>
 					</h1>
 				</div>
 				<div className="app-hero-enter app-hero-lead dw-lead">
-					<p>{app.answer}</p>
+					<p>
+						Compare deep sleep minutes on nights with and without late dinners
+						using your Apple Watch data.
+					</p>
 					<StoreButton app={app} theme={theme} />
 				</div>
 			</div>
