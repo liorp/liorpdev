@@ -143,7 +143,9 @@ export function PriceTable({
 			)}
 			<p className="mt-6 max-w-app-text text-pretty text-app-small text-app-muted">
 				US prices. The app shows your local price before you buy.
-				{hasPro(app) && " Pro and Remove Ads both turn ads off."}
+				{hasPro(app) &&
+					app.prices.removeAds != null &&
+					" Pro and Remove Ads both turn ads off."}
 			</p>
 		</Section>
 	);

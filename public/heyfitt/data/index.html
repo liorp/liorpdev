@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HeyFitt food data and licenses</title>
+<meta name="description" content="See where HeyFitt gets its food data and how to rebuild the offline food table.">
+<link rel="canonical" href="https://www.liorp.dev/heyfitt/data/">
+<link rel="icon" href="/heyfitt/favicon.png">
+<style>
+body{margin:0;background:#f8f9ef;color:#003f30;font:1.075rem/1.55 system-ui,sans-serif}
+main{max-width:40rem;margin:auto;padding:clamp(1.5rem,6vw,4rem) 1.25rem}
+nav,footer{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center;font-size:1rem}
+a{color:#00634c;text-underline-offset:.16em}
+nav a{display:inline-flex;align-items:center;gap:.75rem;font-weight:700;text-decoration:none}
+img{border-radius:22%}
+h1,h2{line-height:1.08;letter-spacing:-.03em}
+h1{font-size:clamp(2.5rem,7vw,4rem);margin:3rem 0 1rem}
+h2{font-size:1.55rem;margin:2.2rem 0 .75rem}
+a:hover{color:#003f30}
+li{margin:.65rem 0}
+code{font-size:.93em;overflow-wrap:anywhere}
+footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid #bccfc1}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="/heyfitt/"><img src="/heyfitt/icon.png" width="44" height="44" alt="">HeyFitt</a></nav>
+<h1>Food data and licenses</h1>
+<p>HeyFitt uses <a href="https://www.opennutrition.app">OpenNutrition</a> 2025.1 for offline food searches.
+The dataset includes contributions from <a href="https://world.openfoodfacts.org">© Open Food Facts contributors</a>.</p>
+<p>Choose the food and preparation that match your meal. HeyFitt scales calories and protein per 100 grams to the weight you enter. Check serving sizes against the package before saving.</p>
+<h2>How the food table is built</h2>
+<p>HeyFitt keeps 326,634 of the 326,759 source records. The conversion script checks names and nutrient ranges, shortens long names and prepares search terms. It keeps the source IDs and scales nutrition values to whole numbers for storage.</p>
+<ol>
+<li>Download the <a href="https://raw.githubusercontent.com/deadletterq/mcp-opennutrition/3477c52404dae50c0c734163d3c6a6aba97fe3d1/data/opennutrition-dataset-2025.1.zip">source dataset (ZIP, 63 MB)</a> and the <a href="/heyfitt/data/opennutrition.py" download>Python conversion script</a>.</li>
+<li>In the download folder, run <code>python3 opennutrition.py opennutrition-dataset-2025.1.zip</code>.</li>
+<li>The script verifies the archive and writes <code>opennutrition.tsv</code> and both licenses. Divide each stored nutrient value by 10,000 to get its value per 100 grams.</li>
+</ol>
+<h2>Licenses</h2>
+<p>The source database and HeyFitt’s derived food table are available under the <a href="/heyfitt/data/LICENSE-ODbL.txt">Open Database License 1.0</a>. Individual contents use OpenNutrition’s <a href="/heyfitt/data/LICENSE-DbCL.txt">modified Database Contents License 1.0</a>.</p>
+<footer><a href="/heyfitt/#support">Support</a><a href="/privacy/#heyfitt">Privacy</a><a href="/terms/">Terms of Use</a></footer>
+</main>
+</body>
+</html>

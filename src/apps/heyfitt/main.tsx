@@ -132,7 +132,7 @@ function HeyFitt() {
 							},
 							{
 								title: "Record a meal",
-								body: "Copy calories and protein from the label. Leave missing values blank.",
+								body: "Find a food by name, brand or barcode. Enter grams to calculate calories and protein.",
 								shot: app.screenshots[2],
 							},
 							{
@@ -148,6 +148,7 @@ function HeyFitt() {
 						theme={theme}
 						rows={[
 							{ label: "Workout and meal ideas", free: true },
+							{ label: "Offline lookup for over 326,000 foods", free: true },
 							{ label: "Optional daily reminders", free: true },
 							{ label: "Daily journal and CSV export", free: true },
 							{
@@ -159,11 +160,25 @@ function HeyFitt() {
 							{ label: "Meal photos and label scanning", free: false },
 						]}
 					/>
+					<p className="mt-6 max-w-app-text text-app-small text-app-muted">
+						Food data from{" "}
+						<a className="underline" href="https://www.opennutrition.app">
+							OpenNutrition
+						</a>{" "}
+						and{" "}
+						<a className="underline" href="https://world.openfoodfacts.org">
+							© Open Food Facts contributors
+						</a>
+						.{" "}
+						<a className="underline" href="/heyfitt/data/">
+							Data and licenses
+						</a>
+					</p>
 				</Section>
 				<PriceTable
 					app={app}
 					theme={theme}
-					intro="Subscriptions renew until you cancel."
+					intro="Subscriptions renew automatically. The yearly trial becomes a paid subscription unless you cancel at least 24 hours before it ends."
 				/>
 				<Support app={app} theme={theme} className="bg-app-surface" />
 			</main>
