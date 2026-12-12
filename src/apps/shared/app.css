@@ -196,3 +196,39 @@
 		}
 	}
 }
+
+@media (prefers-reduced-motion: no-preference) {
+	.sale-snow circle {
+		animation: sale-fall 3s linear infinite -1s;
+	}
+
+	.sale-snow circle:nth-child(even) {
+		animation-duration: 4.5s;
+		animation-delay: -3s;
+	}
+
+	.sale-snow circle:nth-child(3) {
+		animation-delay: -2.5s;
+	}
+
+	.sale-snow circle:last-child {
+		animation-delay: -0.5s;
+	}
+
+	@keyframes sale-fall {
+		0%,
+		100% {
+			opacity: 0;
+		}
+		25%,
+		75% {
+			opacity: 0.65;
+		}
+		50% {
+			transform: translate(3px, 16px);
+		}
+		100% {
+			transform: translate(-2px, 32px);
+		}
+	}
+}
