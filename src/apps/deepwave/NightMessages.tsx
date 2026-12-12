@@ -24,6 +24,20 @@ export function NightMessages() {
 						</p>
 						<p>It stops before you wake.</p>
 					</div>
+					<h3 className="mt-6 font-app-display text-app-lead font-medium text-app-text sm:mt-7">
+						Why it works
+					</h3>
+					<div className="mt-2 space-y-2.5 text-pretty text-app-body text-app-muted sm:space-y-3">
+						<p>
+							Your brain replays the day while you sleep. In sleep-lab studies,
+							a sound tied to something people learned, played again in deep
+							sleep, made that memory stronger by morning.
+						</p>
+						<p>
+							Use it for a phrase you are learning, a line you want to remember,
+							or the goal you want on your mind tomorrow.
+						</p>
+					</div>
 					<p className="mt-5 text-app-body text-app-text sm:mt-6">
 						Overnight playback is part of Pro.
 					</p>
@@ -34,7 +48,9 @@ export function NightMessages() {
 						>
 							Hu et al., 2020
 						</a>
-						<span> (meta-analysis of targeted memory reactivation)</span>
+						<span>
+							: a review of sleep-lab studies on sounds replayed during sleep
+						</span>
 					</p>
 				</div>
 				<div className="grid min-w-0 grid-cols-1 items-end gap-5 sm:grid-cols-[minmax(0,1fr)_minmax(6.25rem,9.5rem)] sm:gap-5">
