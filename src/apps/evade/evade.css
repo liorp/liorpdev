@@ -2,6 +2,7 @@
  * Evade's own styles: the face the app ships, the hero field and the speed lanes.
  * Shared tokens (--app-*) come from the page theme. Tailwind utilities live in ../shared/app.css.
  */
+@reference "../shared/app.css";
 
 @font-face {
 	font-family: "Barlow Condensed";
@@ -454,8 +455,8 @@ html {
 /* ---------- Dark mode ----------
  * The signal bands turn black with yellow type (theme.ts), so a hazard stripe marks their
  * edges and the black screenshots get a yellow frame to stand off the band. */
-@media (prefers-color-scheme: dark) {
-	.ev-signal {
+.ev-signal {
+	@variant app-dark {
 		border-block: 0.625rem solid;
 		border-image: repeating-linear-gradient(
 				-45deg,
@@ -464,8 +465,10 @@ html {
 			)
 			1;
 	}
+}
 
-	.ev-moves img {
+.ev-moves img {
+	@variant app-dark {
 		box-shadow: 0 0 0 1px #ffd400;
 	}
 }

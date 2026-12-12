@@ -1,4 +1,5 @@
 /* Acreage's own styles: its display face, the field textures and the demo's moving parts. */
+@reference "../shared/app.css";
 
 @font-face {
 	font-family: "Besley Variable";
@@ -283,8 +284,8 @@
 /* ---- Dark mode: the wheat band turns to stubble at dusk (theme.ts), so its rows catch the
    last light and the phones' shadows go from brown to black. ---------------------------------- */
 
-@media (prefers-color-scheme: dark) {
-	.ac-page {
+.ac-page {
+	@variant app-dark {
 		--ac-wheat-row: rgb(236 190 90 / 0.07);
 		--ac-phone-shadow: rgb(0 0 0 / 0.75);
 		--ac-phone-shadow-near: rgb(0 0 0 / 0.5);

@@ -23,8 +23,12 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ff4a1c">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#16130f">
+<script>
+// ponytail: only data-theme before paint; ThemeToggle syncs theme-color on mount.
+try { const t = localStorage.getItem("liorp_theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}
+</script>
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/src/apps/taleme/fonts/Fraunces-900-latin.woff2">
-<style>html{background:#ff4a1c;color:#16130f}@media (prefers-color-scheme: dark){html{background:#16130f;color:#fbfaf6}}</style>
+<style>html{background:#ff4a1c;color:#16130f}@media (prefers-color-scheme: dark){html:not([data-theme]){background:#16130f;color:#fbfaf6}}html[data-theme="dark"]{background:#16130f;color:#fbfaf6}</style>
 </head>
 <body>
 <div id="root"></div>
