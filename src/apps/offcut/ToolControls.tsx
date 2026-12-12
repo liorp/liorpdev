@@ -1,10 +1,10 @@
+import { useToolCore } from "../shared/useToolCore";
 import { Keypad, Readout } from "./Calculator";
 import { loadCore } from "./calc/measure";
 import { useCalculator } from "./useCalculator";
 
-void loadCore().catch(() => console.warn("Using the local calculator."));
-
 export default function ToolControls() {
+	useToolCore(loadCore);
 	const calc = useCalculator(false);
 	return (
 		<div
@@ -12,9 +12,9 @@ export default function ToolControls() {
 			onKeyDown={calc.onKeyDown}
 		>
 			<div className="min-w-0">
-				<Readout calc={calc} />
+				<Readout hint="oc-tool-keyboard" calc={calc} />
 				<p
-					id="oc-keyboard"
+					id="oc-tool-keyboard"
 					className="mt-6 text-app-small text-app-muted max-md:sr-only"
 				>
 					Click the display to type. Use f for feet, i for inches and / for a

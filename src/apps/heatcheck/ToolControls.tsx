@@ -1,4 +1,5 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useToolCore } from "../shared/useToolCore";
 import {
 	classifyIndex,
 	formatTemp,
@@ -6,8 +7,14 @@ import {
 	severityInk,
 	tables,
 } from "./tables";
-import init, { classify } from "./wasm/wbgt.js";
+
 import { wbgt } from "./wbgt";
+
+async function loadCore() {
+	const { default: init, classify } = await import("./wasm/wbgt.js");
+	await init();
+	return classify;
+}
 
 const field =
 	"mt-1 block w-full rounded-app-button border border-app-muted bg-app-bg p-3 font-normal tabular-nums";
@@ -17,21 +24,14 @@ export default function Tool() {
 	const [tableIndex, setTableIndex] = useState(0);
 	const [sun, setSun] = useState(true);
 	const [readings, setReadings] = useState(["", "", ""]);
-	const [ready, setReady] = useState(false);
-	useEffect(() => {
-		// Use the landing page's tested tables if the WASM download fails.
-		init().then(
-			() => setReady(true),
-			() => setReady(false),
-		);
-	}, []);
+	const classify = useToolCore(loadCore);
 	const table = tables[tableIndex];
 	const value = wbgt(readings[0], readings[1], sun ? readings[2] : undefined);
 	const band =
 		value === null
 			? null
 			: table.bands[
-					ready ? classify(tableIndex, value) : classifyIndex(table, value)
+					classify ? classify(tableIndex, value) : classifyIndex(table, value)
 				];
 	return (
 		<div className="grid grid-cols-1 gap-5 md:grid-cols-2">

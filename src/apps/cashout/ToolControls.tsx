@@ -1,9 +1,9 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useToolCore } from "../shared/useToolCore";
 import { defaults } from "./example";
 import { formatMoney, parseAmount, toCents } from "./money";
-import init from "./shift.wasm?init";
 
-const core = init().catch(() => null);
+const loadCore = async () => (await import("./shift.wasm?init")).default();
 const labels = [
 	["hours", "Hours"],
 	["wage", "Hourly wage ($)"],
@@ -14,10 +14,7 @@ const labels = [
 
 export default function ToolControls() {
 	const [fields, setFields] = useState(defaults);
-	const [wasm, setWasm] = useState<WebAssembly.Instance | null>();
-	useEffect(() => {
-		void core.then(setWasm);
-	}, []);
+	const wasm = useToolCore(loadCore);
 	// Cashout stores hours in hundredths and money in cents.
 	const values = labels.map(([field]) => {
 		const value = parseAmount(fields[field]);
@@ -63,7 +60,7 @@ export default function ToolControls() {
 				))}
 			</fieldset>
 			<div className="min-w-0 bg-app-surface p-5 sm:p-7">
-				<output className="block min-h-48 tabular-nums [overflow-wrap:anywhere]">
+				<output className="block min-h-56 tabular-nums [overflow-wrap:anywhere]">
 					{wasm === undefined ? (
 						"Loading calculator…"
 					) : !wasm ? (

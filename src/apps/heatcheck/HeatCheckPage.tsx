@@ -9,7 +9,9 @@ import {
 	Support,
 	TopBar,
 } from "../shared";
+import { ToolSection } from "../shared/ToolSection";
 import { Hero } from "./Hero";
+import ToolControls from "./ToolControls";
 import {
 	classify,
 	type GuidelineTableID,
@@ -201,6 +203,9 @@ export function HeatCheckPage() {
 					</div>
 				</Section>
 
+				<ToolSection app={app} theme={theme}>
+					<ToolControls />
+				</ToolSection>
 				<PriceTable app={app} theme={theme} className="bg-app-surface" />
 
 				<Support app={app} theme={theme} />

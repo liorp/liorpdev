@@ -7,7 +7,7 @@ import { defineConfig, type Plugin } from "vite";
 
 const root = import.meta.dirname;
 
-// Each app has a landing page and may have an intent page one level below it.
+// One entry per app.
 const appSlugs = readdirSync(resolve(root, "src/apps")).filter(
 	(slug) =>
 		existsSync(resolve(root, "src/apps", slug, "main.tsx")) &&
@@ -61,7 +61,9 @@ function vercelRedirects(): Plugin {
 		const [pathname, query] = (req.url ?? "/").split("?");
 		const hit = match(pathname);
 		if (hit) {
-			const location = query ? `${hit.location}?${query}` : hit.location;
+			const location = query
+				? hit.location.replace(/#|$/, (match) => `?${query}${match}`)
+				: hit.location;
 			res.writeHead(hit.status, { Location: location });
 			res.end();
 			return;
@@ -121,16 +123,7 @@ export default defineConfig({
 			input: {
 				main: resolve(root, "index.html"),
 				...Object.fromEntries(
-					appSlugs.flatMap((slug) =>
-						[
-							slug,
-							...readdirSync(resolve(root, slug)).map(
-								(name) => `${slug}/${name}`,
-							),
-						]
-							.filter((path) => existsSync(resolve(root, path, "index.html")))
-							.map((path) => [path, resolve(root, path, "index.html")]),
-					),
+					appSlugs.map((slug) => [slug, resolve(root, slug, "index.html")]),
 				),
 			},
 		},

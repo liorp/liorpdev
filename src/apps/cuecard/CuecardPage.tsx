@@ -9,9 +9,11 @@ import {
 	Support,
 	TopBar,
 } from "../shared";
+import { ToolSection } from "../shared/ToolSection";
 import { Features } from "./Features";
 import { Prompter } from "./Prompter";
 import { script } from "./script";
+import ToolControls from "./ToolControls";
 import { app, glass, paper, tally } from "./theme";
 
 // public/cuecard/s1.jpg to s4.jpg: the prompter, voice follow, mirror with the controls, the script list.
@@ -73,6 +75,9 @@ export function CuecardPage() {
 				{/* 4. Features */}
 				<Features />
 
+				<ToolSection app={app} theme={glass}>
+					<ToolControls />
+				</ToolSection>
 				{/* 5. Price and 6. Support are whole shared sections. */}
 				<PriceTable
 					app={app}
