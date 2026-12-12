@@ -17,7 +17,8 @@
 			"!src/components/magicui",
 			"!src/apps/data.gen.ts",
 			"!.claude",
-			"!.impeccable"
+			"!.impeccable",
+			"!.old-landing"
 		]
 	},
 	"formatter": {
