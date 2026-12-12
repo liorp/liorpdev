@@ -20,7 +20,7 @@ export type PriceRow = {
 	id: "free" | "removeAds" | "monthly" | "yearly";
 	label: string;
 	price: string;
-	sale?: { regular: string; message: string };
+	sale?: { regular: string; label: string; until: string; percent: number };
 	note: string;
 	/** The option to feature. Pro Yearly. */
 	hero: boolean;
@@ -75,9 +75,10 @@ export function priceRows(app: AppData, now = new Date()): PriceRow[] {
 			row.price = usd(sale.price) + (row.id === "yearly" ? " a year" : "");
 			row.sale = {
 				regular: usd(sale.regular),
-				message:
-					sale.label +
-					" until " +
+				label: sale.label,
+				percent: Math.round(100 * (1 - sale.price / sale.regular)),
+				until:
+					"until " +
 					lastDay.toLocaleDateString("en-US", {
 						month: "long",
 						day: "numeric",

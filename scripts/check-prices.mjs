@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import { apps, priceRows } from "../src/apps/shared/data.ts";
 
-for (const [app, product, regular, discounted] of [
-	[apps.offcut, "yearly", "$9.99 a year", "$6.99 a year"],
-	[apps.evade, "removeAds", "$2.99", "$1.99"],
+for (const [app, product, regular, discounted, percent] of [
+	[apps.offcut, "yearly", "$9.99 a year", "$6.99 a year", 30],
+	[apps.evade, "removeAds", "$2.99", "$1.99", 33],
 ]) {
 	for (const [date, active] of [
 		["2027-01-30T12:00", true],
@@ -21,7 +21,9 @@ for (const [app, product, regular, discounted] of [
 				? [
 						{
 							regular: regular.split(" ")[0],
-							message: "Winter sale until January 31",
+							label: "Winter sale",
+							until: "until January 31",
+							percent,
 						},
 					]
 				: [],
