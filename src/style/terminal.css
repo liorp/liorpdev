@@ -34,7 +34,7 @@
 		ellipse at center,
 		transparent 0%,
 		transparent 60%,
-		rgba(0, 0, 0, 0.4) 100%
+		light-dark(#4336000a, rgba(0, 0, 0, 0.4)) 100%
 	);
 	pointer-events: none;
 	z-index: 999;
@@ -45,8 +45,8 @@
 	border: 1px solid var(--term-green-dim);
 	border-radius: 4px;
 	box-shadow:
-		0 0 20px rgba(0, 255, 65, 0.1),
-		inset 0 0 60px rgba(0, 0, 0, 0.3);
+		0 0 20px light-dark(#43360022, rgba(0, 255, 65, 0.1)),
+		inset 0 0 60px light-dark(#4336000a, rgba(0, 0, 0, 0.3));
 	overflow: hidden;
 	transition:
 		opacity 0.3s ease,
@@ -63,12 +63,43 @@
 }
 
 .terminal-header {
-	background: linear-gradient(180deg, #1a1a1a 0%, #0f0f0f 100%);
+	background: linear-gradient(
+		180deg,
+		light-dark(#f4f0df, #1a1a1a),
+		light-dark(#e7e2cf, #0f0f0f)
+	);
 	border-bottom: 1px solid var(--term-border);
-	padding: 8px 12px;
+	padding: 14px 12px;
 	display: flex;
 	align-items: center;
 	gap: 8px;
+}
+
+/* A chip the size of the replay tag beside it, so it sits inside the title bar (24px target, WCAG 2.5.8). */
+.terminal-theme button {
+	position: absolute;
+	top: 10px;
+	right: 8px;
+	width: 36px;
+	height: 24px;
+	min-height: 24px;
+	padding: 0;
+	display: grid;
+	place-items: center;
+	cursor: pointer;
+	border: 1px solid var(--term-green-dim);
+	border-radius: 0;
+	background: rgba(0, 255, 65, 0.1);
+	color: var(--term-green);
+}
+
+.terminal-theme button:hover {
+	background: rgba(0, 255, 65, 0.2);
+}
+
+.terminal-theme svg {
+	width: 14px;
+	height: 14px;
 }
 
 .terminal-btn {
@@ -136,7 +167,7 @@
 	flex: 1;
 	text-align: center;
 	font-size: 12px;
-	color: #8a8a8a;
+	color: var(--term-muted);
 	font-weight: 500;
 }
 
@@ -196,7 +227,7 @@
 	border-top: 1px solid var(--term-border);
 	padding: 16px 24px;
 	font-size: 11px;
-	color: #888;
+	color: var(--term-muted);
 	display: flex;
 	justify-content: space-between;
 }

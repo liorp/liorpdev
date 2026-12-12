@@ -9,10 +9,10 @@ export const highlightCommand = (input: string): ReactNode => {
 
 	return (
 		<>
-			<span className={isKnown ? "text-[#00ff41]" : "text-[#e4e4e7]"}>
+			<span className={isKnown ? "text-(--term-green)" : "text-(--term-ink)"}>
 				{parts[0]}
 			</span>
-			<span className="text-[#e4e4e7]">{parts.slice(1).join("")}</span>
+			<span className="text-(--term-ink)">{parts.slice(1).join("")}</span>
 		</>
 	);
 };

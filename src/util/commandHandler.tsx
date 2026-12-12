@@ -7,27 +7,27 @@ import { initialPosts } from "../hook/useBlogPosts";
 const NeofetchInfo = () => (
 	<div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-1 mt-4 text-sm">
 		<div>
-			<span className="text-[#ffb000]">OS:</span>{" "}
-			<span className="text-[#888]">Human v2.0</span>
+			<span className="text-(--term-amber)">OS:</span>{" "}
+			<span className="text-(--term-muted)">Human v2.0</span>
 		</div>
 		<div>
-			<span className="text-[#ffb000]">Role:</span>{" "}
-			<span className="text-[#888]">Cofounder & CTO</span>
+			<span className="text-(--term-amber)">Role:</span>{" "}
+			<span className="text-(--term-muted)">Cofounder & CTO</span>
 		</div>
 		<div>
-			<span className="text-[#ffb000]">Shell:</span>{" "}
-			<span className="text-[#888]">zsh 6.7</span>
+			<span className="text-(--term-amber)">Shell:</span>{" "}
+			<span className="text-(--term-muted)">zsh 6.7</span>
 		</div>
 		<div>
-			<span className="text-[#ffb000]">Specialty:</span>{" "}
-			<span className="text-[#888]">AI Systems & Platforms</span>
+			<span className="text-(--term-amber)">Specialty:</span>{" "}
+			<span className="text-(--term-muted)">AI Systems & Platforms</span>
 		</div>
 		<div>
-			<span className="text-[#ffb000]">Uptime:</span>{" "}
-			<span className="text-[#888]">20+ years</span>
+			<span className="text-(--term-amber)">Uptime:</span>{" "}
+			<span className="text-(--term-muted)">20+ years</span>
 		</div>
 		<div>
-			<span className="text-[#ffb000]">Status:</span>{" "}
+			<span className="text-(--term-amber)">Status:</span>{" "}
 			<span className="status-online">
 				<span className="status-dot" />
 				Online
@@ -36,7 +36,7 @@ const NeofetchInfo = () => (
 	</div>
 );
 const AboutContent = () => (
-	<div className="command-output text-[#888] leading-relaxed">
+	<div className="command-output text-(--term-muted) leading-relaxed">
 		Building AI-native products and the platforms behind them.
 		<br />I lead technology from zero to production — setting direction,
 		building teams, and staying close to the code.
@@ -52,7 +52,7 @@ const ConnectLinks = () => (
 				href={link.url}
 				target="_blank"
 				rel="noreferrer"
-				className="text-[#00ffff] hover:text-[#00ff41] transition-all glitch"
+				className="text-(--term-cyan) hover:text-(--term-green) transition-all glitch"
 			>
 				[{link.icon}] {link.name}
 			</a>
@@ -64,7 +64,7 @@ const BlogPosts = ({ posts }: { posts: typeof initialPosts }) => (
 	<div className="command-output">
 		{posts.map(({ url, title, date }) => (
 			<div key={url} className="flex gap-3">
-				<time className="text-[#8a8a8a]">{date}</time>
+				<time className="text-(--term-muted)">{date}</time>
 				<a href={url} className="truncate" title={title}>
 					{title}
 				</a>
@@ -90,11 +90,12 @@ export const getCommandOutput = (
 	switch (directory ?? trimmed) {
 		case "help":
 			return (
-				<div className="text-[#888]">
+				<div className="text-(--term-muted)">
 					Available commands:
 					{Object.entries(commandHelp).map(([name, description]) => (
 						<div key={name}>
-							<span className="text-[#00ff41]">{name}</span> - {description}
+							<span className="text-(--term-green)">{name}</span> -{" "}
+							{description}
 						</div>
 					))}
 				</div>
@@ -104,9 +105,9 @@ export const getCommandOutput = (
 		case "replay":
 			return "__REPLAY__";
 		case "whoami":
-			return <span className="text-[#00ff41]">lior</span>;
+			return <span className="text-(--term-green)">lior</span>;
 		case "pwd":
-			return <span className="text-[#888]">/home/lior</span>;
+			return <span className="text-(--term-muted)">/home/lior</span>;
 		case "neofetch":
 		case "neofetch --ascii":
 			return (
@@ -120,7 +121,7 @@ export const getCommandOutput = (
 		case "ls -l":
 		case "ls -a":
 			return (
-				<div className="text-[#888]">
+				<div className="text-(--term-muted)">
 					{[
 						"about.txt",
 						"resume.txt",
@@ -131,7 +132,7 @@ export const getCommandOutput = (
 						"connect/",
 					].map((name) => (
 						<div key={name}>
-							<span className="text-[#00ffff]">
+							<span className="text-(--term-cyan)">
 								{name.endsWith("/") ? "drwxr-xr-x" : "-rw-r--r--"}
 							</span>{" "}
 							{name}
@@ -157,7 +158,7 @@ export const getCommandOutput = (
 		case "resume":
 		case "cat resume.txt":
 			return (
-				<div className="text-[#888]">
+				<div className="text-(--term-muted)">
 					Lior Pollak — Cofounder &amp; CTO building AI-native products, teams,
 					and platforms. <a href={resumeUrl}>resume -&gt;</a>
 				</div>
@@ -172,10 +173,12 @@ export const getCommandOutput = (
 	if (baseCmd === "cat") {
 		const file = parts[1];
 		if (!file) {
-			return <span className="text-[#ff3333]">cat: missing file operand</span>;
+			return (
+				<span className="text-(--term-red)">cat: missing file operand</span>
+			);
 		}
 		return (
-			<span className="text-[#ff3333]">
+			<span className="text-(--term-red)">
 				cat: {file}: No such file or directory
 			</span>
 		);
@@ -183,16 +186,16 @@ export const getCommandOutput = (
 
 	if (baseCmd === "echo") {
 		const text = cmd.trim().slice(5);
-		return <span className="text-[#888]">{text || ""}</span>;
+		return <span className="text-(--term-muted)">{text || ""}</span>;
 	}
 
 	if (trimmed === "date") {
-		return <span className="text-[#888]">{new Date().toString()}</span>;
+		return <span className="text-(--term-muted)">{new Date().toString()}</span>;
 	}
 
 	if (trimmed === "uname" || trimmed === "uname -a") {
 		return (
-			<span className="text-[#888]">
+			<span className="text-(--term-muted)">
 				Human v2.0 lior-dev 20+ years experience
 			</span>
 		);
@@ -207,6 +210,6 @@ export const getCommandOutput = (
 	}
 
 	return (
-		<span className="text-[#ff3333]">zsh: command not found: {baseCmd}</span>
+		<span className="text-(--term-red)">zsh: command not found: {baseCmd}</span>
 	);
 };
