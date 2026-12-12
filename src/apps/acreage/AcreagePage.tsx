@@ -93,7 +93,7 @@ export function AcreagePage() {
 							initial={still ? false : { scale: 0 }}
 							whileInView={{ scale: 1 }}
 							viewport={{ once: true, amount: 0.15 }}
-							transition={{ duration: 1.5, ease: out }}
+							transition={{ duration: 0.36, ease: out }}
 						/>
 						<ol className="relative grid gap-y-14 md:grid-cols-3 md:grid-rows-[auto_auto_auto] md:gap-x-app-gap md:gap-y-0">
 							{steps.map((step, i) => (
@@ -107,9 +107,9 @@ export function AcreagePage() {
 										whileInView={{ scale: 1, opacity: 1 }}
 										viewport={{ once: true, amount: 0.8 }}
 										transition={{
-											duration: 0.5,
+											duration: 0.32,
 											ease: out,
-											delay: 0.15 + i * 0.28,
+											delay: i * 0.04,
 										}}
 									>
 										{i + 1}

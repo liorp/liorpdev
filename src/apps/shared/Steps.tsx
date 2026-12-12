@@ -1,5 +1,6 @@
 import { cn } from "@/lib/utils";
 import type { Screenshot } from "./data";
+import { reveal } from "./motion";
 import { PhoneFrame } from "./PhoneFrame";
 import { type Theme, themed } from "./theme";
 
@@ -22,7 +23,7 @@ export function Steps({ steps, theme, className }: Props) {
 			)}
 		>
 			{steps.map((step, i) => (
-				<li key={step.title} className="flex flex-col gap-5">
+				<li ref={reveal} key={step.title} className="flex flex-col gap-5">
 					{step.shot && (
 						<PhoneFrame
 							shot={step.shot}

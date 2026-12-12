@@ -457,7 +457,7 @@ export function Hero() {
 		<section className="ev-hero bg-app-bg text-app-text" data-mode={mode}>
 			<div className="ev-copy-wrap">
 				<div className="mx-auto w-full max-w-app px-app-gutter">
-					<div className="ev-copy">
+					<div className="app-hero-enter ev-copy">
 						<AppBar app={app} />
 						<h1 className="ev-h1 mt-3 text-balance font-app-display font-bold sm:mt-6">
 							{app.intent.slice(0, app.intent.lastIndexOf(" "))}{" "}

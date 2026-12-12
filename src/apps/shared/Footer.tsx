@@ -5,7 +5,7 @@ import { type Theme, themed } from "./theme";
 type Props = { app: AppData; theme: Theme; className?: string };
 
 const linkClass =
-	"inline-flex min-h-11 items-center rounded-app-sm underline decoration-app-line underline-offset-[0.25em] hover:decoration-current focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-app-text";
+	"inline-flex min-h-11 items-center rounded-app-sm underline decoration-app-line underline-offset-[0.25em] transition-[text-decoration-color,color] duration-150 ease-out hover:decoration-current motion-reduce:transition-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-app-text";
 
 /** Section 7 of every page: privacy, terms, support, the other six apps, copyright. */
 export function Footer({ app, theme, className }: Props) {

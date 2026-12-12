@@ -20,6 +20,10 @@ export * from "./data";
 export { type Feature, FeatureGrid } from "./FeatureGrid";
 export { Footer } from "./Footer";
 export { type FontPairing, pairings, systemFonts } from "./fonts";
+export {
+	EaseText,
+	usePrefersReducedMotion,
+} from "./motion";
 export { mount } from "./mount";
 export { Page } from "./Page";
 export { heroShot, PhoneFrame } from "./PhoneFrame";

@@ -1,4 +1,5 @@
 import { Footer, Page, PriceTable, Section, Support, TopBar } from "../shared";
+import { reveal } from "../shared/motion";
 import { Hero } from "./Hero";
 import { SpeedLanes } from "./Shapes";
 import { app, bone, signal, theme } from "./theme";
@@ -47,7 +48,7 @@ export function EvadePage() {
 				>
 					<ol className="ev-moves">
 						{moves.map(({ shot, alt, title, body }) => (
-							<li key={title}>
+							<li ref={reveal} key={title}>
 								<img
 									src={shot.src}
 									width={shot.width}

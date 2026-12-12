@@ -52,7 +52,10 @@ export function PlanComparison({
 			</thead>
 			<tbody>
 				{rows.map((row) => (
-					<tr key={row.label} className="border-t border-app-line align-top">
+					<tr
+						key={row.label}
+						className="app-row-motion border-t border-app-line align-top"
+					>
 						<th scope="row" className="py-4 pr-4 font-semibold">
 							{row.label}
 							{row.detail && (

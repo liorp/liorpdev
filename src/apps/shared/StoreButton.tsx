@@ -77,6 +77,9 @@ export function StoreButton({
 				theme,
 				cn(
 					shape,
+					(size === "sm" ||
+						(app.slug !== "heatcheck" && app.slug !== "cashout")) &&
+						"app-btn-motion",
 					"bg-app-accent text-app-on-accent outline-offset-4 focus-visible:outline-2 focus-visible:outline-app-accent",
 					className,
 				),
