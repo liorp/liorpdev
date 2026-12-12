@@ -705,7 +705,7 @@ export function FieldDemo({ children, cta, className }: Props) {
 							data-readout="area"
 							onClick={() => setAreaUnit(nextArea)}
 						>
-							<EaseText value={formatArea(f.area, areaUnit)} />
+							<EaseText unit={areaUnit} value={formatArea(f.area, areaUnit)} />
 						</button>
 						<button
 							type="button"
@@ -715,7 +715,10 @@ export function FieldDemo({ children, cta, className }: Props) {
 							onClick={() => setLengthUnit(nextLength)}
 						>
 							{f.hasArea ? "Perimeter" : "Length"}{" "}
-							<EaseText value={formatLength(f.length, lengthUnit)} />
+							<EaseText
+								unit={lengthUnit}
+								value={formatLength(f.length, lengthUnit)}
+							/>
 						</button>
 					</div>
 					<p

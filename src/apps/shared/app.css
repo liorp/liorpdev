@@ -383,35 +383,46 @@
 	}
 }
 
-/* Text value swap (results, category labels). */
+/* Only the current result contributes to layout. */
 .app-ease-text {
-	display: inline-grid;
-	vertical-align: baseline;
+	position: relative;
 }
-.app-ease-text > * {
-	grid-area: 1 / 1;
+p > .app-ease-text {
+	display: block;
 }
 .app-ease-text-leave {
+	position: absolute;
+	inset-inline-start: 0;
+	width: max-content;
+	white-space: nowrap;
+	pointer-events: none;
+	user-select: none;
 	opacity: 0;
-	transition: opacity var(--app-motion) var(--app-motion-ease);
 }
-.app-ease-text-enter {
-	opacity: 1;
-	animation: app-ease-in var(--app-motion) var(--app-motion-ease);
+p > .app-ease-text > .app-ease-text-leave {
+	width: 100%;
+	white-space: normal;
+}
+@media (prefers-reduced-motion: no-preference) {
+	.app-ease-text-leave {
+		animation: app-ease-out var(--app-motion) ease-out;
+	}
+	.app-ease-text-leave + span {
+		animation: app-ease-in var(--app-motion) ease-out;
+	}
 }
 @keyframes app-ease-in {
 	from {
 		opacity: 0;
 	}
 }
+@keyframes app-ease-out {
+	from {
+		opacity: 1;
+	}
+}
 
 @media (prefers-reduced-motion: reduce) {
-	.app-ease-text-enter {
-		animation: none;
-	}
-	.app-ease-text-leave {
-		transition: none;
-	}
 	.app-btn-motion,
 	.app-card-motion,
 	.app-row-motion {

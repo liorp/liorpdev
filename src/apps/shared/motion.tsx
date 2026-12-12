@@ -1,5 +1,4 @@
-import { useEffect, useState, useSyncExternalStore } from "react";
-import { cn } from "@/lib/utils";
+import { useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
 
 const reduceQuery = "(prefers-reduced-motion: reduce)";
 
@@ -36,40 +35,38 @@ export function reveal(el: HTMLElement | null) {
 
 type EaseTextProps = {
 	value: string;
-	className?: string;
+	/** Continuous readouts already roll. Fade only when the unit changes. */
+	unit?: string;
 };
 
 /**
  * Crossfade a text value when it changes (results, labels). Digits stay tabular.
  */
-export function EaseText({ value, className }: EaseTextProps) {
+export function EaseText({ value, unit }: EaseTextProps) {
 	const reduced = usePrefersReducedMotion();
-	const [shown, setShown] = useState(value);
+	const previous = useRef({ value, unit });
 	const [leaving, setLeaving] = useState<string | null>(null);
 
-	useEffect(() => {
-		if (value === shown) return;
-		if (reduced) {
-			setShown(value);
+	useLayoutEffect(() => {
+		const old = previous.current;
+		previous.current = { value, unit };
+		if (reduced || old.value === value || (unit && old.unit === unit)) {
 			setLeaving(null);
 			return;
 		}
-		setLeaving(shown);
-		setShown(value);
-		const t = window.setTimeout(() => setLeaving(null), 280);
-		return () => clearTimeout(t);
-	}, [value, shown, reduced]);
+		setLeaving(old.value);
+		const timer = window.setTimeout(() => setLeaving(null), 280);
+		return () => clearTimeout(timer);
+	}, [value, unit, reduced]);
 
 	return (
-		<span className={cn("app-ease-text", className)}>
+		<span className="app-ease-text">
 			{leaving != null && (
 				<span className="app-ease-text-leave" aria-hidden="true">
 					{leaving}
 				</span>
 			)}
-			<span className="app-ease-text-enter" key={shown}>
-				{shown}
-			</span>
+			<span>{value}</span>
 		</span>
 	);
 }
