@@ -1,4 +1,5 @@
 import {
+	Answers,
 	AppBar,
 	Footer,
 	Page,
@@ -43,15 +44,13 @@ export function HeyFittPage() {
 					<div>
 						<AppBar app={app} />
 						<h1 className="hf-hero-h1 mt-3 sm:mt-6">
-							Meals.
+							Meals beside
 							<br />
-							Workouts.
-							<br />
-							<em>One journal.</em>
+							<em>your workouts.</em>
 						</h1>
 						<p className="mt-5 max-w-sm text-lg leading-snug text-app-muted md:text-xl">
-							Log workouts and search over 326,000 foods offline. Your journal
-							stays on your phone.
+							An offline workout and meal log for people who want food and
+							sessions on the same day. Search over 326,000 foods on your phone.
 						</p>
 						<div className="mt-6 flex flex-wrap items-center gap-5">
 							<a href="#demo" className="hf-demo-cta">
@@ -64,10 +63,11 @@ export function HeyFittPage() {
 						<img
 							className="absolute inset-0 h-full w-full object-cover"
 							src="/heyfitt/morning.webp"
-							width={1254}
-							height={1254}
+							width={800}
+							height={800}
 							alt=""
 							fetchPriority="high"
+							decoding="async"
 						/>
 						<div className="relative w-[39%] -rotate-6">
 							<PhoneFrame
@@ -104,6 +104,7 @@ export function HeyFittPage() {
 					theme={theme}
 					intro="Eligible new subscribers get seven days free on the yearly plan. Subscriptions renew automatically. Cancel at least 24 hours before the trial or billing period ends to avoid the next charge."
 				/>
+				<Answers app={app} theme={theme} />
 				<Support app={app} theme={theme} className="bg-app-surface" />
 			</main>
 			<Footer app={app} theme={theme} />

@@ -1,0 +1,829 @@
+# Lior Polak apps
+
+Mobile apps and free web tools. Developer: Lior Polak.
+
+## Evade: Dodge the Shapes
+
+Slip through the gap. Keep the run. Evade is a one-finger dodge game with six shapes at three speeds, boosters and offline high scores to beat.
+
+Page: https://www.liorp.dev/evade/
+
+### Features
+Evade is an arcade game for players who enjoy dodging shapes.
+Hold and drag to move. Six shapes move at three speeds. Lift your finger to end the run.
+Features
+- Collect shields, bonus points and 3x score multipliers.
+- Avoid red octagons that make your player bigger.
+- Earn 1 diamond for every 100 points.
+- Spend diamonds on colors, shapes, trails, glows and themes.
+- Choose a left-handed or right-handed layout.
+- Play with touch, a keyboard or a controller.
+- Play without an account. Your progress is saved on this device. On Android, you can sign in with Google to sync progress.
+Price
+Evade is free to play with ads. Remove Ads is an optional one-time purchase that turns off all ads. You can restore it in Settings. Optional packs contain 100, 500 or 1,500 diamonds. Each pack is a consumable purchase. The store shows your local price before you buy.
+Terms https://liorp.dev/terms/
+Privacy https://liorp.dev/privacy/#evade
+
+### Prices (USD)
+- Remove Ads: $2.99 one-time
+
+### FAQ
+**How do you play Evade?**
+Touch and drag the green dot to dodge falling shapes. Points rise for every shape you avoid. Boosters help and debuffs hinder while diamonds unlock extras in the shop. Lifting your finger ends the run. The tutorial repeats from Settings if you want a refresher on the controls.
+
+**What is Evade on iPhone?**
+Evade is a one-thumb dodge game. Shapes chase the green dot and you drag to stay clear. It runs offline after install, with optional Remove Ads as a one-time purchase. Diamond packs are separate. Support and privacy links sit on this page for App Store review.
+
+**How do boosters work in Evade?**
+Collect boosters during a run to change how the green dot moves or how shapes behave for a short time. Debuffs do the opposite when you hit them. Read each pickup’s effect on the tutorial screen. Diamonds you earn can buy more help in the shop between runs.
+
+**Does Evade work offline?**
+Yes. After you install Evade, play without a network. Scores and unlocks stay on the device. Purchases need a store connection to buy or restore Remove Ads and diamond packs. Use Restore Purchases on a new phone with the same Apple or Google account.
+
+**How do I play?**
+Touch anywhere and keep holding. Drag to move your player. Lifting your finger ends the run. Shapes chase you briefly, then fly straight off the screen. Each one you outlast scores points.
+
+**What do boosters and debuffs do?**
+Collect boosters (shield, bonus points, score multiplier). Avoid debuffs, which make you bigger.
+
+**What are diamonds for?**
+Earn diamonds every run and spend them in the shop on colors, shapes, trails and themes.
+
+**Can I replay the tutorial?**
+You can replay the intro tutorial any time from Settings.
+
+**How do I restore Remove Ads on a new device?**
+Remove Ads is a one-time purchase. To get it back on a new device, tap Restore Purchases in Settings with the same Apple or Google account.
+
+**Can I restore diamond packs?**
+Diamond packs are consumable and stored on your device. They can't be restored after deleting the app.
+
+**How do I get a refund?**
+Refunds are handled by Apple (reportaproblem.apple.com) or Google Play.
+
+## TaleMe: Pass the Word
+
+You only see the last word. Friends write a story turn by turn, then read the whole thing aloud after 10 turns together on one phone or online.
+
+Page: https://www.liorp.dev/taleme/
+
+### Features
+TaleMe is a party word game for 1 to 5 players. Each player writes one sentence, and the next player sees only its last word. After ten turns, the full story is revealed line by line with each author's name.
+Pass and Play
+- Pass a phone or tablet around the table with no account or internet connection.
+- Write a sentence using the single word clue, then hand the phone to the next player.
+- After ten sentences, reveal and share the finished story.
+Play Online with Friends
+- Create a private room and send an invite link to people you know.
+- Each player writes on their own device. Hidden sentences stay on the server until the story ends.
+- Rooms are invite-only, with no public feed or matchmaking.
+- Report or block any player, and delete your account and joined rooms in Account.
+Accounts
+- Guest play stays available.
+- Sign in with Apple on iPhone or iPad, or Google on iOS, Android and web.
+- Add Google sign-in to an Apple account before moving to Android.
+- Recover online rooms on another device. Local stories stay on the device.
+Name This Story
+- On compatible iPhones running iOS 26 or later, tap Name this story on the reveal screen to generate a short title.
+- Runs on your iPhone. Your story is not sent anywhere.
+Free to play.
+
+### Prices (USD)
+- Remove Ads: $2.99 one-time
+
+### FAQ
+**How does a pass the word story game work?**
+Players take turns writing one sentence. TaleMe shows only the last word of the previous line, so each writer continues from that clue. After ten sentences the full story reveals line by line. One to five people can play pass-and-play on one phone.
+
+**Can I play TaleMe with friends in person?**
+Yes. TaleMe is built for pass-and-play on one device. Hand the phone to the next writer after each sentence. Online rooms are not required for the local game. Report and block tools cover online play when you use an account with other players.
+
+**How many players can play TaleMe?**
+One to five players can share a story on one phone. A solo player can write every line alone for practice. After ten sentences the reveal plays back the whole piece. Start a new round from the home screen when the group wants another story.
+
+**Is TaleMe free?**
+Yes. You can play the pass-the-word game for free. Ads may appear in the free version. Remove Ads is a one-time purchase that turns them off. Refunds go through Apple or Google. Restore Purchases brings Remove Ads back on a new device.
+
+**How do I play?**
+One to five players take turns writing one sentence each. The next writer sees only the final word of the previous sentence. After ten sentences, the whole story is revealed line by line, with who wrote each line. Share it or start another.
+
+**Can I play online with friends?**
+Play pass-and-play on one device, or online in a room with friends. Online play creates an anonymous guest account, with no email or name needed.
+
+**How do I restore Remove Ads on a new device?**
+Remove Ads is a one-time purchase. To restore it on a new device, go to Account → Restore purchases with the same Apple or Google account.
+
+**How do I get a refund?**
+Refunds are handled by Apple (reportaproblem.apple.com) or Google Play.
+
+**How do I delete my account?**
+Account → Delete account erases every room you joined and signs you out. Pass-and-play stories on your device are removed when you delete the app.
+
+**How do I report or block a player?**
+Use Report or Block on any player in an online room. Reports are reviewed, and offending content and accounts are removed. Blocking a player erases the rooms you shared with them. Read the community rules.
+
+## Offcut: Feet Inch Calculator
+
+Fractions that match your tape. Carpenters and DIY builders add feet and inches, divide walls into bays and reuse tape results offline today.
+
+Page: https://www.liorp.dev/offcut/
+
+Download: https://apps.apple.com/us/app/offcut-feet-inch-calculator/id6846024582
+
+### Features
+Offcut calculates feet, inches and fractions for carpenters, framers and DIY builders.
+Calculator
+- Enter 5 ft 3 7/16 in with six taps.
+- Add, subtract, multiply and divide measurements with exact fractions.
+- Set rounding from 1/2 to 1/64 inch.
+- Multiply length by width for area. Multiply by depth for volume.
+- Divide 12 ft by 16 in to count 9 bays.
+- Switch between imperial and metric units by tapping a conversion.
+- Tap a result on the tape to reuse it.
+- Share the tape as text.
+Calculations work offline and stay on your device. Offcut works without an account. The calculator is free. Free users may see ads on Trades and Settings. When available, watch an ad to use a tool once.
+Offcut Pro
+- Rafter & Triangle. Enter two of rise, run, diagonal and pitch to calculate the rest.
+- Stairs. Find riser height, tread count, total run and stringer length.
+- Board Feet. Calculate lumber volume and cost.
+- Concrete. Estimate cubic yards and bags for slabs or columns.
+- Studs & Plates. Count studs and plate boards for a wall.
+- Save results by name and export them as CSV.
+- Pro turns off ads.
+US Prices
+- Pro Yearly costs $9.99 a year. Eligible new subscribers get a 7-day free trial.
+- Pro Monthly costs $2.99 a month.
+- Remove Ads costs $2.99 once. Trade tools and saved results require Pro.
+Subscription Terms
+Pro renews automatically until canceled. Apple charges your Apple Account when you confirm a paid subscription. A free trial converts to a paid yearly subscription unless canceled. Cancel at least 24 hours before the trial or billing period ends. Apple charges for renewal within 24 hours before the period ends. Manage or cancel in Settings under Apple Account, then Subscriptions.
+Terms of Use: https://liorp.dev/terms/
+Privacy Policy: https://liorp.dev/privacy/#offcut
+
+### Prices (USD)
+- Remove Ads: $2.99 one-time
+- Pro Monthly: $2.99 per month
+- Pro Yearly: $9.99 per year (7-day free trial for new subscribers)
+
+### Free tool: Feet and inches fraction calculator
+
+Add or subtract lengths in feet, inches and fractions of an inch. The calculator carries every 12 inches into a foot.
+
+Link: https://www.liorp.dev/offcut/#tool
+
+Steps:
+1. Enter the feet and tap ft. Enter the inches and tap in.
+2. For a fraction, enter the numerator and choose the denominator.
+3. Choose an operation, enter the next length and tap equals.
+
+### FAQ
+**How do I add feet and inches with fractions?**
+Enter feet with ft, inches with in, then a fraction such as 7/16. Choose plus or minus and enter the next length the same way. Offcut carries every 12 inches into a foot and keeps the fraction exact. Tap a tape line to reuse a result in the next calculation.
+
+**How many inches are in a foot?**
+One foot equals 12 inches. Offcut applies that rule whenever you add or subtract mixed lengths. Enter 5 ft 14 in and the result normalizes the extra inches into feet. Conversions under each answer also show millimeters, centimeters and meters for the same length.
+
+**How do I convert feet and inches to millimeters?**
+Calculate the length in feet and inches, then tap the millimeter line under the result. Offcut lists conversions for every answer on the tape. On the phone, change default units in Settings if you work in metric most of the day. The free tool on this page shows the same conversions.
+
+**What is a feet and inches fraction calculator?**
+It adds and subtracts imperial lengths with exact fractions instead of rounding to decimals. You enter feet, whole inches and a denominator from /2 to /64. Offcut keeps a tape of results you can share as text. Use the free browser tool here or the Offcut app on iPhone and Android.
+
+**How do I enter feet, inches and fractions?**
+Type the number, then its unit: 5 ft 3 in 7 /16 enters 5′ 3 7/16″. The amber row holds the fraction denominators, /2 to /64. The blue row holds ft, in, mm, cm and m. A bare number after feet or inches counts as inches. A number with no unit at all is a plain number (for multiplying, dividing or counting).
+
+**How do I calculate an area or a volume?**
+Length × length gives an area, × a third length gives a volume. Length ÷ length gives a plain count, such as how many 16″ bays fit in 12′. Calculations run left to right as you enter them, like a handheld calculator.
+
+**How do I change units or fraction precision?**
+Each result lists its conversions underneath. Tap one to show results that way. Set fraction precision and default units in Settings.
+
+**How does the tape work?**
+The tape keeps your results. Tap a line to reuse its value. Long-press a line to copy or delete it. Share the whole tape from the tape header or Settings.
+
+**How do the trade tools work?**
+Rafter & Triangle: fill any two of rise, run, diagonal and pitch (inches of rise per 12 of run). Stairs: total rise from finished floor to finished floor, maximum riser (7 3/4″ by default) and tread depth. Always check your local building code. Board Feet, Concrete and Studs & Plates: bare numbers use the unit shown in each tool's note. Type ′ ″ ft in mm or m to use another unit. Tap a dimension in any result to send it to the calculator. Save results by name and export them as CSV.
+
+**What is the difference between Offcut Pro and Remove Ads?**
+Offcut Pro adds the trade tools and turns ads off. Subscribe with Pro Yearly or Pro Monthly. Remove Ads is a smaller one-time purchase. It turns ads off. The trade tools stay part of Pro.
+
+**How do I cancel a subscription?**
+Subscriptions renew until you cancel. Cancel in Settings › Apple Account › Subscriptions.
+
+**How do I restore my purchases?**
+On a new or reset iPhone, tap Restore Purchases in Settings. Use the same Apple Account. See the Terms of Use.
+
+**Where do ads appear?**
+The free version shows a banner ad on the Trades and Settings screens. The calculator screen has no ads. A full-screen ad can appear after you clear a tape of 3 or more lines. It never appears the first time you use the app, and at most twice a day. You can watch an ad to use a locked tool once. Any purchase turns ads off. Change ad privacy choices in Settings, where your region offers them.
+
+**How do I get a refund?**
+Refunds are handled by Apple (reportaproblem.apple.com).
+
+**How do I enter half an inch?**
+Type 1 and tap /2. The calculator stores one half inch and carries into whole inches when the fraction reaches the next inch.
+
+**How do I calculate area?**
+Multiply one length by another. Give each length a unit such as ft or in. Length times length returns an area you can convert under the result.
+
+## Cashout: Server Tip Log
+
+Your hourly rate after tip-out. Servers, bartenders and drivers log wages and tips by shift, then compare days before taking another shift today.
+
+Page: https://www.liorp.dev/cashout/
+
+### Features
+Cashout tracks tips and hourly earnings for servers, bartenders and delivery drivers.
+Log a Shift
+Enter your hours, cash tips, card tips and tip-out.
+Add sales and notes if you want.
+Check the details and tap Save.
+Free Features
+See weekly, monthly and yearly totals.
+Check your hourly rate with wages and tips combined.
+Share an earnings card or your year in review.
+Browse daily earnings on a calendar.
+Track multiple jobs with different hourly wages.
+See tips as a percentage of sales.
+Choose the first day of your workweek.
+Your Data
+Cashout saves shifts on your iPhone without an account.
+Export a backup file from Settings.
+Import a backup to add shifts without deleting existing entries.
+Cashout does not give tax advice.
+Cashout Pro
+Compare hourly rates across weekdays.
+Compare weekly and monthly trends.
+Set weekly and monthly income goals.
+Export a year of shifts as a CSV file.
+Use Quick entry on supported iPhones with Apple Intelligence.
+Type a shift in one sentence and check the form before saving.
+Both Pro plans remove ads.
+Ads
+The free version shows banner ads. Full-screen ads are limited to one per day after your first session.
+Watch a rewarded ad for 24 hours of Insights.
+Other rewards include one use of Quick entry, income goals or CSV export.
+Prices
+Pro Yearly normally costs $9.99 a year after a 7-day free trial for eligible new subscribers.
+Pro Monthly costs $1.99 a month.
+Remove Ads costs $2.99 once and includes only the free features.
+Prices are in US dollars and vary by country.
+Subscription Terms
+Apple charges your Apple Account when you confirm a purchase or when your free trial ends.
+Subscriptions renew automatically unless canceled at least 24 hours before renewal.
+Apple charges for renewal within 24 hours before the current period ends.
+Manage or cancel subscriptions in your Apple Account settings.
+Terms of Use: https://liorp.dev/terms/
+Privacy Policy: https://liorp.dev/privacy/#cashout
+
+### Prices (USD)
+- Remove Ads: $2.99 one-time
+- Pro Monthly: $1.99 per month
+- Pro Yearly: $9.99 per year (7-day free trial for new subscribers)
+
+### Free tool: Hourly wage calculator with tips
+
+Add your shift pay to your tips and subtract tip-out. Divide by hours worked to get your hourly earnings.
+
+Link: https://www.liorp.dev/cashout/#tool
+
+Steps:
+1. Enter your hours and base hourly wage.
+2. Enter cash tips and card tips separately.
+3. Subtract what you shared by entering it as tip-out.
+
+### FAQ
+**How much do servers make an hour with tips?**
+Add base pay to cash and card tips, subtract tip-out, then divide by hours worked. That hourly rate is what Cashout shows for each shift and job. Use the free calculator on this page for one shift, or log history in the app to compare weeks and roles.
+
+**How do I calculate hourly wage with tips?**
+Enter hours and your base hourly wage. Add cash tips and card tips, then enter tip-out you shared. Cashout divides net earnings by hours for the true rate. Save the shift to track the same math across a week without rebuilding the numbers each time.
+
+**What is tip-out for servers?**
+Tip-out is the share of tips you give coworkers such as bussers, bartenders or hosts. Enter that amount as tip-out so it leaves your hourly rate. Cashout keeps tip-out separate from the tips you take home. Your weekly total reflects only what you kept after sharing.
+
+**How do I track tips by shift?**
+Tap Log a shift, pick the job, and enter hours, wages, tips and tip-out. Cashout stores each shift on the phone and totals the week. Add more jobs when you work more than one place. Pro adds Quick entry and longer history for busy weeks.
+
+**How do I log a shift?**
+Tap Log a shift. The first time, enter your job's name and hourly wage. The wage is your base pay before tips. Enter hours, cash tips, card tips and tip-out. Tip-out is what you paid to bussers, bar or hosts. Cashout subtracts it from your tips. Sales and a note are optional. Next time, your last job and its usual hours fill in for you.
+
+**What is Quick entry?**
+Quick entry is part of Cashout Pro. Type or dictate a sentence such as "140 cash, 60 card, 5 hours, tipped out 20". Tap Fill in from text and check the fields before you tap Save. It runs on your iPhone with Apple Intelligence. What you type is not sent anywhere. It appears only on iPhones where Apple Intelligence is turned on.
+
+**Can I track more than one job?**
+Add more jobs in Settings, under Jobs and wages. Each job has its own wage. A new wage applies to shifts you log after the change.
+
+**How do I edit or delete a shift?**
+Tap any shift to edit or delete it. Pick the day your pay week starts in Settings.
+
+**How do I back up my shifts?**
+Cashout works without an account. Your shifts are saved on your iPhone. They are included in your iPhone's iCloud or computer backup. In Settings, Export Backup saves one file with all your data. Keep it in Files, iCloud Drive or email. In Settings, Import Backup adds the shifts from a backup file. Shifts you already have stay as they are. Importing the same file twice is safe. Deleting the app deletes its data. Export a backup first.
+
+**What is free, and what does Cashout Pro add?**
+The free version logs shifts, shows totals and the calendar, and makes backups. These have no limits. Cashout Pro adds best day of the week, trend charts, income goals, CSV export for taxes and Quick entry. It also removes all ads. Remove Ads costs $2.99, paid once. It removes ads and keeps the free features. It does not include Pro features.
+
+**How much does Cashout Pro cost?**
+Subscribe to Pro for $6.99 a year or $1.99 a month. The yearly plan starts with a 7-day free trial for new subscribers. Prices are in US dollars and vary by country. The app shows the price for your country.
+
+**How do I cancel a subscription?**
+Subscriptions renew automatically. Cancel at least 24 hours before the period ends to stop the next charge. Manage subscriptions in Settings on your iPhone, under your name and Subscriptions.
+
+**How do I restore my purchases?**
+On a new phone, tap Restore Purchases in Settings. Use the same Apple Account.
+
+**How do I get a refund?**
+Apple handles refunds at reportaproblem.apple.com.
+
+**Where do ads appear?**
+The free version shows a banner on the shifts list. After you save a shift, a full-screen ad may appear. This happens at most once a day and never in your first session. On the Pro screen you can watch an ad to open Insights for 24 hours, or to use Quick entry once. Change your ad privacy choices in Settings, under Privacy Choices, where the law requires it. You can also use iOS Settings, under Privacy & Security and Tracking.
+
+**What counts as tip-out?**
+Enter the tips you shared with coworkers during the shift. Tip-out lowers the hourly rate Cashout reports for that shift.
+
+**Does the hourly rate include wages?**
+Yes. The rate includes base pay plus the tips you kept after tip-out, divided by hours worked.
+
+## HeatCheck: WBGT for Coaches
+
+Plan 4 PM practice by noon. Coaches see hourly WBGT from the National Weather Service matched to their KSI or ACSM heat table before practice.
+
+Page: https://www.liorp.dev/heatcheck/
+
+Download: https://apps.apple.com/us/app/heatcheck-wbgt-for-coaches/id6846025098
+
+### Features
+HeatCheck shows coaches and athletic trainers the WBGT for their field and the activity category that applies.
+It reads the National Weather Service hourly Wet Bulb Globe Temperature forecast for your location or a place you search for.
+- The WBGT for this hour, in large type.
+- The category and the activity guidance from the table you chose.
+- The next 24 hours, hour by hour. Tap an hour for its guidance.
+Pick the table your organisation uses.
+- Korey Stringer Institute regional table, Category 1, 2 or 3.
+- American College of Sports Medicine national table, for fit or for high-risk athletes.
+Every threshold comes from the published table. The app shows the source for each one.
+Free features have no time limit: the current reading, its category and guidance, and the 24-hour forecast. The free version shows a banner ad on the Log and Settings screens. The reading screen has no ads.
+HeatCheck Pro adds:
+- Saved places for every field and venue you coach at.
+- A practice log with time, WBGT, category and a note. Log the forecast or your own meter reading.
+- PDF and CSV export of the log.
+- A notification before the forecast rises into the category you choose.
+Every purchase removes ads.
+Prices in the US:
+- Pro Yearly: $9.99 a year, with a 7-day free trial for new subscribers.
+- Pro Monthly: $2.99 a month.
+- Remove Ads: $2.99 once. Pro features stay locked.
+Safety: the number is a National Weather Service forecast for a 2.5 km area. Turf, shade and wind at your field can change it. Measure on site if your policy requires it. Always follow your school's, association's or employer's heat policy. HeatCheck does not give medical advice.
+Works in the United States and its territories where the National Weather Service publishes a WBGT forecast. Works without an account. Your places and log stay on your iPhone.
+Subscription terms: Pro Monthly and Pro Yearly renew automatically at the price shown. Payment is charged to your Apple Account when you confirm the purchase. A free trial converts to a paid subscription when it ends. A subscription renews unless you cancel at least 24 hours before the end of the current period. Manage or cancel it in your Apple Account settings.
+Terms of Use: https://liorp.dev/terms/
+Privacy Policy: https://liorp.dev/privacy/#heatcheck
+
+### Prices (USD)
+- Remove Ads: $2.99 one-time
+- Pro Monthly: $2.99 per month
+- Pro Yearly: $9.99 per year (7-day free trial for new subscribers)
+
+### Free tool: WBGT calculator
+
+In direct sun, WBGT = 0.7 × natural wet bulb + 0.2 × globe + 0.1 × dry bulb. Without solar heat, WBGT = 0.7 × natural wet bulb + 0.3 × globe.
+
+Link: https://www.liorp.dev/heatcheck/#tool
+
+Steps:
+1. Choose the heat table your organization uses.
+2. Select the sun exposure and enter your sensor readings in °F.
+3. Check the category and follow your organization’s heat policy.
+
+### FAQ
+**How do I calculate WBGT?**
+In direct sun, WBGT equals 0.7 times natural wet bulb plus 0.2 times globe plus 0.1 times dry bulb. Without solar heat, use 0.7 times natural wet bulb plus 0.3 times globe. Enter sensor readings in the free calculator on this page, or read the NWS forecast in the HeatCheck app.
+
+**What does WBGT mean?**
+WBGT stands for wet bulb globe temperature. It combines humidity, sun, wind and air temperature into one heat stress number. Coaches and athletic trainers use it with a heat table to set work and rest rules. HeatCheck maps the forecast to your chosen table for the next hours.
+
+**What WBGT is safe for practice?**
+Safe limits depend on the heat table your school or league requires. Pick that table in HeatCheck, then read the category and activity guidance for each hour. Follow your organization’s written policy. HeatCheck does not give medical advice and a field reading can differ from the area forecast.
+
+**Where does the HeatCheck forecast come from?**
+HeatCheck uses the National Weather Service hourly WBGT forecast for a 2.5 km grid cell near your place. It is a forecast estimate for that area. Turf, shade and wind at your field can change the real value. Measure on site when your policy requires a sensor reading.
+
+**What does the HeatCheck number mean?**
+HeatCheck shows the National Weather Service hourly Wet Bulb Globe Temperature (WBGT) forecast for the area around a place. The forecast covers a 2.5 km grid cell. It is a forecast estimate. Turf, shade and wind at your field can change the real value. Measure on site if your policy requires it. Always follow your school's, association's or employer's heat policy. HeatCheck does not give medical advice.
+
+**How do I choose my heat table?**
+On first launch, pick the heat table your organisation uses. Choose the Korey Stringer Institute regional table (Category 1, 2 or 3) or the American College of Sports Medicine national table. You can change it in Settings.
+
+**How do I see the forecast for my field?**
+Allow location to see the forecast where you are. You can also tap Places and search for your school or field. The card shows this hour's WBGT, the category and the activity guidance from your table. The next 24 hours are below it. Tap an hour to see its guidance.
+
+**Where do the thresholds come from?**
+Settings › Sources lists the source for every threshold. It also explains how readings between printed ranges are handled.
+
+**Where does HeatCheck work?**
+HeatCheck works in the United States and its territories where the National Weather Service publishes a WBGT forecast. For other places it says the place is outside coverage.
+
+**What happens when I am offline?**
+When you are offline or the weather service is down, HeatCheck shows the last forecast it downloaded. It also shows when it was downloaded.
+
+**What does HeatCheck Pro add, and what does it cost?**
+Subscribe to Pro Monthly or Pro Yearly. Pro adds saved places for every field, the practice log with PDF and CSV export, and forecast alerts. Pro Yearly costs $9.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $2.99 a month. Remove Ads costs $2.99 once and removes ads only.
+
+**How do I cancel a subscription?**
+Subscriptions renew automatically unless you cancel at least 24 hours before the period ends. Manage or cancel them in your Apple Account settings.
+
+**How do forecast alerts work?**
+Forecast alerts use the last forecast the app downloaded. They refresh when you open the app or when iOS runs a background refresh. They can be out of date.
+
+**How do I restore my purchases?**
+On a new iPhone, use Restore Purchases in Settings with the same Apple Account.
+
+**Where is my practice log stored?**
+Your practice log is stored only on your iPhone. Export it from the Log tab. Existing entries can always be exported, with or without Pro.
+
+**How do I get a refund?**
+Apple handles refunds at reportaproblem.apple.com.
+
+**Where do ads appear?**
+The free version shows a banner ad on the Log and Settings screens. The reading screen has no ads. On the Places screen you can watch an ad to see the reading for one more place once. Where the law requires it, Google's consent message appears first. You can change your choice in Settings › Privacy choices.
+
+**Can I use air temperature alone?**
+No. You also need natural wet bulb and globe temperatures for WBGT. Measure on site if your policy requires a sensor reading.
+
+## Cuecard: Voice Teleprompter
+
+Your script waits for you. Presenters scroll beside the lens for free, or use Voice follow with Pro so pauses keep their place while you talk.
+
+Page: https://www.liorp.dev/cuecard/
+
+Download: https://apps.apple.com/us/app/cuecard-voice-teleprompter/id6846025416
+
+### Features
+Cuecard helps presenters read scripts beside the camera. Tap Prompt, then Play to scroll. Tap the text to pause. Drag to find your place.
+Free Features
+- Write a script, paste text or import a file from Files.
+- Adjust text size, speed and side margins.
+- Set the reading line near the lens.
+- Choose a countdown before you start.
+- Mirror text for teleprompter glass.
+- Read in portrait or landscape.
+- Control scrolling with a Bluetooth keyboard or page turner.
+- Export your scripts as text files.
+Cuecard works without an account. Scripts stay on your iPhone until you export or share them.
+Cuecard Pro
+- Voice follow scrolls as you speak and waits when you pause.
+- Record yourself with the front camera and microphone. Videos save to Photos without a watermark. You can add a Cuecard end card when sharing a copy.
+- Tighten a script or split it into short lines. Review the result before replacing your text.
+- Read and edit without ads.
+Voice follow uses speech recognition on your iPhone. If your language is unavailable, you can still use Scroll. Script tools require Apple Intelligence and run on your iPhone.
+The free version shows ads on Scripts and after some sessions. Ads stay out of the prompter. When available, a short ad gives you one use of Voice follow or a script tool.
+US Prices
+- Pro Yearly costs $14.99 a year. When the App Store offers the trial, eligible new subscribers get 7 days free, then pay $14.99 a year.
+- Pro Monthly costs $3.99 a month.
+- Remove Ads costs $3.99 once. It removes ads only.
+Subscription Terms
+The App Store shows your local price and trial terms before purchase. Apple charges your Apple Account. Subscriptions renew automatically unless canceled at least 24 hours before the current period ends. To manage or cancel, open Settings on your iPhone. Tap your name, then Subscriptions.
+Terms of Use: https://liorp.dev/terms/
+Privacy Policy: https://liorp.dev/privacy/#cuecard
+
+### Prices (USD)
+- Remove Ads: $3.99 one-time
+- Pro Monthly: $3.99 per month
+- Pro Yearly: $14.99 per year (7-day free trial for new subscribers)
+
+### Free tool: Online teleprompter
+
+Paste your script and set the scrolling speed. Mirror the text for teleprompter glass or read it full screen.
+
+Link: https://www.liorp.dev/cuecard/#tool
+
+Steps:
+1. Paste your script into the editor.
+2. Set a comfortable speed. Turn on mirror mode for reflective glass.
+3. Start scrolling and adjust the speed as you read.
+
+### FAQ
+**How does an online teleprompter work?**
+Paste your script, set a scroll speed, and read while the text moves. Mirror mode flips the words for teleprompter glass. The free tool on this page runs in the browser. Cuecard on your phone adds scripts you save, Bluetooth controls, and Voice follow in Pro.
+
+**How do I mirror text for a teleprompter?**
+Turn on mirror mode so the scrolling text reads correctly in reflective glass. Keep mirror off when you read from the phone screen facing you. Cuecard and the online tool both offer the toggle. Pair it with a comfortable speed before you record.
+
+**Can a teleprompter follow my voice?**
+Cuecard Pro listens as you speak and advances the script with Voice follow. Speech recognition runs on the device for that feature. The free online teleprompter on this page scrolls at the speed you set. Upgrade in the app when you want voice-driven prompting.
+
+**What speed should I set on a teleprompter?**
+Start near your natural speaking pace, then nudge slower if you rush. Faster speeds suit short lines you already know. Adjust while the prompter runs so the current line stays near the center. Save the speed with the script in Cuecard for the next take.
+
+**How do I add a script?**
+Tap the compose button to write a script, or paste one in. Tap the import button to open a text, Markdown or RTF file from Files.
+
+**How do I start and control the prompter?**
+Open a script and tap Prompt. Tap the screen to start or pause. Drag the text to move back or forward. Change the speed and text size with the buttons at the bottom. Settings has margins, the countdown, the reading line and mirror mode. Turn the phone sideways for longer lines.
+
+**What is mirror mode for?**
+Mirror flips the text so it reads correctly in teleprompter glass.
+
+**Can I use a Bluetooth keyboard or page turner?**
+A Bluetooth keyboard or page turner works. Space starts and pauses. The arrow keys move the text.
+
+**Where are my scripts stored?**
+Export all scripts as text files from Settings. Scripts are stored only on your iPhone.
+
+**How does voice follow work?**
+Voice follow listens as you read and scrolls to match. It waits when you pause and finds your place after an ad-lib. Speech recognition runs on your iPhone. Audio is not sent anywhere. If your language has no on-device model, Cuecard tells you and you can keep using scroll mode.
+
+**Can I record myself while I read?**
+Record films you with the front camera while the script scrolls. Videos save to Photos with no watermark.
+
+**What do the script tools do?**
+Script tools in the editor: Tighten shortens a script and keeps its meaning. Split into lines breaks it into short lines and keeps every word. They run on your iPhone with Apple Intelligence, and your script is not sent anywhere. You see the result before it replaces your script.
+
+**How much does Cuecard Pro cost?**
+Pro Yearly costs $14.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $3.99 a month. Remove Ads costs $3.99 once and removes ads only. Free users can watch a short ad to use voice follow or a script tool once.
+
+**What does Remove Ads include?**
+Remove Ads is a one-time purchase that removes ads only.
+
+**How do I cancel a subscription?**
+Pro Yearly and Pro Monthly are subscriptions that include voice follow, recording, script tools and no ads. They renew automatically unless canceled at least 24 hours before the end of the period. Manage or cancel them in Settings, your name, Subscriptions.
+
+**How do I restore my purchases?**
+On a new phone or after reinstalling the app, tap Restore Purchases in Settings with the same Apple Account or Google Account.
+
+**How do I get a refund?**
+Apple handles App Store refunds at reportaproblem.apple.com.
+
+**Do I need an account?**
+Cuecard works without an account.
+
+**When should I mirror my script?**
+Mirror the text when reading its reflection in teleprompter glass. Leave mirror off when the phone screen faces you directly.
+
+**Can the script follow my voice?**
+The online teleprompter scrolls at the speed you set. Cuecard Pro adds Voice follow on your phone for hands-free prompting.
+
+## Acreage: Land Area Measure
+
+Tap the corners. See the acres. Farmers and landowners measure field size and fence length on a satellite map for free, without any account.
+
+Page: https://www.liorp.dev/acreage/
+
+Download: https://apps.apple.com/us/app/acreage-land-area-measure/id6846025501
+
+### Features
+Acreage measures land area and perimeter on a satellite map. It is for landowners, farmers, fencers, landscapers and roofers.
+Free features
+- Satellite and hybrid map from Apple Maps.
+- Search an address, a place or coordinates. Jump to your location.
+- Tap to drop points. Drag to adjust. Undo any step.
+- Tap the first point to close the shape.
+- Area in acres, hectares, square feet and square meters.
+- Perimeter in feet, meters, miles and kilometers.
+- Distance mode for fence lines, ditches and driveways.
+- Your current shape is saved automatically.
+- Save 3 measurements on your iPhone.
+- Share the figures and coordinates as text.
+Acreage Pro
+- Walk the boundary with GPS while the app is open.
+- Save unlimited measurements with names and notes.
+- Share a satellite picture with the figures.
+- Export KML for Google Earth and GeoJSON for GIS.
+- See side lengths on the map.
+- Pro removes ads.
+- Watch a short ad to walk one boundary or share one export.
+Accuracy
+Area is computed on the WGS84 ellipsoid, the model of the Earth that GPS uses. The calculation is within 0.01% at any latitude. Imagery can be a few meters off. Phone GPS is usually within 3 to 10 meters. The app shows what that means for your plot. This is an estimate. Hire a surveyor for legal boundaries.
+Privacy
+Acreage works without an account. Measurements, notes and your location stay on your iPhone. The free version shows a banner on the Saved list. It sometimes shows an ad after you save or share. Ads never appear while you measure.
+Prices
+Remove Ads is a one-time purchase. It removes ads only.
+Pro Monthly and Pro Yearly are auto-renewing subscriptions.
+Subscription terms
+Payment is charged to your Apple Account at confirmation. A subscription renews automatically at the same price. Cancel at least 24 hours before the end of the current period to stop renewal. Your account is charged for renewal within 24 hours before the period ends. Manage or cancel subscriptions in Settings > Apple Account > Subscriptions.
+Terms of Use: https://liorp.dev/terms/
+Privacy Policy: https://liorp.dev/privacy/#acreage
+
+### Prices (USD)
+- Remove Ads: $2.99 one-time
+- Pro Monthly: $4.99 per month
+- Pro Yearly: $9.99 per year (7-day free trial for new subscribers)
+
+### Free tool: Acreage calculator
+
+Multiply length by width in feet for a rectangular plot. Divide the square feet by 43,560 to get acres.
+
+Link: https://www.liorp.dev/acreage/#tool
+
+Steps:
+1. Enter the length of the plot in feet.
+2. Enter the width in feet.
+3. Read the area in acres and the perimeter in feet.
+
+### FAQ
+**How many square feet are in an acre?**
+One acre equals 43,560 square feet. For a rectangle, multiply length by width in feet, then divide by 43,560. The free acreage calculator on this page does that math. For irregular land, tap corners on the map in the Acreage app instead of assuming a rectangle.
+
+**How do I calculate acres from length and width?**
+Enter length and width in feet for a rectangular plot. Multiply them for square feet, then divide by 43,560 for acres. The tool also shows perimeter. Hire a surveyor when you need legal boundaries. Map tapping in Acreage handles shapes that are not rectangles.
+
+**How do I measure land in acres on a map?**
+Search for the place, then tap each corner of the field in order. Acreage updates acres, hectares and perimeter as you add points. Undo steps back if a tap lands wrong. Measuring is free and needs no account. Pro adds walking the boundary with GPS.
+
+**How accurate is a phone acreage calculator?**
+Map taps follow the satellite imagery and mapping data on the device. Accuracy is fine for estimates and planning. It is not a legal survey. Walk mode in Pro uses GPS, which also varies outdoors. Hire a surveyor for deeds, disputes or official records.
+
+**How do I measure an area?**
+Search for an address, a place or coordinates (like 42.07, -93.55), or tap the arrow to jump to where you are. In Area mode, tap each corner of your land. Area and perimeter update as you go. Tap the first point (or Close) to close the shape. Drag any point to adjust it. Tap a point to select it and delete it. Undo steps back through every change. Your current shape is kept automatically, even if you leave the app. If the sides of your shape cross, Acreage warns you and offers Fix order.
+
+**How do I change units?**
+Tap the big figure to switch between acres, hectares, square feet and square meters. Tap the perimeter to switch length units. Defaults are in Settings.
+
+**How do I measure a distance?**
+Distance mode measures a line, such as a fence, ditch or driveway.
+
+**How do I walk a boundary?**
+Tap Walk, allow location while using the app, and walk the edge with the app open. Acreage does not record in the background. Tap Corner at each corner for straighter sides, then tap Finish. Phone GPS is usually within 3 to 10 m in the open. It is worse under trees. Tapping corners on the imagery is often more accurate.
+
+**How accurate is the area?**
+Area is computed on the WGS84 ellipsoid. The calculation is within 0.01% at any latitude. The result depends on where you place the points. Imagery can be a few meters off. It may be years old. If each point is 1 to 3 m off, a 1-acre lot is usually off by 2 to 7%. A 10-acre field is off by 1 to 2%. A 100-acre farm is off by under 1%. This is an estimate. Hire a surveyor for legal boundaries.
+
+**What is free, and what does Acreage Pro add?**
+Measuring, units, search and 3 saved measurements are free. The free version shows a banner on the Saved list. It sometimes shows an ad after you save or share. Ads never appear while you measure. Acreage Pro adds walk mode, unlimited saves with notes, picture, KML and GeoJSON export, and side lengths. It removes ads. Remove Ads is a one-time purchase. It removes ads only. On the Pro screen you can watch a short ad to walk one boundary or share one export.
+
+**How do I buy Pro or cancel a subscription?**
+Pro Yearly costs $9.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $4.99 a month. Remove Ads costs $2.99 once and removes ads only. Subscriptions renew automatically. Cancel in Settings › Apple Account › Subscriptions at least 24 hours before the period ends. Terms of Use · Privacy Policy
+
+**How do I restore my purchases?**
+On a new or reset iPhone, tap Restore Purchases in Settings. Use the same Apple Account.
+
+**How do I get a refund?**
+Refunds are handled by Apple (reportaproblem.apple.com).
+
+**Where are my measurements stored?**
+Works without an account. Measurements, names, notes and your location stay on your iPhone. Deleting the app deletes them. Use Share to keep a copy.
+
+**Where do I change ad and analytics choices?**
+Ad and analytics choices: Settings › Privacy choices (shown in some regions), and iOS Settings › Privacy & Security › Tracking.
+
+**How do I measure an irregular plot?**
+Tap the corners on the map in Acreage. Hire a surveyor for legal boundaries or official records.
+
+## DeepWave: Deep Sleep Trends
+
+Find what costs you deep sleep. Tag late caffeine and compare nights. Apple Watch users get free history, a sleep score and minute-level differences.
+
+Page: https://www.liorp.dev/deepwave/
+
+Download: https://apps.apple.com/us/app/deepwave-deep-sleep-trends/id6846098705
+
+### Features
+DeepWave shows how much deep sleep you got each night, with a sleep score and a sleep age, from the watch you already wear.
+It reads the sleep your Apple Watch or tracker saved in Apple Health. No new hardware, no account, and every night is free to see.
+Deep sleep, night by night
+- Deep, core and REM minutes for every night, beside your own usual
+- Trends over 14, 30 and 90 nights
+- A yearly recap with your deep sleep trend and tag comparisons
+- Bed time, wake time and time awake
+Sleep score
+- One number from 0 to 100 for regularity, duration and continuity
+- Based on Phillips 2017, Windred 2024, Hirshkowitz 2015 and Ohayon 2017
+- Open Sleep score to see each part
+Sleep age
+- The age at which healthy sleepers in sleep labs are awake for the same share of the night as you
+- Based on Boulos 2019 and Mitterling 2015
+Tags and comparisons
+- Tag an evening in one tap: late caffeine, alcohol, exercise, a late meal, or your own tag
+- See your deep sleep on nights with a tag beside nights without it
+- Run an experiment: the app picks the nights at random and shows the result
+Night messages
+- Your own words, played quietly while you sleep
+- Write up to 5 messages or record them in your own voice
+- Choose deep sleep, dreams (REM), or both. Based on Hu 2020 and Konkoly 2021
+- Messages stop when the phone is moved or unlocked
+Sounds
+- Pink, white and brown noise with a sleep timer and a fade out
+- Keeps playing with the screen off
+On your Home Screen
+- Home screen and Lock Screen widgets
+- Morning notification and bedtime reminder, if you turn them on
+Private
+- Preview a tag finding or yearly recap before sharing the image
+- DeepWave processes sleep and heart data on your device
+- No health data is sent to ads or analytics
+- Works without an account. Export and import your log as a file
+Free and Pro
+Free, with no time limit: every night, the deep sleep trend, tags and comparisons, the sleep score, sounds, writing and testing your messages and widgets.
+Pro adds sleep age, night messages played overnight, experiments, and trends for REM, core sleep, time asleep, time awake, heart rate, heart rate variability, breathing rate and wrist temperature. Pro removes ads.
+US prices: Pro Yearly $14.99 a year with a 7-day free trial for new subscribers, Pro Monthly $3.99 a month. Remove Ads is a separate one-time purchase of $2.99.
+Every paper is listed with a link in Settings, under Sources. DeepWave is a wellness app. It does not diagnose, treat or prevent any condition.
+Subscription terms: Pro Monthly and Pro Yearly renew automatically at the price shown. Payment is charged to your Apple Account when you confirm the purchase. A free trial converts to a paid subscription when it ends. A subscription renews unless you cancel at least 24 hours before the end of the current period. Manage or cancel it in your Apple Account settings.
+Terms of Use: https://liorp.dev/terms/
+Privacy Policy: https://liorp.dev/privacy/#deepwave
+
+### Prices (USD)
+- Remove Ads: $2.99 one-time
+- Pro Monthly: $3.99 per month
+- Pro Yearly: $14.99 per year (7-day free trial for new subscribers)
+
+### FAQ
+**How do I track deep sleep?**
+Connect Apple Health or Health Connect so DeepWave can read sleep stages from your wearable or phone. Open the app in the morning to see deep sleep minutes against your usual baseline. Tags help compare nights after late meals, travel or training. No account is required to view your history on the device.
+
+**What is a sleep score?**
+DeepWave turns last night’s stages and duration into a sleep score you can compare across nights. The score sits beside deep sleep and other stage totals from Health. Use it as a personal trend, not a medical diagnosis. Sources and method notes live in the app’s sleep score help.
+
+**What does sleep age mean?**
+Sleep age compares your recent sleep pattern with typical patterns for different ages. DeepWave shows it beside last night’s stages so you can see change over time. It is an estimate from your Health data. Talk to a clinician for medical questions about sleep disorders.
+
+**Does DeepWave need a wearable?**
+DeepWave reads sleep you already store in Apple Health or Health Connect. A wearable or phone sleep tracker that writes those stages is enough. The app does not replace your tracker. It summarizes deep sleep, scores and tags once the Health data is available on the device.
+
+**How do I connect my sleep tracker?**
+DeepWave reads sleep stages from Apple Health or Health Connect. Wear a tracker that records stages. Open Sleep, tap Continue, and allow Sleep access. Heart and breathing measures are optional. Nights with at least 3 hours of sleep count.
+
+**How does DeepWave calculate my sleep score?**
+The score combines regularity, duration and continuity over 14 nights. It appears after 7 nights. Sources are linked in Settings.
+
+**How do I compare nights by tag?**
+Tag an evening on the Sleep tab. Compare shows deep sleep with and without each tag, after 5 nights per group. Pro experiments assign nights at random.
+
+**How do night messages work?**
+Write or record your own words. Choose deep sleep, REM or both. Playback windows come from your past nights, with 14 staged nights required. Sleep labs have changed memory and dreams with sound cues. Evidence is early and partial. Hu 2020. Konkoly 2021. Messages stop when the phone moves or unlocks. Set the volume and test playback before bed. The morning check records whether you noticed a message.
+
+**Which sounds can I play?**
+Pink, white or brown noise plays with the screen off. Set the volume and sleep timer.
+
+**What is free and how do purchases work?**
+Free includes sleep history, the score, tags, deep sleep trends, sounds and the watch app. Pro adds sleep age, messages, experiments and more measures. Every purchase removes ads. Subscriptions renew until cancelled. Cancel at least 24 hours before renewal in Apple Account settings or Google Play subscriptions. Use Restore Purchases in Settings with the purchasing Apple or Google account. Purchases stay on their original store platform. Request Apple refunds at reportaproblem.apple.com. Request Google Play refunds from your order history.
+
+**Where does DeepWave store my data?**
+Sleep data stays on your device. No account is required. Export and Import in Settings transfer your evening log. Import merges logs. Messages and recordings stay on the original device.
+
+**Where do ads appear?**
+Banners appear on Compare and Settings. Rewarded ads grant one use of a Pro feature. Change consent in Settings, Privacy choices.
+
+## HeyFitt: Workout & Meal Log
+
+Meals beside your workouts. Search over 326,000 foods offline, then log calories, protein and training minutes in one journal without an account.
+
+Page: https://www.liorp.dev/heyfitt/
+
+### Features
+HeyFitt helps you plan workouts and record meals on your phone.
+Daily Log
+- Track workout minutes, calories and protein.
+- Search over 326,000 foods offline by name, brand or barcode. Choose a food and enter grams to calculate your portion.
+- Record weight in kilograms, water and mood.
+- Edit an entry in History or export your journal as CSV.
+- Set a daily reminder for a time you choose.
+Plan
+- Choose strength, endurance or mobility.
+- Pick mixed, vegetarian or vegan meal ideas.
+- Open a suggestion and change the details to match your day.
+Your journal works offline without an account. Review nutrition values before saving. HeyFitt is a personal log for general wellness.
+HeyFitt Pro
+- Take or choose a meal photo to suggest a name or scan a nutrition label. Check the serving size before saving.
+- On supported devices, turn a sentence into an editable entry with Apple Foundation Models.
+- Compare four weeks of activity and weight.
+US Prices
+- Pro Yearly costs $9.99 a year. Eligible new subscribers get a 7-day free trial.
+- Pro Monthly costs $2.99 a month.
+Subscription Terms
+Pro renews automatically until canceled. Apple charges your Apple Account when you confirm a paid subscription. A free trial converts to a paid yearly subscription unless canceled. Cancel at least 24 hours before the trial or billing period ends. Apple charges for renewal within 24 hours before the period ends. Manage or cancel in Settings under Apple Account, then Subscriptions.
+Terms of Use: https://liorp.dev/terms/
+Privacy Policy: https://liorp.dev/privacy/#heyfitt
+Nutrition data from OpenNutrition (https://www.opennutrition.app) and © Open Food Facts contributors (https://world.openfoodfacts.org). Licenses and data at https://liorp.dev/heyfitt/data/
+
+### Prices (USD)
+- Pro Monthly: $2.99 per month
+- Pro Yearly: $9.99 per year (7-day free trial for new subscribers)
+
+### FAQ
+**What is HeyFitt?**
+HeyFitt is an offline workout and meal log for your phone. You plan sessions, log meals, and track protein, minutes and weight without creating an account. Data stays on the device until you export it. Pro unlocks more history and restore across phones through the App Store or Google Play.
+
+**How do I log workouts offline?**
+Open today’s plan and mark each exercise as you finish it. HeyFitt stores the session on your phone, so logging works without a network. Enter sets, minutes or notes in the journal. Sync or export later when you have a connection if you want a backup outside the device.
+
+**Can I track protein without an account?**
+Yes. Log meals and protein totals on the day view with no sign-up. HeyFitt keeps daily totals for protein and other macros you enter. Your journal stays on the phone. You can change or export records from the journal without creating a cloud profile.
+
+**Does HeyFitt work without the internet?**
+Yes. Planning workouts and logging meals runs on the device. You do not need an account or a live connection for daily use. Purchases and restore need the store when you buy Pro. After that, the offline log keeps working the same way on the phone.
+
+**How do I choose a plan?**
+Open Plan and select a goal and food preference. Tap a suggestion to edit it. Save only what you completed.
+
+**How do I log a meal?**
+Open Today to record a workout or meal. In Meal, tap Find nutrition facts. Search by food, brand or barcode, select a match, enter grams and tap Apply to meal. Review before saving. Data from OpenNutrition and © Open Food Facts contributors. Data and licenses.
+
+**Why is quick entry missing?**
+With Pro, tap Meal photo to take or choose a picture. Check the suggested name and printed nutrition values before saving. Quick text uses a supported on-device language model. Manual entry is free. Turn on Daily reminder in Settings to choose a time.
+
+**How do I change or export a record?**
+Tap a record in History to edit or delete it. Export your journal before deleting the app. The CSV contains private information.
+
+**What does Pro include and how do I restore it?**
+Pro includes meal photos, quick text on supported devices and four weeks of trends. Open Settings and choose Restore Purchases. Use the same store account you used to pay.
+
+**How do I request a refund?**
+Request a refund from Apple or Google Play.
