@@ -72,8 +72,9 @@
 }
 
 .terminal-btn {
-	width: 12px;
-	height: 12px;
+	/* 24px hit target (WCAG 2.5.8); visual traffic-light stays a 12px disc via mask. */
+	width: 24px;
+	height: 24px;
 	border-radius: 50%;
 	border: none;
 	cursor: pointer;
@@ -82,6 +83,9 @@
 	display: flex;
 	align-items: center;
 	justify-content: center;
+	background-clip: content-box;
+	padding: 6px;
+	box-sizing: border-box;
 }
 
 .terminal-btn::before {
