@@ -17,6 +17,16 @@ export type Prices = {
 export type Screenshot = { src: string; width: number; height: number; caption: string | null };
 export type AppData = {
 	slug: Slug;
+	intent: string;
+	answer: string;
+	tool: {
+		path: string;
+		title: string;
+		answer: string;
+		steps: string[];
+		faq: { q: string; a: string }[];
+		phone: string;
+	} | null;
 	/** Full store name, for example "Offcut: Feet Inch Calculator". */
 	name: string;
 	/** The part before the colon, for example "Offcut". */
@@ -28,7 +38,7 @@ export type AppData = {
 	description: RichSection[];
 	prices: Prices;
 	sale: { label: string; ends: string; product: "yearly" | "removeAds"; regular: number; price: number } | null;
-	appStoreId: string;
+	appStoreId: string | null;
 	/** null until Apple's lookup returns the app. Show "Coming to the App Store" until then. */
 	storeUrl: string | null;
 	accent: string;
@@ -47,6 +57,9 @@ export const supportEmail = "support@liorp.dev";
 
 export const apps: Record<Slug, AppData> = {
 	"evade": {
+		"intent": "Dodge the shapes game",
+		"answer": "Drag the green dot to stay alive in Evade. Each shape you dodge earns points.",
+		"tool": null,
 		"slug": "evade",
 		"name": "Evade: Dodge the Shapes",
 		"shortName": "Evade",
@@ -112,7 +125,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Play as a guest. Sign in with Google to sync progress."
+									"text": "Play without an account. Your progress is saved on this device. On Android, you can sign in with Google to sync progress."
 								}
 							]
 						]
@@ -457,6 +470,9 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"taleme": {
+		"intent": "Pass the word story game",
+		"answer": "In TaleMe, 1 to 5 players take turns writing a story. Each writer sees only the last word of the previous sentence.",
+		"tool": null,
 		"slug": "taleme",
 		"name": "TaleMe: Pass the Word",
 		"shortName": "TaleMe",
@@ -912,6 +928,29 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"offcut": {
+		"intent": "Construction calculator app",
+		"answer": "Offcut adds feet, inches and fractions on your phone. Tap a result to reuse it. Tap a conversion to switch units.",
+		"tool": {
+			"path": "/offcut/feet-inch-fraction-calculator/",
+			"title": "Feet and inches fraction calculator",
+			"answer": "Add or subtract lengths in feet, inches and fractions of an inch. The calculator carries every 12 inches into a foot.",
+			"steps": [
+				"Enter the feet and tap ft. Enter the inches and tap in.",
+				"For a fraction, enter the numerator and choose the denominator.",
+				"Choose an operation, enter the next length and tap equals."
+			],
+			"faq": [
+				{
+					"q": "How do I enter half an inch?",
+					"a": "Type 1 and tap /2."
+				},
+				{
+					"q": "How do I calculate area?",
+					"a": "Multiply one length by another. Give each length a unit."
+				}
+			],
+			"phone": "Offcut works offline. Save your calculations on the tape and share them as text."
+		},
 		"slug": "offcut",
 		"name": "Offcut: Feet Inch Calculator",
 		"shortName": "Offcut",
@@ -1640,6 +1679,29 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"cashout": {
+		"intent": "Tip tracker for servers",
+		"answer": "Cashout logs shifts for servers, bartenders and delivery drivers. It shows hourly earnings after tip-out for each job.",
+		"tool": {
+			"path": "/cashout/tips-hourly-wage-calculator/",
+			"title": "Hourly wage calculator with tips",
+			"answer": "Add your shift pay to your tips and subtract tip-out. Divide by hours worked to get your hourly earnings.",
+			"steps": [
+				"Enter your hours and base hourly wage.",
+				"Enter cash tips and card tips separately.",
+				"Subtract what you shared by entering it as tip-out."
+			],
+			"faq": [
+				{
+					"q": "What counts as tip-out?",
+					"a": "Enter the tips you shared with coworkers during the shift."
+				},
+				{
+					"q": "Does the hourly rate include wages?",
+					"a": "Yes. It includes base pay and the tips you kept."
+				}
+			],
+			"phone": "Cashout saves your shift history. Track each job separately and back up your log."
+		},
 		"slug": "cashout",
 		"name": "Cashout: Server Tip Log",
 		"shortName": "Cashout",
@@ -1875,7 +1937,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Pro Yearly costs $9.99 a year after a 7-day free trial for eligible new subscribers."
+								"text": "Pro Yearly normally costs $9.99 a year after a 7-day free trial for eligible new subscribers."
 							}
 						]
 					},
@@ -2530,6 +2592,29 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"heatcheck": {
+		"intent": "WBGT forecast for coaches",
+		"answer": "HeatCheck shows the hourly WBGT forecast from the National Weather Service. Your school’s heat table sets the activity category. The current reading is free.",
+		"tool": {
+			"path": "/heatcheck/wbgt-calculator/",
+			"title": "WBGT calculator",
+			"answer": "In direct sun, WBGT = 0.7 × natural wet bulb + 0.2 × globe + 0.1 × dry bulb. Without solar heat, WBGT = 0.7 × natural wet bulb + 0.3 × globe.",
+			"steps": [
+				"Choose the heat table your organization uses.",
+				"Select the sun exposure and enter your sensor readings in °F.",
+				"Check the category and follow your organization’s heat policy."
+			],
+			"faq": [
+				{
+					"q": "What does WBGT mean?",
+					"a": "WBGT stands for wet bulb globe temperature."
+				},
+				{
+					"q": "Can I use air temperature alone?",
+					"a": "You also need natural wet bulb and globe temperatures. Measure on site if your policy requires it."
+				}
+			],
+			"phone": "HeatCheck shows hourly forecasts for your field. Pro adds alerts and a practice log."
+		},
 		"slug": "heatcheck",
 		"name": "HeatCheck: WBGT for Coaches",
 		"shortName": "HeatCheck",
@@ -2775,7 +2860,7 @@ export const apps: Record<Slug, AppData> = {
 				"src": "/heatcheck/s4.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Pick your heat table: KSI or ACSM"
+				"caption": "Choose a KSI or ACSM heat table"
 			}
 		],
 		"support": [
@@ -3219,6 +3304,29 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"cuecard": {
+		"intent": "Voice teleprompter app",
+		"answer": "Cuecard scrolls your script beside the camera lens. Set the speed or use Voice follow with Pro.",
+		"tool": {
+			"path": "/cuecard/online-teleprompter/",
+			"title": "Online teleprompter",
+			"answer": "Paste your script and set the scrolling speed. Mirror the text for teleprompter glass or read it full screen.",
+			"steps": [
+				"Paste your script into the editor.",
+				"Set a comfortable speed. Turn on mirror mode for reflective glass.",
+				"Start scrolling and adjust the speed as you read."
+			],
+			"faq": [
+				{
+					"q": "When should I mirror my script?",
+					"a": "Mirror the text when reading its reflection in teleprompter glass."
+				},
+				{
+					"q": "Can the script follow my voice?",
+					"a": "The online teleprompter scrolls at the speed you set. Cuecard Pro adds Voice follow on your phone."
+				}
+			],
+			"phone": "Cuecard Pro follows your voice and records video while you read."
+		},
 		"slug": "cuecard",
 		"name": "Cuecard: Voice Teleprompter",
 		"shortName": "Cuecard",
@@ -3755,7 +3863,7 @@ export const apps: Record<Slug, AppData> = {
 				]
 			},
 			{
-				"q": "What does Cuecard Pro include?",
+				"q": "How much does Cuecard Pro cost?",
 				"a": [
 					{
 						"type": "list",
@@ -3767,18 +3875,26 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Remove Ads",
-									"bold": true
-								},
-								{
-									"text": " is a one-time purchase that removes ads only."
-								}
-							],
-							[
-								{
 									"text": "Free users can watch a short ad to use voice follow or a script tool once."
 								}
 							]
+						]
+					}
+				]
+			},
+			{
+				"q": "What does Remove Ads include?",
+				"a": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Remove Ads",
+								"bold": true
+							},
+							{
+								"text": " is a one-time purchase that removes ads only."
+							}
 						]
 					}
 				]
@@ -3856,6 +3972,29 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"acreage": {
+		"intent": "Land measurement app",
+		"answer": "Tap the corners of your land on a satellite map. Acreage shows acres, hectares and perimeter as you go. Measuring is free and works without an account.",
+		"tool": {
+			"path": "/acreage/acreage-calculator/",
+			"title": "Acreage calculator",
+			"answer": "Multiply length by width in feet for a rectangular plot. Divide the square feet by 43,560 to get acres.",
+			"steps": [
+				"Enter the length of the plot in feet.",
+				"Enter the width in feet.",
+				"Read the area in acres and the perimeter in feet."
+			],
+			"faq": [
+				{
+					"q": "How many square feet are in an acre?",
+					"a": "One acre equals 43,560 square feet."
+				},
+				{
+					"q": "How do I measure an irregular plot?",
+					"a": "Tap the corners on the map in Acreage. Hire a surveyor for legal boundaries."
+				}
+			],
+			"phone": "Tap corners on a satellite map in Acreage. With Pro, walk the boundary using GPS."
+		},
 		"slug": "acreage",
 		"name": "Acreage: Land Area Measure",
 		"shortName": "Acreage",
@@ -4718,6 +4857,9 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"deepwave": {
+		"intent": "Deep sleep tracker",
+		"answer": "DeepWave reads sleep stages from Apple Health or Health Connect. Compare last night’s deep sleep with your usual sleep.",
+		"tool": null,
 		"slug": "deepwave",
 		"name": "DeepWave: Deep Sleep Trends",
 		"shortName": "DeepWave",
@@ -5268,7 +5410,7 @@ export const apps: Record<Slug, AppData> = {
 		],
 		"faq": [
 			{
-				"q": "Connecting sleep",
+				"q": "How do I connect my sleep tracker?",
 				"a": [
 					{
 						"type": "list",
@@ -5293,7 +5435,7 @@ export const apps: Record<Slug, AppData> = {
 				]
 			},
 			{
-				"q": "Sleep score",
+				"q": "How does DeepWave calculate my sleep score?",
 				"a": [
 					{
 						"type": "p",
@@ -5306,7 +5448,7 @@ export const apps: Record<Slug, AppData> = {
 				]
 			},
 			{
-				"q": "Sleep age",
+				"q": "What does sleep age mean?",
 				"a": [
 					{
 						"type": "p",
@@ -5319,7 +5461,7 @@ export const apps: Record<Slug, AppData> = {
 				]
 			},
 			{
-				"q": "Tags",
+				"q": "How do I compare nights by tag?",
 				"a": [
 					{
 						"type": "p",
@@ -5332,7 +5474,7 @@ export const apps: Record<Slug, AppData> = {
 				]
 			},
 			{
-				"q": "Night messages",
+				"q": "How do night messages work?",
 				"a": [
 					{
 						"type": "list",
@@ -5371,7 +5513,7 @@ export const apps: Record<Slug, AppData> = {
 				]
 			},
 			{
-				"q": "Sounds",
+				"q": "Which sounds can I play?",
 				"a": [
 					{
 						"type": "p",
@@ -5384,7 +5526,7 @@ export const apps: Record<Slug, AppData> = {
 				]
 			},
 			{
-				"q": "Purchases",
+				"q": "What is free and how do purchases work?",
 				"a": [
 					{
 						"type": "list",
@@ -5421,7 +5563,7 @@ export const apps: Record<Slug, AppData> = {
 				]
 			},
 			{
-				"q": "Your data",
+				"q": "Where does DeepWave store my data?",
 				"a": [
 					{
 						"type": "p",
@@ -5434,7 +5576,7 @@ export const apps: Record<Slug, AppData> = {
 				]
 			},
 			{
-				"q": "Ads",
+				"q": "Where do ads appear?",
 				"a": [
 					{
 						"type": "p",

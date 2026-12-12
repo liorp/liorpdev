@@ -7,8 +7,7 @@ import { defineConfig, type Plugin } from "vite";
 
 const root = import.meta.dirname;
 
-// One landing page per app: <slug>/index.html -> src/apps/<slug>/main.tsx.
-// Every folder in src/apps with a main.tsx and a matching <slug>/index.html is a page.
+// Each app has a landing page and may have an intent page one level below it.
 const appSlugs = readdirSync(resolve(root, "src/apps")).filter(
 	(slug) =>
 		existsSync(resolve(root, "src/apps", slug, "main.tsx")) &&
@@ -122,7 +121,16 @@ export default defineConfig({
 			input: {
 				main: resolve(root, "index.html"),
 				...Object.fromEntries(
-					appSlugs.map((slug) => [slug, resolve(root, slug, "index.html")]),
+					appSlugs.flatMap((slug) =>
+						[
+							slug,
+							...readdirSync(resolve(root, slug)).map(
+								(name) => `${slug}/${name}`,
+							),
+						]
+							.filter((path) => existsSync(resolve(root, path, "index.html")))
+							.map((path) => [path, resolve(root, path, "index.html")]),
+					),
 				),
 			},
 		},

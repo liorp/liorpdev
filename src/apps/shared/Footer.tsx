@@ -25,6 +25,13 @@ export function Footer({ app, theme, className }: Props) {
 						{app.shortName}
 					</h2>
 					<ul className="mt-2">
+						{app.tool && (
+							<li>
+								<a className={linkClass} href={app.tool.path}>
+									{app.tool.title}
+								</a>
+							</li>
+						)}
 						<li>
 							<a className={linkClass} href={`/privacy/#${app.slug}`}>
 								Privacy Policy

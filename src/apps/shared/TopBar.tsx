@@ -29,7 +29,7 @@ export function TopBar({ app, theme, links = defaultLinks, className }: Props) {
 					data-sale-ribbon
 					{...themed(
 						theme,
-						"flex h-9 items-center justify-center gap-2.5 bg-app-accent px-3 text-center font-app-body text-sm text-app-on-accent hover:underline underline-offset-4",
+						"flex h-9 items-center justify-center gap-2.5 bg-app-accent px-3 text-center font-app-body text-xs sm:text-sm text-app-on-accent hover:underline underline-offset-4",
 					)}
 				>
 					<svg

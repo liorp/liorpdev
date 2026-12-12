@@ -219,15 +219,11 @@ export function Night() {
 		<section className="dw-night-hero">
 			<div className="dw-head mx-auto max-w-app px-app-gutter">
 				<h1>
-					Explore your
-					<br />
-					<span>deep sleep.</span>
+					{app.intent.slice(0, app.intent.lastIndexOf(" "))}{" "}
+					<span>{app.intent.split(" ").at(-1)}</span>
 				</h1>
 				<div>
-					<p>
-						DeepWave reads your watch data from Apple Health. See how last night
-						compares with your usual sleep.
-					</p>
+					<p>{app.answer}</p>
 					<StoreButton app={app} theme={theme} />
 				</div>
 			</div>

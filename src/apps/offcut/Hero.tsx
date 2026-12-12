@@ -1,4 +1,4 @@
-import { type KeyboardEvent, useRef } from "react";
+import { useRef } from "react";
 import { StoreButton, themed } from "../shared";
 import { Keypad, Readout } from "./Calculator";
 import { shownValue } from "./calc/engine";
@@ -36,26 +36,18 @@ export function Hero() {
 		? `Tape measure marked at ${spoken(formatLength(lengthValue, "feetInches", 16n))}`
 		: "Tape measure";
 
-	const onKeyDown = (event: KeyboardEvent<HTMLElement>) => {
-		if (event.metaKey || event.ctrlKey || event.altKey) return;
-		const target = event.target as HTMLElement;
-		if (!target.closest("[data-calc-zone]")) return;
-		const pressesButton = event.key === "Enter" || event.key === " ";
-		// A focused tape line or conversion chip keeps Enter and Space for itself.
-		if (pressesButton && target.closest("button:not([data-key])")) return;
-		if (event.key === " ") return;
-		if (calc.typeKey(event.key)) event.preventDefault();
-	};
-
 	return (
 		<section
 			{...themed(chalk, "overflow-x-clip bg-app-bg text-app-text")}
-			onKeyDown={onKeyDown}
+			onKeyDown={calc.onKeyDown}
 		>
 			<div className={`${columns} items-end gap-y-3 pt-6 sm:pt-10 lg:pt-12`}>
-				<h1 className="text-balance font-app-display text-[clamp(2.7rem,1.6rem+5.1vw,5.75rem)] leading-[0.94] font-extrabold">
-					Add feet, inches and fractions.
-				</h1>
+				<div>
+					<h1 className="text-balance font-app-display text-[clamp(2.7rem,1.6rem+5.1vw,5.75rem)] leading-[0.94] font-extrabold">
+						{app.intent}
+					</h1>
+					<p className="mt-4 text-pretty text-app-lead">{app.answer}</p>
+				</div>
 				<Readout
 					ref={anchor}
 					calc={calc}
@@ -77,12 +69,7 @@ export function Hero() {
 					className="w-full max-w-[30rem] justify-self-center lg:col-start-2 lg:row-start-1 lg:max-w-none"
 				/>
 				<div className="max-w-[34rem] lg:col-start-1 lg:row-start-1">
-					<p className="text-pretty text-app-lead">
-						Offcut is a calculator for carpenters, framers and DIY builders. It
-						adds, subtracts, multiplies and divides dimensions in exact
-						fractions.
-					</p>
-					<div className="mt-7 flex flex-wrap items-center gap-3">
+					<div className="flex flex-wrap items-center gap-3">
 						<StoreButton app={app} theme={chalk} />
 						<button
 							type="button"

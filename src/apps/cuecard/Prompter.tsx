@@ -21,6 +21,7 @@ import {
 	lineOfWord,
 	pointsPerSecond,
 	readingLine,
+	scrollStep,
 	speedRange,
 	wordsPerMinute,
 } from "./rules";
@@ -59,6 +60,7 @@ type Props = {
 	paragraphs: string[];
 	/** The stable part of the hero: headline, supporting line, store button. */
 	children: ReactNode;
+	fullScreenButton?: ReactNode;
 };
 
 /**
@@ -66,7 +68,8 @@ type Props = {
  * the app's speed (speed / 10 lines a second), the line on the reading line is lit, and Mirror
  * flips it the way the app does for teleprompter glass. It uses no microphone and no sound.
  */
-export function Prompter({ paragraphs, children }: Props) {
+export function Prompter({ paragraphs, children, fullScreenButton }: Props) {
+	const demo = !fullScreenButton;
 	const [speed, setSpeed] = useState(defaults.speed);
 	const [fontSize, setFontSize] = useState(defaults.fontSize);
 	const [mirrored, setMirrored] = useState(false);
@@ -150,8 +153,10 @@ export function Prompter({ paragraphs, children }: Props) {
 					e.glide.from + (e.glide.to - e.glide.from) * (1 - (1 - t) ** 4);
 				if (t >= 1) e.glide = null;
 			} else if (e.playing && !e.scrubbing) {
-				e.offset = Math.min(
-					e.offset + pointsPerSecond(e.speed, e.lineHeight) * dt,
+				e.offset = scrollStep(
+					e.offset,
+					dt,
+					pointsPerSecond(e.speed, e.lineHeight),
 					e.max,
 				);
 				if (e.offset >= e.max) {
@@ -294,6 +299,14 @@ export function Prompter({ paragraphs, children }: Props) {
 		});
 	}, []);
 
+	useEffect(() => {
+		if (demo || !paragraphs.length) return;
+		pause();
+		engine.current.offset = 0;
+		wordsRef.current = [];
+		measure();
+	}, [demo, paragraphs, pause, measure]);
+
 	// Lay out, then keep up with resizes, the font arriving and the text size control.
 	useEffect(() => {
 		const el = scriptRef.current;
@@ -310,7 +323,7 @@ export function Prompter({ paragraphs, children }: Props) {
 	// The first run starts by itself after the app's default countdown, unless the visitor
 	// asked for less motion. Then it stays paused until they press play.
 	useEffect(() => {
-		if (!prefersReduced()) {
+		if (demo && !prefersReduced()) {
 			let left = defaults.countdown;
 			setCount(left);
 			setPhase("countdown");
@@ -327,7 +340,7 @@ export function Prompter({ paragraphs, children }: Props) {
 			cancelAnimationFrame(e.raf);
 			e.raf = 0;
 		};
-	}, [play, stopCountdown]);
+	}, [demo, play, stopCountdown]);
 
 	// Hold the scroll while the hero is off screen, and pick it up again on return.
 	useEffect(() => {
@@ -353,6 +366,7 @@ export function Prompter({ paragraphs, children }: Props) {
 	}, [run]);
 
 	const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+		if (event.target instanceof HTMLTextAreaElement) return;
 		if (event.altKey || event.ctrlKey || event.metaKey) return;
 		const onScrub = event.target === scrubRef.current;
 		switch (event.key) {
@@ -525,6 +539,7 @@ export function Prompter({ paragraphs, children }: Props) {
 						<TrackPreviousIcon />
 						Restart
 					</button>
+					{fullScreenButton}
 				</div>
 				<p className="cue-readout">
 					{linesPerSecond} {linesPerSecond === 1 ? "line" : "lines"} a second
