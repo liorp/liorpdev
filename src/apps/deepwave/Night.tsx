@@ -11,6 +11,14 @@ import {
 } from "./nightData";
 import { app, theme } from "./theme";
 
+const ageNumber = age.ready ? Number(age.label) : Number.NaN;
+const ageText = (fill: number) =>
+	Number.isNaN(ageNumber) || !age.ready
+		? age.ready
+			? age.label
+			: ""
+		: String(Math.round(20 + (ageNumber - 20) * (1 - (1 - fill) ** 3)));
+
 export function Night() {
 	const root = useRef<HTMLDivElement>(null);
 	const canvas = useRef<HTMLCanvasElement>(null);
@@ -20,7 +28,7 @@ export function Night() {
 		minute: 0,
 		deep: 0,
 		score: 0,
-		finished: false,
+		ageFill: 0,
 	});
 
 	useEffect(() => {
@@ -83,7 +91,8 @@ export function Night() {
 				minute: Math.round(minute),
 				deep: Math.round(stageMinutes("Deep", minute)),
 				score: Math.round(filledScore),
-				finished: p >= 1,
+				// Sleep age eases in and counts up from 20 while the score finishes.
+				ageFill: Math.min(1, Math.max(0, (p - 0.84) / 0.16)),
 			});
 		};
 		const tick = (now: number) => {
@@ -163,8 +172,13 @@ export function Night() {
 						<strong>{readout.score}</strong>
 						<span>14-night score</span>
 					</div>
-					<div style={{ opacity: readout.finished ? 1 : 0 }}>
-						<strong>{age.ready ? age.label : ""}</strong>
+					<div
+						style={{
+							opacity: readout.ageFill,
+							transform: `translateY(${(1 - readout.ageFill) * 10}px)`,
+						}}
+					>
+						<strong>{age.ready ? ageText(readout.ageFill) : ""}</strong>
 						<span>Sleep age</span>
 					</div>
 				</div>
@@ -218,7 +232,7 @@ export function Night() {
 					</output>
 					<span>{clock(totalMinutes)}</span>
 				</div>
-				<p className="mt-6 text-center text-app-small text-app-muted">
+				<p className="mt-6 text-center text-app-small text-[#aebbd0]">
 					Drag to explore a sample night.
 				</p>
 			</div>

@@ -115,6 +115,7 @@
 	position: relative;
 }
 .dw-night-stats strong {
+	color: #f2f5f9; /* the hero is always dark, whatever the page theme */
 	font-family: var(--app-font-display);
 	font-size: clamp(3rem, 5vw, 4.5rem);
 	font-weight: 650;
