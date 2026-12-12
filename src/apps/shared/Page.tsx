@@ -1,5 +1,6 @@
 import { type ReactNode, useEffect } from "react";
 import { cn } from "@/lib/utils";
+import { initAnalytics } from "./analytics";
 import { type Theme, themed } from "./theme";
 
 type Props = { theme: Theme; children: ReactNode; className?: string };
@@ -25,6 +26,11 @@ export function Page({ theme, children, className }: Props) {
 		const id = decodeURIComponent(location.hash.slice(1));
 		if (id)
 			document.getElementById(id)?.scrollIntoView({ behavior: "instant" });
+	}, []);
+	// One GA4 load for every app page (slug from the path).
+	useEffect(() => {
+		const slug = location.pathname.split("/").filter(Boolean)[0];
+		if (slug) initAnalytics(slug);
 	}, []);
 	return (
 		<div
