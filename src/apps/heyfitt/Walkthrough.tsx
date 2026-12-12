@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { cn } from "@/lib/utils";
 import { PhoneFrame, Section } from "../shared";
 import { app, theme } from "./theme";
 
@@ -24,7 +25,6 @@ const screens = [
 /** How it works: three real screens, one at a time. */
 export function Walkthrough() {
 	const [index, select] = useState(0);
-	const current = screens[index];
 
 	return (
 		<Section
@@ -59,13 +59,27 @@ export function Walkthrough() {
 					</button>
 				))}
 			</div>
-			<div className="mx-auto w-[min(62vw,15rem)] md:order-first">
-				<PhoneFrame
-					theme={theme}
-					shot={current.shot}
-					alt={`${current.title} in HeyFitt`}
-					className="shadow-xl"
-				/>
+			{/* All three phones share one grid cell, so every screenshot is loaded before it is picked.
+			    Picking a step crossfades to its screen. */}
+			<div className="mx-auto grid w-[min(62vw,15rem)] md:order-first">
+				{screens.map(({ title, shot }, i) => (
+					<div
+						key={title}
+						aria-hidden={i !== index}
+						inert={i !== index}
+						className={cn(
+							"[grid-area:1/1] motion-safe:transition-opacity motion-safe:duration-300 motion-safe:ease-out",
+							i === index ? "opacity-100" : "opacity-0",
+						)}
+					>
+						<PhoneFrame
+							theme={theme}
+							shot={shot}
+							alt={`${title} in HeyFitt`}
+							className="shadow-xl"
+						/>
+					</div>
+				))}
 			</div>
 		</Section>
 	);

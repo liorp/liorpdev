@@ -99,14 +99,13 @@ export function CashoutPage() {
 			<TopBar app={app} theme={felt} />
 
 			<main id="main">
-				{/* 2. Hero: the app on the check paper, with the gold coin from its icon behind the phone. */}
+				{/* 2. Hero: the last tips of the shift. */}
 				<Sheet className="mt-2 lg:mt-4">
 					<Section
 						theme={paper}
-						reveal={false}
-						className="overflow-x-clip pt-[clamp(2rem,1rem+3vw,3.5rem)] pb-[clamp(2.5rem,1rem+4vw,3.5rem)]"
+						className="overflow-x-clip pt-5 sm:pt-[clamp(2rem,1rem+3vw,3.5rem)] pb-[clamp(2.5rem,1rem+4vw,3.5rem)]"
 					>
-						<div className="grid items-center gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+						<div className="grid items-center gap-x-12 gap-y-5 sm:gap-y-10 lg:grid-cols-2">
 							<div>
 								<AppBar app={app} className={ink} />
 								<h1
@@ -120,19 +119,29 @@ export function CashoutPage() {
 								<p className="mt-5 max-w-app-text text-pretty text-app-lead text-app-muted">
 									{app.answer}
 								</p>
-								<StoreButton app={app} theme={paper} className="mt-7" />
+								<StoreButton app={app} theme={paper} className="mt-5 sm:mt-7" />
 							</div>
-							<div className="tl-feed relative isolate mx-auto w-full max-w-[15.5rem] sm:max-w-[17rem] lg:mr-12 lg:max-w-[18.5rem]">
-								<div aria-hidden="true" className="tl-coin" />
-								<PhoneFrame
-									shot={heroShot(app)}
-									alt={heroAlt}
-									theme={paper}
-									priority
-									island
-									bezel="#06150e"
-									className="tl-phone max-w-none"
+							<div className="tl-feed relative mx-auto grid aspect-square w-full max-w-xl place-items-center overflow-hidden rounded-[1.6rem]">
+								<img
+									className="absolute inset-0 h-full w-full object-cover"
+									src="/cashout/shift.webp"
+									width={800}
+									height={800}
+									alt=""
+									fetchPriority="high"
+									decoding="async"
 								/>
+								<div className="relative w-[39%] -rotate-6">
+									<PhoneFrame
+										shot={heroShot(app)}
+										alt={heroAlt}
+										theme={paper}
+										priority
+										island
+										bezel="#06150e"
+										className="tl-phone"
+									/>
+								</div>
 							</div>
 						</div>
 					</Section>

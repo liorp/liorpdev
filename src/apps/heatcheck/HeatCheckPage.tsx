@@ -104,8 +104,8 @@ export function HeatCheckPage() {
 						aria-hidden="true"
 						className="hc-stripes hc-field-stripes absolute inset-x-app-gutter inset-y-0 -z-10"
 					/>
-					<div className="mx-auto grid max-w-app items-center gap-x-app-gap gap-y-10 px-app-gutter pt-[clamp(2rem,1rem+3vw,3.5rem)] pb-[clamp(3rem,1.5rem+4vw,4.5rem)] lg:grid-cols-12">
-						<div className="lg:col-span-7">
+					<div className="mx-auto grid max-w-app items-center gap-x-app-gap gap-y-10 px-app-gutter pt-[clamp(2rem,1rem+3vw,3.5rem)] pb-[clamp(3rem,1.5rem+4vw,4.5rem)] lg:grid-cols-2">
+						<div>
 							<AppBar app={app} />
 							<h1 className="hc-hero-h1 mt-3 max-w-[16ch] text-balance font-app-display font-extrabold sm:mt-6">
 								{app.intent}
@@ -115,16 +115,26 @@ export function HeatCheckPage() {
 							</p>
 							<StoreButton app={app} theme={theme} className="mt-7" />
 						</div>
-						<div className="relative mx-auto w-full max-w-[15.5rem] sm:max-w-[17rem] lg:col-span-5 lg:max-w-[18.5rem]">
-							<div aria-hidden="true" className="hc-hero-glow absolute -z-10" />
-							<PhoneFrame
-								shot={heroShot(app)}
-								alt="HeatCheck at Lakeside High practice field: WBGT this hour 91°F, Red, KSI Cat 3, with the table’s guidance and the next 24 hours"
-								theme={theme}
-								priority
-								island
-								className="hc-hero-phone max-w-none"
+						<div className="relative mx-auto grid aspect-square w-full max-w-xl place-items-center overflow-hidden rounded-[1.6rem]">
+							<img
+								className="absolute inset-0 h-full w-full object-cover"
+								src="/heatcheck/field.webp"
+								width={800}
+								height={800}
+								alt=""
+								fetchPriority="high"
+								decoding="async"
 							/>
+							<div className="relative w-[39%] -rotate-6">
+								<PhoneFrame
+									shot={heroShot(app)}
+									alt="HeatCheck at Lakeside High practice field: WBGT this hour 91°F, Red, KSI Cat 3, with the table’s guidance and the next 24 hours"
+									theme={theme}
+									priority
+									island
+									className="hc-hero-phone"
+								/>
+							</div>
 						</div>
 					</div>
 					<BandStrip
