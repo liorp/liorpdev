@@ -4220,7 +4220,7 @@ export const apps: Record<Slug, AppData> = {
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846025501",
-		"storeUrl": null,
+		"storeUrl": "https://apps.apple.com/us/app/acreage-land-area-measure/id6846025501",
 		"accent": "#8ad06b",
 		"supportEmail": "acreage@liorp.dev",
 		"icon": "/acreage/icon.png",
