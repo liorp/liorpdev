@@ -1,6 +1,7 @@
 import { cn } from "@/lib/utils";
 import type { AppData } from "./data";
 import { StoreButton } from "./StoreButton";
+import { ThemeToggle } from "./ThemeToggle";
 import { type Theme, themed } from "./theme";
 import { usePriceRows } from "./usePriceRows";
 
@@ -114,12 +115,10 @@ export function TopBar({ app, theme, links = defaultLinks, className }: Props) {
 							</a>
 						))}
 					</nav>
-					<StoreButton
-						app={app}
-						theme={theme}
-						size="sm"
-						className="ml-auto sm:ml-0"
-					/>
+					<div className="ml-auto flex items-center gap-1 sm:ml-0">
+						{theme.dark && <ThemeToggle />}
+						<StoreButton app={app} theme={theme} size="sm" />
+					</div>
 				</div>
 			</header>
 		</div>

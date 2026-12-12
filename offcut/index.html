@@ -23,7 +23,11 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#2160E0">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#123A96">
-<style>html{background:#2160E0}@media (prefers-color-scheme: dark){html{background:#123A96}}</style>
+<script>
+// ponytail: only data-theme before paint; ThemeToggle syncs theme-color on mount.
+try { const t = localStorage.getItem("liorp_theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}
+</script>
+<style>html{background:#2160E0}@media (prefers-color-scheme: dark){html:not([data-theme]){background:#123A96}}html[data-theme="dark"]{background:#123A96}</style>
 </head>
 <body>
 <div id="root"></div>

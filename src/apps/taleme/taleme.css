@@ -4,6 +4,7 @@
  * shadows, tilted seat tokens, a torn clue slip, and ink bars that wipe away.
  * Plain CSS, loaded after shared/app.css. Unlayered rules here win over Tailwind utilities.
  */
+@reference "../shared/app.css";
 
 /* Fraunces 900, Latin subset with the optical-size axis. SIL OFL 1.1: ./fonts/Fraunces-OFL.txt */
 @font-face {
@@ -43,14 +44,16 @@
 /* Dark mode. The hero stays the app's vermilion hand-off screen, and the demo sheet stays
    paper, as in the app. The reading bands turn to carbon copy: ink and paper trade places
    there, so outlines, bullets and tags draw in paper-white, and the grain prints light. */
-@media (prefers-color-scheme: dark) {
-	:is(.tm-features, .tm-price, .tm-support) {
+:is(.tm-features, .tm-price, .tm-support) {
+	@variant app-dark {
 		--tm-ink: #f3efe4;
 		--tm-paper-hi: #16130f;
 		--tm-rule-dark: #5a5246;
 		--tm-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .98 0 0 0 0 .96 0 0 0 0 .92 .3 0 0 0 -.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 	}
-	.tm-topbar .tm-store {
+}
+.tm-topbar .tm-store {
+	@variant app-dark {
 		color: var(--app-text);
 	}
 }

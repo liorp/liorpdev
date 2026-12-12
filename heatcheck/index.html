@@ -23,8 +23,12 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f7f8f5" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1311" media="(prefers-color-scheme: dark)">
+<script>
+// ponytail: only data-theme before paint; ThemeToggle syncs theme-color on mount.
+try { const t = localStorage.getItem("liorp_theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}
+</script>
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2">
-<style>html{background:#f7f8f5}@media (prefers-color-scheme:dark){html{background:#0f1311}}</style>
+<style>html{background:#f7f8f5}@media (prefers-color-scheme:dark){html:not([data-theme]){background:#0f1311}}html[data-theme="dark"]{background:#0f1311}</style>
 </head>
 <body>
 <div id="root"></div>

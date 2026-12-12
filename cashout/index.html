@@ -23,10 +23,15 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0e3a29" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#051a11" media="(prefers-color-scheme: dark)">
+<script>
+// ponytail: only data-theme before paint; ThemeToggle syncs theme-color on mount.
+try { const t = localStorage.getItem("liorp_theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}
+</script>
 <link rel="preload" href="/src/apps/cashout/fonts/besley-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 html{background:#0e3a29;color:#f3eddb}
-@media (prefers-color-scheme:dark){html{background:#051a11}}
+@media (prefers-color-scheme:dark){html:not([data-theme]){background:#051a11}}
+html[data-theme="dark"]{background:#051a11}
 body{margin:0}
 noscript{display:block;padding:1.5rem;font:1.0625rem/1.6 system-ui,sans-serif}
 noscript a{color:inherit}

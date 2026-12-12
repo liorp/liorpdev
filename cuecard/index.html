@@ -23,6 +23,10 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#000000">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
+<script>
+// ponytail: only data-theme before paint; ThemeToggle syncs theme-color on mount.
+try { const t = localStorage.getItem("liorp_theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}
+</script>
 <link rel="preload" href="/src/apps/cuecard/fonts/radio-canada-big-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>html{background:#000;color-scheme:dark}</style>
 </head>
