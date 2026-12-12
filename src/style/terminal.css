@@ -75,24 +75,31 @@
 	gap: 8px;
 }
 
+/* A chip the size of the replay tag beside it, so it sits inside the title bar (24px target, WCAG 2.5.8). */
 .terminal-theme button {
 	position: absolute;
-	top: 4px;
-	right: 6px;
-	width: 44px;
-	height: 44px;
+	top: 10px;
+	right: 8px;
+	width: 36px;
+	height: 24px;
+	min-height: 24px;
+	padding: 0;
 	display: grid;
 	place-items: center;
 	cursor: pointer;
+	border: 1px solid var(--term-green-dim);
+	border-radius: 0;
+	background: rgba(0, 255, 65, 0.1);
+	color: var(--term-green);
 }
 
 .terminal-theme button:hover {
-	background: #00ff4114;
+	background: rgba(0, 255, 65, 0.2);
 }
 
 .terminal-theme svg {
-	width: 20px;
-	height: 20px;
+	width: 14px;
+	height: 14px;
 }
 
 .terminal-btn {
