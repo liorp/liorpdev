@@ -3,6 +3,7 @@ import { apps, priceRows } from "../src/apps/shared/data.ts";
 
 for (const [app, product, regular, discounted, percent] of [
 	[apps.offcut, "yearly", "$9.99 a year", "$6.99 a year", 30],
+	[apps.heyfitt, "yearly", "$9.99 a year", "$6.99 a year", 30],
 	[apps.evade, "removeAds", "$2.99", "$1.99", 33],
 ]) {
 	for (const [date, active] of [
@@ -30,4 +31,4 @@ for (const [app, product, regular, discounted, percent] of [
 		);
 	}
 }
-console.log("12 price assertions passed across 6 local date cases.");
+console.log("18 price assertions passed across 9 local date cases.");
