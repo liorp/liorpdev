@@ -220,13 +220,11 @@ export function Hero({
 
 				<div className="grid gap-x-app-gap lg:grid-cols-12">
 					<h1 className="hc-h1 max-w-[20ch] text-balance lg:max-w-[25ch] font-app-display font-extrabold lg:col-span-7">
-						Check your field’s WBGT and heat category before practice.
+						{app.intent}
 					</h1>
 					<div className="mt-5 flex flex-col items-start gap-6 lg:col-span-5 lg:mt-1">
 						<p className="max-w-[34rem] text-pretty text-app-lead">
-							HeatCheck reads the National Weather Service hourly WBGT forecast.
-							It shows the activity category and guidance from the heat table
-							your school uses. The current reading is free.
+							{app.answer}
 						</p>
 						<StoreButton app={app} theme={categoryTheme(band.severity)} />
 					</div>

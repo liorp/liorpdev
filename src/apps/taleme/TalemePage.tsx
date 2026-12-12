@@ -135,23 +135,26 @@ export function TalemePage() {
 						<div className="lg:pt-[4.75rem]">
 							<h1 className="tm-h1 font-app-display">
 								<span className="tm-h1-top">
-									{["Write", "a", "story"].map((word, i) => (
-										<span key={word}>
-											<span
-												className="tm-hw"
-												style={{ "--i": i } as CSSProperties}
-											>
-												{word}
-											</span>{" "}
-										</span>
-									))}
+									{app.intent
+										.split(" ")
+										.slice(0, -1)
+										.map((word, i) => (
+											<span key={word}>
+												<span
+													className="tm-hw"
+													style={{ "--i": i } as CSSProperties}
+												>
+													{word}
+												</span>{" "}
+											</span>
+										))}
 								</span>
-								<span className="tm-h1-slab">blind.</span>
+								<span className="tm-h1-slab">
+									{app.intent.split(" ").at(-1)}
+								</span>
 							</h1>
 							<p className="mt-8 max-w-[31rem] text-pretty text-app-lead font-medium">
-								TaleMe is a party word game for 1 to 5 players. Each player
-								writes one sentence, and the next player sees only its last
-								word.
+								{app.answer}
 							</p>
 							<div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
 								<StoreButton

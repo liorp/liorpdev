@@ -459,11 +459,11 @@ export function Hero() {
 				<div className="mx-auto w-full max-w-app px-app-gutter">
 					<div className="ev-copy">
 						<h1 className="ev-h1 text-balance font-app-display font-bold">
-							Dodge the <span>shapes.</span>
+							{app.intent.slice(0, app.intent.lastIndexOf(" "))}{" "}
+							<span>{app.intent.split(" ").at(-1)}</span>
 						</h1>
 						<p className="mt-5 max-w-[26rem] text-pretty text-app-lead text-app-muted">
-							Drag the green dot to stay alive. Each shape you dodge earns
-							points.
+							{app.answer}
 						</p>
 						<StoreButton app={app} theme={theme} className="mt-8" />
 					</div>

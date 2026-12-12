@@ -4,16 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- gen:head -->
-<title>Cuecard: Voice Teleprompter</title>
-<meta name="description" content="Autocue for video &amp; speeches. Read beside the camera lens. Set your pace or mirror the text for teleprompter glass. Pro adds Voice follow and recording.">
+<title>Voice teleprompter app</title>
+<meta name="description" content="Cuecard scrolls your script beside the camera lens. Set the speed or use Voice follow with Pro.">
 <link rel="canonical" href="https://www.liorp.dev/cuecard/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.liorp.dev/cuecard/">
-<meta property="og:title" content="Cuecard: Voice Teleprompter">
-<meta property="og:description" content="Autocue for video &amp; speeches. Read beside the camera lens. Set your pace or mirror the text for teleprompter glass. Pro adds Voice follow and recording.">
-<meta property="og:image" content="https://www.liorp.dev/cuecard/s1.jpg">
+<meta property="og:title" content="Voice teleprompter app">
+<meta property="og:description" content="Cuecard scrolls your script beside the camera lens. Set the speed or use Voice follow with Pro.">
+<meta property="og:image" content="https://www.liorp.dev/cuecard/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Voice teleprompter app">
+<meta name="twitter:description" content="Cuecard scrolls your script beside the camera lens. Set the speed or use Voice follow with Pro.">
+<meta name="twitter:image" content="https://www.liorp.dev/cuecard/share.jpg">
 <link rel="icon" href="/cuecard/favicon.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="/cuecard/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "Cuecard: Voice Teleprompter", "url": "https://www.liorp.dev/cuecard/", "description": "Cuecard scrolls your script beside the camera lens. Set the speed or use Voice follow with Pro.", "image": "https://www.liorp.dev/cuecard/share.jpg", "offers": [{"@type": "Offer", "name": "Free", "price": 0, "priceCurrency": "USD"}, {"@type": "Offer", "name": "Remove Ads", "priceCurrency": "USD", "price": 3.99}, {"@type": "Offer", "name": "Pro Monthly", "priceCurrency": "USD", "price": 3.99}, {"@type": "Offer", "name": "Pro Yearly", "priceCurrency": "USD", "price": 9.99, "priceValidUntil": "2027-01-31"}], "applicationCategory": "UtilitiesApplication", "operatingSystem": "iOS, Android"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I add a script?", "acceptedAnswer": {"@type": "Answer", "text": "Tap the compose button to write a script, or paste one in. Tap the import button to open a text, Markdown or RTF file from Files."}}, {"@type": "Question", "name": "How do I start and control the prompter?", "acceptedAnswer": {"@type": "Answer", "text": "Open a script and tap Prompt. Tap the screen to start or pause. Drag the text to move back or forward. Change the speed and text size with the buttons at the bottom. Settings has margins, the countdown, the reading line and mirror mode. Turn the phone sideways for longer lines."}}, {"@type": "Question", "name": "What is mirror mode for?", "acceptedAnswer": {"@type": "Answer", "text": "Mirror flips the text so it reads correctly in teleprompter glass."}}, {"@type": "Question", "name": "Can I use a Bluetooth keyboard or page turner?", "acceptedAnswer": {"@type": "Answer", "text": "A Bluetooth keyboard or page turner works. Space starts and pauses. The arrow keys move the text."}}, {"@type": "Question", "name": "Where are my scripts stored?", "acceptedAnswer": {"@type": "Answer", "text": "Export all scripts as text files from Settings. Scripts are stored only on your iPhone."}}, {"@type": "Question", "name": "How does voice follow work?", "acceptedAnswer": {"@type": "Answer", "text": "Voice follow listens as you read and scrolls to match. It waits when you pause and finds your place after an ad-lib. Speech recognition runs on your iPhone. Audio is not sent anywhere. If your language has no on-device model, Cuecard tells you and you can keep using scroll mode."}}, {"@type": "Question", "name": "Can I record myself while I read?", "acceptedAnswer": {"@type": "Answer", "text": "Record films you with the front camera while the script scrolls. Videos save to Photos with no watermark."}}, {"@type": "Question", "name": "What do the script tools do?", "acceptedAnswer": {"@type": "Answer", "text": "Script tools in the editor: Tighten shortens a script and keeps its meaning. Split into lines breaks it into short lines and keeps every word. They run on your iPhone with Apple Intelligence, and your script is not sent anywhere. You see the result before it replaces your script."}}, {"@type": "Question", "name": "How much does Cuecard Pro cost?", "acceptedAnswer": {"@type": "Answer", "text": "Pro Yearly costs $9.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $3.99 a month. Remove Ads costs $3.99 once and removes ads only. Free users can watch a short ad to use voice follow or a script tool once."}}, {"@type": "Question", "name": "What does Remove Ads include?", "acceptedAnswer": {"@type": "Answer", "text": "Remove Ads is a one-time purchase that removes ads only."}}, {"@type": "Question", "name": "How do I cancel a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "Pro Yearly and Pro Monthly are subscriptions that include voice follow, recording, script tools and no ads. They renew automatically unless canceled at least 24 hours before the end of the period. Manage or cancel them in Settings, your name, Subscriptions."}}, {"@type": "Question", "name": "How do I restore my purchases?", "acceptedAnswer": {"@type": "Answer", "text": "On a new phone or after reinstalling the app, tap Restore Purchases in Settings with the same Apple Account or Google Account."}}, {"@type": "Question", "name": "How do I get a refund?", "acceptedAnswer": {"@type": "Answer", "text": "Apple handles App Store refunds at reportaproblem.apple.com."}}, {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "Cuecard works without an account."}}]}]}</script>
 <!-- /gen:head -->
 <meta name="theme-color" content="#000000">
 <link rel="preload" href="/src/apps/cuecard/fonts/radio-canada-big-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -23,8 +28,23 @@
 <div id="root"></div>
 <noscript>
 <!-- gen:noscript -->
-<h1>Cuecard: Voice Teleprompter</h1>
-<p>Read beside the camera lens. Set your pace or mirror the text for teleprompter glass. Pro adds Voice follow and recording.</p>
+<h1>Voice teleprompter app</h1>
+<p>Cuecard scrolls your script beside the camera lens. Set the speed or use Voice follow with Pro.</p>
+<p><a href="/cuecard/online-teleprompter/">Online teleprompter</a></p>
+<h2>How do I add a script?</h2><p>Tap the compose button to write a script, or paste one in. Tap the import button to open a text, Markdown or RTF file from Files.</p>
+<h2>How do I start and control the prompter?</h2><p>Open a script and tap Prompt. Tap the screen to start or pause. Drag the text to move back or forward. Change the speed and text size with the buttons at the bottom. Settings has margins, the countdown, the reading line and mirror mode. Turn the phone sideways for longer lines.</p>
+<h2>What is mirror mode for?</h2><p>Mirror flips the text so it reads correctly in teleprompter glass.</p>
+<h2>Can I use a Bluetooth keyboard or page turner?</h2><p>A Bluetooth keyboard or page turner works. Space starts and pauses. The arrow keys move the text.</p>
+<h2>Where are my scripts stored?</h2><p>Export all scripts as text files from Settings. Scripts are stored only on your iPhone.</p>
+<h2>How does voice follow work?</h2><p>Voice follow listens as you read and scrolls to match. It waits when you pause and finds your place after an ad-lib. Speech recognition runs on your iPhone. Audio is not sent anywhere. If your language has no on-device model, Cuecard tells you and you can keep using scroll mode.</p>
+<h2>Can I record myself while I read?</h2><p>Record films you with the front camera while the script scrolls. Videos save to Photos with no watermark.</p>
+<h2>What do the script tools do?</h2><p>Script tools in the editor: Tighten shortens a script and keeps its meaning. Split into lines breaks it into short lines and keeps every word. They run on your iPhone with Apple Intelligence, and your script is not sent anywhere. You see the result before it replaces your script.</p>
+<h2>How much does Cuecard Pro cost?</h2><p>Pro Yearly costs $9.99 a year with a 7-day free trial for new subscribers. Pro Monthly costs $3.99 a month. Remove Ads costs $3.99 once and removes ads only. Free users can watch a short ad to use voice follow or a script tool once.</p>
+<h2>What does Remove Ads include?</h2><p>Remove Ads is a one-time purchase that removes ads only.</p>
+<h2>How do I cancel a subscription?</h2><p>Pro Yearly and Pro Monthly are subscriptions that include voice follow, recording, script tools and no ads. They renew automatically unless canceled at least 24 hours before the end of the period. Manage or cancel them in Settings, your name, Subscriptions.</p>
+<h2>How do I restore my purchases?</h2><p>On a new phone or after reinstalling the app, tap Restore Purchases in Settings with the same Apple Account or Google Account.</p>
+<h2>How do I get a refund?</h2><p>Apple handles App Store refunds at reportaproblem.apple.com.</p>
+<h2>Do I need an account?</h2><p>Cuecard works without an account.</p>
 <p>Support: <a href="mailto:cuecard@liorp.dev">cuecard@liorp.dev</a></p>
 <p><a href="/support/">Support</a> · <a href="/privacy/#cuecard">Privacy Policy</a> · <a href="/terms/">Terms of Use</a></p>
 <!-- /gen:noscript -->

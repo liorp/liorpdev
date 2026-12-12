@@ -72,11 +72,10 @@ export function AcreagePage() {
 					}
 				>
 					<h1 className="max-w-[12em] text-balance font-app-display text-[clamp(2.375rem,1.55rem+3.6vw,4.375rem)] leading-[1.02] font-bold tracking-[-0.02em]">
-						Measure land by tapping its corners.
+						{app.intent}
 					</h1>
 					<p className="mt-3 max-w-[31rem] text-pretty text-app-body text-app-muted sm:text-app-lead lg:mt-6">
-						Acreage reads acres, hectares and perimeter as you place each corner
-						on a satellite map. Measuring is free and works without an account.
+						{app.answer}
 					</p>
 				</FieldDemo>
 

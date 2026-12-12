@@ -1,8 +1,8 @@
 # App landing pages
 
-One landing page per app at `liorp.dev/<slug>/`, for seven apps: `evade`, `taleme`, `offcut`,
-`cashout`, `heatcheck`, `cuecard`, `acreage`. The contract for each page is
-`~/Web/app-machine/LANDING_BRIEF.md`. Copy rules are `~/Web/app-machine/COPY.md`. This file is how the
+One landing page per app at `liorp.dev/<slug>/`, for eight apps: `evade`, `taleme`, `offcut`,
+`cashout`, `heatcheck`, `cuecard`, `acreage`, `deepwave`. The contract for each page is
+`~/Web/apps/app-machine/LANDING_BRIEF.md`. Copy rules are `~/Web/apps/app-machine/COPY.md`. This file is how the
 code fits together.
 
 ## The rule
@@ -11,7 +11,7 @@ A page agent edits only `src/apps/<their slug>/` and `<their slug>/index.html`.
 
 Everything else is shared: `src/apps/shared/`, `src/components/magicui/`, `src/lib/`, `src/apps/data.gen.ts`,
 `vite.config.ts`, `package.json`, the home page, `public/`. If a shared piece is wrong or missing, tell the lead
-instead of changing it, because six other pages depend on it. Two additive exceptions: adding a Magic UI
+instead of changing it, because other pages depend on it. Two additive exceptions: adding a Magic UI
 component and adding a screenshot to `public/<slug>/` (both below). Do not commit, push or deploy.
 
 ## How the pieces fit
@@ -22,7 +22,7 @@ src/apps/<slug>/main.tsx       imports app.css and fonts, mounts the page
 src/apps/<slug>/...            the page itself. Yours.
 src/apps/shared/               tokens, theme, fonts, shared components (import from "../shared")
 src/apps/shared/app.css        Tailwind 4 + design tokens + Magic UI animations, for app pages only
-src/apps/data.gen.ts           generated facts for all seven apps. Never edit by hand
+src/apps/data.gen.ts           generated facts for all apps. Never edit by hand
 src/components/magicui/        Magic UI components, installed with the shadcn CLI
 src/lib/utils.ts               cn() = clsx + tailwind-merge, aware of the app tokens
 public/<slug>/                 icon.png, s1.jpg to s4.jpg (real screenshots, 506x1100)
@@ -32,6 +32,28 @@ vite.config.ts                 multi-page build: every src/apps/<slug>/main.tsx 
 
 The home page (`index.html`, `src/main.tsx`, `src/index.css`) and the static pages in `public/support`,
 `public/privacy`, `public/terms` are separate and unchanged. The two stylesheets do not see each other's classes.
+
+### Free web tools
+
+Each tool has a separate entry at `/<slug>/<search-phrase>/`. The factory reads
+`faq.json` under `_pages.<slug>` for the app introduction and optional tool.
+Run the generator after changes to the listing, copy, prices or sales.
+It refreshes the static metadata, FAQs, sitemap, robots.txt and llms.txt.
+Keep font preloads outside the generated blocks. Store social images in
+`public/<slug>/share.jpg` and `public/<slug>/tool.jpg`.
+
+Vite discovers nested entries automatically. Each loads `src/apps/<slug>/tool.tsx`,
+which mounts the controls inside `shared/ToolPage.tsx`. The checked-in WASM modules
+keep the site build independent of the native repos. After a core change, rebuild
+with wasm-pack and the app checkout at `~/Web/apps/<slug>/core`. Run from the site root.
+
+```sh
+sh src/apps/acreage/build-wasm.sh
+sh src/apps/cashout/build-wasm.sh
+sh src/apps/cuecard/build-wasm.sh
+sh src/apps/offcut/wasm/rebuild.sh && bun src/apps/offcut/wasm/check.mjs
+sh src/apps/heatcheck/wasm/rebuild.sh && node src/apps/heatcheck/check-thresholds.mjs
+```
 
 ### Entry HTML
 
@@ -54,7 +76,7 @@ const app = apps.evade;
 paragraphs and lists), `prices`, `appStoreId`, `storeUrl` (null until the app is live), `accent`, `icon`,
 `screenshots` (`src`, `width`, `height`, `caption`), `support` (how to use it, purchases, refunds, contact) and
 `faq` (the same support text as questions and answers, without the contact section). The questions are in
-`~/Web/app-machine/faq.json`: each one names the support lines that answer it, and the answers are those lines
+`~/Web/apps/app-machine/faq.json`: each one names the support lines that answer it, and the answers are those lines
 unchanged. After an app's support text changes, check the script's `faq.json:` warnings and update that file.
 Rich text is structured data. Render it with `<RichText blocks={...} />`, or read it with `plain()`. Helpers:
 `priceRows(app)`, `hasPro(app)`, `otherApps(slug)`, `usd(n)`, `supportEmail`.
@@ -62,8 +84,8 @@ Rich text is structured data. Render it with `<RichText blocks={...} />`, or rea
 To refresh the data after a listing, price or screenshot changes:
 
 ```sh
-python3 ~/Web/app-machine/site_build.py --site ~/Web/liorpdev-landings          # all apps
-python3 ~/Web/app-machine/site_build.py --site ~/Web/liorpdev-landings acreage  # also refresh one app's images
+python3 ~/Web/apps/app-machine/site_build.py --site ~/Web/liorpdev          # all apps
+python3 ~/Web/apps/app-machine/site_build.py --site ~/Web/liorpdev acreage  # also refresh one app's images
 ```
 
 It writes `src/apps/data.gen.ts`, `public/<slug>/icon.png` and `s1..s4.jpg`, the marked blocks in each entry
