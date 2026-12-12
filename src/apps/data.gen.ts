@@ -1134,13 +1134,7 @@ export const apps: Record<Slug, AppData> = {
 				]
 			}
 		],
-		"sale": {
-			"label": "Winter sale",
-			"ends": "2027-01-31",
-			"product": "yearly",
-			"regular": 9.99,
-			"price": 6.99
-		},
+		"sale": null,
 		"prices": {
 			"removeAds": 2.99,
 			"monthly": 2.99,
@@ -2823,13 +2817,7 @@ export const apps: Record<Slug, AppData> = {
 				]
 			}
 		],
-		"sale": {
-			"label": "Winter sale",
-			"ends": "2027-01-31",
-			"product": "yearly",
-			"regular": 9.99,
-			"price": 6.99
-		},
+		"sale": null,
 		"prices": {
 			"removeAds": 2.99,
 			"monthly": 2.99,
@@ -3516,13 +3504,7 @@ export const apps: Record<Slug, AppData> = {
 				]
 			}
 		],
-		"sale": {
-			"label": "Winter sale",
-			"ends": "2027-01-31",
-			"product": "yearly",
-			"regular": 14.99,
-			"price": 9.99
-		},
+		"sale": null,
 		"prices": {
 			"removeAds": 3.99,
 			"monthly": 3.99,
@@ -4206,13 +4188,7 @@ export const apps: Record<Slug, AppData> = {
 				]
 			}
 		],
-		"sale": {
-			"label": "Winter sale",
-			"ends": "2027-01-31",
-			"product": "yearly",
-			"regular": 9.99,
-			"price": 6.99
-		},
+		"sale": null,
 		"prices": {
 			"removeAds": 2.99,
 			"monthly": 4.99,
