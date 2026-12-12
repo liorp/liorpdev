@@ -50,7 +50,7 @@ const BEFORE = {
 	},
 };
 
-const SALE_YEARLY = "$13.49 for the first year, then $19.99 a year";
+const SALE_YEARLY = "$13.49 first year";
 const AFTER = {
 	monthly: "$2.99 a month",
 	yearly: "$19.99 a year",

@@ -144,8 +144,8 @@ export function priceRowsForDate(app: AppData, today: string): PriceRow[] {
 		if (row) {
 			const until = formatUntil(sale.ends);
 			if (sale.kind === "intro_offer_first_year" && row.id === "yearly") {
-				row.price = `${usd(sale.price)} for the first year, then ${usd(sale.regular)} a year`;
-				row.note = `First year sale ${until}. Then ${usd(sale.regular)} a year. No free trial during the sale.`;
+				row.price = `${usd(sale.price)} first year`;
+				row.note = `Then ${usd(sale.regular)} a year. No free trial during the sale.`;
 				row.sale = {
 					regular: usd(sale.regular),
 					label: sale.label,
