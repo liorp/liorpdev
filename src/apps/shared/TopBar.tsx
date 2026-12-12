@@ -18,16 +18,63 @@ const defaultLinks = [
 	{ href: "#support", label: "Support" },
 ];
 
-/** Section 1 of every page: app name, anchors, store button. Sticks to the top. */
+/** Section 1 of every page: optional sale ribbon, then app name, anchors, store button. Sticks to the top. */
 export function TopBar({ app, theme, links = defaultLinks, className }: Props) {
 	const offer = usePriceRows(app).find((row) => row.sale);
 	return (
-		<>
+		<div className="sticky top-0 z-40">
+			{offer?.sale && (
+				<a
+					href="#price"
+					data-sale-ribbon
+					{...themed(
+						theme,
+						"flex h-9 items-center justify-center gap-2.5 bg-app-accent px-3 text-center font-app-body text-sm text-app-on-accent hover:underline underline-offset-4",
+					)}
+				>
+					<svg
+						aria-hidden="true"
+						viewBox="0 0 24 24"
+						className="size-4 shrink-0"
+						fill="none"
+						stroke="currentColor"
+						strokeWidth="1.7"
+						strokeLinecap="round"
+						strokeLinejoin="round"
+					>
+						{[0, 60, 120].map((angle) => (
+							<path
+								key={angle}
+								transform={`rotate(${angle} 12 12)`}
+								d="M12 1v22M9 3l3 3 3-3M9 21l3-3 3 3"
+							/>
+						))}
+					</svg>
+					<span>
+						<strong className="font-semibold">
+							{offer.sale.label}: {offer.label} {offer.sale.percent}% off
+						</strong>{" "}
+						{offer.sale.until}
+					</span>
+					<svg
+						aria-hidden="true"
+						viewBox="0 0 20 20"
+						className="size-4 shrink-0"
+						fill="none"
+						stroke="currentColor"
+						strokeWidth="1.8"
+						strokeLinecap="round"
+						strokeLinejoin="round"
+					>
+						<path d="M10 3v14m-6-6 6 6 6-6" />
+					</svg>
+				</a>
+			)}
 			<header
 				{...themed(
 					theme,
 					cn(
-						"sticky top-0 z-40 border-b border-app-line bg-app-bg/85 text-app-text backdrop-blur-md",
+						"border-b border-app-line bg-app-bg/85 text-app-text backdrop-blur-md",
 						className,
 					),
 				)}
@@ -70,52 +117,6 @@ export function TopBar({ app, theme, links = defaultLinks, className }: Props) {
 					/>
 				</div>
 			</header>
-			{offer?.sale && (
-				<a
-					href="#price"
-					{...themed(
-						theme,
-						"flex min-h-11 items-center justify-center gap-3 bg-app-accent px-3 py-2 text-center font-app-body text-sm text-app-on-accent hover:underline underline-offset-4",
-					)}
-				>
-					<svg
-						aria-hidden="true"
-						viewBox="0 0 24 24"
-						className="size-6 shrink-0"
-						fill="none"
-						stroke="currentColor"
-						strokeWidth="1.7"
-						strokeLinecap="round"
-						strokeLinejoin="round"
-					>
-						{[0, 60, 120].map((angle) => (
-							<path
-								key={angle}
-								transform={`rotate(${angle} 12 12)`}
-								d="M12 1v22M9 3l3 3 3-3M9 21l3-3 3 3"
-							/>
-						))}
-					</svg>
-					<span>
-						<strong className="block sm:inline">
-							{offer.sale.label}: {offer.label} {offer.sale.percent}% off
-						</strong>{" "}
-						{offer.sale.until}
-					</span>
-					<svg
-						aria-hidden="true"
-						viewBox="0 0 20 20"
-						className="size-5 shrink-0"
-						fill="none"
-						stroke="currentColor"
-						strokeWidth="1.8"
-						strokeLinecap="round"
-						strokeLinejoin="round"
-					>
-						<path d="M10 3v14m-6-6 6 6 6-6" />
-					</svg>
-				</a>
-			)}
-		</>
+		</div>
 	);
 }

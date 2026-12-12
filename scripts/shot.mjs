@@ -133,7 +133,8 @@ try {
 			expression: `(() => {
 				const section = document.getElementById("price");
 				if (!section) return false;
-				scrollTo({ top: section.getBoundingClientRect().top + scrollY - 80, behavior: "instant" });
+				const pad = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 100;
+				scrollTo({ top: section.getBoundingClientRect().top + scrollY - pad, behavior: "instant" });
 				return true;
 			})()`,
 			returnByValue: true,

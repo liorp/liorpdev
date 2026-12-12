@@ -112,7 +112,7 @@ All from `"../shared"`. All take `theme`, and `className` for local styling.
 | Component | Use |
 |---|---|
 | `Page` | The shell. Sets the theme, paints the canvas, adds a skip link to `<main id="main">`. |
-| `TopBar` | 1. App name, anchors to `#features` `#price` `#support`, store button. Sticky. |
+| `TopBar` | 1. Optional winter-sale ribbon (top, sticky), then app name, anchors to `#features` `#price` `#support`, store button. The ribbon + header stick as one stack. |
 | `StoreButton` | "Download on the App Store" when `app.storeUrl` exists, "Coming to the App Store" until then. |
 | `PhoneFrame` | A real screenshot in a device frame. Sized, lazy by default, `priority` for the hero. |
 | `Section` | The section rhythm: band, container, optional `title` and `intro`. Give the features one `id="features"`. |
