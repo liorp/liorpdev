@@ -11,6 +11,7 @@ import {
 	TopBar,
 	themed,
 } from "../shared";
+import { reveal } from "../shared/motion";
 import { PassTheWord } from "./PassTheWord";
 import {
 	app,
@@ -162,10 +163,10 @@ export function TalemePage() {
 									{app.intent.split(" ").at(-1)}
 								</span>
 							</h1>
-							<p className="mt-8 max-w-[31rem] text-pretty text-app-lead font-medium">
+							<p className="app-hero-answer mt-8 max-w-[31rem] text-pretty text-app-lead font-medium">
 								{app.answer}
 							</p>
-							<div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
+							<div className="app-hero-cta mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
 								<StoreButton
 									app={app}
 									theme={vermilionTheme}
@@ -192,6 +193,7 @@ export function TalemePage() {
 					<ol className="tm-steps">
 						{steps.map((step, i) => (
 							<li
+								ref={reveal}
 								key={step.title}
 								className="tm-step"
 								style={{ "--i": i } as CSSProperties}

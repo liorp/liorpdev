@@ -12,6 +12,7 @@ import {
 	Support,
 	TopBar,
 } from "../shared";
+import { reveal } from "../shared/motion";
 import { ToolSection } from "../shared/ToolSection";
 import { BandStrip, Dial } from "./Dial";
 import ToolControls from "./ToolControls";
@@ -153,7 +154,7 @@ export function HeatCheckPage() {
 				<Section theme={theme} title="How it works" className="pb-0">
 					<ol className="grid gap-x-app-gap gap-y-app-stack md:grid-cols-3">
 						{steps.map((step, i) => (
-							<li key={step.title} className="flex flex-col">
+							<li ref={reveal} key={step.title} className="flex flex-col">
 								<div className="flex-1 pb-8">
 									<p
 										aria-hidden="true"

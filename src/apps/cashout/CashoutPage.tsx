@@ -14,6 +14,7 @@ import {
 	TopBar,
 	themed,
 } from "../shared";
+import { reveal } from "../shared/motion";
 import { ToolSection } from "../shared/ToolSection";
 import { ShiftCheck } from "./ShiftCheck";
 import ToolControls from "./ToolControls";
@@ -167,6 +168,7 @@ export function CashoutPage() {
 					<ol className="grid gap-app-stack md:grid-cols-3">
 						{steps.map((step, i) => (
 							<li
+								ref={reveal}
 								key={step.title}
 								className={cn(
 									"grid grid-cols-[minmax(0,9.5rem)_minmax(0,1fr)] items-center gap-5 md:flex md:flex-col md:items-start md:gap-7",

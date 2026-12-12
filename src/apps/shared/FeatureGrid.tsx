@@ -27,7 +27,7 @@ export function FeatureGrid({ features, theme, className }: Props) {
 			{features.map((feature) => (
 				<li
 					key={feature.title}
-					className="flex flex-col gap-2 rounded-app bg-app-surface p-6"
+					className="app-card-motion flex flex-col gap-2 rounded-app bg-app-surface p-6"
 				>
 					{feature.icon}
 					{feature.tier && (

@@ -42,7 +42,7 @@ export function Hero() {
 			onKeyDown={calc.onKeyDown}
 		>
 			<div className={`${columns} items-end gap-y-3 pt-6 sm:pt-10 lg:pt-12`}>
-				<div>
+				<div className="app-hero-enter">
 					<AppBar app={app} />
 					<h1 className="mt-3 text-balance font-app-display text-[clamp(2.7rem,1.6rem+5.1vw,5.75rem)] leading-[0.94] font-extrabold sm:mt-6">
 						{app.intent}
@@ -70,12 +70,12 @@ export function Hero() {
 					className="w-full max-w-[30rem] justify-self-center lg:col-start-2 lg:row-start-1 lg:max-w-none"
 				/>
 				<div className="max-w-[34rem] lg:col-start-1 lg:row-start-1">
-					<div className="flex flex-wrap items-center gap-3">
+					<div className="app-hero-cta flex flex-wrap items-center gap-3">
 						<StoreButton app={app} theme={chalk} />
 						<button
 							type="button"
 							onClick={calc.replay}
-							className="inline-flex min-h-13 items-center justify-center rounded-app-button border border-white px-6 text-app-body font-semibold hover:bg-white/15"
+							className="app-btn-motion inline-flex min-h-13 items-center justify-center rounded-app-button border border-white px-6 text-app-body font-semibold hover:bg-white/15"
 						>
 							Run the example
 						</button>

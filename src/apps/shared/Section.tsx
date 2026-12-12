@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
+import { reveal } from "./motion";
 import { type Theme, themed } from "./theme";
 
 type Props = {
@@ -36,7 +37,10 @@ export function Section({
 				cn("bg-app-bg py-app-section text-app-text", className),
 			)}
 		>
-			<div className={cn("mx-auto max-w-app px-app-gutter", innerClassName)}>
+			<div
+				ref={title || id || intro ? reveal : undefined}
+				className={cn("mx-auto max-w-app px-app-gutter", innerClassName)}
+			>
 				{(title || intro) && (
 					<header className="mb-app-stack max-w-app-text">
 						{title && (

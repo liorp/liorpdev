@@ -7,6 +7,7 @@ import {
 	Support,
 	TopBar,
 } from "../shared";
+import { reveal } from "../shared/motion";
 import { Hero } from "./Hero";
 import { Night } from "./Night";
 import { NightMessages } from "./NightMessages";
@@ -63,6 +64,7 @@ export function DeepWavePage() {
 				<ol className="mx-auto max-w-app px-app-gutter">
 					{gallery.map(({ title, body, shots }) => (
 						<li
+							ref={reveal}
 							key={title}
 							className="grid items-center gap-8 border-t border-app-line py-14 md:grid-cols-2 md:gap-16 md:py-20 md:even:[&>div:first-child]:order-last"
 						>
@@ -78,7 +80,7 @@ export function DeepWavePage() {
 								className={
 									shots.length === 1
 										? "sm:max-w-xs"
-										: "grid grid-cols-2 items-start gap-4 sm:max-w-lg sm:gap-6"
+										: "app-shots grid grid-cols-2 items-start gap-4 sm:max-w-lg sm:gap-6"
 								}
 							>
 								{shots.map(([file, alt]) => (
