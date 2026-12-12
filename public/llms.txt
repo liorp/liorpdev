@@ -16,6 +16,7 @@
 - [Cuecard: Voice teleprompter app](https://www.liorp.dev/cuecard/)
 - [Acreage: Land measurement app](https://www.liorp.dev/acreage/)
 - [DeepWave: Deep sleep tracker](https://www.liorp.dev/deepwave/)
+- [HeyFitt: Offline workout and meal log](https://www.liorp.dev/heyfitt/)
 - [Feet and inches fraction calculator](https://www.liorp.dev/offcut/#tool)
 - [Hourly wage calculator with tips](https://www.liorp.dev/cashout/#tool)
 - [WBGT calculator](https://www.liorp.dev/heatcheck/#tool)

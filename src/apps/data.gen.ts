@@ -5585,6 +5585,9 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"heyfitt": {
+		"intent": "Offline workout and meal log",
+		"answer": "HeyFitt lets you plan workouts and log meals on your phone. Track minutes, protein and weight without an account.",
+		"tool": null,
 		"slug": "heyfitt",
 		"name": "HeyFitt: Workout & Meal Log",
 		"shortName": "HeyFitt",
@@ -5677,11 +5680,6 @@ export const apps: Record<Slug, AppData> = {
 								{
 									"text": "Compare four weeks of activity and weight."
 								}
-							],
-							[
-								{
-									"text": "Pro turns off ads."
-								}
 							]
 						]
 					}
@@ -5701,11 +5699,6 @@ export const apps: Record<Slug, AppData> = {
 							[
 								{
 									"text": "Pro Monthly costs $2.99 a month."
-								}
-							],
-							[
-								{
-									"text": "Remove Ads costs $2.99 once. Weekly trends require Pro."
 								}
 							]
 						]
@@ -5752,7 +5745,6 @@ export const apps: Record<Slug, AppData> = {
 		],
 		"sale": null,
 		"prices": {
-			"removeAds": 2.99,
 			"monthly": 2.99,
 			"yearly": 9.99,
 			"yearlyTrialDays": 7
@@ -5868,7 +5860,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Pro includes weekly trends and removes ads. Remove Ads is a one-time purchase that only turns off ads."
+								"text": "Pro lets you compare four weeks of activity and weight."
 							}
 						]
 					},
@@ -5971,7 +5963,7 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Pro includes weekly trends and removes ads. Remove Ads is a one-time purchase that only turns off ads."
+									"text": "Pro lets you compare four weeks of activity and weight."
 								}
 							],
 							[
