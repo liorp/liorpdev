@@ -70,7 +70,12 @@
 	}
 }
 
+/* The hero is night-dark in both modes, so its text takes the dark palette (theme.ts) in light mode too. */
 .dw-night-hero {
+	--app-text: #f2f5f9;
+	--app-muted: #9aa6b8;
+	--app-line: #2a3446;
+	color: var(--app-text);
 	padding-top: clamp(2.5rem, 6vw, 5rem);
 	background: linear-gradient(#0b1018, #141e39 72%, #0b1018);
 }
