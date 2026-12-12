@@ -153,27 +153,47 @@ export function PriceTable({
 	);
 }
 
-/** Pointer moves sideways over the sale section: the snow leans that way, then settles. Mouse and trackpad only. */
+/**
+ * Pointer moves sideways over the sale section: a gust blows the snow that way, then dies down.
+ * The air has inertia, so the drift builds and fades instead of snapping. Mouse and trackpad only.
+ */
 function useSnowWind(on: boolean) {
 	useEffect(() => {
 		const el = on ? document.getElementById("price") : null;
-		if (!el || !matchMedia("(hover: hover) and (pointer: fine)").matches)
+		if (
+			!el ||
+			!matchMedia(
+				"(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)",
+			).matches
+		)
 			return;
-		let calm = 0;
-		const set = (wind: number) =>
-			el.style.setProperty("--wind", wind.toFixed(2));
-		const move = (event: PointerEvent) => {
-			set(Math.max(-1, Math.min(1, event.movementX / 12)));
-			clearTimeout(calm);
-			calm = window.setTimeout(() => set(0), 400);
+		// px/s sideways for the near layer; it falls at 24px/s, so 36 tilts the path about 56°.
+		const MAX = 36;
+		let gust = 0;
+		let wind = 0;
+		let drift = 0;
+		let last = 0;
+		let frame = 0;
+		const tick = (now: number) => {
+			const dt = Math.min(0.05, (now - last) / 1000);
+			last = now;
+			gust *= Math.exp(-dt * 1.5);
+			wind += (gust - wind) * (1 - Math.exp(-dt * 2.5));
+			drift += wind * dt;
+			el.style.setProperty("--drift", drift.toFixed(2));
+			frame =
+				Math.abs(gust) + Math.abs(wind) > 0.3 ? requestAnimationFrame(tick) : 0;
 		};
-		const leave = () => set(0);
+		const move = (event: PointerEvent) => {
+			gust = Math.max(-MAX, Math.min(MAX, gust + event.movementX * 0.4));
+			if (frame) return;
+			last = performance.now();
+			frame = requestAnimationFrame(tick);
+		};
 		el.addEventListener("pointermove", move);
-		el.addEventListener("pointerleave", leave);
 		return () => {
-			clearTimeout(calm);
+			cancelAnimationFrame(frame);
 			el.removeEventListener("pointermove", move);
-			el.removeEventListener("pointerleave", leave);
 		};
 	}, [on]);
 }
