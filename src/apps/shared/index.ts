@@ -1,4 +1,3 @@
-export { Answers } from "./Answers";
 export { AppBar } from "./AppBar";
 export {
 	APPLE_PROVIDER_TOKEN,

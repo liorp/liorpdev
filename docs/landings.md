@@ -77,9 +77,11 @@ const app = apps.evade;
 `app` has `name`, `shortName`, `subtitle`, `pitch`, `description` (the store description as sections of
 paragraphs and lists), `prices`, `appStoreId`, `storeUrl` (null until the app is live), `accent`, `icon`,
 `screenshots` (`src`, `width`, `height`, `caption`), `support` (how to use it, purchases, refunds, contact) and
-`faq` (the same support text as questions and answers, without the contact section). The questions are in
+`questions` (the few picked questions the page shows, from `faq.json` `_pages.<slug>.questions`). The full support
+text as questions goes to `public/support/index.html` under `#<slug>`, not into the page data. Those questions are in
 `~/Web/apps/app-machine/faq.json`: each one names the support lines that answer it, and the answers are those lines
 unchanged. After an app's support text changes, check the script's `faq.json:` warnings and update that file.
+One question list per page: keep the picked questions few, and put everything else on /support/.
 Rich text is structured data. Render it with `<RichText blocks={...} />`, or read it with `plain()`. Helpers:
 `priceRows(app)`, `hasPro(app)`, `otherApps(slug)`, `usd(n)`, `supportEmail`.
 
@@ -143,7 +145,7 @@ All from `"../shared"`. All take `theme`, and `className` for local styling.
 | `Steps` | 3. How it works: steps with `title`, `body`, `shot`. |
 | `FeatureGrid` | 4. Features with `tier: "free" \| "pro"`. |
 | `PriceTable` | 5. A whole section (`id="price"`). Pro Yearly is featured with its trial. |
-| `Support` | 6. A whole section (`id="support"`). The contact email and links are always visible. The rest is `app.faq` as a question accordion on native `<details>`, first one open. Apple reviews it. |
+| `Support` | 6. A whole section (`id="support"`). The contact email and links are always visible. Then `app.questions` as an accordion on native `<details>` (first one open) and a link to `/support/#<slug>` with every support question. The page's only question list. Apple reviews it. |
 | `Footer` | 7. Privacy, terms, support, email, the other six apps, copyright. |
 | `RichText`, `Runs` | Render generated paragraphs, lists, links. |
 

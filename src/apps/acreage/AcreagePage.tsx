@@ -1,6 +1,5 @@
 import { motion, useReducedMotion } from "motion/react";
 import {
-	Answers,
 	AppBar,
 	Footer,
 	Page,
@@ -192,7 +191,6 @@ export function AcreagePage() {
 				</ToolSection>
 				{/* 5. Price and 6. Support are whole shared sections. */}
 				<PriceTable app={app} theme={soil} className="ac-rows-soil" />
-				<Answers app={app} theme={wheat} />
 				<Support app={app} theme={gravel} />
 			</main>
 
