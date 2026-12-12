@@ -190,3 +190,25 @@
 		animation: none;
 	}
 }
+
+/* The hero phone lies on the check, over the gold coin from the app icon. */
+.tl-coin {
+	position: absolute;
+	z-index: -1;
+	top: 60%;
+	left: 54%;
+	width: 74%;
+	aspect-ratio: 1;
+	border-radius: 50%;
+	background: radial-gradient(circle at 35% 30%, #f7cd6b, #e5a52c 60%, #c98a17);
+	box-shadow:
+		inset 0 0 0 0.6rem #e5a52c,
+		inset 0 0 0 0.75rem rgb(255 255 255 / 0.35),
+		0 18px 40px -14px rgb(14 58 41 / 0.4);
+}
+
+.tl-phone {
+	box-shadow:
+		0 2px 4px rgb(14 58 41 / 0.18),
+		0 24px 48px -12px rgb(14 58 41 / 0.45);
+}

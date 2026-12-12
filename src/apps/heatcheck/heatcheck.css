@@ -359,3 +359,33 @@
 		animation-duration: 1ms;
 	}
 }
+
+/* Hero */
+
+.hc-page .hc-hero-h1 {
+	font-size: clamp(2.375rem, 1.35rem + 3.6vw, 4.25rem);
+	letter-spacing: -0.025em;
+	line-height: 1.02;
+}
+
+/* A warm glow behind the phone, in the Red of the reading on its screen. */
+.hc-hero-glow {
+	inset: 8% -40% 0;
+	background: radial-gradient(
+		closest-side,
+		rgb(219 46 41 / 0.3),
+		rgb(247 148 51 / 0.12) 55%,
+		transparent
+	);
+}
+
+/* The KSI Category 3 bands, 70 to 95 °F, along the foot of the hero. */
+.hc-hero-bands .hc-seg {
+	box-shadow: none;
+}
+
+.hc-hero-phone {
+	box-shadow:
+		0 2px 4px rgb(20 20 23 / 0.16),
+		0 28px 56px -16px rgb(20 20 23 / 0.5);
+}

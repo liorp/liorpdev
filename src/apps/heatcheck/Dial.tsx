@@ -2,14 +2,13 @@ import { MinusIcon, PlusIcon } from "@radix-ui/react-icons";
 import {
 	type CSSProperties,
 	type KeyboardEvent,
-	type RefObject,
 	useEffect,
 	useId,
 	useRef,
 	useState,
 } from "react";
 import { cn } from "@/lib/utils";
-import { StoreButton, themed } from "../shared";
+import { themed } from "../shared";
 import {
 	bandSpan,
 	classifyIndex,
@@ -21,7 +20,7 @@ import {
 	severityFill,
 	tables,
 } from "./tables";
-import { app, categoryTheme } from "./theme";
+import { categoryTheme } from "./theme";
 
 /** The slider works in whole tenths of a degree, the resolution the tables are printed in. */
 const minTenths = scaleMin * 10;
@@ -37,7 +36,7 @@ const degrees = Array.from(
 type Layer = {
 	id: number;
 	fill: string;
-	/** Where the new colour spreads from, in px from the hero's top left, and how far. */
+	/** Where the new colour spreads from, in px from the section's top left, and how far. */
 	x: number;
 	y: number;
 	r: number;
@@ -49,13 +48,12 @@ type Props = {
 	tenths: number;
 	onTable: (id: GuidelineTableID) => void;
 	onTenths: (tenths: number) => void;
-	heroRef: RefObject<HTMLElement | null>;
 	/** On load the marker runs up the scale once, from one reading to another. null skips it. */
 	intro: { from: number; to: number } | null;
 };
 
 /** The colour bands of one table, laid out on the 70 to 95 °F scale. Decorative: names are printed nearby. */
-function BandStrip({
+export function BandStrip({
 	table,
 	current,
 	className,
@@ -87,19 +85,14 @@ function BandStrip({
 }
 
 /**
- * The hero is the app's reading card at page size. Drag the marker along a 70 to 95 °F scale:
+ * The app's reading card at page size, below the hero. Drag the marker along a 70 to 95 °F scale:
  * the ground takes the category colour, and the name and guidance come from the chosen table.
  */
-export function Hero({
-	table,
-	tenths,
-	onTable,
-	onTenths,
-	heroRef,
-	intro,
-}: Props) {
+export function Dial({ table, tenths, onTable, onTenths, intro }: Props) {
+	const sectionRef = useRef<HTMLElement>(null);
 	const sliderId = useId();
 	const hintId = useId();
+	const headingId = useId();
 	const rulerRef = useRef<HTMLDivElement>(null);
 	const value = tenths / 10;
 	const bandIndex = classifyIndex(table, value);
@@ -120,37 +113,53 @@ export function Hero({
 	useEffect(() => {
 		if (shownFill.current === fill) return;
 		shownFill.current = fill;
-		const hero = heroRef.current?.getBoundingClientRect();
+		const section = sectionRef.current?.getBoundingClientRect();
 		const ruler = rulerRef.current?.getBoundingClientRect();
 		let x = 0;
 		let y = 0;
 		let r = 0;
-		if (hero && ruler) {
-			x = ruler.left - hero.left + frac * ruler.width;
-			y = ruler.top - hero.top + 16;
-			r = Math.hypot(Math.max(x, hero.width - x), Math.max(y, hero.height - y));
+		if (section && ruler) {
+			x = ruler.left - section.left + frac * ruler.width;
+			y = ruler.top - section.top + 16;
+			r = Math.hypot(
+				Math.max(x, section.width - x),
+				Math.max(y, section.height - y),
+			);
 		}
 		const id = nextLayer.current++;
 		setLayers((ls) => [...ls.slice(-3), { id, fill, x, y, r, wipe: true }]);
-	}, [fill, frac, heroRef]);
+	}, [fill, frac]);
 
-	// On load the marker settles on its reading, like an instrument switched on. Any input stops it.
+	// When the dial scrolls into view the marker settles on its reading, like an instrument
+	// switched on. Any input stops it.
 	const introStopped = useRef(false);
 	useEffect(() => {
-		if (!intro) return;
+		const section = sectionRef.current;
+		if (!intro || !section) return;
 		introStopped.current = false;
 		let frame = 0;
 		let start = 0;
 		const tick = (now: number) => {
 			if (introStopped.current) return;
-			if (!start) start = now + 250;
+			if (!start) start = now + 150;
 			const progress = Math.min(1, Math.max(0, (now - start) / 1000));
 			const eased = 1 - (1 - progress) ** 4;
 			onTenths(Math.round(intro.from + (intro.to - intro.from) * eased));
 			if (progress < 1) frame = requestAnimationFrame(tick);
 		};
-		frame = requestAnimationFrame(tick);
-		return () => cancelAnimationFrame(frame);
+		const observer = new IntersectionObserver(
+			([entry]) => {
+				if (!entry.isIntersecting) return;
+				observer.disconnect();
+				frame = requestAnimationFrame(tick);
+			},
+			{ rootMargin: "0px 0px -40% 0px" },
+		);
+		observer.observe(section);
+		return () => {
+			observer.disconnect();
+			cancelAnimationFrame(frame);
+		};
 	}, [intro, onTenths]);
 
 	// The marker glides when the value jumps (a table row), and tracks the finger when dragged.
@@ -185,7 +194,9 @@ export function Hero({
 
 	return (
 		<section
-			ref={heroRef}
+			ref={sectionRef}
+			id="dial"
+			aria-labelledby={headingId}
 			className={t.className}
 			style={{ ...t.style, "--hc-frac": frac } as CSSProperties}
 		>
@@ -210,7 +221,7 @@ export function Hero({
 				))}
 			</div>
 
-			<div className="relative mx-auto max-w-app px-app-gutter pt-10 pb-app-section lg:pt-12">
+			<div className="relative mx-auto max-w-app px-app-gutter py-app-section">
 				{/* The field: five stripes, 5 °F each, in line with the scale below. */}
 				<div
 					aria-hidden="true"
@@ -219,15 +230,16 @@ export function Hero({
 				/>
 
 				<div className="grid gap-x-app-gap lg:grid-cols-12">
-					<h1 className="hc-h1 max-w-[20ch] text-balance lg:max-w-[25ch] font-app-display font-extrabold lg:col-span-7">
-						{app.intent}
-					</h1>
-					<div className="mt-5 flex flex-col items-start gap-6 lg:col-span-5 lg:mt-1">
-						<p className="max-w-[34rem] text-pretty text-app-lead">
-							{app.answer}
-						</p>
-						<StoreButton app={app} theme={categoryTheme(band.severity)} />
-					</div>
+					<h2
+						id={headingId}
+						className="hc-h1 max-w-[20ch] text-balance font-app-display font-extrabold lg:col-span-7"
+					>
+						Check a reading against your heat table
+					</h2>
+					<p className="mt-5 max-w-[34rem] text-pretty text-app-lead lg:col-span-5 lg:mt-1">
+						Drag the marker. The color, category and guidance come from the
+						table you pick below.
+					</p>
 
 					{/* The reading */}
 					<div className="mt-10 lg:col-span-7 lg:mt-12">
