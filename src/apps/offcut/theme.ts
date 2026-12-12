@@ -33,6 +33,15 @@ export const chalk: Theme = {
 		accent: colors.amber,
 		onAccent: colors.graphite,
 	},
+	// Dark mode: a deeper chalk blue, so the keypad and tape stay the brightest things on it.
+	dark: {
+		palette: {
+			bg: "#123A96",
+			surface: "#0F3183",
+			muted: "#D6E2FF",
+			line: "#4A6CC0",
+		},
+	},
 	fonts,
 	...shape,
 };
@@ -48,6 +57,19 @@ export const birch: Theme = {
 		line: "#D9D0BE",
 		accent: colors.chalk,
 		onAccent: "#FFFFFF",
+	},
+	// Dark mode: the app's own dark palette (Theme.swift), with its lifted chalk blue.
+	dark: {
+		scheme: "dark",
+		palette: {
+			bg: "#101214",
+			surface: "#1B1E22",
+			text: "#F1EEE8",
+			muted: "#A3A7AE",
+			line: "#2A2E34",
+			accent: "#98BCFF",
+			onAccent: "#101214",
+		},
 	},
 	fonts,
 	...shape,

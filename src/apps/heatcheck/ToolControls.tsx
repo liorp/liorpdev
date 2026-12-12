@@ -78,7 +78,7 @@ export default function Tool() {
 			</div>
 			<div className="flex flex-col gap-4">
 				<output
-					className="block grow overflow-hidden rounded-app bg-app-surface"
+					className="hc-result block grow overflow-hidden rounded-app bg-app-surface"
 					style={
 						band
 							? {
@@ -93,6 +93,7 @@ export default function Tool() {
 							<span
 								key={b.name}
 								className="flex-1"
+								data-severity={b.severity}
 								style={{ backgroundColor: severityFill[b.severity] }}
 							/>
 						))}
