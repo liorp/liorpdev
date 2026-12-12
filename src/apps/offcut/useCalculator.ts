@@ -1,4 +1,10 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import {
+	type KeyboardEvent,
+	useCallback,
+	useEffect,
+	useRef,
+	useState,
+} from "react";
 import {
 	type Engine,
 	type Key,
@@ -80,7 +86,7 @@ const stillMotion = () =>
  * The calculator's state: the engine ported from the app, the tape of finished lines, display
  * preferences, the scripted example and keyboard input.
  */
-export function useCalculator() {
+export function useCalculator(autoPlay = true) {
 	const [engine, setEngine] = useState<Engine>(newEngine);
 	const [lines, setLines] = useState<Line[]>([]);
 	const [prefs, setPrefs] = useState<DisplayPrefs>(defaultPrefs);
@@ -159,14 +165,14 @@ export function useCalculator() {
 	useEffect(() => {
 		const all = timers.current;
 		const start = window.setTimeout(() => {
-			if (!touched.current) playExample();
+			if (autoPlay && !touched.current) playExample();
 		}, 900);
 		return () => {
 			window.clearTimeout(start);
 			window.clearTimeout(all.demo);
 			window.clearTimeout(all.flash);
 		};
-	}, [playExample]);
+	}, [autoPlay, playExample]);
 
 	const take = useCallback(() => {
 		touched.current = true;
@@ -259,7 +265,19 @@ export function useCalculator() {
 		playExample();
 	}, [playExample]);
 
+	const onKeyDown = (event: KeyboardEvent<HTMLElement>) => {
+		if (event.metaKey || event.ctrlKey || event.altKey) return;
+		const target = event.target as HTMLElement;
+		if (!target.closest("[data-calc-zone]")) return;
+		const pressesButton = event.key === "Enter" || event.key === " ";
+		// A focused tape line or conversion chip keeps Enter and Space for itself.
+		if (pressesButton && target.closest("button:not([data-key])")) return;
+		if (event.key === " ") return;
+		if (typeKey(event.key)) event.preventDefault();
+	};
+
 	return {
+		onKeyDown,
 		engine,
 		lines,
 		prefs,

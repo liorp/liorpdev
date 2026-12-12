@@ -4,15 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- gen:head -->
-<title>DeepWave: Deep Sleep Trends</title>
-<meta name="description" content="Score, age and night messages. Your deep sleep each night, a sleep score and a sleep age, from the watch you already wear. Every night is free to see.">
+<title>Deep sleep tracker</title>
+<meta name="description" content="DeepWave reads sleep stages from Apple Health or Health Connect. Compare last night’s deep sleep with your usual sleep.">
 <link rel="canonical" href="https://www.liorp.dev/deepwave/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.liorp.dev/deepwave/">
-<meta property="og:title" content="DeepWave: Deep Sleep Trends">
-<meta property="og:description" content="Score, age and night messages. Your deep sleep each night, a sleep score and a sleep age, from the watch you already wear. Every night is free to see.">
+<meta property="og:title" content="Deep sleep tracker">
+<meta property="og:description" content="DeepWave reads sleep stages from Apple Health or Health Connect. Compare last night’s deep sleep with your usual sleep.">
+<meta property="og:image" content="https://www.liorp.dev/deepwave/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Deep sleep tracker">
+<meta name="twitter:description" content="DeepWave reads sleep stages from Apple Health or Health Connect. Compare last night’s deep sleep with your usual sleep.">
+<meta name="twitter:image" content="https://www.liorp.dev/deepwave/share.jpg">
 <link rel="icon" href="/deepwave/favicon.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="/deepwave/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "DeepWave: Deep Sleep Trends", "url": "https://www.liorp.dev/deepwave/", "description": "DeepWave reads sleep stages from Apple Health or Health Connect. Compare last night’s deep sleep with your usual sleep.", "image": "https://www.liorp.dev/deepwave/share.jpg", "offers": [{"@type": "Offer", "name": "Free", "price": 0, "priceCurrency": "USD"}, {"@type": "Offer", "name": "Remove Ads", "priceCurrency": "USD", "price": 2.99}, {"@type": "Offer", "name": "Pro Monthly", "priceCurrency": "USD", "price": 3.99}, {"@type": "Offer", "name": "Pro Yearly", "priceCurrency": "USD", "price": 9.99, "priceValidUntil": "2027-01-31"}], "applicationCategory": "UtilitiesApplication", "operatingSystem": "iOS, Android"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I connect my sleep tracker?", "acceptedAnswer": {"@type": "Answer", "text": "DeepWave reads sleep stages from Apple Health or Health Connect. Wear a tracker that records stages. Open Sleep, tap Continue, and allow Sleep access. Heart and breathing measures are optional. Nights with at least 3 hours of sleep count."}}, {"@type": "Question", "name": "How does DeepWave calculate my sleep score?", "acceptedAnswer": {"@type": "Answer", "text": "The score combines regularity, duration and continuity over 14 nights. It appears after 7 nights. Sources are linked in Settings."}}, {"@type": "Question", "name": "What does sleep age mean?", "acceptedAnswer": {"@type": "Answer", "text": "Sleep age matches your awake share to healthy sleepers in published studies. It uses up to 30 nights and appears after 14. Sources are linked in Settings."}}, {"@type": "Question", "name": "How do I compare nights by tag?", "acceptedAnswer": {"@type": "Answer", "text": "Tag an evening on the Sleep tab. Compare shows deep sleep with and without each tag, after 5 nights per group. Pro experiments assign nights at random."}}, {"@type": "Question", "name": "How do night messages work?", "acceptedAnswer": {"@type": "Answer", "text": "Write or record your own words. Choose deep sleep, REM or both. Playback windows come from your past nights, with 14 staged nights required. Sleep labs have changed memory and dreams with sound cues. Evidence is early and partial. Hu 2020. Konkoly 2021. Messages stop when the phone moves or unlocks. Set the volume and test playback before bed. The morning check records whether you noticed a message."}}, {"@type": "Question", "name": "Which sounds can I play?", "acceptedAnswer": {"@type": "Answer", "text": "Pink, white or brown noise plays with the screen off. Set the volume and sleep timer."}}, {"@type": "Question", "name": "What is free and how do purchases work?", "acceptedAnswer": {"@type": "Answer", "text": "Free includes sleep history, the score, tags, deep sleep trends, sounds and the watch app. Pro adds sleep age, messages, experiments and more measures. Every purchase removes ads. Subscriptions renew until cancelled. Cancel at least 24 hours before renewal in Apple Account settings or Google Play subscriptions. Use Restore Purchases in Settings with the purchasing Apple or Google account. Purchases stay on their original store platform. Request Apple refunds at reportaproblem.apple.com. Request Google Play refunds from your order history."}}, {"@type": "Question", "name": "Where does DeepWave store my data?", "acceptedAnswer": {"@type": "Answer", "text": "Sleep data stays on your device. No account is required. Export and Import in Settings transfer your evening log. Import merges logs. Messages and recordings stay on the original device."}}, {"@type": "Question", "name": "Where do ads appear?", "acceptedAnswer": {"@type": "Answer", "text": "Banners appear on Compare and Settings. Rewarded ads grant one use of a Pro feature. Change consent in Settings, Privacy choices."}}]}]}</script>
 <!-- /gen:head -->
 <meta name="theme-color" content="#0B1018">
 <style>html{background:#0B1018}</style>
@@ -21,8 +27,17 @@
 <div id="root"></div>
 <noscript>
 <!-- gen:noscript -->
-<h1>DeepWave: Deep Sleep Trends</h1>
-<p>Your deep sleep each night, a sleep score and a sleep age, from the watch you already wear. Every night is free to see.</p>
+<h1>Deep sleep tracker</h1>
+<p>DeepWave reads sleep stages from Apple Health or Health Connect. Compare last night’s deep sleep with your usual sleep.</p>
+<h2>How do I connect my sleep tracker?</h2><p>DeepWave reads sleep stages from Apple Health or Health Connect. Wear a tracker that records stages. Open Sleep, tap Continue, and allow Sleep access. Heart and breathing measures are optional. Nights with at least 3 hours of sleep count.</p>
+<h2>How does DeepWave calculate my sleep score?</h2><p>The score combines regularity, duration and continuity over 14 nights. It appears after 7 nights. Sources are linked in Settings.</p>
+<h2>What does sleep age mean?</h2><p>Sleep age matches your awake share to healthy sleepers in published studies. It uses up to 30 nights and appears after 14. Sources are linked in Settings.</p>
+<h2>How do I compare nights by tag?</h2><p>Tag an evening on the Sleep tab. Compare shows deep sleep with and without each tag, after 5 nights per group. Pro experiments assign nights at random.</p>
+<h2>How do night messages work?</h2><p>Write or record your own words. Choose deep sleep, REM or both. Playback windows come from your past nights, with 14 staged nights required. Sleep labs have changed memory and dreams with sound cues. Evidence is early and partial. Hu 2020. Konkoly 2021. Messages stop when the phone moves or unlocks. Set the volume and test playback before bed. The morning check records whether you noticed a message.</p>
+<h2>Which sounds can I play?</h2><p>Pink, white or brown noise plays with the screen off. Set the volume and sleep timer.</p>
+<h2>What is free and how do purchases work?</h2><p>Free includes sleep history, the score, tags, deep sleep trends, sounds and the watch app. Pro adds sleep age, messages, experiments and more measures. Every purchase removes ads. Subscriptions renew until cancelled. Cancel at least 24 hours before renewal in Apple Account settings or Google Play subscriptions. Use Restore Purchases in Settings with the purchasing Apple or Google account. Purchases stay on their original store platform. Request Apple refunds at reportaproblem.apple.com. Request Google Play refunds from your order history.</p>
+<h2>Where does DeepWave store my data?</h2><p>Sleep data stays on your device. No account is required. Export and Import in Settings transfer your evening log. Import merges logs. Messages and recordings stay on the original device.</p>
+<h2>Where do ads appear?</h2><p>Banners appear on Compare and Settings. Rewarded ads grant one use of a Pro feature. Change consent in Settings, Privacy choices.</p>
 <p>Support: <a href="mailto:deepwave@liorp.dev">deepwave@liorp.dev</a></p>
 <p><a href="/support/">Support</a> · <a href="/privacy/#deepwave">Privacy Policy</a> · <a href="/terms/">Terms of Use</a></p>
 <!-- /gen:noscript -->

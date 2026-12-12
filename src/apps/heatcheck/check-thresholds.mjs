@@ -20,6 +20,8 @@ import { execFileSync, spawn } from "node:child_process";
 import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { homedir, tmpdir } from "node:os";
 import { join } from "node:path";
+import { classify as classifyCore, initSync } from "./wasm/wbgt.js";
+import { wbgt } from "./wbgt.ts";
 
 const {
 	tables,
@@ -62,6 +64,18 @@ const check = (ok, label) => {
 		console.log(`FAIL ${label}`);
 	}
 };
+
+initSync({
+	module: readFileSync(new URL("./wasm/wbgt_bg.wasm", import.meta.url)),
+});
+check(wbgt("80", "100", "90") === 85, "Direct sun");
+check(wbgt("80", "100") === 86, "Without sun");
+check(wbgt("82.1", "82.3", "82.2") === 82.2, "Half-tenth rounds up");
+check(
+	wbgt("", "100") === null && wbgt("80", "100", "") === null,
+	"Missing sensors",
+);
+check(wbgt("80", "1e2") === null, "Malformed sensor");
 
 // 1. The app's unit tests
 
@@ -263,7 +277,13 @@ if (existsSync(rustTestsPath) && existsSync(rustTablesPath)) {
 				: [];
 		for (const [id, value, expected] of found) {
 			rustCases++;
-			const got = classify(tableById(id), Number(value)).name;
+			const t = tableById(id);
+			const got = classify(t, Number(value)).name;
+			check(
+				t.bands[classifyCore(tables.indexOf(t), Number(value))].name ===
+					expected,
+				`WASM: ${id} ${value} expected ${expected}`,
+			);
 			check(
 				got === expected,
 				`Rust core test, ${id} ${value} °F: expects "${expected}", tables.ts gives "${got}"`,

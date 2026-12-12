@@ -1,0 +1,23 @@
+# Lior Polak
+
+> Mobile apps and free web tools.
+
+## Pages
+
+- [Lior Polak](https://www.liorp.dev/)
+- [App support](https://www.liorp.dev/support/)
+- [Privacy policy](https://www.liorp.dev/privacy/)
+- [Terms of use](https://www.liorp.dev/terms/)
+- [Evade: Dodge the shapes game](https://www.liorp.dev/evade/)
+- [TaleMe: Pass the word story game](https://www.liorp.dev/taleme/)
+- [Offcut: Construction calculator app](https://www.liorp.dev/offcut/)
+- [Feet and inches fraction calculator](https://www.liorp.dev/offcut/feet-inch-fraction-calculator/)
+- [Cashout: Tip tracker for servers](https://www.liorp.dev/cashout/)
+- [Hourly wage calculator with tips](https://www.liorp.dev/cashout/tips-hourly-wage-calculator/)
+- [HeatCheck: WBGT forecast for coaches](https://www.liorp.dev/heatcheck/)
+- [WBGT calculator](https://www.liorp.dev/heatcheck/wbgt-calculator/)
+- [Cuecard: Voice teleprompter app](https://www.liorp.dev/cuecard/)
+- [Online teleprompter](https://www.liorp.dev/cuecard/online-teleprompter/)
+- [Acreage: Land measurement app](https://www.liorp.dev/acreage/)
+- [Acreage calculator](https://www.liorp.dev/acreage/acreage-calculator/)
+- [DeepWave: Deep sleep tracker](https://www.liorp.dev/deepwave/)

@@ -47,10 +47,10 @@ export function CuecardPage() {
 				<section className="cue-hero">
 					<Prompter paragraphs={script}>
 						<h1 className="text-balance font-app-display text-[clamp(1.75rem,1.35rem+1.3vw,2.25rem)] leading-[1.12] font-bold">
-							Cuecard is a teleprompter for iPhone.
+							{app.intent}
 						</h1>
 						<p className="mt-3 max-w-[34rem] text-pretty text-app-body text-app-muted">
-							{app.pitch}
+							{app.answer}
 						</p>
 						<StoreButton app={app} theme={glass} className="mt-6" />
 					</Prompter>

@@ -1,5 +1,6 @@
 // Port of Offcut's App/Domain/Measure.swift. A value with a dimension. Lengths are stored exactly
 // in inches, areas in square inches, volumes in cubic inches. 1 in = 127/5 mm, so metric is exact.
+import init, { calculate, type InitInput } from "../wasm/offcut_calc.js";
 import { CalcError, type Rational, rat } from "./rational";
 
 /** 0 plain number, 1 length, 2 area, 3 volume. Multiplying adds kinds, dividing subtracts them. */
@@ -96,7 +97,26 @@ export function divided(a: Measure, b: Measure): Measure {
 
 export type Operation = "+" | "−" | "×" | "÷";
 
+let ready = false;
+export async function loadCore(input?: InitInput) {
+	await init({ module_or_path: input });
+	ready = true;
+}
+
 export function apply(op: Operation, a: Measure, b: Measure): Measure {
+	if (ready) {
+		const [kind, num, den] = calculate(
+			op,
+			a.kind,
+			a.value.num,
+			a.value.den,
+			b.kind,
+			b.value.num,
+			b.value.den,
+		);
+		return measure(rat(num, den), Number(kind) as Kind);
+	}
+	// Use the existing TypeScript port while WASM loads or if the download fails.
 	switch (op) {
 		case "+":
 			return adding(a, b);

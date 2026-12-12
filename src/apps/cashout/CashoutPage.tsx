@@ -102,12 +102,11 @@ export function CashoutPage() {
 									ink,
 								)}
 							>
-								See what you earn per hour.
+								{app.intent}
 							</h1>
 							<div>
 								<p className="max-w-app-text text-pretty text-app-lead text-app-muted">
-									Cashout is a tip log for servers, bartenders and delivery
-									drivers. Enter your hours, tips and tip-out.
+									{app.answer}
 								</p>
 								<StoreButton app={app} theme={paper} className="mt-5" />
 							</div>

@@ -509,3 +509,66 @@ html:has(.cue-page) {
 		transition: none;
 	}
 }
+
+.cue-tool {
+	--cue-pad: clamp(1.25rem, 5vw, 2.5rem);
+	padding-inline: 0;
+}
+.cue-tool .cue-prompter {
+	grid-template-areas: "lower" "window" "scrub" "panel";
+	grid-template-columns: minmax(0, 1fr);
+	grid-template-rows: auto clamp(13rem, 30svh, 19rem) auto auto;
+	min-height: 0;
+	padding-bottom: 0;
+}
+.cue-tool .cue-window {
+	height: auto;
+}
+.cue-tool .cue-lower {
+	padding-top: 0;
+	max-width: none;
+}
+.cue-tool .cue-panel {
+	justify-self: center;
+}
+@media (min-width: 50rem) {
+	.cue-tool .cue-prompter {
+		grid-template-areas: "lower window" "lower scrub" "panel panel";
+		grid-template-columns: 35% minmax(0, 1fr);
+		grid-template-rows: 19rem auto auto;
+		column-gap: 3rem;
+	}
+	.cue-tool .cue-lower {
+		align-self: stretch;
+	}
+	.cue-tool textarea {
+		height: 17rem;
+	}
+	.cue-tool .cue-panel {
+		grid-template-columns: 1fr 1fr;
+		max-width: none;
+		margin-top: 1rem;
+	}
+	.cue-tool .cue-readout {
+		grid-column: 1 / -1;
+	}
+}
+body:has(.cue-tool[data-full="true"]) {
+	overflow: hidden;
+}
+.cue-tool[data-full="true"] {
+	position: fixed;
+	inset: 0;
+	z-index: 50;
+	padding: 0 var(--cue-pad) max(0.75rem, env(safe-area-inset-bottom));
+	overflow: auto;
+}
+.cue-tool[data-full="true"] .cue-prompter {
+	height: 100%;
+	grid-template-columns: minmax(0, 1fr);
+	grid-template-areas: "window" "scrub" "panel";
+	grid-template-rows: minmax(10rem, 1fr) auto auto;
+}
+.cue-tool[data-full="true"] .cue-lower {
+	display: none;
+}

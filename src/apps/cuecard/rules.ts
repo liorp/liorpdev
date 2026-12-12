@@ -1,3 +1,26 @@
+import init from "./scroll.wasm?init";
+
+// Use the same timing while the core loads or if WebAssembly is disabled.
+let core: WebAssembly.Exports | undefined;
+init().then(
+	(instance) => {
+		core = instance.exports;
+	},
+	() => {},
+);
+
+export function scrollStep(
+	offset: number,
+	dt: number,
+	rate: number,
+	end: number,
+) {
+	const step = core?.scroll_step;
+	return typeof step === "function"
+		? step(offset, dt, rate, end)
+		: Math.min(offset + Math.max(0, dt) * rate, end);
+}
+
 /**
  * The prompter's rules, with the same numbers as the app
  * (App/Domain/PrompterSettings.swift and App/Prompter/PrompterUIView.swift).
@@ -28,8 +51,12 @@ export const clamp = (value: number, range: Range) =>
 	Math.min(Math.max(value, range.min), range.max);
 
 /** Scroll speed for a given line height. At speed 10 the text moves one line a second. */
-export const pointsPerSecond = (speed: number, lineHeight: number) =>
-	(speed / 10) * lineHeight;
+export function pointsPerSecond(speed: number, lineHeight: number) {
+	const rate = core?.points_per_second;
+	return typeof rate === "function"
+		? rate(speed, lineHeight)
+		: (speed / 10) * lineHeight;
+}
 
 export const adjustSpeed = (speed: number, step: number) =>
 	clamp(speed + step, speedRange);
