@@ -1,4 +1,9 @@
 import { cn } from "@/lib/utils";
+import {
+	type Placement,
+	trackStoreClick,
+	withAppStoreCampaign,
+} from "./analytics";
 import type { AppData } from "./data";
 import { type Theme, themed } from "./theme";
 
@@ -7,21 +12,31 @@ type Props = {
 	theme: Theme;
 	/** "sm" for the top bar, "md" for the hero. */
 	size?: "sm" | "md";
+	/** Where the button sits. Defaults from size: sm → topbar, md → hero. */
+	placement?: Placement;
 	className?: string;
 };
 
 /**
  * The one call to action. Links to the App Store when the app is live (app.storeUrl) and
  * reads "Coming to the App Store" until then. Do not hard-code either state in a page.
+ * Campaign params (ct, mt, pt when set) are applied at click time.
  */
-export function StoreButton({ app, theme, size = "md", className }: Props) {
+export function StoreButton({
+	app,
+	theme,
+	size = "md",
+	placement = size === "sm" ? "topbar" : "hero",
+	className,
+}: Props) {
 	const shape = cn(
 		"inline-flex items-center justify-center whitespace-nowrap rounded-app-button font-app-body font-semibold",
 		size === "sm"
 			? "min-h-11 px-4 text-app-label"
 			: "min-h-13 px-7 text-app-body",
 	);
-	if (!app.storeUrl)
+	const storeUrl = app.storeUrl;
+	if (!storeUrl)
 		return (
 			<span
 				{...themed(
@@ -34,7 +49,12 @@ export function StoreButton({ app, theme, size = "md", className }: Props) {
 		);
 	return (
 		<a
-			href={app.storeUrl}
+			href={storeUrl}
+			onClick={(e) => {
+				const href = withAppStoreCampaign(storeUrl, app.slug, placement);
+				e.currentTarget.href = href;
+				trackStoreClick(app.slug, placement, "app_store");
+			}}
 			{...themed(
 				theme,
 				cn(

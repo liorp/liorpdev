@@ -4,11 +4,17 @@ Mobile apps and free web tools. Developer: Lior Polak.
 
 ## Evade: Dodge the Shapes
 
+Evade is a one-finger arcade game for players who chase high scores by dragging through gaps.
+
 Slip through the gap. Keep the run. Evade is a one-finger dodge game with six shapes at three speeds, boosters and offline high scores to beat.
 
 Page: https://www.liorp.dev/evade/
+Platforms: iOS and Android
+Who it is for: Slip through the gap
 
-### Features
+App Store: coming soon
+
+### What it does
 Evade is an arcade game for players who enjoy dodging shapes.
 Hold and drag to move. Six shapes move at three speeds. Lift your finger to end the run.
 Features
@@ -24,8 +30,12 @@ Evade is free to play with ads. Remove Ads is an optional one-time purchase that
 Terms https://liorp.dev/terms/
 Privacy https://liorp.dev/privacy/#evade
 
-### Prices (USD)
-- Remove Ads: $2.99 one-time
+### Price model
+Free to download. Optional Remove Ads and/or Pro plans are sold through the App Store or Google Play.
+- Remove Ads is a one-time purchase.
+
+### Privacy
+See https://www.liorp.dev/privacy/#evade. Most data stays on the device. No account is required unless the app says otherwise.
 
 ### FAQ
 **How do you play Evade?**
@@ -39,6 +49,12 @@ Collect boosters during a run to change how the green dot moves or how shapes be
 
 **Does Evade work offline?**
 Yes. After you install Evade, play without a network. Scores and unlocks stay on the device. Purchases need a store connection to buy or restore Remove Ads and diamond packs. Use Restore Purchases on a new phone with the same Apple or Google account.
+
+**What one-finger dodge game is on the App Store?**
+Evade is a one-finger arcade game. Drag the green dot through gaps as shapes fall. Points rise for every shape you avoid. It runs offline after install. Remove Ads is a one-time purchase.
+
+**Is Evade good for short arcade sessions?**
+Yes. A run ends when you lift your finger or hit a shape, so sessions stay short. Six shapes at three speeds and boosters change the pace. High scores stay on the device.
 
 **How do I play?**
 Touch anywhere and keep holding. Drag to move your player. Lifting your finger ends the run. Shapes chase you briefly, then fly straight off the screen. Each one you outlast scores points.
@@ -63,11 +79,17 @@ Refunds are handled by Apple (reportaproblem.apple.com) or Google Play.
 
 ## TaleMe: Pass the Word
 
+TaleMe is a pass-the-word story game for 1 to 5 players on one phone or in a private online room.
+
 You only see the last word. Friends write a story turn by turn, then read the whole thing aloud after 10 turns together on one phone or online.
 
 Page: https://www.liorp.dev/taleme/
+Platforms: iOS and Android
+Who it is for: You only see the last word
 
-### Features
+App Store: coming soon
+
+### What it does
 TaleMe is a party word game for 1 to 5 players. Each player writes one sentence, and the next player sees only its last word. After ten turns, the full story is revealed line by line with each author's name.
 Pass and Play
 - Pass a phone or tablet around the table with no account or internet connection.
@@ -88,8 +110,12 @@ Name This Story
 - Runs on your iPhone. Your story is not sent anywhere.
 Free to play.
 
-### Prices (USD)
-- Remove Ads: $2.99 one-time
+### Price model
+Free to download. Optional Remove Ads and/or Pro plans are sold through the App Store or Google Play.
+- Remove Ads is a one-time purchase.
+
+### Privacy
+See https://www.liorp.dev/privacy/#taleme. Most data stays on the device. No account is required unless the app says otherwise.
 
 ### FAQ
 **How does a pass the word story game work?**
@@ -103,6 +129,12 @@ One to five players can share a story on one phone. A solo player can write ever
 
 **Is TaleMe free?**
 Yes. You can play the pass-the-word game for free. Ads may appear in the free version. Remove Ads is a one-time purchase that turns them off. Refunds go through Apple or Google. Restore Purchases brings Remove Ads back on a new device.
+
+**What app is like exquisite corpse for phones?**
+TaleMe is a pass-the-word story game. Each player writes a sentence and only sees the last word of the previous line. After ten turns the full story reads aloud. Play on one phone or in a private online room.
+
+**Can friends write a story together on one phone?**
+Yes. TaleMe supports pass-and-play for one to five people on a single device. Hand the phone after each sentence. Online rooms are optional when players are not in the same place.
 
 **How do I play?**
 One to five players take turns writing one sentence each. The next writer sees only the final word of the previous sentence. After ten sentences, the whole story is revealed line by line, with who wrote each line. Share it or start another.
@@ -124,13 +156,17 @@ Use Report or Block on any player in an online room. Reports are reviewed, and o
 
 ## Offcut: Feet Inch Calculator
 
+Offcut is a feet and inches calculator for carpenters and DIY builders who cut from a tape measure.
+
 Fractions that match your tape. Carpenters and DIY builders add feet and inches, divide walls into bays and reuse tape results offline today.
 
 Page: https://www.liorp.dev/offcut/
+Platforms: iOS and Android
+Who it is for: Fractions that match your tape
 
-Download: https://apps.apple.com/us/app/offcut-feet-inch-calculator/id6846024582
+App Store: https://apps.apple.com/us/app/offcut-feet-inch-calculator/id6846024582
 
-### Features
+### What it does
 Offcut calculates feet, inches and fractions for carpenters, framers and DIY builders.
 Calculator
 - Enter 5 ft 3 7/16 in with six taps.
@@ -159,10 +195,14 @@ Pro renews automatically until canceled. Apple charges your Apple Account when y
 Terms of Use: https://liorp.dev/terms/
 Privacy Policy: https://liorp.dev/privacy/#offcut
 
-### Prices (USD)
-- Remove Ads: $2.99 one-time
-- Pro Monthly: $2.99 per month
-- Pro Yearly: $9.99 per year (7-day free trial for new subscribers)
+### Price model
+Free to download. Optional Remove Ads and/or Pro plans are sold through the App Store or Google Play.
+- Remove Ads is a one-time purchase.
+- Pro Monthly is a subscription that renews each month.
+- Pro Yearly is a subscription that renews each year. New subscribers may get a 7-day free trial.
+
+### Privacy
+See https://www.liorp.dev/privacy/#offcut. Most data stays on the device. No account is required unless the app says otherwise.
 
 ### Free tool: Feet and inches fraction calculator
 
@@ -187,6 +227,18 @@ Calculate the length in feet and inches, then tap the millimeter line under the 
 
 **What is a feet and inches fraction calculator?**
 It adds and subtracts imperial lengths with exact fractions instead of rounding to decimals. You enter feet, whole inches and a denominator from /2 to /64. Offcut keeps a tape of results you can share as text. Use the free browser tool here or the Offcut app on iPhone and Android.
+
+**What calculator handles feet and inches fractions for carpentry?**
+Offcut is a feet and inches calculator for tape measure work. It adds and subtracts lengths with fractions, divides a wall into bays, and keeps results offline. It is aimed at carpenters and DIY builders.
+
+**How do I divide a wall into equal bays in feet and inches?**
+Enter the wall length in Offcut, then use the bay or divide tools for equal spacing. Results stay in feet and inches with fractions that match a tape. Check the last bay on site before you cut.
+
+**Is there a construction calculator without a subscription nag?**
+Offcut’s free tier covers everyday feet-and-inches math on the phone. Optional Remove Ads and Pro plans are one-time or subscription products sold through the store. Core tape math does not require an account.
+
+**Offcut vs Kerf**
+Kerf (App Store id 6833856789) is a free feet-and-inches calculator with glove-friendly keys, offline use, no ads and no subscription, plus framing and concrete tools on its listing. Offcut is a feet-and-inches calculator aimed at tape measure math and bay spacing, with optional Remove Ads and Pro through the store. Source: each app’s App Store listing.
 
 **How do I enter feet, inches and fractions?**
 Type the number, then its unit: 5 ft 3 in 7 /16 enters 5′ 3 7/16″. The amber row holds the fraction denominators, /2 to /64. The blue row holds ft, in, mm, cm and m. A bare number after feet or inches counts as inches. A number with no unit at all is a plain number (for multiplying, dividing or counting).
@@ -226,11 +278,17 @@ Multiply one length by another. Give each length a unit such as ft or in. Length
 
 ## Cashout: Server Tip Log
 
+Cashout is a tip log for servers, bartenders and delivery drivers who track hourly pay after tip-out.
+
 Your hourly rate after tip-out. Servers, bartenders and drivers log wages and tips by shift, then compare days before taking another shift today.
 
 Page: https://www.liorp.dev/cashout/
+Platforms: iOS and Android
+Who it is for: Your hourly rate after tip-out
 
-### Features
+App Store: coming soon
+
+### What it does
 Cashout tracks tips and hourly earnings for servers, bartenders and delivery drivers.
 Log a Shift
 Enter your hours, cash tips, card tips and tip-out.
@@ -274,10 +332,14 @@ Manage or cancel subscriptions in your Apple Account settings.
 Terms of Use: https://liorp.dev/terms/
 Privacy Policy: https://liorp.dev/privacy/#cashout
 
-### Prices (USD)
-- Remove Ads: $2.99 one-time
-- Pro Monthly: $1.99 per month
-- Pro Yearly: $9.99 per year (7-day free trial for new subscribers)
+### Price model
+Free to download. Optional Remove Ads and/or Pro plans are sold through the App Store or Google Play.
+- Remove Ads is a one-time purchase.
+- Pro Monthly is a subscription that renews each month.
+- Pro Yearly is a subscription that renews each year. New subscribers may get a 7-day free trial.
+
+### Privacy
+See https://www.liorp.dev/privacy/#cashout. Most data stays on the device. No account is required unless the app says otherwise.
 
 ### Free tool: Hourly wage calculator with tips
 
@@ -302,6 +364,18 @@ Tip-out is the share of tips you give coworkers such as bussers, bartenders or h
 
 **How do I track tips by shift?**
 Tap Log a shift, pick the job, and enter hours, wages, tips and tip-out. Cashout stores each shift on the phone and totals the week. Add more jobs when you work more than one place. Pro adds Quick entry and longer history for busy weeks.
+
+**What tip tracker shows hourly rate for servers?**
+Cashout logs hours, cash tips, card tips and tip-out for each shift, then shows hourly pay with wage included. It works without an account. Data stays on the phone. It is not tax advice.
+
+**How do I track tip-out and real hourly pay?**
+Enter tip-out as its own field when you save a shift. Cashout subtracts tip-out before it computes take-home and hourly rate. Keep cash and card tips separate so paycheck checks stay clear.
+
+**Is there a tip log for bartenders and delivery drivers?**
+Yes. Cashout is built for servers, bartenders and delivery drivers. Each job can have its own wage. The calendar shows shifts by day. Free covers totals and the calendar. Pro adds comparisons, goals and CSV export.
+
+**Cashout vs TipJoy**
+TipJoy’s site says it is iPhone-only (iOS 17+) and keeps tip data on the device with optional iCloud backup. Cashout also keeps shifts on the device with no account, and the portfolio ships Cashout for iOS and Android. Both separate cash, card and tip-out. Source: tipjoy.app and Cashout’s App Store / Play listing plans.
 
 **How do I log a shift?**
 Tap Log a shift. The first time, enter your job's name and hourly wage. The wage is your base pay before tips. Enter hours, cash tips, card tips and tip-out. Tip-out is what you paid to bussers, bar or hosts. Cashout subtracts it from your tips. Sales and a note are optional. Next time, your last job and its usual hours fill in for you.
@@ -344,13 +418,17 @@ Yes. The rate includes base pay plus the tips you kept after tip-out, divided by
 
 ## HeatCheck: WBGT for Coaches
 
+HeatCheck shows coaches and athletic trainers the NWS WBGT forecast under their school’s heat table.
+
 Plan 4 PM practice by noon. Coaches see hourly WBGT from the National Weather Service matched to their KSI or ACSM heat table before practice.
 
 Page: https://www.liorp.dev/heatcheck/
+Platforms: iOS and Android
+Who it is for: Plan 4 PM practice by noon
 
-Download: https://apps.apple.com/us/app/heatcheck-wbgt-for-coaches/id6846025098
+App Store: https://apps.apple.com/us/app/heatcheck-wbgt-for-coaches/id6846025098
 
-### Features
+### What it does
 HeatCheck shows coaches and athletic trainers the WBGT for their field and the activity category that applies.
 It reads the National Weather Service hourly Wet Bulb Globe Temperature forecast for your location or a place you search for.
 - The WBGT for this hour, in large type.
@@ -377,10 +455,14 @@ Subscription terms: Pro Monthly and Pro Yearly renew automatically at the price 
 Terms of Use: https://liorp.dev/terms/
 Privacy Policy: https://liorp.dev/privacy/#heatcheck
 
-### Prices (USD)
-- Remove Ads: $2.99 one-time
-- Pro Monthly: $2.99 per month
-- Pro Yearly: $9.99 per year (7-day free trial for new subscribers)
+### Price model
+Free to download. Optional Remove Ads and/or Pro plans are sold through the App Store or Google Play.
+- Remove Ads is a one-time purchase.
+- Pro Monthly is a subscription that renews each month.
+- Pro Yearly is a subscription that renews each year. New subscribers may get a 7-day free trial.
+
+### Privacy
+See https://www.liorp.dev/privacy/#heatcheck. Most data stays on the device. No account is required unless the app says otherwise.
 
 ### Free tool: WBGT calculator
 
@@ -405,6 +487,18 @@ Safe limits depend on the heat table your school or league requires. Pick that t
 
 **Where does the HeatCheck forecast come from?**
 HeatCheck uses the National Weather Service hourly WBGT forecast for a 2.5 km grid cell near your place. It is a forecast estimate for that area. Turf, shade and wind at your field can change the real value. Measure on site when your policy requires a sensor reading.
+
+**What WBGT forecast app do coaches use?**
+HeatCheck shows the National Weather Service hourly WBGT forecast for a place you choose, then maps it to the heat table your school uses (KSI regional or ACSM). The current reading and 24-hour forecast are free. Measure on site if your policy requires a meter.
+
+**Does HeatCheck use National Weather Service data?**
+Yes. HeatCheck reads the NWS Wet Bulb Globe Temperature forecast for your location or a searched place. Coverage is the United States and territories where NWS publishes WBGT. Turf, shade and wind at your field can differ from the grid forecast.
+
+**Can I log practice heat readings for athletic trainers?**
+HeatCheck Pro adds a practice log with time, WBGT, category and a note. You can log the forecast or enter your own meter reading. Export is PDF and CSV. Free use still shows the current category and 24-hour forecast.
+
+**HeatCheck vs Klimo WBGT**
+Klimo WBGT (App Store id 6745461795) is a heat-health app with real-time WBGT, forecasts and guideline support. Its listing says basics are free and Klimo WBGT Plus starts as a subscription. HeatCheck is built around the NWS WBGT forecast plus KSI or ACSM activity tables for coaches, with free current reading and 24-hour forecast. Source: each app’s App Store listing.
 
 **What does the HeatCheck number mean?**
 HeatCheck shows the National Weather Service hourly Wet Bulb Globe Temperature (WBGT) forecast for the area around a place. The forecast covers a 2.5 km grid cell. It is a forecast estimate. Turf, shade and wind at your field can change the real value. Measure on site if your policy requires it. Always follow your school's, association's or employer's heat policy. HeatCheck does not give medical advice.
@@ -450,13 +544,17 @@ No. You also need natural wet bulb and globe temperatures for WBGT. Measure on s
 
 ## Cuecard: Voice Teleprompter
 
+Cuecard is a teleprompter for people who read to a camera or a room, with optional voice follow on iPhone.
+
 Your script waits for you. Presenters scroll beside the lens for free, or use Voice follow with Pro so pauses keep their place while you talk.
 
 Page: https://www.liorp.dev/cuecard/
+Platforms: iOS and Android
+Who it is for: Your script waits for you
 
-Download: https://apps.apple.com/us/app/cuecard-voice-teleprompter/id6846025416
+App Store: https://apps.apple.com/us/app/cuecard-voice-teleprompter/id6846025416
 
-### Features
+### What it does
 Cuecard helps presenters read scripts beside the camera. Tap Prompt, then Play to scroll. Tap the text to pause. Drag to find your place.
 Free Features
 - Write a script, paste text or import a file from Files.
@@ -484,10 +582,14 @@ The App Store shows your local price and trial terms before purchase. Apple char
 Terms of Use: https://liorp.dev/terms/
 Privacy Policy: https://liorp.dev/privacy/#cuecard
 
-### Prices (USD)
-- Remove Ads: $3.99 one-time
-- Pro Monthly: $3.99 per month
-- Pro Yearly: $14.99 per year (7-day free trial for new subscribers)
+### Price model
+Free to download. Optional Remove Ads and/or Pro plans are sold through the App Store or Google Play.
+- Remove Ads is a one-time purchase.
+- Pro Monthly is a subscription that renews each month.
+- Pro Yearly is a subscription that renews each year. New subscribers may get a 7-day free trial.
+
+### Privacy
+See https://www.liorp.dev/privacy/#cuecard. Most data stays on the device. No account is required unless the app says otherwise.
 
 ### Free tool: Online teleprompter
 
@@ -512,6 +614,18 @@ Cuecard Pro listens as you speak and advances the script with Voice follow. Spee
 
 **What speed should I set on a teleprompter?**
 Start near your natural speaking pace, then nudge slower if you rush. Faster speeds suit short lines you already know. Adjust while the prompter runs so the current line stays near the center. Save the speed with the script in Cuecard for the next take.
+
+**Is there a teleprompter app that follows my voice?**
+Cuecard can scroll by voice on iPhone when you allow the microphone. It matches what you say to the script and moves the line. You can also set a fixed scroll speed. Scripts stay on the device.
+
+**What teleprompter works for YouTube recording?**
+Cuecard is a teleprompter for reading to a camera or a room. Paste a script, mirror the text if you use glass, and scroll by speed or by voice. It works without an account. Record with your usual camera app beside it.
+
+**Can I use a teleprompter without a subscription?**
+Cuecard lets you paste a script and scroll for free. Ads may appear in the free version. Pro unlocks longer scripts and extra controls through the App Store. Restore Purchases brings Pro back on a new phone.
+
+**Cuecard vs Open Prompter**
+Open Prompter (openprompter.app) is a free open-source teleprompter for iPhone and iPad with on-device voice follow and no account. Cuecard is a teleprompter from Lior Polak with optional voice follow on iPhone, fixed-speed scroll and mirrored text for glass. Both keep scripts on the device. Source: openprompter.app and Cuecard’s App Store listing.
 
 **How do I add a script?**
 Tap the compose button to write a script, or paste one in. Tap the import button to open a text, Markdown or RTF file from Files.
@@ -563,13 +677,17 @@ The online teleprompter scrolls at the speed you set. Cuecard Pro adds Voice fol
 
 ## Acreage: Land Area Measure
 
+Acreage helps farmers and landowners estimate field size and fence length on a satellite map.
+
 Tap the corners. See the acres. Farmers and landowners measure field size and fence length on a satellite map for free, without any account.
 
 Page: https://www.liorp.dev/acreage/
+Platforms: iOS and Android
+Who it is for: Tap the corners. See the acres
 
-Download: https://apps.apple.com/us/app/acreage-land-area-measure/id6846025501
+App Store: https://apps.apple.com/us/app/acreage-land-area-measure/id6846025501
 
-### Features
+### What it does
 Acreage measures land area and perimeter on a satellite map. It is for landowners, farmers, fencers, landscapers and roofers.
 Free features
 - Satellite and hybrid map from Apple Maps.
@@ -602,10 +720,14 @@ Payment is charged to your Apple Account at confirmation. A subscription renews 
 Terms of Use: https://liorp.dev/terms/
 Privacy Policy: https://liorp.dev/privacy/#acreage
 
-### Prices (USD)
-- Remove Ads: $2.99 one-time
-- Pro Monthly: $4.99 per month
-- Pro Yearly: $9.99 per year (7-day free trial for new subscribers)
+### Price model
+Free to download. Optional Remove Ads and/or Pro plans are sold through the App Store or Google Play.
+- Remove Ads is a one-time purchase.
+- Pro Monthly is a subscription that renews each month.
+- Pro Yearly is a subscription that renews each year. New subscribers may get a 7-day free trial.
+
+### Privacy
+See https://www.liorp.dev/privacy/#acreage. Most data stays on the device. No account is required unless the app says otherwise.
 
 ### Free tool: Acreage calculator
 
@@ -630,6 +752,18 @@ Search for the place, then tap each corner of the field in order. Acreage update
 
 **How accurate is a phone acreage calculator?**
 Map taps follow the satellite imagery and mapping data on the device. Accuracy is fine for estimates and planning. It is not a legal survey. Walk mode in Pro uses GPS, which also varies outdoors. Hire a surveyor for deeds, disputes or official records.
+
+**What is the best app to measure acreage on iPhone?**
+Acreage lets you tap field corners on a satellite map and read acres, hectares and perimeter as you go. Measuring is free and needs no account. Walk mode with GPS is a Pro feature. Results are estimates. Hire a surveyor for legal boundaries.
+
+**Can I measure land area without an account?**
+Yes. Acreage opens to the map with no sign-up. Your current shape stays on the phone. You can save a small number of measurements for free. Pro raises the save limit and adds walk mode and exports.
+
+**How do I measure fence length on a map?**
+Use Distance mode in Acreage. Tap along the fence line on the satellite map. The length updates as you add points. Area mode is for closed shapes such as a field or lot.
+
+**Acreage vs GPS Fields Area Measure**
+GPS Fields Area Measure (App Store id 1123033235) is a long-running land measure app with GPS walking, manual points, notes and KML, KMZ or Shapefile export. Acreage focuses on tap-to-measure on Apple Maps with no account, free measuring, and optional Pro walk mode plus KML and GeoJSON. Both are estimates, not surveys. Source: each app’s App Store listing.
 
 **How do I measure an area?**
 Search for an address, a place or coordinates (like 42.07, -93.55), or tap the arrow to jump to where you are. In Area mode, tap each corner of your land. Area and perimeter update as you go. Tap the first point (or Close) to close the shape. Drag any point to adjust it. Tap a point to select it and delete it. Undo steps back through every change. Your current shape is kept automatically, even if you leave the app. If the sides of your shape cross, Acreage warns you and offers Fix order.
@@ -669,13 +803,17 @@ Tap the corners on the map in Acreage. Hire a surveyor for legal boundaries or o
 
 ## DeepWave: Deep Sleep Trends
 
+DeepWave reads sleep stages from Apple Health or Health Connect for people who want to know what moves their deep sleep.
+
 Find what costs you deep sleep. Tag late caffeine and compare nights. Apple Watch users get free history, a sleep score and minute-level differences.
 
 Page: https://www.liorp.dev/deepwave/
+Platforms: iOS and Android
+Who it is for: Find what costs you deep sleep
 
-Download: https://apps.apple.com/us/app/deepwave-deep-sleep-trends/id6846098705
+App Store: https://apps.apple.com/us/app/deepwave-deep-sleep-trends/id6846098705
 
-### Features
+### What it does
 DeepWave shows how much deep sleep you got each night, with a sleep score and a sleep age, from the watch you already wear.
 It reads the sleep your Apple Watch or tracker saved in Apple Health. No new hardware, no account, and every night is free to see.
 Deep sleep, night by night
@@ -719,10 +857,14 @@ Subscription terms: Pro Monthly and Pro Yearly renew automatically at the price 
 Terms of Use: https://liorp.dev/terms/
 Privacy Policy: https://liorp.dev/privacy/#deepwave
 
-### Prices (USD)
-- Remove Ads: $2.99 one-time
-- Pro Monthly: $3.99 per month
-- Pro Yearly: $14.99 per year (7-day free trial for new subscribers)
+### Price model
+Free to download. Optional Remove Ads and/or Pro plans are sold through the App Store or Google Play.
+- Remove Ads is a one-time purchase.
+- Pro Monthly is a subscription that renews each month.
+- Pro Yearly is a subscription that renews each year. New subscribers may get a 7-day free trial.
+
+### Privacy
+See https://www.liorp.dev/privacy/#deepwave. Most data stays on the device. No account is required unless the app says otherwise.
 
 ### FAQ
 **How do I track deep sleep?**
@@ -736,6 +878,18 @@ Sleep age compares your recent sleep pattern with typical patterns for different
 
 **Does DeepWave need a wearable?**
 DeepWave reads sleep you already store in Apple Health or Health Connect. A wearable or phone sleep tracker that writes those stages is enough. The app does not replace your tracker. It summarizes deep sleep, scores and tags once the Health data is available on the device.
+
+**What app shows deep sleep trends from Apple Health?**
+DeepWave reads sleep stages from Apple Health on iPhone or Health Connect on Android. It charts deep sleep over days and weeks so you can see what moved with habits you log. Health data stays on the device.
+
+**Is there an app that plays sounds during deep sleep?**
+DeepWave focuses on reading sleep stages and trends from Health data. It is not a white-noise player that starts sounds when deep sleep begins. Use it to review deep sleep after the night, then adjust habits you track in the app.
+
+**Do I need an Apple Watch for DeepWave?**
+DeepWave needs sleep stage data from Apple Health or Health Connect. An Apple Watch or another wearable that writes stages into Health is the usual source. Without stage data, DeepWave has nothing to chart.
+
+**DeepWave vs SleepSpace**
+SleepSpace (sleepspace.com) adjusts sounds from Apple Watch sleep stages, including a deep-sleep stimulation mode described on its site. DeepWave reads sleep stages from Apple Health or Health Connect to chart deep-sleep trends and habits. It does not play adaptive sounds during the night. Source: sleepspace.com how-it-works and DeepWave’s App Store listing.
 
 **How do I connect my sleep tracker?**
 DeepWave reads sleep stages from Apple Health or Health Connect. Wear a tracker that records stages. Open Sleep, tap Continue, and allow Sleep access. Heart and breathing measures are optional. Nights with at least 3 hours of sleep count.
@@ -763,11 +917,17 @@ Banners appear on Compare and Settings. Rewarded ads grant one use of a Pro feat
 
 ## HeyFitt: Workout & Meal Log
 
+HeyFitt is an offline workout and meal log for people who want food and sessions on the same day.
+
 Meals beside your workouts. Search over 326,000 foods offline, then log calories, protein and training minutes in one journal without an account.
 
 Page: https://www.liorp.dev/heyfitt/
+Platforms: iOS and Android
+Who it is for: Meals beside your workouts
 
-### Features
+App Store: coming soon
+
+### What it does
 HeyFitt helps you plan workouts and record meals on your phone.
 Daily Log
 - Track workout minutes, calories and protein.
@@ -793,9 +953,13 @@ Terms of Use: https://liorp.dev/terms/
 Privacy Policy: https://liorp.dev/privacy/#heyfitt
 Nutrition data from OpenNutrition (https://www.opennutrition.app) and © Open Food Facts contributors (https://world.openfoodfacts.org). Licenses and data at https://liorp.dev/heyfitt/data/
 
-### Prices (USD)
-- Pro Monthly: $2.99 per month
-- Pro Yearly: $9.99 per year (7-day free trial for new subscribers)
+### Price model
+Free to download. Optional Remove Ads and/or Pro plans are sold through the App Store or Google Play.
+- Pro Monthly is a subscription that renews each month.
+- Pro Yearly is a subscription that renews each year. New subscribers may get a 7-day free trial.
+
+### Privacy
+See https://www.liorp.dev/privacy/#heyfitt. Most data stays on the device. No account is required unless the app says otherwise.
 
 ### FAQ
 **What is HeyFitt?**
@@ -809,6 +973,15 @@ Yes. Log meals and protein totals on the day view with no sign-up. HeyFitt keeps
 
 **Does HeyFitt work without the internet?**
 Yes. Planning workouts and logging meals runs on the device. You do not need an account or a live connection for daily use. Purchases and restore need the store when you buy Pro. After that, the offline log keeps working the same way on the phone.
+
+**What offline workout and meal log needs no account?**
+HeyFitt is an offline workout and meal log. You plan sessions, log meals from an on-device food search, and track protein, minutes and weight without creating an account. Export when you want a backup.
+
+**Can I log calories and workouts on the same day without signing up?**
+Yes. HeyFitt keeps food and training on the same day view. Search foods offline, log the meal, then mark exercises as you finish them. Nothing requires a cloud profile for daily use.
+
+**Is there a privacy-focused food tracker on iPhone?**
+HeyFitt keeps the journal on the device. Meal photos you choose for quick text are processed on the device and are not saved in the journal. Ads and analytics services do not receive journal entries.
 
 **How do I choose a plan?**
 Open Plan and select a goal and food preference. Tap a suggestion to edit it. Save only what you completed.

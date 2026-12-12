@@ -1,5 +1,22 @@
 export { Answers } from "./Answers";
 export { AppBar } from "./AppBar";
+export {
+	APPLE_PROVIDER_TOKEN,
+	aiSource,
+	campaignToken,
+	classifyAiSource,
+	GA_MEASUREMENT_ID,
+	initAnalytics,
+	type Placement,
+	track,
+	trackFaqOpen,
+	trackSaleBannerClick,
+	trackStoreClick,
+	trackThemeToggle,
+	trackToolUse,
+	withAppStoreCampaign,
+	withPlayReferrer,
+} from "./analytics";
 export * from "./data";
 export { type Feature, FeatureGrid } from "./FeatureGrid";
 export { Footer } from "./Footer";

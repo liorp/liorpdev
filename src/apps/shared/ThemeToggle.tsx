@@ -1,4 +1,5 @@
 import { useEffect, useSyncExternalStore } from "react";
+import { trackThemeToggle } from "./analytics";
 import {
 	applyTheme,
 	effectiveTheme,
@@ -25,7 +26,10 @@ export function ThemeToggle() {
 			type="button"
 			aria-label={next === "light" ? "Use light theme" : "Use dark theme"}
 			aria-pressed={mode === "dark"}
-			onClick={() => setThemeChoice(next)}
+			onClick={() => {
+				setThemeChoice(next);
+				trackThemeToggle();
+			}}
 			className="inline-flex size-11 shrink-0 items-center justify-center rounded-app-button text-app-text hover:bg-app-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-app-text"
 		>
 			{mode === "dark" ? <SunIcon /> : <MoonIcon />}

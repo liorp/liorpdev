@@ -1,4 +1,5 @@
-import type { ReactNode } from "react";
+import { type ReactNode, useEffect } from "react";
+import { trackToolUse } from "./analytics";
 import { type AppData, Section, type Theme } from "./index";
 
 export function ToolSection({
@@ -11,6 +12,18 @@ export function ToolSection({
 	children: ReactNode;
 }) {
 	const { tool } = app;
+	useEffect(() => {
+		if (!tool) return;
+		const section = document.getElementById("tool");
+		if (!section) return;
+		const observer = new IntersectionObserver(([entry]) => {
+			if (!entry.isIntersecting) return;
+			observer.disconnect();
+			trackToolUse(app.slug, tool.title);
+		});
+		observer.observe(section);
+		return () => observer.disconnect();
+	}, [app.slug, tool]);
 	if (!tool) throw new Error(`Missing tool for ${app.slug}`);
 	return (
 		<Section
