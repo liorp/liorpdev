@@ -1,6 +1,5 @@
 import type { CSSProperties } from "react";
 import {
-	Answers,
 	AppBar,
 	Footer,
 	Page,
@@ -261,7 +260,6 @@ export function TalemePage() {
 					theme={paperTheme}
 					className="tm-price tm-grain border-t-[2.5px] border-app-text"
 				/>
-				<Answers app={app} theme={paperTheme} className="tm-grain" />
 				<Support app={app} theme={tableTheme} className="tm-support" />
 			</main>
 

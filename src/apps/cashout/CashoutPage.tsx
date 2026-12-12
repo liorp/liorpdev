@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import {
-	Answers,
 	AppBar,
 	Footer,
 	heroShot,
@@ -233,11 +232,6 @@ export function CashoutPage() {
 						app={app}
 						theme={paper}
 						title={<span className={ink}>Price</span>}
-						className="border-t-2 border-dashed border-app-line"
-					/>
-					<Answers
-						app={app}
-						theme={paper}
 						className="border-t-2 border-dashed border-app-line"
 					/>
 					<Support

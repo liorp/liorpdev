@@ -1,5 +1,4 @@
 import {
-	Answers,
 	Footer,
 	Page,
 	PlanComparison,
@@ -132,7 +131,6 @@ export function DeepWavePage() {
 					theme={theme}
 					intro="Subscriptions renew until you cancel."
 				/>
-				<Answers app={app} theme={theme} />
 				<Support app={app} theme={theme} className="bg-app-surface" />
 			</main>
 			<Footer app={app} theme={theme} />
