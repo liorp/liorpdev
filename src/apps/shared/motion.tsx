@@ -1,10 +1,4 @@
 import {
-	Children,
-	type CSSProperties,
-	cloneElement,
-	type ElementType,
-	isValidElement,
-	type ReactElement,
 	type ReactNode,
 	useEffect,
 	useRef,
@@ -28,61 +22,22 @@ export function usePrefersReducedMotion() {
 	);
 }
 
-type RevealProps = {
-	children: ReactNode;
-	className?: string;
-	/** Extra delay after the element enters view, in ms. */
-	delay?: number;
-	/** Render as this element. Defaults to div. */
-	as?: ElementType;
-	/** How much of the element must be visible (0–1). */
-	amount?: number;
-};
-
-/**
- * Fade + small rise once on scroll. Content stays visible with JS off: the pending
- * (hidden) state is only applied after mount.
- */
-export function Reveal({
-	children,
-	className,
-	delay = 0,
-	as: Tag = "div",
-	amount = 0.14,
-}: RevealProps) {
-	const ref = useRef<HTMLElement>(null);
-	const reduced = usePrefersReducedMotion();
-
-	useEffect(() => {
-		const el = ref.current;
-		if (!el) return;
-		if (reduced) {
-			el.setAttribute("data-in", "");
-			return;
-		}
-		el.setAttribute("data-pending", "");
-		const io = new IntersectionObserver(
-			([entry]) => {
-				if (!entry?.isIntersecting) return;
-				el.removeAttribute("data-pending");
-				el.setAttribute("data-in", "");
-				io.disconnect();
-			},
-			{ threshold: amount, rootMargin: "0px 0px -6% 0px" },
-		);
-		io.observe(el);
-		return () => io.disconnect();
-	}, [reduced, amount]);
-
-	return (
-		<Tag
-			ref={ref}
-			className={cn("app-reveal", className)}
-			style={{ "--reveal-delay": `${delay}ms` } as CSSProperties}
-		>
-			{children}
-		</Tag>
-	);
+/** React 19 callback ref. Keep grid, flex and direct-child selectors intact. */
+export function reveal(el: HTMLElement | null) {
+	if (
+		!el ||
+		!window.IntersectionObserver ||
+		window.matchMedia(reduceQuery).matches
+	)
+		return;
+	const observer = new IntersectionObserver(([entry]) => {
+		if (!entry?.isIntersecting) return;
+		observer.disconnect();
+		el.classList.replace("app-pending", "app-in");
+	});
+	el.classList.add("app-pending");
+	observer.observe(el);
+	return () => observer.disconnect();
 }
 
 type HeroEnterProps = {
@@ -112,48 +67,6 @@ export function HeroEnter({ children, className }: HeroEnterProps) {
 	return (
 		<div ref={ref} className={cn("app-hero-enter", className)}>
 			{children}
-		</div>
-	);
-}
-
-type CrossfadeProps = {
-	/** Stable key for the active pane. Changing it crossfades. */
-	activeKey: string;
-	children: ReactNode;
-	className?: string;
-	/** Duration in ms. Kept in the 150–400 range. */
-	duration?: number;
-};
-
-/**
- * Crossfade between panes. Each child needs `data-pane` equal to a key.
- * The pane matching `activeKey` gets `.is-active` and fades in.
- */
-export function Crossfade({
-	activeKey,
-	children,
-	className,
-	duration = 280,
-}: CrossfadeProps) {
-	const reduced = usePrefersReducedMotion();
-	return (
-		<div
-			className={cn("app-crossfade", className)}
-			data-reduced={reduced || undefined}
-			style={{ "--crossfade-ms": `${duration}ms` } as CSSProperties}
-		>
-			{Children.map(children, (child) => {
-				if (!isValidElement(child)) return child;
-				const pane = (child.props as { "data-pane"?: string })["data-pane"];
-				const active = pane === activeKey;
-				return cloneElement(child as ReactElement<{ className?: string }>, {
-					className: cn(
-						(child.props as { className?: string }).className,
-						active && "is-active",
-					),
-					...(active ? {} : { "aria-hidden": true }),
-				});
-			})}
 		</div>
 	);
 }

@@ -286,30 +286,29 @@
 	--app-motion-slow: 360ms;
 }
 
-/* Scroll reveal: visible by default; JS adds data-pending then data-in. */
-.app-reveal[data-pending] {
-	opacity: 0;
-	transform: translateY(0.75rem);
-}
-
 @media (prefers-reduced-motion: no-preference) {
-	.app-reveal[data-in] {
-		opacity: 1;
-		transform: none;
+	.app-pending:not(:focus-within) {
+		opacity: 0;
+		translate: 0 0.75rem;
+	}
+	.app-in {
 		transition:
-			opacity var(--app-motion) var(--app-motion-ease) var(--reveal-delay, 0ms),
-			transform var(--app-motion) var(--app-motion-ease)
-			var(--reveal-delay, 0ms);
+			opacity var(--app-motion) var(--app-motion-ease),
+			translate var(--app-motion) var(--app-motion-ease);
 	}
-}
+	li.app-in:nth-child(2) {
+		transition-delay: 60ms;
+	}
+	li.app-in:nth-child(3) {
+		transition-delay: 120ms;
+	}
 
-@media (prefers-reduced-motion: reduce) {
-	.app-reveal[data-pending] {
-		transform: none;
+	/* Keep both screenshot links visible while shifting emphasis between them. */
+	.app-shots a {
+		transition: opacity var(--app-motion) ease;
 	}
-	.app-reveal[data-in] {
-		opacity: 1;
-		transition: opacity var(--app-motion-fast) ease;
+	.app-shots:has(a:is(:hover, :focus-visible)) a:not(:hover, :focus-visible) {
+		opacity: 0.72;
 	}
 }
 
@@ -371,14 +370,14 @@
 	}
 }
 
-.app-card-motion .app-card-surface {
+.app-card-motion {
 	transition:
 		transform var(--app-motion) var(--app-motion-ease),
 		box-shadow var(--app-motion) ease;
 }
 
 @media (prefers-reduced-motion: no-preference) and (hover: hover) {
-	.app-card-motion:hover .app-card-surface {
+	.app-card-motion:hover {
 		transform: translateY(-2px);
 	}
 }
@@ -386,26 +385,6 @@
 /* FAQ open marker already animates; smooth summary press. */
 .app-faq summary {
 	transition: color var(--app-motion-fast) ease;
-}
-
-/* Crossfade stack: panes marked with data-pane; active matches parent data-active. */
-.app-crossfade {
-	display: grid;
-}
-.app-crossfade > [data-pane] {
-	grid-area: 1 / 1;
-	opacity: 0;
-	pointer-events: none;
-	transition: opacity var(--crossfade-ms, var(--app-motion))
-		var(--app-motion-ease);
-}
-.app-crossfade > [data-pane].is-active {
-	opacity: 1;
-	pointer-events: auto;
-}
-
-.app-crossfade[data-reduced] > [data-pane] {
-	transition: none;
 }
 
 /* Text value swap (results, category labels). */
@@ -438,32 +417,10 @@
 		transition: none;
 	}
 	.app-btn-motion,
-	.app-card-motion .app-card-surface,
+	.app-card-motion,
 	.app-row-motion {
 		transition: none;
 	}
-}
-
-/* Steps crossfade layout: one phone, step list selects the shot. */
-.app-steps-crossfade {
-	display: grid;
-	gap: var(--spacing-app-stack);
-}
-@media (min-width: 48rem) {
-	.app-steps-crossfade {
-		grid-template-columns: minmax(0, 1fr) minmax(12rem, 18rem);
-		align-items: center;
-		gap: var(--spacing-app-gap);
-	}
-}
-.app-steps-crossfade [data-step] {
-	transition: color var(--app-motion-fast) ease;
-}
-.app-steps-crossfade [data-step][aria-current="step"] {
-	color: var(--app-text);
-}
-.app-steps-crossfade [data-step]:not([aria-current="step"]) {
-	color: var(--app-muted);
 }
 
 @media (prefers-reduced-motion: no-preference) {

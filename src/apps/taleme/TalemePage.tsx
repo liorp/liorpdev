@@ -5,13 +5,13 @@ import {
 	Page,
 	PriceTable,
 	plain,
-	Reveal,
 	Section,
 	StoreButton,
 	Support,
 	TopBar,
 	themed,
 } from "../shared";
+import { reveal } from "../shared/motion";
 import { PassTheWord } from "./PassTheWord";
 import {
 	app,
@@ -193,26 +193,23 @@ export function TalemePage() {
 					<ol className="tm-steps">
 						{steps.map((step, i) => (
 							<li
+								ref={reveal}
 								key={step.title}
 								className="tm-step"
 								style={{ "--i": i } as CSSProperties}
 							>
-								<Reveal delay={i * 80}>
-									<ShotFrame shot={step.shot} tilt={step.tilt} cut="phone" />
-									<div className="tm-step-copy">
-										<span className="tm-token" aria-hidden="true">
-											{i + 1}
-										</span>
-										<div>
-											<h3 className="font-app-display text-app-heading">
-												{step.title}
-											</h3>
-											<p className="text-app-body text-app-muted">
-												{step.body}
-											</p>
-										</div>
+								<ShotFrame shot={step.shot} tilt={step.tilt} cut="phone" />
+								<div className="tm-step-copy">
+									<span className="tm-token" aria-hidden="true">
+										{i + 1}
+									</span>
+									<div>
+										<h3 className="font-app-display text-app-heading">
+											{step.title}
+										</h3>
+										<p className="text-app-body text-app-muted">{step.body}</p>
 									</div>
-								</Reveal>
+								</div>
 							</li>
 						))}
 					</ol>

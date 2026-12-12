@@ -25,21 +25,22 @@ export function FeatureGrid({ features, theme, className }: Props) {
 			)}
 		>
 			{features.map((feature) => (
-				<li key={feature.title} className="app-card-motion flex flex-col gap-2">
-					<div className="app-card-surface flex flex-col gap-2 rounded-app bg-app-surface p-6">
-						{feature.icon}
-						{feature.tier && (
-							<p className="font-app-mono text-app-label text-app-muted">
-								{feature.tier === "pro" ? "Pro" : "Free"}
-							</p>
-						)}
-						<h3 className="font-app-display text-app-heading font-semibold">
-							{feature.title}
-						</h3>
-						{feature.body && (
-							<p className="text-app-body text-app-muted">{feature.body}</p>
-						)}
-					</div>
+				<li
+					key={feature.title}
+					className="app-card-motion flex flex-col gap-2 rounded-app bg-app-surface p-6"
+				>
+					{feature.icon}
+					{feature.tier && (
+						<p className="font-app-mono text-app-label text-app-muted">
+							{feature.tier === "pro" ? "Pro" : "Free"}
+						</p>
+					)}
+					<h3 className="font-app-display text-app-heading font-semibold">
+						{feature.title}
+					</h3>
+					{feature.body && (
+						<p className="text-app-body text-app-muted">{feature.body}</p>
+					)}
 				</li>
 			))}
 		</ul>

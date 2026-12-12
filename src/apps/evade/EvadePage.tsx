@@ -1,12 +1,5 @@
-import {
-	Footer,
-	Page,
-	PriceTable,
-	Reveal,
-	Section,
-	Support,
-	TopBar,
-} from "../shared";
+import { Footer, Page, PriceTable, Section, Support, TopBar } from "../shared";
+import { reveal } from "../shared/motion";
 import { Hero } from "./Hero";
 import { SpeedLanes } from "./Shapes";
 import { app, bone, signal, theme } from "./theme";
@@ -54,21 +47,19 @@ export function EvadePage() {
 					className="ev-signal"
 				>
 					<ol className="ev-moves">
-						{moves.map(({ shot, alt, title, body }, i) => (
-							<li key={title}>
-								<Reveal delay={i * 70}>
-									<img
-										src={shot.src}
-										width={shot.width}
-										height={shot.height}
-										loading="lazy"
-										alt={alt}
-									/>
-									<h3 className="mt-8 font-app-display text-3xl font-bold">
-										{title}
-									</h3>
-									<p className="mt-2 text-pretty text-app-body">{body}</p>
-								</Reveal>
+						{moves.map(({ shot, alt, title, body }) => (
+							<li ref={reveal} key={title}>
+								<img
+									src={shot.src}
+									width={shot.width}
+									height={shot.height}
+									loading="lazy"
+									alt={alt}
+								/>
+								<h3 className="mt-8 font-app-display text-3xl font-bold">
+									{title}
+								</h3>
+								<p className="mt-2 text-pretty text-app-body">{body}</p>
 							</li>
 						))}
 					</ol>

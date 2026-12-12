@@ -21,10 +21,8 @@ export { type Feature, FeatureGrid } from "./FeatureGrid";
 export { Footer } from "./Footer";
 export { type FontPairing, pairings, systemFonts } from "./fonts";
 export {
-	Crossfade,
 	EaseText,
 	HeroEnter,
-	Reveal,
 	usePrefersReducedMotion,
 } from "./motion";
 export { mount } from "./mount";

@@ -1,10 +1,10 @@
 import {
 	PhoneFrame,
 	PlanComparison,
-	Reveal,
 	type Screenshot,
 	Section,
 } from "../shared";
+import { reveal } from "../shared/motion";
 import { app, birch, graphite } from "./theme";
 
 const [calculatorShot, chainShot, rafterShot, stairsShot] = app.screenshots;
@@ -75,24 +75,22 @@ export function HowItWorks() {
 		<Section id="how" theme={birch} title="How it works">
 			<ol className="grid gap-app-stack md:grid-cols-3 md:gap-app-gap">
 				{steps.map((step, i) => (
-					<li key={step.title}>
-						<Reveal delay={i * 70} className="flex flex-col gap-5">
-							<Detail step={step} />
-							<div className="grid grid-cols-[auto_1fr] items-start gap-x-3">
-								<span
-									aria-hidden="true"
-									className="mt-0.5 flex h-7 min-w-7 items-center justify-center rounded-[0.3rem] bg-(--oc-badge) px-1.5 font-app-display text-[1.25rem] leading-none font-bold text-[#F4C04E]"
-								>
-									{i + 1}
-								</span>
-								<h3 className="font-app-display text-app-heading font-bold">
-									{step.title}
-								</h3>
-								<p className="col-start-2 mt-2 text-app-body text-app-muted">
-									{step.body}
-								</p>
-							</div>
-						</Reveal>
+					<li ref={reveal} key={step.title} className="flex flex-col gap-5">
+						<Detail step={step} />
+						<div className="grid grid-cols-[auto_1fr] items-start gap-x-3">
+							<span
+								aria-hidden="true"
+								className="mt-0.5 flex h-7 min-w-7 items-center justify-center rounded-[0.3rem] bg-(--oc-badge) px-1.5 font-app-display text-[1.25rem] leading-none font-bold text-[#F4C04E]"
+							>
+								{i + 1}
+							</span>
+							<h3 className="font-app-display text-app-heading font-bold">
+								{step.title}
+							</h3>
+							<p className="col-start-2 mt-2 text-app-body text-app-muted">
+								{step.body}
+							</p>
+						</div>
 					</li>
 				))}
 			</ol>
