@@ -5620,6 +5620,11 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
+									"text": "Search over 326,000 foods offline by name, brand or barcode. Choose a food and enter grams to calculate your portion."
+								}
+							],
+							[
+								{
 									"text": "Record weight in kilograms, water and mood."
 								}
 							],
@@ -5749,6 +5754,32 @@ export const apps: Record<Slug, AppData> = {
 								"href": "https://liorp.dev/privacy/#heyfitt"
 							}
 						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Nutrition data from OpenNutrition ("
+							},
+							{
+								"text": "https://www.opennutrition.app",
+								"href": "https://www.opennutrition.app"
+							},
+							{
+								"text": ") and © Open Food Facts contributors ("
+							},
+							{
+								"text": "https://world.openfoodfacts.org",
+								"href": "https://world.openfoodfacts.org"
+							},
+							{
+								"text": "). Licenses and data at "
+							},
+							{
+								"text": "https://liorp.dev/heyfitt/data/",
+								"href": "https://liorp.dev/heyfitt/data/"
+							}
+						]
 					}
 				]
 			}
@@ -5831,7 +5862,28 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Open Today to record a workout or meal. Use the amounts on your food label. Leave missing values blank."
+								"text": "Open Today to record a workout or meal. In Meal, tap Find nutrition facts. Search by food, brand or barcode, select a match, enter grams and tap Apply to meal. Review before saving. Data from "
+							},
+							{
+								"text": "OpenNutrition",
+								"href": "https://www.opennutrition.app"
+							},
+							{
+								"text": " and "
+							},
+							{
+								"text": "© Open Food Facts contributors",
+								"href": "https://world.openfoodfacts.org"
+							},
+							{
+								"text": ". "
+							},
+							{
+								"text": "Data and licenses",
+								"href": "https://liorp.dev/heyfitt/data/"
+							},
+							{
+								"text": "."
 							}
 						]
 					}
@@ -5933,7 +5985,28 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Open Today to record a workout or meal. Use the amounts on your food label. Leave missing values blank."
+								"text": "Open Today to record a workout or meal. In Meal, tap Find nutrition facts. Search by food, brand or barcode, select a match, enter grams and tap Apply to meal. Review before saving. Data from "
+							},
+							{
+								"text": "OpenNutrition",
+								"href": "https://www.opennutrition.app"
+							},
+							{
+								"text": " and "
+							},
+							{
+								"text": "© Open Food Facts contributors",
+								"href": "https://world.openfoodfacts.org"
+							},
+							{
+								"text": ". "
+							},
+							{
+								"text": "Data and licenses",
+								"href": "https://liorp.dev/heyfitt/data/"
+							},
+							{
+								"text": "."
 							}
 						]
 					}
