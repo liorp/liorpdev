@@ -167,6 +167,16 @@ type Spec = {
 	wide?: boolean;
 };
 
+/** Accessible name must include the visible label text (WCAG 2.5.3). */
+function keyName(spec: Spec): string {
+	if (typeof spec.label !== "string") return spec.spoken;
+	const visible = spec.label.trim();
+	if (!visible) return spec.spoken;
+	if (visible.toLowerCase() === spec.spoken.toLowerCase()) return spec.spoken;
+	// Always lead with the glyph so short labels like "in" are not swallowed by "inches".
+	return `${visible}, ${spec.spoken}`;
+}
+
 const styles: Record<Style, string> = {
 	// Key colours are custom properties in offcut.css, so they follow dark mode like the app.
 	digit: "bg-(--oc-digit) text-(--oc-digit-text) text-[1.375rem]",
@@ -309,7 +319,7 @@ export function Keypad({
 						tabIndex={-1}
 						data-key={id}
 						data-active={calc.active === id}
-						aria-label={spec.spoken}
+						aria-label={keyName(spec)}
 						onClick={() => calc.pressKey(spec.key)}
 						className={cn(
 							"oc-key flex items-center justify-center rounded-[0.875rem] font-app-body font-semibold leading-none",

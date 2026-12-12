@@ -206,6 +206,18 @@
 			scroll-behavior: auto;
 		}
 	}
+
+	/* Visible focus for keyboard users on shared chrome and in-page links. */
+	:where(
+			a,
+			button,
+			summary,
+			[role="button"],
+			[tabindex]:not([tabindex="-1"])
+		):focus-visible {
+		outline: 2px solid var(--app-text);
+		outline-offset: 3px;
+	}
 }
 
 /* Animations the shadcn CLI added for the starter Magic UI components. A later `shadcn add`

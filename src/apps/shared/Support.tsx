@@ -72,7 +72,10 @@ export function Support({
 							<h3 className={cn("mb-3", heading)}>Contact</h3>
 							<p className="text-app-body text-app-muted">
 								Email{" "}
-								<a className="underline" href={`mailto:${app.supportEmail}`}>
+								<a
+									className="rounded-app-sm underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-app-text"
+									href={`mailto:${app.supportEmail}`}
+								>
 									{app.supportEmail}
 								</a>{" "}
 								with your iPhone model and the app version.
