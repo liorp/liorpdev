@@ -1,4 +1,5 @@
 /* Cashout page only. Loaded after ../shared/app.css from main.tsx. Every class starts with tl-. */
+@reference "../shared/app.css";
 
 /* Besley (SIL Open Font License, see fonts/OFL.txt). Latin subset, weights 400 to 900. */
 @font-face {
@@ -30,8 +31,8 @@
 }
 
 /* Night: the check is dark carbon paper, so the inks lift to read on it at 4.5:1 or better. */
-@media (prefers-color-scheme: dark) {
-	.tl-page {
+.tl-page {
+	@variant app-dark {
 		--tl-ink: #8fd6a9;
 		--tl-red: #ff8f7f;
 		--tl-blank: #0d1c15;

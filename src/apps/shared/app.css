@@ -9,15 +9,39 @@
 @source "../../components/magicui";
 @source "../../lib";
 
+/* app-dark: the page is in dark mode. The visitor picked dark with the top bar toggle
+   (data-theme="dark" on <html>), or picked nothing and the system is dark. Picking light
+   (data-theme="light") turns the system's dark mode off. Page stylesheets use it with
+   @reference "../shared/app.css" and @variant app-dark { ... }. */
+@custom-variant app-dark {
+	&:where([data-theme="dark"], [data-theme="dark"] *) {
+		@slot;
+	}
+	@media (prefers-color-scheme: dark) {
+		&:where(:root:not([data-theme]), :root:not([data-theme]) *) {
+			@slot;
+		}
+	}
+}
+
 /* Magic UI uses dark: classes. They apply inside any element with class "dark",
    which the shared components add when theme.scheme is "dark", and inside "dark-auto"
-   (a light theme whose dark variant is dark) when the system is in dark mode. */
+   (a light theme whose dark variant is dark) when the page is in dark mode (app-dark). */
 @custom-variant dark {
 	&:where(.dark, .dark *) {
 		@slot;
 	}
+	&:where(.dark-auto, .dark-auto *):where(
+			[data-theme="dark"],
+			[data-theme="dark"] *
+		) {
+		@slot;
+	}
 	@media (prefers-color-scheme: dark) {
-		&:where(.dark-auto, .dark-auto *) {
+		&:where(.dark-auto, .dark-auto *):where(
+				:root:not([data-theme]),
+				:root:not([data-theme]) *
+			) {
 			@slot;
 		}
 	}
@@ -40,7 +64,7 @@
 }
 
 /* A theme with a dark variant (theme.dark) sets both palettes and the class app-auto.
-   The visitor's system setting picks one. */
+   The visitor's choice, or else their system setting, picks one (see app-dark above). */
 .app-auto {
 	--app-bg: var(--app-bg-light);
 	--app-surface: var(--app-surface-light);
@@ -50,10 +74,7 @@
 	--app-accent: var(--app-accent-light);
 	--app-on-accent: var(--app-on-accent-light);
 	color-scheme: var(--app-scheme-light);
-}
-
-@media (prefers-color-scheme: dark) {
-	.app-auto {
+	@variant app-dark {
 		--app-bg: var(--app-bg-dark);
 		--app-surface: var(--app-surface-dark);
 		--app-text: var(--app-text-dark);

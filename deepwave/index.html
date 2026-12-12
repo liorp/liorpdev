@@ -22,6 +22,46 @@
 <!-- /gen:head -->
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#0B1018">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0B1018">
+<script>
+(() => {
+	try {
+		const t = localStorage.getItem("liorp_theme");
+		if (t !== "light" && t !== "dark") return;
+		document.documentElement.setAttribute("data-theme", t);
+		const metas = document.querySelectorAll('meta[name="theme-color"]');
+		let color = "";
+		for (const meta of metas) {
+			const media = meta.getAttribute("media") || "";
+			if (!meta.dataset.light && !meta.dataset.dark) {
+				if (media.includes("light")) meta.dataset.light = meta.content;
+				else if (media.includes("dark")) meta.dataset.dark = meta.content;
+				else {
+					meta.dataset.light = meta.content;
+					meta.dataset.dark = meta.content;
+				}
+			}
+			if (media.includes(t)) color = meta.content;
+		}
+		if (!color) {
+			for (const meta of metas) {
+				const next = t === "dark" ? meta.dataset.dark : meta.dataset.light;
+				if (next) {
+					color = next;
+					break;
+				}
+			}
+		}
+		if (color) {
+			for (const meta of metas) {
+				meta.content = color;
+				meta.removeAttribute("media");
+			}
+		}
+	} catch {
+		/* private mode */
+	}
+})();
+</script>
 <meta name="color-scheme" content="dark">
 <style>html{background:#0B1018}</style>
 </head>

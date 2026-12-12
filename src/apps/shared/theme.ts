@@ -32,8 +32,8 @@ export type Theme = {
 	/** Button corner radius. Default 999px (pill). */
 	buttonRadius?: string;
 	/**
-	 * The look when the visitor's system is in dark mode (prefers-color-scheme: dark). Palette
-	 * keys left out keep their light value. A theme without it looks the same in both modes.
+	 * The look in dark mode (explicit data-theme="dark", or no choice and the system is dark).
+	 * Palette keys left out keep their light value. A theme without it looks the same in both modes.
 	 */
 	dark?: { scheme?: "light" | "dark"; palette: Partial<Theme["palette"]> };
 };
@@ -113,7 +113,7 @@ export function lightTheme(
 /**
  * The theme as CSS custom properties. app.css turns them into Tailwind utilities.
  * A theme with a dark variant sets both palettes (--app-bg-light, --app-bg-dark ...) and the
- * class app-auto, and app.css picks one with a prefers-color-scheme media query.
+ * class app-auto, and app.css picks one via the app-dark variant (choice or system).
  */
 export function themeVars(theme: Theme): CSSProperties {
 	const { fonts: f } = theme;
