@@ -1,4 +1,5 @@
 import { cn } from "@/lib/utils";
+import { trackSaleBannerClick } from "./analytics";
 import type { AppData } from "./data";
 import { StoreButton } from "./StoreButton";
 import { ThemeToggle } from "./ThemeToggle";
@@ -25,9 +26,12 @@ export function TopBar({ app, theme, links = defaultLinks, className }: Props) {
 	return (
 		<div className="sticky top-0 z-40">
 			{offer?.sale && (
+				// In-page jump to #price; biome flags hash links incorrectly here.
+				// biome-ignore lint/a11y/useValidAnchor: sale ribbon navigates to #price
 				<a
 					href="#price"
 					data-sale-ribbon
+					onClick={() => trackSaleBannerClick(app.slug)}
 					{...themed(
 						theme,
 						"flex h-9 items-center justify-center gap-2.5 bg-app-accent px-3 text-center font-app-body text-xs sm:text-sm text-app-on-accent hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-app-on-accent",

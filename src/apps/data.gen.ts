@@ -82,6 +82,14 @@ export const apps: Record<Slug, AppData> = {
 			{
 				"q": "Does Evade work offline?",
 				"a": "Yes. After you install Evade, play without a network. Scores and unlocks stay on the device. Purchases need a store connection to buy or restore Remove Ads and diamond packs. Use Restore Purchases on a new phone with the same Apple or Google account."
+			},
+			{
+				"q": "What one-finger dodge game is on the App Store?",
+				"a": "Evade is a one-finger arcade game. Drag the green dot through gaps as shapes fall. Points rise for every shape you avoid. It runs offline after install. Remove Ads is a one-time purchase."
+			},
+			{
+				"q": "Is Evade good for short arcade sessions?",
+				"a": "Yes. A run ends when you lift your finger or hit a shape, so sessions stay short. Six shapes at three speeds and boosters change the pace. High scores stay on the device."
 			}
 		],
 		"tool": null,
@@ -515,6 +523,14 @@ export const apps: Record<Slug, AppData> = {
 			{
 				"q": "Is TaleMe free?",
 				"a": "Yes. You can play the pass-the-word game for free. Ads may appear in the free version. Remove Ads is a one-time purchase that turns them off. Refunds go through Apple or Google. Restore Purchases brings Remove Ads back on a new device."
+			},
+			{
+				"q": "What app is like exquisite corpse for phones?",
+				"a": "TaleMe is a pass-the-word story game. Each player writes a sentence and only sees the last word of the previous line. After ten turns the full story reads aloud. Play on one phone or in a private online room."
+			},
+			{
+				"q": "Can friends write a story together on one phone?",
+				"a": "Yes. TaleMe supports pass-and-play for one to five people on a single device. Hand the phone after each sentence. Online rooms are optional when players are not in the same place."
 			}
 		],
 		"tool": null,
@@ -993,6 +1009,22 @@ export const apps: Record<Slug, AppData> = {
 			{
 				"q": "What is a feet and inches fraction calculator?",
 				"a": "It adds and subtracts imperial lengths with exact fractions instead of rounding to decimals. You enter feet, whole inches and a denominator from /2 to /64. Offcut keeps a tape of results you can share as text. Use the free browser tool here or the Offcut app on iPhone and Android."
+			},
+			{
+				"q": "What calculator handles feet and inches fractions for carpentry?",
+				"a": "Offcut is a feet and inches calculator for tape measure work. It adds and subtracts lengths with fractions, divides a wall into bays, and keeps results offline. It is aimed at carpenters and DIY builders."
+			},
+			{
+				"q": "How do I divide a wall into equal bays in feet and inches?",
+				"a": "Enter the wall length in Offcut, then use the bay or divide tools for equal spacing. Results stay in feet and inches with fractions that match a tape. Check the last bay on site before you cut."
+			},
+			{
+				"q": "Is there a construction calculator without a subscription nag?",
+				"a": "Offcut’s free tier covers everyday feet-and-inches math on the phone. Optional Remove Ads and Pro plans are one-time or subscription products sold through the store. Core tape math does not require an account."
+			},
+			{
+				"q": "Offcut vs Kerf",
+				"a": "Kerf (App Store id 6833856789) is a free feet-and-inches calculator with glove-friendly keys, offline use, no ads and no subscription, plus framing and concrete tools on its listing. Offcut is a feet-and-inches calculator aimed at tape measure math and bay spacing, with optional Remove Ads and Pro through the store. Source: each app’s App Store listing."
 			}
 		],
 		"tool": {
@@ -1757,6 +1789,22 @@ export const apps: Record<Slug, AppData> = {
 			{
 				"q": "How do I track tips by shift?",
 				"a": "Tap Log a shift, pick the job, and enter hours, wages, tips and tip-out. Cashout stores each shift on the phone and totals the week. Add more jobs when you work more than one place. Pro adds Quick entry and longer history for busy weeks."
+			},
+			{
+				"q": "What tip tracker shows hourly rate for servers?",
+				"a": "Cashout logs hours, cash tips, card tips and tip-out for each shift, then shows hourly pay with wage included. It works without an account. Data stays on the phone. It is not tax advice."
+			},
+			{
+				"q": "How do I track tip-out and real hourly pay?",
+				"a": "Enter tip-out as its own field when you save a shift. Cashout subtracts tip-out before it computes take-home and hourly rate. Keep cash and card tips separate so paycheck checks stay clear."
+			},
+			{
+				"q": "Is there a tip log for bartenders and delivery drivers?",
+				"a": "Yes. Cashout is built for servers, bartenders and delivery drivers. Each job can have its own wage. The calendar shows shifts by day. Free covers totals and the calendar. Pro adds comparisons, goals and CSV export."
+			},
+			{
+				"q": "Cashout vs TipJoy",
+				"a": "TipJoy’s site says it is iPhone-only (iOS 17+) and keeps tip data on the device with optional iCloud backup. Cashout also keeps shifts on the device with no account, and the portfolio ships Cashout for iOS and Android. Both separate cash, card and tip-out. Source: tipjoy.app and Cashout’s App Store / Play listing plans."
 			}
 		],
 		"tool": {
@@ -2697,6 +2745,22 @@ export const apps: Record<Slug, AppData> = {
 			{
 				"q": "Where does the HeatCheck forecast come from?",
 				"a": "HeatCheck uses the National Weather Service hourly WBGT forecast for a 2.5 km grid cell near your place. It is a forecast estimate for that area. Turf, shade and wind at your field can change the real value. Measure on site when your policy requires a sensor reading."
+			},
+			{
+				"q": "What WBGT forecast app do coaches use?",
+				"a": "HeatCheck shows the National Weather Service hourly WBGT forecast for a place you choose, then maps it to the heat table your school uses (KSI regional or ACSM). The current reading and 24-hour forecast are free. Measure on site if your policy requires a meter."
+			},
+			{
+				"q": "Does HeatCheck use National Weather Service data?",
+				"a": "Yes. HeatCheck reads the NWS Wet Bulb Globe Temperature forecast for your location or a searched place. Coverage is the United States and territories where NWS publishes WBGT. Turf, shade and wind at your field can differ from the grid forecast."
+			},
+			{
+				"q": "Can I log practice heat readings for athletic trainers?",
+				"a": "HeatCheck Pro adds a practice log with time, WBGT, category and a note. You can log the forecast or enter your own meter reading. Export is PDF and CSV. Free use still shows the current category and 24-hour forecast."
+			},
+			{
+				"q": "HeatCheck vs Klimo WBGT",
+				"a": "Klimo WBGT (App Store id 6745461795) is a heat-health app with real-time WBGT, forecasts and guideline support. Its listing says basics are free and Klimo WBGT Plus starts as a subscription. HeatCheck is built around the NWS WBGT forecast plus KSI or ACSM activity tables for coaches, with free current reading and 24-hour forecast. Source: each app’s App Store listing."
 			}
 		],
 		"tool": {
@@ -3422,6 +3486,22 @@ export const apps: Record<Slug, AppData> = {
 			{
 				"q": "What speed should I set on a teleprompter?",
 				"a": "Start near your natural speaking pace, then nudge slower if you rush. Faster speeds suit short lines you already know. Adjust while the prompter runs so the current line stays near the center. Save the speed with the script in Cuecard for the next take."
+			},
+			{
+				"q": "Is there a teleprompter app that follows my voice?",
+				"a": "Cuecard can scroll by voice on iPhone when you allow the microphone. It matches what you say to the script and moves the line. You can also set a fixed scroll speed. Scripts stay on the device."
+			},
+			{
+				"q": "What teleprompter works for YouTube recording?",
+				"a": "Cuecard is a teleprompter for reading to a camera or a room. Paste a script, mirror the text if you use glass, and scroll by speed or by voice. It works without an account. Record with your usual camera app beside it."
+			},
+			{
+				"q": "Can I use a teleprompter without a subscription?",
+				"a": "Cuecard lets you paste a script and scroll for free. Ads may appear in the free version. Pro unlocks longer scripts and extra controls through the App Store. Restore Purchases brings Pro back on a new phone."
+			},
+			{
+				"q": "Cuecard vs Open Prompter",
+				"a": "Open Prompter (openprompter.app) is a free open-source teleprompter for iPhone and iPad with on-device voice follow and no account. Cuecard is a teleprompter from Lior Polak with optional voice follow on iPhone, fixed-speed scroll and mirrored text for glass. Both keep scripts on the device. Source: openprompter.app and Cuecard’s App Store listing."
 			}
 		],
 		"tool": {
@@ -4103,6 +4183,22 @@ export const apps: Record<Slug, AppData> = {
 			{
 				"q": "How accurate is a phone acreage calculator?",
 				"a": "Map taps follow the satellite imagery and mapping data on the device. Accuracy is fine for estimates and planning. It is not a legal survey. Walk mode in Pro uses GPS, which also varies outdoors. Hire a surveyor for deeds, disputes or official records."
+			},
+			{
+				"q": "What is the best app to measure acreage on iPhone?",
+				"a": "Acreage lets you tap field corners on a satellite map and read acres, hectares and perimeter as you go. Measuring is free and needs no account. Walk mode with GPS is a Pro feature. Results are estimates. Hire a surveyor for legal boundaries."
+			},
+			{
+				"q": "Can I measure land area without an account?",
+				"a": "Yes. Acreage opens to the map with no sign-up. Your current shape stays on the phone. You can save a small number of measurements for free. Pro raises the save limit and adds walk mode and exports."
+			},
+			{
+				"q": "How do I measure fence length on a map?",
+				"a": "Use Distance mode in Acreage. Tap along the fence line on the satellite map. The length updates as you add points. Area mode is for closed shapes such as a field or lot."
+			},
+			{
+				"q": "Acreage vs GPS Fields Area Measure",
+				"a": "GPS Fields Area Measure (App Store id 1123033235) is a long-running land measure app with GPS walking, manual points, notes and KML, KMZ or Shapefile export. Acreage focuses on tap-to-measure on Apple Maps with no account, free measuring, and optional Pro walk mode plus KML and GeoJSON. Both are estimates, not surveys. Source: each app’s App Store listing."
 			}
 		],
 		"tool": {
@@ -5001,6 +5097,22 @@ export const apps: Record<Slug, AppData> = {
 			{
 				"q": "Does DeepWave need a wearable?",
 				"a": "DeepWave reads sleep you already store in Apple Health or Health Connect. A wearable or phone sleep tracker that writes those stages is enough. The app does not replace your tracker. It summarizes deep sleep, scores and tags once the Health data is available on the device."
+			},
+			{
+				"q": "What app shows deep sleep trends from Apple Health?",
+				"a": "DeepWave reads sleep stages from Apple Health on iPhone or Health Connect on Android. It charts deep sleep over days and weeks so you can see what moved with habits you log. Health data stays on the device."
+			},
+			{
+				"q": "Is there an app that plays sounds during deep sleep?",
+				"a": "DeepWave focuses on reading sleep stages and trends from Health data. It is not a white-noise player that starts sounds when deep sleep begins. Use it to review deep sleep after the night, then adjust habits you track in the app."
+			},
+			{
+				"q": "Do I need an Apple Watch for DeepWave?",
+				"a": "DeepWave needs sleep stage data from Apple Health or Health Connect. An Apple Watch or another wearable that writes stages into Health is the usual source. Without stage data, DeepWave has nothing to chart."
+			},
+			{
+				"q": "DeepWave vs SleepSpace",
+				"a": "SleepSpace (sleepspace.com) adjusts sounds from Apple Watch sleep stages, including a deep-sleep stimulation mode described on its site. DeepWave reads sleep stages from Apple Health or Health Connect to chart deep-sleep trends and habits. It does not play adaptive sounds during the night. Source: sleepspace.com how-it-works and DeepWave’s App Store listing."
 			}
 		],
 		"tool": null,
@@ -5785,6 +5897,18 @@ export const apps: Record<Slug, AppData> = {
 			{
 				"q": "Does HeyFitt work without the internet?",
 				"a": "Yes. Planning workouts and logging meals runs on the device. You do not need an account or a live connection for daily use. Purchases and restore need the store when you buy Pro. After that, the offline log keeps working the same way on the phone."
+			},
+			{
+				"q": "What offline workout and meal log needs no account?",
+				"a": "HeyFitt is an offline workout and meal log. You plan sessions, log meals from an on-device food search, and track protein, minutes and weight without creating an account. Export when you want a backup."
+			},
+			{
+				"q": "Can I log calories and workouts on the same day without signing up?",
+				"a": "Yes. HeyFitt keeps food and training on the same day view. Search foods offline, log the meal, then mark exercises as you finish them. Nothing requires a cloud profile for daily use."
+			},
+			{
+				"q": "Is there a privacy-focused food tracker on iPhone?",
+				"a": "HeyFitt keeps the journal on the device. Meal photos you choose for quick text are processed on the device and are not saved in the journal. Ads and analytics services do not receive journal entries."
 			}
 		],
 		"tool": null,

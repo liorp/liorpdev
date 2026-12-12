@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
+import { trackFaqOpen } from "./analytics";
 import type { AppData, Block, Inline, PriceRow } from "./data";
 import { RichText } from "./RichText";
 import { Section } from "./Section";
@@ -88,6 +89,10 @@ export function Support({
 							key={item.q}
 							open={i === 0}
 							className="group border-b border-app-line"
+							onToggle={(e) => {
+								if ((e.target as HTMLDetailsElement).open)
+									trackFaqOpen(app.slug, item.q);
+							}}
 						>
 							<summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-3 [&::-webkit-details-marker]:hidden">
 								<h3 className={cn("text-pretty", heading)}>{item.q}</h3>
