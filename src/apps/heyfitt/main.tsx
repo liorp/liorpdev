@@ -148,14 +148,15 @@ function HeyFitt() {
 						theme={theme}
 						rows={[
 							{ label: "Workout and meal ideas", free: true },
+							{ label: "Optional daily reminders", free: true },
 							{ label: "Daily journal and CSV export", free: true },
 							{
-								label: "Quick entry",
+								label: "Quick text",
 								detail: "On phones with a supported on-device model",
-								free: true,
+								free: false,
 							},
 							{ label: "Four weeks of trends", free: false },
-							{ label: "Ad removal", free: false },
+							{ label: "Meal photos and label scanning", free: false },
 						]}
 					/>
 				</Section>
