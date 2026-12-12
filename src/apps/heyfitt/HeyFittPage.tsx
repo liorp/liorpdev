@@ -63,10 +63,11 @@ export function HeyFittPage() {
 						<img
 							className="absolute inset-0 h-full w-full object-cover"
 							src="/heyfitt/morning.webp"
-							width={1254}
-							height={1254}
+							width={800}
+							height={800}
 							alt=""
 							fetchPriority="high"
+							decoding="async"
 						/>
 						<div className="relative w-[39%] -rotate-6">
 							<PhoneFrame
