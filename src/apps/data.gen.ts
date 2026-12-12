@@ -5630,7 +5630,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "On supported phones, type a sentence to fill a draft. Check the details before saving."
+									"text": "Set a daily reminder for a time you choose."
 								}
 							]
 						]
@@ -5664,7 +5664,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Your journal works offline without an account. You enter nutrition values yourself. HeyFitt is a personal log for general wellness."
+								"text": "Your journal works offline without an account. Review nutrition values before saving. HeyFitt is a personal log for general wellness."
 							}
 						]
 					}
@@ -5676,6 +5676,16 @@ export const apps: Record<Slug, AppData> = {
 					{
 						"type": "list",
 						"items": [
+							[
+								{
+									"text": "Take or choose a meal photo to suggest a name or scan a nutrition label. Check the serving size before saving."
+								}
+							],
+							[
+								{
+									"text": "On supported devices, turn a sentence into an editable entry with Apple Foundation Models."
+								}
+							],
 							[
 								{
 									"text": "Compare four weeks of activity and weight."
@@ -5749,7 +5759,7 @@ export const apps: Record<Slug, AppData> = {
 			"yearly": 9.99,
 			"yearlyTrialDays": 7
 		},
-		"appStoreId": null,
+		"appStoreId": "6846424065",
 		"storeUrl": null,
 		"accent": "#087961",
 		"supportEmail": "heyfitt@liorp.dev",
@@ -5834,7 +5844,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Quick entry appears when your phone has a supported language model. Check the draft before saving. You can always enter details manually."
+								"text": "With Pro, tap Meal photo to take or choose a picture. Check the suggested name and printed nutrition values before saving. Quick text uses a supported on-device language model. Manual entry is free. Turn on Daily reminder in Settings to choose a time."
 							}
 						]
 					}
@@ -5860,7 +5870,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Pro lets you compare four weeks of activity and weight."
+								"text": "Pro includes meal photos, quick text on supported devices and four weeks of trends."
 							}
 						]
 					},
@@ -5936,7 +5946,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Quick entry appears when your phone has a supported language model. Check the draft before saving. You can always enter details manually."
+								"text": "With Pro, tap Meal photo to take or choose a picture. Check the suggested name and printed nutrition values before saving. Quick text uses a supported on-device language model. Manual entry is free. Turn on Daily reminder in Settings to choose a time."
 							}
 						]
 					}
@@ -5963,7 +5973,7 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Pro lets you compare four weeks of activity and weight."
+									"text": "Pro includes meal photos, quick text on supported devices and four weeks of trends."
 								}
 							],
 							[
