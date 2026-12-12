@@ -1,10 +1,4 @@
-import {
-	type ReactNode,
-	useEffect,
-	useRef,
-	useState,
-	useSyncExternalStore,
-} from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { cn } from "@/lib/utils";
 
 const reduceQuery = "(prefers-reduced-motion: reduce)";
@@ -38,37 +32,6 @@ export function reveal(el: HTMLElement | null) {
 	el.classList.add("app-pending");
 	observer.observe(el);
 	return () => observer.disconnect();
-}
-
-type HeroEnterProps = {
-	children: ReactNode;
-	className?: string;
-};
-
-/**
- * Staggered entrance for hero copy and CTA. Children marked with `.app-hero-item`
- * and `--i` stagger after mount. No pending class until JS runs.
- */
-export function HeroEnter({ children, className }: HeroEnterProps) {
-	const ref = useRef<HTMLDivElement>(null);
-	const reduced = usePrefersReducedMotion();
-
-	useEffect(() => {
-		const el = ref.current;
-		if (!el || reduced) return;
-		el.setAttribute("data-pending", "");
-		const frame = requestAnimationFrame(() => {
-			el.removeAttribute("data-pending");
-			el.setAttribute("data-in", "");
-		});
-		return () => cancelAnimationFrame(frame);
-	}, [reduced]);
-
-	return (
-		<div ref={ref} className={cn("app-hero-enter", className)}>
-			{children}
-		</div>
-	);
 }
 
 type EaseTextProps = {

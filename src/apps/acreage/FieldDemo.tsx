@@ -515,7 +515,7 @@ export function FieldDemo({ children, cta, className }: Props) {
 			)}
 		>
 			<div className="ac-hero pointer-events-none mx-auto grid max-w-app grid-cols-1 grid-rows-[auto_minmax(15rem,1fr)_auto] gap-x-12 px-app-gutter pt-5 pb-4 lg:grid-cols-[minmax(0,33rem)_minmax(0,1fr)] lg:grid-rows-[auto_minmax(1.5rem,1fr)_auto] lg:pt-14 lg:pb-9">
-				<div className="pointer-events-auto relative z-10 self-start">
+				<div className="app-hero-enter pointer-events-auto relative z-10 self-start">
 					{children}
 					<div className="ac-cta mt-8 hidden lg:block">{cta}</div>
 				</div>
@@ -777,7 +777,9 @@ export function FieldDemo({ children, cta, className }: Props) {
 				</div>
 			</div>
 
-			<div className="relative z-10 px-app-gutter pb-6 lg:hidden">{cta}</div>
+			<div className="app-hero-cta relative z-10 px-app-gutter pb-6 lg:hidden">
+				{cta}
+			</div>
 
 			{/* Map furniture: the scale, and what this land is. */}
 			<p className="ac-chip pointer-events-none absolute right-4 bottom-4 z-10 hidden items-center gap-3 rounded-lg px-3 py-2 text-app-label lg:flex">

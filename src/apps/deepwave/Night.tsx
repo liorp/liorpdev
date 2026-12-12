@@ -1,5 +1,5 @@
-import { type CSSProperties, useEffect, useRef, useState } from "react";
-import { AppBar, HeroEnter, StoreButton } from "../shared";
+import { useEffect, useRef, useState } from "react";
+import { AppBar, StoreButton } from "../shared";
 import { paintNight } from "./drawNight";
 import {
 	age,
@@ -144,23 +144,17 @@ export function Night() {
 	return (
 		<section className="dw-night-hero">
 			<div className="dw-head mx-auto max-w-app px-app-gutter">
-				<HeroEnter className="dw-headline min-w-0">
-					<div className="app-hero-item" style={{ "--i": 0 } as CSSProperties}>
-						<AppBar app={app} className="mb-3 text-[#E3E9FF] sm:mb-5" />
-					</div>
-					<h1 className="app-hero-item" style={{ "--i": 1 } as CSSProperties}>
+				<div className="app-hero-enter dw-headline min-w-0">
+					<AppBar app={app} className="mb-3 text-[#E3E9FF] sm:mb-5" />
+					<h1>
 						{app.intent.slice(0, app.intent.lastIndexOf(" "))}{" "}
 						<span>{app.intent.split(" ").at(-1)}</span>
 					</h1>
-				</HeroEnter>
-				<HeroEnter className="dw-lead">
-					<p className="app-hero-item" style={{ "--i": 2 } as CSSProperties}>
-						{app.answer}
-					</p>
-					<div className="app-hero-item" style={{ "--i": 3 } as CSSProperties}>
-						<StoreButton app={app} theme={theme} />
-					</div>
-				</HeroEnter>
+				</div>
+				<div className="app-hero-enter app-hero-lead dw-lead">
+					<p>{app.answer}</p>
+					<StoreButton app={app} theme={theme} />
+				</div>
 			</div>
 			<div
 				ref={root}

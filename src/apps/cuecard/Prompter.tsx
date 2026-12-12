@@ -431,7 +431,9 @@ export function Prompter({ paragraphs, children, fullScreenButton }: Props) {
 			style={{ "--cue-pt": fontSize } as CSSProperties}
 			onKeyDown={onKeyDown}
 		>
-			<div className="cue-lower">{children}</div>
+			<div className={demo ? "app-hero-enter cue-lower" : "cue-lower"}>
+				{children}
+			</div>
 
 			<div className="cue-lensbar">
 				<Lens />

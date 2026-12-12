@@ -1,12 +1,11 @@
 import {
-	type CSSProperties,
 	type KeyboardEvent as ReactKeyboardEvent,
 	type PointerEvent as ReactPointerEvent,
 	useLayoutEffect,
 	useRef,
 	useState,
 } from "react";
-import { AppBar, HeroEnter, StoreButton } from "../shared";
+import { AppBar, StoreButton } from "../shared";
 import { drawFrozen, drawRun, drawShape } from "./draw";
 import {
 	createRun,
@@ -458,33 +457,17 @@ export function Hero() {
 		<section className="ev-hero bg-app-bg text-app-text" data-mode={mode}>
 			<div className="ev-copy-wrap">
 				<div className="mx-auto w-full max-w-app px-app-gutter">
-					<HeroEnter className="ev-copy">
-						<div
-							className="app-hero-item"
-							style={{ "--i": 0 } as CSSProperties}
-						>
-							<AppBar app={app} />
-						</div>
-						<h1
-							className="app-hero-item ev-h1 mt-3 text-balance font-app-display font-bold sm:mt-6"
-							style={{ "--i": 1 } as CSSProperties}
-						>
+					<div className="app-hero-enter ev-copy">
+						<AppBar app={app} />
+						<h1 className="ev-h1 mt-3 text-balance font-app-display font-bold sm:mt-6">
 							{app.intent.slice(0, app.intent.lastIndexOf(" "))}{" "}
 							<span>{app.intent.split(" ").at(-1)}</span>
 						</h1>
-						<p
-							className="app-hero-item mt-5 max-w-[26rem] text-pretty text-app-lead text-app-muted"
-							style={{ "--i": 2 } as CSSProperties}
-						>
+						<p className="mt-5 max-w-[26rem] text-pretty text-app-lead text-app-muted">
 							{app.answer}
 						</p>
-						<div
-							className="app-hero-item"
-							style={{ "--i": 3 } as CSSProperties}
-						>
-							<StoreButton app={app} theme={theme} className="mt-8" />
-						</div>
-					</HeroEnter>
+						<StoreButton app={app} theme={theme} className="mt-8" />
+					</div>
 				</div>
 			</div>
 

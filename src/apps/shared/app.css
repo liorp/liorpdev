@@ -283,7 +283,6 @@
 	--app-motion-ease: cubic-bezier(0.16, 1, 0.3, 1);
 	--app-motion-fast: 160ms;
 	--app-motion: 280ms;
-	--app-motion-slow: 360ms;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -312,38 +311,44 @@
 	}
 }
 
-/* Hero stagger: children with .app-hero-item and --i. */
-.app-hero-enter[data-pending] .app-hero-item {
-	opacity: 0;
-	transform: translateY(0.6rem);
+/* These classes are mounted by React. The static fallback stays visible. */
+@keyframes app-enter {
+	from {
+		opacity: 0;
+		translate: 0 0.6rem;
+	}
 }
-
 @media (prefers-reduced-motion: no-preference) {
-	.app-hero-enter[data-in] .app-hero-item {
-		opacity: 1;
-		transform: none;
-		transition:
-			opacity var(--app-motion-slow) var(--app-motion-ease)
-			calc(var(--i, 0) * 70ms),
-			transform var(--app-motion-slow) var(--app-motion-ease)
-			calc(var(--i, 0) * 70ms);
+	.app-hero-enter > *,
+	.app-hero-answer,
+	.app-hero-cta {
+		animation: app-enter var(--app-motion) var(--app-motion-ease) backwards;
+	}
+	.app-hero-enter > :nth-child(2) {
+		animation-delay: 40ms;
+	}
+	.app-hero-enter > :nth-child(3),
+	.app-hero-lead > :first-child,
+	.app-hero-answer {
+		animation-delay: 80ms;
+	}
+	.app-hero-enter > :nth-child(4),
+	.app-hero-lead > :nth-child(2),
+	.app-hero-cta {
+		animation-delay: 120ms;
+	}
+	.app-btn-motion:active,
+	.app-faq summary:active .app-faq-marker {
+		scale: 0.98;
+	}
+	.app-faq-marker {
+		transition: scale var(--app-motion-fast) ease;
 	}
 }
 
-@media (prefers-reduced-motion: reduce) {
-	.app-hero-enter[data-pending] .app-hero-item {
-		transform: none;
-	}
-	.app-hero-enter[data-in] .app-hero-item {
-		opacity: 1;
-		transition: opacity var(--app-motion-fast) ease;
-	}
-}
-
-/* Store / accent buttons: hover lift on a child surface, press scale. */
 .app-btn-motion {
 	transition:
-		transform var(--app-motion-fast) var(--app-motion-ease),
+		scale var(--app-motion-fast) var(--app-motion-ease),
 		filter var(--app-motion-fast) ease,
 		background-color var(--app-motion-fast) ease,
 		box-shadow var(--app-motion-fast) ease;
@@ -352,10 +357,6 @@
 @media (prefers-reduced-motion: no-preference) and (hover: hover) {
 	.app-btn-motion:hover {
 		filter: brightness(1.06);
-	}
-	.app-btn-motion:active {
-		transform: scale(0.98);
-		transition-duration: 90ms;
 	}
 }
 
@@ -380,11 +381,6 @@
 	.app-card-motion:hover {
 		transform: translateY(-2px);
 	}
-}
-
-/* FAQ open marker already animates; smooth summary press. */
-.app-faq summary {
-	transition: color var(--app-motion-fast) ease;
 }
 
 /* Text value swap (results, category labels). */

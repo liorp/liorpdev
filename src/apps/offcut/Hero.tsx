@@ -1,5 +1,5 @@
-import { type CSSProperties, useRef } from "react";
-import { AppBar, HeroEnter, StoreButton, themed } from "../shared";
+import { useRef } from "react";
+import { AppBar, StoreButton, themed } from "../shared";
 import { Keypad, Readout } from "./Calculator";
 import { shownValue } from "./calc/engine";
 import { entryIsEmpty } from "./calc/entry";
@@ -42,23 +42,13 @@ export function Hero() {
 			onKeyDown={calc.onKeyDown}
 		>
 			<div className={`${columns} items-end gap-y-3 pt-6 sm:pt-10 lg:pt-12`}>
-				<HeroEnter>
-					<div className="app-hero-item" style={{ "--i": 0 } as CSSProperties}>
-						<AppBar app={app} />
-					</div>
-					<h1
-						className="app-hero-item mt-3 text-balance font-app-display text-[clamp(2.7rem,1.6rem+5.1vw,5.75rem)] leading-[0.94] font-extrabold sm:mt-6"
-						style={{ "--i": 1 } as CSSProperties}
-					>
+				<div className="app-hero-enter">
+					<AppBar app={app} />
+					<h1 className="mt-3 text-balance font-app-display text-[clamp(2.7rem,1.6rem+5.1vw,5.75rem)] leading-[0.94] font-extrabold sm:mt-6">
 						{app.intent}
 					</h1>
-					<p
-						className="app-hero-item mt-4 text-pretty text-app-lead"
-						style={{ "--i": 2 } as CSSProperties}
-					>
-						{app.answer}
-					</p>
-				</HeroEnter>
+					<p className="mt-4 text-pretty text-app-lead">{app.answer}</p>
+				</div>
 				<Readout
 					ref={anchor}
 					calc={calc}
@@ -80,7 +70,7 @@ export function Hero() {
 					className="w-full max-w-[30rem] justify-self-center lg:col-start-2 lg:row-start-1 lg:max-w-none"
 				/>
 				<div className="max-w-[34rem] lg:col-start-1 lg:row-start-1">
-					<div className="flex flex-wrap items-center gap-3">
+					<div className="app-hero-cta flex flex-wrap items-center gap-3">
 						<StoreButton app={app} theme={chalk} />
 						<button
 							type="button"

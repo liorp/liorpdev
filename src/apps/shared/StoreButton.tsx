@@ -30,7 +30,7 @@ export function StoreButton({
 	className,
 }: Props) {
 	const shape = cn(
-		"app-btn-motion inline-flex items-center justify-center whitespace-nowrap rounded-app-button font-app-body font-semibold",
+		"inline-flex items-center justify-center whitespace-nowrap rounded-app-button font-app-body font-semibold",
 		size === "sm"
 			? "min-h-11 px-4 text-app-label"
 			: "min-h-13 px-7 text-app-body",
@@ -77,6 +77,9 @@ export function StoreButton({
 				theme,
 				cn(
 					shape,
+					(size === "sm" ||
+						(app.slug !== "heatcheck" && app.slug !== "cashout")) &&
+						"app-btn-motion",
 					"bg-app-accent text-app-on-accent outline-offset-4 focus-visible:outline-2 focus-visible:outline-app-accent",
 					className,
 				),

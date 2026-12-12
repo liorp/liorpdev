@@ -22,7 +22,6 @@ export { Footer } from "./Footer";
 export { type FontPairing, pairings, systemFonts } from "./fonts";
 export {
 	EaseText,
-	HeroEnter,
 	usePrefersReducedMotion,
 } from "./motion";
 export { mount } from "./mount";
