@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import {
+	AppBar,
 	Footer,
 	heroShot,
 	Page,
@@ -105,21 +106,10 @@ export function CashoutPage() {
 					>
 						<div className="grid items-center gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
 							<div>
-								<p className="hidden items-center gap-3 font-semibold text-app-body sm:flex">
-									{app.icon && (
-										<img
-											src={app.icon}
-											width={40}
-											height={40}
-											alt=""
-											className="size-10 rounded-[22%]"
-										/>
-									)}
-									<span className={ink}>Cashout for iPhone</span>
-								</p>
+								<AppBar app={app} className={ink} />
 								<h1
 									className={cn(
-										"text-balance font-app-display text-app-hero font-bold sm:mt-6",
+										"mt-3 text-balance font-app-display text-app-hero font-bold sm:mt-6",
 										ink,
 									)}
 								>

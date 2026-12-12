@@ -1,4 +1,5 @@
 import {
+	AppBar,
 	Footer,
 	Page,
 	PhoneFrame,
@@ -40,7 +41,8 @@ export function HeyFittPage() {
 					innerClassName="grid items-center gap-7 md:grid-cols-[0.9fr_1.1fr] md:gap-10"
 				>
 					<div>
-						<h1 className="hf-hero-h1">
+						<AppBar app={app} />
+						<h1 className="hf-hero-h1 mt-3 sm:mt-6">
 							Meals.
 							<br />
 							Workouts.

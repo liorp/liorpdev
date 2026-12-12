@@ -1,4 +1,5 @@
 import {
+	AppBar,
 	Footer,
 	Page,
 	PriceTable,
@@ -48,7 +49,8 @@ export function CuecardPage() {
 				{/* 2. Hero: the page's pitch, running in a prompter. */}
 				<section className="cue-hero">
 					<Prompter paragraphs={script}>
-						<h1 className="text-balance font-app-display text-[clamp(1.75rem,1.35rem+1.3vw,2.25rem)] leading-[1.12] font-bold">
+						<AppBar app={app} className="text-[var(--cue-ink)]" />
+						<h1 className="mt-3 text-balance font-app-display text-[clamp(1.75rem,1.35rem+1.3vw,2.25rem)] leading-[1.12] font-bold sm:mt-6">
 							{app.intent}
 						</h1>
 						<p className="mt-3 max-w-[34rem] text-pretty text-app-body text-app-muted">

@@ -1,5 +1,6 @@
 import { motion, useReducedMotion } from "motion/react";
 import {
+	AppBar,
 	Footer,
 	Page,
 	PhoneFrame,
@@ -69,7 +70,8 @@ export function AcreagePage() {
 						<StoreButton app={app} theme={corn} className="w-full lg:w-auto" />
 					}
 				>
-					<h1 className="max-w-[12em] text-balance font-app-display text-[clamp(2.375rem,1.55rem+3.6vw,4.375rem)] leading-[1.02] font-bold tracking-[-0.02em]">
+					<AppBar app={app} />
+					<h1 className="mt-3 max-w-[12em] text-balance font-app-display text-[clamp(2.375rem,1.55rem+3.6vw,4.375rem)] leading-[1.02] font-bold tracking-[-0.02em] sm:mt-6">
 						{app.intent}
 					</h1>
 					<p className="mt-3 max-w-[31rem] text-pretty text-app-body text-app-muted sm:text-app-lead lg:mt-6">

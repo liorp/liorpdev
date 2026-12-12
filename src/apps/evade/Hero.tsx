@@ -5,7 +5,7 @@ import {
 	useRef,
 	useState,
 } from "react";
-import { StoreButton } from "../shared";
+import { AppBar, StoreButton } from "../shared";
 import { drawFrozen, drawRun, drawShape } from "./draw";
 import {
 	createRun,
@@ -458,7 +458,8 @@ export function Hero() {
 			<div className="ev-copy-wrap">
 				<div className="mx-auto w-full max-w-app px-app-gutter">
 					<div className="ev-copy">
-						<h1 className="ev-h1 text-balance font-app-display font-bold">
+						<AppBar app={app} />
+						<h1 className="ev-h1 mt-3 text-balance font-app-display font-bold sm:mt-6">
 							{app.intent.slice(0, app.intent.lastIndexOf(" "))}{" "}
 							<span>{app.intent.split(" ").at(-1)}</span>
 						</h1>

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import {
+	AppBar,
 	Footer,
 	heroShot,
 	Page,
@@ -104,19 +105,8 @@ export function HeatCheckPage() {
 					/>
 					<div className="mx-auto grid max-w-app items-center gap-x-app-gap gap-y-10 px-app-gutter pt-[clamp(2rem,1rem+3vw,3.5rem)] pb-[clamp(3rem,1.5rem+4vw,4.5rem)] lg:grid-cols-12">
 						<div className="lg:col-span-7">
-							<p className="hidden items-center gap-3 font-semibold text-app-body sm:flex">
-								{app.icon && (
-									<img
-										src={app.icon}
-										width={40}
-										height={40}
-										alt=""
-										className="size-10 rounded-[22%]"
-									/>
-								)}
-								HeatCheck for iPhone
-							</p>
-							<h1 className="hc-hero-h1 max-w-[16ch] text-balance font-app-display font-extrabold sm:mt-6">
+							<AppBar app={app} />
+							<h1 className="hc-hero-h1 mt-3 max-w-[16ch] text-balance font-app-display font-extrabold sm:mt-6">
 								{app.intent}
 							</h1>
 							<p className="mt-5 max-w-[34rem] text-pretty text-app-lead text-app-muted">

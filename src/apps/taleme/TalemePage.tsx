@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import {
+	AppBar,
 	Footer,
 	Page,
 	PriceTable,
@@ -140,6 +141,7 @@ export function TalemePage() {
 				<section {...themed(vermilionTheme, "tm-hero tm-grain")}>
 					<div className="mx-auto grid max-w-app gap-app-stack px-app-gutter lg:grid-cols-[minmax(0,1fr)_27.5rem] lg:items-start lg:gap-14">
 						<div className="lg:pt-[4.75rem]">
+							<AppBar app={app} className="mb-3 text-[var(--tm-ink)] sm:mb-5" />
 							<h1 className="tm-h1 font-app-display">
 								<span className="tm-h1-top">
 									{app.intent
