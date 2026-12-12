@@ -30,7 +30,7 @@ export function TopBar({ app, theme, links = defaultLinks, className }: Props) {
 					data-sale-ribbon
 					{...themed(
 						theme,
-						"flex h-9 items-center justify-center gap-2.5 bg-app-accent px-3 text-center font-app-body text-xs sm:text-sm text-app-on-accent hover:underline underline-offset-4",
+						"flex h-9 items-center justify-center gap-2.5 bg-app-accent px-3 text-center font-app-body text-xs sm:text-sm text-app-on-accent hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-app-on-accent",
 					)}
 				>
 					<svg
@@ -83,7 +83,7 @@ export function TopBar({ app, theme, links = defaultLinks, className }: Props) {
 				<div className="mx-auto flex h-16 max-w-app items-center justify-between gap-3 px-app-gutter sm:gap-4">
 					<a
 						href={`/${app.slug}/`}
-						className="flex min-h-11 shrink-0 items-center gap-2.5 font-app-display text-app-body font-semibold"
+						className="flex min-h-11 shrink-0 items-center gap-2.5 rounded-app-sm font-app-display text-app-body font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-app-text"
 					>
 						{app.icon && (
 							<img
@@ -103,7 +103,7 @@ export function TopBar({ app, theme, links = defaultLinks, className }: Props) {
 						>
 							{app.tool && (
 								<a
-									className="hidden hover:text-app-text md:inline"
+									className="hidden rounded-app-sm hover:text-app-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-app-text md:inline"
 									href="#tool"
 								>
 									{app.slug === "cuecard" ? "Prompter" : "Calculator"}
@@ -113,7 +113,7 @@ export function TopBar({ app, theme, links = defaultLinks, className }: Props) {
 								<a
 									key={link.href}
 									href={link.href}
-									className="hover:text-app-text"
+									className="rounded-app-sm hover:text-app-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-app-text"
 								>
 									{link.label}
 								</a>

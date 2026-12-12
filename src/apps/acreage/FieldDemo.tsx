@@ -700,7 +700,7 @@ export function FieldDemo({ children, cta, className }: Props) {
 						<button
 							type="button"
 							className="ac-figure -mx-1 rounded-md px-1 text-[clamp(1.875rem,9vw,2.375rem)] sm:text-[3.25rem]"
-							aria-label={`Area: ${formatNumber(areaValue(f.area, areaUnit), areaUnits[areaUnit].small)} ${areaUnits[areaUnit].spoken}. Change unit.`}
+							aria-label={`${formatArea(f.area, areaUnit)}, ${areaUnits[areaUnit].spoken}. Change unit.`}
 							data-readout="area"
 							onClick={() => setAreaUnit(nextArea)}
 						>
@@ -709,7 +709,7 @@ export function FieldDemo({ children, cta, className }: Props) {
 						<button
 							type="button"
 							className="-mx-1 min-h-11 rounded-md px-1 text-[0.875rem] font-semibold tabular-nums sm:text-app-body"
-							aria-label={`${f.hasArea ? "Perimeter" : "Length"}: ${formatNumber(lengthValue(f.length, lengthUnit), lengthUnits[lengthUnit].small)} ${lengthUnits[lengthUnit].spoken}. Change unit.`}
+							aria-label={`${f.hasArea ? "Perimeter" : "Length"} ${formatLength(f.length, lengthUnit)}, ${lengthUnits[lengthUnit].spoken}. Change unit.`}
 							data-readout="perimeter"
 							onClick={() => setLengthUnit(nextLength)}
 						>

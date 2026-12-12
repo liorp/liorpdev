@@ -62,5 +62,9 @@ export const MatrixRain = () => {
 			document.removeEventListener("visibilitychange", sync);
 		};
 	}, []);
-	return <canvas id="matrix-canvas" className="matrix-bg" />;
+	return (
+		<div aria-hidden="true" className="matrix-bg">
+			<canvas id="matrix-canvas" className="size-full" />
+		</div>
+	);
 };

@@ -272,11 +272,17 @@ const App = () => {
 
 	return (
 		<SkipContext value={skipped}>
+			<a
+				href="#main"
+				className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded focus:bg-[#00ff41] focus:px-4 focus:py-3 focus:text-black focus:outline-none"
+			>
+				Skip to content
+			</a>
 			<div className="profile-behind">
 				<img src="/profile-photo.webp" alt="Lior Pollak" />
 			</div>
 
-			<main className="terminal-container crt-flicker">
+			<main id="main" className="terminal-container crt-flicker">
 				<h1 className="sr-only">Lior Pollak — Cofounder &amp; CTO</h1>
 				<MatrixRain />
 
@@ -372,12 +378,12 @@ const App = () => {
 						{!isMinimized && (
 							<button
 								type="button"
-								className="skill-tag absolute top-1 right-3 cursor-pointer"
+								className="skill-tag absolute top-1 right-3 min-h-6 min-w-11 cursor-pointer"
 								onClick={animationComplete ? replay : () => setSkipped(true)}
 								aria-label={
 									animationComplete
-										? "Replay typing animation"
-										: "Skip typing animation"
+										? "replay typing animation"
+										: "skip [esc], skip typing animation"
 								}
 							>
 								{animationComplete ? (
@@ -414,7 +420,7 @@ const App = () => {
 									</Fragment>
 								))}
 								<TerminalLine delay={cursorDelay - 100}>
-									<div className="mt-6 text-[#777] text-xs">
+									<div className="mt-6 text-[#949494] text-xs">
 										hint: type 'help' for commands · tab to complete · try the
 										konami code
 									</div>
@@ -508,8 +514,8 @@ const App = () => {
 							$ open terminal
 						</button>
 					) : (
-						<div className="text-center mt-8 text-[#777] text-xs">
-							<span className="text-[#888]">{">"}</span> Crafted with{" "}
+						<div className="text-center mt-8 text-[#949494] text-xs">
+							<span className="text-[#a3a3a3]">{">"}</span> Crafted with{" "}
 							<span className="text-[#ff3333]">{"<3"}</span> using React +
 							TypeScript
 						</div>
