@@ -1,15 +1,27 @@
 :root {
-	--term-green: #00ff41;
-	--term-green-dim: #00cc33;
-	--term-green-glow: rgba(0, 255, 65, 0.4);
-	--term-amber: #ffb000;
+	--term-green: light-dark(#075930, #00ff41);
+	--term-green-dim: light-dark(#37734c, #00cc33);
+	--term-green-glow: light-dark(transparent, rgba(0, 255, 65, 0.4));
+	--term-amber: light-dark(#874600, #ffb000);
 	--term-amber-dim: #cc8c00;
-	--term-amber-glow: rgba(255, 176, 0, 0.3);
-	--term-cyan: #00ffff;
-	--term-red: #ff3333;
-	--term-bg: #0a0a0a;
-	--term-bg-light: #111111;
-	--term-border: #1a1a1a;
+	--term-amber-glow: light-dark(transparent, rgba(255, 176, 0, 0.3));
+	--term-cyan: light-dark(#005b72, #00ffff);
+	--term-red: light-dark(#a62424, #ff3333);
+	--term-muted: light-dark(#494e44, #8a8a8a);
+	--term-ink: light-dark(#252820, #e4e4e7);
+	--term-bg: light-dark(#faf7eb, #0a0a0a);
+	--term-bg-light: light-dark(#eee9d9, #111111);
+	--term-border: light-dark(#c6c2ae, #1a1a1a);
 	--scanline-opacity: 0.03;
 	--crt-curve: 2px;
+}
+
+:root[data-theme="light"] {
+	--rain-filter: invert(1) hue-rotate(180deg);
+}
+
+@media (prefers-color-scheme: light) {
+	:root:not([data-theme]) {
+		--rain-filter: invert(1) hue-rotate(180deg);
+	}
 }

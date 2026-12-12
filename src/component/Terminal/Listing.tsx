@@ -1,6 +1,6 @@
 import type { Project } from "../../const";
 
-const META = "hidden whitespace-nowrap text-[#8a8a8a] @[72rem]:block";
+const META = "hidden whitespace-nowrap text-(--term-muted) @[72rem]:block";
 const ROW =
 	"col-span-full -mx-2 grid min-h-[44px] grid-cols-subgrid content-center px-2 py-1.5 hover:bg-[#00ff4114] pointer-fine:min-h-0 @xl:pointer-fine:py-0.5";
 
@@ -28,7 +28,7 @@ export const Listing = ({ entries }: { entries: Project[] }) => {
 	return (
 		<div className="command-output @container">
 			<div className="grid grid-cols-[auto_auto_1fr] gap-x-3 @xl:grid-cols-[auto_minmax(10ch,auto)_minmax(11ch,auto)_1fr] @[72rem]:grid-cols-[repeat(5,auto)_minmax(10ch,auto)_minmax(11ch,auto)_1fr] @[72rem]:gap-x-4">
-				<div className="col-span-full text-[#8a8a8a]">
+				<div className="col-span-full text-(--term-muted)">
 					total {entries.length}
 				</div>
 				{entries.map((entry) => {
@@ -48,13 +48,17 @@ export const Listing = ({ entries }: { entries: Project[] }) => {
 								height={20}
 								className="mt-0.5 size-5 rounded-[5px]"
 							/>
-							<span className={`text-[#00ffff] ${title ? "" : "col-span-2"}`}>
+							<span
+								className={`text-(--term-cyan) ${title ? "" : "col-span-2"}`}
+							>
 								{file}
 							</span>
 							{title && (
-								<span className="font-semibold text-[#00ff41]">{title}</span>
+								<span className="font-semibold text-(--term-green)">
+									{title}
+								</span>
 							)}
-							<span className="col-span-2 col-start-2 text-[#888] @xl:col-span-1 @xl:col-start-auto">
+							<span className="col-span-2 col-start-2 text-(--term-muted) @xl:col-span-1 @xl:col-start-auto">
 								{entry.description}
 							</span>
 						</>
