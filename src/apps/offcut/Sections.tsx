@@ -79,7 +79,7 @@ export function HowItWorks() {
 						<div className="grid grid-cols-[auto_1fr] items-start gap-x-3">
 							<span
 								aria-hidden="true"
-								className="mt-0.5 flex h-7 min-w-7 items-center justify-center rounded-[0.3rem] bg-app-text px-1.5 font-app-display text-[1.25rem] leading-none font-bold text-[#F4C04E]"
+								className="mt-0.5 flex h-7 min-w-7 items-center justify-center rounded-[0.3rem] bg-(--oc-badge) px-1.5 font-app-display text-[1.25rem] leading-none font-bold text-[#F4C04E]"
 							>
 								{i + 1}
 							</span>

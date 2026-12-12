@@ -39,7 +39,12 @@ export function EvadePage() {
 			/>
 			<main id="main">
 				<Hero />
-				<Section id="features" theme={signal} title="How to play">
+				<Section
+					id="features"
+					theme={signal}
+					title="How to play"
+					className="ev-signal"
+				>
 					<ol className="ev-moves">
 						{moves.map(({ shot, alt, title, body }) => (
 							<li key={title}>
@@ -79,7 +84,7 @@ export function EvadePage() {
 					</div>
 					<SpeedLanes />
 				</Section>
-				<PriceTable app={app} theme={signal} className="ev-price" />
+				<PriceTable app={app} theme={signal} className="ev-signal ev-price" />
 				<Support app={app} theme={bone} className="text-pretty" />
 			</main>
 			<Footer app={app} theme={theme} />

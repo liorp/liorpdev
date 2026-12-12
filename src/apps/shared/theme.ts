@@ -31,7 +31,32 @@ export type Theme = {
 	radius?: string;
 	/** Button corner radius. Default 999px (pill). */
 	buttonRadius?: string;
+	/**
+	 * The look when the visitor's system is in dark mode (prefers-color-scheme: dark). Palette
+	 * keys left out keep their light value. A theme without it looks the same in both modes.
+	 */
+	dark?: { scheme?: "light" | "dark"; palette: Partial<Theme["palette"]> };
 };
+
+const paletteVars = {
+	bg: "--app-bg",
+	surface: "--app-surface",
+	text: "--app-text",
+	muted: "--app-muted",
+	line: "--app-line",
+	accent: "--app-accent",
+	onAccent: "--app-on-accent",
+} as const;
+
+/** The palette in force for one mode: the light palette, or the dark one over it. */
+export function paletteFor(
+	theme: Theme,
+	mode: "light" | "dark",
+): Theme["palette"] {
+	return mode === "dark" && theme.dark
+		? { ...theme.palette, ...theme.dark.palette }
+		: theme.palette;
+}
 
 /** Black or white, whichever reads better on the given #rrggbb colour. */
 export function readableOn(hex: string): string {
@@ -85,30 +110,50 @@ export function lightTheme(
 	};
 }
 
-/** The theme as CSS custom properties. app.css turns them into Tailwind utilities. */
+/**
+ * The theme as CSS custom properties. app.css turns them into Tailwind utilities.
+ * A theme with a dark variant sets both palettes (--app-bg-light, --app-bg-dark ...) and the
+ * class app-auto, and app.css picks one with a prefers-color-scheme media query.
+ */
 export function themeVars(theme: Theme): CSSProperties {
-	const { palette: p, fonts: f } = theme;
-	return {
-		"--app-bg": p.bg,
-		"--app-surface": p.surface,
-		"--app-text": p.text,
-		"--app-muted": p.muted,
-		"--app-line": p.line,
-		"--app-accent": p.accent,
-		"--app-on-accent": p.onAccent,
+	const { fonts: f } = theme;
+	const vars: Record<string, string> = {
 		"--app-font-display": f.display,
 		"--app-font-body": f.body,
 		"--app-font-mono": f.mono ?? systemFonts.mono,
 		"--app-radius": theme.radius ?? "1rem",
 		"--app-radius-button": theme.buttonRadius ?? "999px",
-		colorScheme: theme.scheme,
-	} as CSSProperties;
+	};
+	const light = paletteFor(theme, "light");
+	if (!theme.dark) {
+		for (const [key, name] of Object.entries(paletteVars))
+			vars[name] = light[key as keyof typeof paletteVars];
+		return { ...vars, colorScheme: theme.scheme } as CSSProperties;
+	}
+	const dark = paletteFor(theme, "dark");
+	for (const [key, name] of Object.entries(paletteVars)) {
+		vars[`${name}-light`] = light[key as keyof typeof paletteVars];
+		vars[`${name}-dark`] = dark[key as keyof typeof paletteVars];
+	}
+	vars["--app-scheme-light"] = theme.scheme;
+	vars["--app-scheme-dark"] = theme.dark.scheme ?? theme.scheme;
+	return vars as CSSProperties;
+}
+
+/** The classes a theme puts on its root: app-auto for a dark variant, and Magic UI's dark switch. */
+export function themeClass(theme: Theme): string {
+	const darkScheme = theme.dark?.scheme ?? theme.scheme;
+	return cn(
+		theme.dark && "app-auto",
+		theme.scheme === "dark" && "dark",
+		theme.scheme === "light" && darkScheme === "dark" && "dark-auto",
+	);
 }
 
 /** className and style for the root element of anything themed. */
 export function themed(theme: Theme, className?: string) {
 	return {
-		className: cn(theme.scheme === "dark" && "dark", className),
+		className: cn(themeClass(theme), className),
 		style: themeVars(theme),
 	};
 }

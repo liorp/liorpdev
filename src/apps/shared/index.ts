@@ -16,8 +16,10 @@ export { TopBar } from "./TopBar";
 export {
 	darkTheme,
 	lightTheme,
+	paletteFor,
 	readableOn,
 	type Theme,
+	themeClass,
 	themed,
 	themeVars,
 } from "./theme";

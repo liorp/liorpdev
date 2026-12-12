@@ -9,10 +9,16 @@ type Props = { theme: Theme; children: ReactNode; className?: string };
  * the theme background, and gives keyboard users a skip link to <main id="main">.
  */
 export function Page({ theme, children, className }: Props) {
+	// The palette goes on <html> too, so the canvas past the page edges (overscroll, the
+	// iOS bounce) is the theme background in both light and dark mode. app.css paints it.
 	useEffect(() => {
 		const root = document.documentElement;
-		root.style.background = theme.palette.bg;
-		root.style.colorScheme = theme.scheme;
+		const { className, style } = themed(theme);
+		for (const [key, value] of Object.entries(style))
+			if (key.startsWith("--")) root.style.setProperty(key, String(value));
+		root.style.background = "var(--app-bg)";
+		root.style.colorScheme = theme.dark ? "" : theme.scheme;
+		root.classList.add(...className.split(" ").filter(Boolean));
 	}, [theme]);
 	// Resolve deep links only after React has committed the sections.
 	useEffect(() => {

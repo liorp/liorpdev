@@ -10,8 +10,18 @@
 @source "../../lib";
 
 /* Magic UI uses dark: classes. They apply inside any element with class "dark",
-   which the shared components add when theme.scheme is "dark". */
-@custom-variant dark (&:where(.dark, .dark *));
+   which the shared components add when theme.scheme is "dark", and inside "dark-auto"
+   (a light theme whose dark variant is dark) when the system is in dark mode. */
+@custom-variant dark {
+	&:where(.dark, .dark *) {
+		@slot;
+	}
+	@media (prefers-color-scheme: dark) {
+		&:where(.dark-auto, .dark-auto *) {
+			@slot;
+		}
+	}
+}
 
 /* Fallback palette and fonts. themeVars(theme) overrides these per page or per section. */
 :root {
@@ -27,6 +37,32 @@
 	--app-font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 	--app-radius: 1rem;
 	--app-radius-button: 999px;
+}
+
+/* A theme with a dark variant (theme.dark) sets both palettes and the class app-auto.
+   The visitor's system setting picks one. */
+.app-auto {
+	--app-bg: var(--app-bg-light);
+	--app-surface: var(--app-surface-light);
+	--app-text: var(--app-text-light);
+	--app-muted: var(--app-muted-light);
+	--app-line: var(--app-line-light);
+	--app-accent: var(--app-accent-light);
+	--app-on-accent: var(--app-on-accent-light);
+	color-scheme: var(--app-scheme-light);
+}
+
+@media (prefers-color-scheme: dark) {
+	.app-auto {
+		--app-bg: var(--app-bg-dark);
+		--app-surface: var(--app-surface-dark);
+		--app-text: var(--app-text-dark);
+		--app-muted: var(--app-muted-dark);
+		--app-line: var(--app-line-dark);
+		--app-accent: var(--app-accent-dark);
+		--app-on-accent: var(--app-on-accent-dark);
+		color-scheme: var(--app-scheme-dark);
+	}
 }
 
 /* Design tokens shared by every app page. Each becomes Tailwind utilities:

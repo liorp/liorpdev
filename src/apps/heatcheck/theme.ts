@@ -25,6 +25,20 @@ export const theme: Theme = {
 		accent: ink,
 		onAccent: "#ffffff",
 	},
+	// Night: the field under lights. Dark turf, field-paint white for type and the accent, so
+	// colour still means only a heat category.
+	dark: {
+		scheme: "dark",
+		palette: {
+			bg: "#0f1311",
+			surface: "#191f1b",
+			text: "#eef0ea",
+			muted: "#a9b1a7",
+			line: "#343c36",
+			accent: "#eef0ea",
+			onAccent: ink,
+		},
+	},
 	fonts,
 	radius: "0.75rem",
 	buttonRadius: "0.5rem",

@@ -100,7 +100,7 @@ export function HeatCheckPage() {
 				<section className="relative isolate overflow-x-clip">
 					<div
 						aria-hidden="true"
-						className="hc-stripes absolute inset-x-app-gutter inset-y-0 -z-10"
+						className="hc-stripes hc-field-stripes absolute inset-x-app-gutter inset-y-0 -z-10"
 					/>
 					<div className="mx-auto grid max-w-app items-center gap-x-app-gap gap-y-10 px-app-gutter pt-[clamp(2rem,1rem+3vw,3.5rem)] pb-[clamp(3rem,1.5rem+4vw,4.5rem)] lg:grid-cols-12">
 						<div className="lg:col-span-7">
