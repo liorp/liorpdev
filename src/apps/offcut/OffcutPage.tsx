@@ -1,4 +1,4 @@
-import { Footer, Page, PriceTable, Support, TopBar } from "../shared";
+import { Answers, Footer, Page, PriceTable, Support, TopBar } from "../shared";
 import { ToolSection } from "../shared/ToolSection";
 import { Hero } from "./Hero";
 import { Features, HowItWorks } from "./Sections";
@@ -24,6 +24,7 @@ export function OffcutPage() {
 				</ToolSection>
 				{/* 5. Price */}
 				<PriceTable app={app} theme={birch} className="bg-app-surface" />
+				<Answers app={app} theme={chalk} />
 				{/* 6. Support */}
 				<Support app={app} theme={birch} />
 			</main>

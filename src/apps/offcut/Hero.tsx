@@ -1,5 +1,5 @@
 import { useRef } from "react";
-import { StoreButton, themed } from "../shared";
+import { AppBar, StoreButton, themed } from "../shared";
 import { Keypad, Readout } from "./Calculator";
 import { shownValue } from "./calc/engine";
 import { entryIsEmpty } from "./calc/entry";
@@ -43,7 +43,8 @@ export function Hero() {
 		>
 			<div className={`${columns} items-end gap-y-3 pt-6 sm:pt-10 lg:pt-12`}>
 				<div>
-					<h1 className="text-balance font-app-display text-[clamp(2.7rem,1.6rem+5.1vw,5.75rem)] leading-[0.94] font-extrabold">
+					<AppBar app={app} />
+					<h1 className="mt-3 text-balance font-app-display text-[clamp(2.7rem,1.6rem+5.1vw,5.75rem)] leading-[0.94] font-extrabold sm:mt-6">
 						{app.intent}
 					</h1>
 					<p className="mt-4 text-pretty text-app-lead">{app.answer}</p>

@@ -1,5 +1,7 @@
 import type { CSSProperties } from "react";
 import {
+	Answers,
+	AppBar,
 	Footer,
 	Page,
 	PriceTable,
@@ -30,7 +32,7 @@ const shotSize = { width: 560, height: 1219 };
 // How it works. Wording from the store listing and the app's own "How to play" text.
 const steps: { title: string; body: string; shot: Shot; tilt: string }[] = [
 	{
-		title: "Write one sentence",
+		title: "Write from one word",
 		body: "Write a sentence using the single word clue. The rest of the story stays hidden.",
 		shot: {
 			src: "/taleme/step-write.jpg",
@@ -39,7 +41,7 @@ const steps: { title: string; body: string; shot: Shot; tilt: string }[] = [
 		tilt: "-2deg",
 	},
 	{
-		title: "Hand the phone over",
+		title: "Pass with one word showing",
 		body: "Pass it to the next player. They see only your last word.",
 		shot: {
 			src: "/taleme/step-pass.jpg",
@@ -49,7 +51,7 @@ const steps: { title: string; body: string; shot: Shot; tilt: string }[] = [
 		tilt: "1.6deg",
 	},
 	{
-		title: "Reveal the story",
+		title: "Read it aloud together",
 		body: "After ten sentences, the whole story is revealed line by line, with who wrote each line.",
 		shot: {
 			src: "/taleme/step-reveal.jpg",
@@ -140,6 +142,7 @@ export function TalemePage() {
 				<section {...themed(vermilionTheme, "tm-hero tm-grain")}>
 					<div className="mx-auto grid max-w-app gap-app-stack px-app-gutter lg:grid-cols-[minmax(0,1fr)_27.5rem] lg:items-start lg:gap-14">
 						<div className="lg:pt-[4.75rem]">
+							<AppBar app={app} className="mb-3 text-[var(--tm-ink)] sm:mb-5" />
 							<h1 className="tm-h1 font-app-display">
 								<span className="tm-h1-top">
 									{app.intent
@@ -258,6 +261,7 @@ export function TalemePage() {
 					theme={paperTheme}
 					className="tm-price tm-grain border-t-[2.5px] border-app-text"
 				/>
+				<Answers app={app} theme={paperTheme} className="tm-grain" />
 				<Support app={app} theme={tableTheme} className="tm-support" />
 			</main>
 

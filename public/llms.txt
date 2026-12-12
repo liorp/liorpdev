@@ -1,24 +1,26 @@
 # Lior Polak
 
-> Mobile apps and free web tools.
+> Mobile apps and free web tools by Lior Polak.
 
-## Pages
+## Apps
 
-- [Lior Polak](https://www.liorp.dev/)
+- [Evade](https://www.liorp.dev/evade/): Evade is a one-finger arcade game for players who chase high scores by dragging through gaps.
+- [TaleMe](https://www.liorp.dev/taleme/): TaleMe is a pass-the-word story game for 1 to 5 players on one phone or in a private online room.
+- [Offcut](https://www.liorp.dev/offcut/): Offcut is a feet and inches calculator for carpenters and DIY builders who cut from a tape measure.
+  - Tool: [Feet and inches fraction calculator](https://www.liorp.dev/offcut/#tool)
+- [Cashout](https://www.liorp.dev/cashout/): Cashout is a tip log for servers, bartenders and delivery drivers who track hourly pay after tip-out.
+  - Tool: [Hourly wage calculator with tips](https://www.liorp.dev/cashout/#tool)
+- [HeatCheck](https://www.liorp.dev/heatcheck/): HeatCheck shows coaches and athletic trainers the NWS WBGT forecast under their school’s heat table.
+  - Tool: [WBGT calculator](https://www.liorp.dev/heatcheck/#tool)
+- [Cuecard](https://www.liorp.dev/cuecard/): Cuecard is a teleprompter for people who read to a camera or a room, with optional voice follow on iPhone.
+  - Tool: [Online teleprompter](https://www.liorp.dev/cuecard/#tool)
+- [Acreage](https://www.liorp.dev/acreage/): Acreage helps farmers and landowners estimate field size and fence length on a satellite map.
+  - Tool: [Acreage calculator](https://www.liorp.dev/acreage/#tool)
+- [DeepWave](https://www.liorp.dev/deepwave/): DeepWave reads sleep stages from Apple Health or Health Connect for people who want to know what moves their deep sleep.
+- [HeyFitt](https://www.liorp.dev/heyfitt/): HeyFitt is an offline workout and meal log for people who want food and sessions on the same day.
+
+## Site
+
 - [App support](https://www.liorp.dev/support/)
 - [Privacy policy](https://www.liorp.dev/privacy/)
 - [Terms of use](https://www.liorp.dev/terms/)
-- [Slip Through the Gap | Evade Dodge the Shapes Game](https://www.liorp.dev/evade/)
-- [You Only See the Last Word | TaleMe Story Game](https://www.liorp.dev/taleme/)
-- [Fractions That Match Your Tape | Offcut Feet Inch Calc](https://www.liorp.dev/offcut/)
-- [Your Hourly Rate After Tip-Out | Cashout Tip Tracker](https://www.liorp.dev/cashout/)
-- [Plan 4 PM Practice by Noon | HeatCheck WBGT Calculator](https://www.liorp.dev/heatcheck/)
-- [Your Script Waits for You | Cuecard Teleprompter](https://www.liorp.dev/cuecard/)
-- [Tap Corners, See Acres | Acreage Land Calculator](https://www.liorp.dev/acreage/)
-- [Find What Costs You Deep Sleep | DeepWave Sleep Tracker](https://www.liorp.dev/deepwave/)
-- [Meals Beside Your Workouts | HeyFitt Offline Log](https://www.liorp.dev/heyfitt/)
-- [Feet and inches fraction calculator](https://www.liorp.dev/offcut/#tool)
-- [Hourly wage calculator with tips](https://www.liorp.dev/cashout/#tool)
-- [WBGT calculator](https://www.liorp.dev/heatcheck/#tool)
-- [Online teleprompter](https://www.liorp.dev/cuecard/#tool)
-- [Acreage calculator](https://www.liorp.dev/acreage/#tool)

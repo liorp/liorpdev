@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { StoreButton } from "../shared";
+import { AppBar, StoreButton } from "../shared";
 import {
 	age,
 	clock,
@@ -218,11 +218,14 @@ export function Night() {
 	return (
 		<section className="dw-night-hero">
 			<div className="dw-head mx-auto max-w-app px-app-gutter">
-				<h1>
-					{app.intent.slice(0, app.intent.lastIndexOf(" "))}{" "}
-					<span>{app.intent.split(" ").at(-1)}</span>
-				</h1>
-				<div>
+				<div className="dw-headline min-w-0">
+					<AppBar app={app} className="mb-3 text-[#E3E9FF] sm:mb-5" />
+					<h1>
+						{app.intent.slice(0, app.intent.lastIndexOf(" "))}{" "}
+						<span>{app.intent.split(" ").at(-1)}</span>
+					</h1>
+				</div>
+				<div className="dw-lead">
 					<p>{app.answer}</p>
 					<StoreButton app={app} theme={theme} />
 				</div>

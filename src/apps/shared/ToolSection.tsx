@@ -32,10 +32,10 @@ export function ToolSection({
 					))}
 				</ol>
 				{tool.faq.map(({ q, a }) => (
-					<details key={q} className="border-t border-app-line py-3">
-						<summary className="cursor-pointer py-1 font-semibold">{q}</summary>
-						<p className="mt-2 text-app-muted">{a}</p>
-					</details>
+					<article key={q} className="border-t border-app-line py-4">
+						<h3 className="font-app-display text-app-heading font-bold">{q}</h3>
+						<p className="mt-2 text-pretty text-app-muted">{a}</p>
+					</article>
 				))}
 			</div>
 		</Section>

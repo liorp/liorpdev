@@ -1,6 +1,8 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import {
+	Answers,
+	AppBar,
 	Footer,
 	heroShot,
 	Page,
@@ -29,19 +31,19 @@ const heroAlt =
 // How it works. The wording is the store listing's and the app's support text.
 const steps = [
 	{
-		title: "Log a shift",
+		title: "Log Friday’s tip-out",
 		body: "Your job and usual hours fill in for you. Type your tips and tap Save.",
 		shot: logShot,
 		alt: "The Log Shift screen: Juniper Bar, 5.5 hours, cash tips 64, card tips 187.40 and tip-out 25",
 	},
 	{
-		title: "See your totals",
+		title: "Hourly rate after tip-out",
 		body: "Check wages and tips by week, month or year. Your hourly rate includes both.",
 		shot: totalsShot,
 		alt: totalsAlt,
 	},
 	{
-		title: "Look back by day",
+		title: "Friday versus Saturday",
 		body: "The calendar shows what you earned each day. Tap any shift to edit or delete it.",
 		shot: calendarShot,
 		alt: "The calendar for December 2026, with the amount earned on each day worked",
@@ -105,21 +107,10 @@ export function CashoutPage() {
 					>
 						<div className="grid items-center gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
 							<div>
-								<p className="hidden items-center gap-3 font-semibold text-app-body sm:flex">
-									{app.icon && (
-										<img
-											src={app.icon}
-											width={40}
-											height={40}
-											alt=""
-											className="size-10 rounded-[22%]"
-										/>
-									)}
-									<span className={ink}>Cashout for iPhone</span>
-								</p>
+								<AppBar app={app} className={ink} />
 								<h1
 									className={cn(
-										"text-balance font-app-display text-app-hero font-bold sm:mt-6",
+										"mt-3 text-balance font-app-display text-app-hero font-bold sm:mt-6",
 										ink,
 									)}
 								>
@@ -242,6 +233,11 @@ export function CashoutPage() {
 						app={app}
 						theme={paper}
 						title={<span className={ink}>Price</span>}
+						className="border-t-2 border-dashed border-app-line"
+					/>
+					<Answers
+						app={app}
+						theme={paper}
 						className="border-t-2 border-dashed border-app-line"
 					/>
 					<Support

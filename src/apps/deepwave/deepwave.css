@@ -90,7 +90,7 @@
 .dw-head h1 span {
 	color: #9cb5ff;
 }
-.dw-head > div {
+.dw-head > .dw-lead {
 	max-width: min(23rem, 48%);
 	padding-bottom: 0.4rem;
 }
@@ -165,7 +165,7 @@
 	.dw-head {
 		display: block;
 	}
-	.dw-head > div {
+	.dw-head > .dw-lead {
 		margin-top: 1.2rem;
 		max-width: 22rem;
 	}
