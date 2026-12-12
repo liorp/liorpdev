@@ -1,5 +1,7 @@
 import { motion, useReducedMotion } from "motion/react";
 import {
+	Answers,
+	AppBar,
 	Footer,
 	Page,
 	PhoneFrame,
@@ -21,19 +23,19 @@ const [areaShot, walkShot, distanceShot, shareShot] = app.screenshots;
 // How it works. The wording comes from the app's own "How to measure" text and the listing.
 const steps = [
 	{
-		title: "Tap each corner",
+		title: "Corners become acres",
 		body: "Search an address or jump to your location. In Area mode, tap each corner of your land. Area and perimeter update as you go.",
 		shot: areaShot,
 		alt: "Acreage with a six-corner field marked on a satellite map. The card reads 124.77 acres and a perimeter of 10,043 ft.",
 	},
 	{
-		title: "Walk the boundary",
+		title: "Walk for fence length",
 		body: "With Pro, tap Walk and walk the edge with the app open. Tap Corner at each corner for straighter sides.",
 		shot: walkShot,
 		alt: "Acreage recording a GPS walk along a fence line. The panel reads 5,703 ft walked and 72.02 acres so far.",
 	},
 	{
-		title: "Save and share",
+		title: "Keep three plots free",
 		body: "Save the measurement on your iPhone. Share the figures and coordinates as text. Pro adds a picture, KML and GeoJSON.",
 		shot: shareShot,
 		alt: "The Share screen in Acreage, with a picture of the field and rows for PNG, KML, GeoJSON and text.",
@@ -69,7 +71,8 @@ export function AcreagePage() {
 						<StoreButton app={app} theme={corn} className="w-full lg:w-auto" />
 					}
 				>
-					<h1 className="max-w-[12em] text-balance font-app-display text-[clamp(2.375rem,1.55rem+3.6vw,4.375rem)] leading-[1.02] font-bold tracking-[-0.02em]">
+					<AppBar app={app} />
+					<h1 className="mt-3 max-w-[12em] text-balance font-app-display text-[clamp(2.375rem,1.55rem+3.6vw,4.375rem)] leading-[1.02] font-bold tracking-[-0.02em] sm:mt-6">
 						{app.intent}
 					</h1>
 					<p className="mt-3 max-w-[31rem] text-pretty text-app-body text-app-muted sm:text-app-lead lg:mt-6">
@@ -189,6 +192,7 @@ export function AcreagePage() {
 				</ToolSection>
 				{/* 5. Price and 6. Support are whole shared sections. */}
 				<PriceTable app={app} theme={soil} className="ac-rows-soil" />
+				<Answers app={app} theme={wheat} />
 				<Support app={app} theme={gravel} />
 			</main>
 

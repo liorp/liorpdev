@@ -1,5 +1,7 @@
 import { useState } from "react";
 import {
+	Answers,
+	AppBar,
 	Footer,
 	heroShot,
 	Page,
@@ -23,19 +25,19 @@ const [nowShot, hourlyShot, logShot, tableShot] = app.screenshots;
 // Wording from the app's own support text and store listing.
 const steps = [
 	{
-		title: "Pick your heat table",
+		title: "Match your school’s table",
 		body: "On first launch, choose the Korey Stringer Institute regional table, Category 1, 2 or 3, or the American College of Sports Medicine national table. You can change it in Settings.",
 		shot: tableShot,
 		alt: "The first screen of HeatCheck, listing the KSI and ACSM heat tables to pick from",
 	},
 	{
-		title: "Read this hour",
+		title: "Heat on the field now",
 		body: "Allow location, or search for your school or field. The card shows this hour’s WBGT, the category and the activity guidance from your table.",
 		shot: nowShot,
 		alt: "HeatCheck showing 91°F, Red, KSI Cat 3 for a practice field, with the table’s guidance",
 	},
 	{
-		title: "See the next 24 hours",
+		title: "4 PM beside 6 PM",
 		body: "The next 24 hours are listed below the card, hour by hour. Tap an hour to see its guidance.",
 		shot: hourlyShot,
 		alt: "HeatCheck listing the WBGT forecast and category for each of the next 24 hours",
@@ -104,19 +106,8 @@ export function HeatCheckPage() {
 					/>
 					<div className="mx-auto grid max-w-app items-center gap-x-app-gap gap-y-10 px-app-gutter pt-[clamp(2rem,1rem+3vw,3.5rem)] pb-[clamp(3rem,1.5rem+4vw,4.5rem)] lg:grid-cols-12">
 						<div className="lg:col-span-7">
-							<p className="hidden items-center gap-3 font-semibold text-app-body sm:flex">
-								{app.icon && (
-									<img
-										src={app.icon}
-										width={40}
-										height={40}
-										alt=""
-										className="size-10 rounded-[22%]"
-									/>
-								)}
-								HeatCheck for iPhone
-							</p>
-							<h1 className="hc-hero-h1 max-w-[16ch] text-balance font-app-display font-extrabold sm:mt-6">
+							<AppBar app={app} />
+							<h1 className="hc-hero-h1 mt-3 max-w-[16ch] text-balance font-app-display font-extrabold sm:mt-6">
 								{app.intent}
 							</h1>
 							<p className="mt-5 max-w-[34rem] text-pretty text-app-lead text-app-muted">
@@ -222,7 +213,7 @@ export function HeatCheckPage() {
 					<ToolControls />
 				</ToolSection>
 				<PriceTable app={app} theme={theme} className="bg-app-surface" />
-
+				<Answers app={app} theme={theme} />
 				<Support app={app} theme={theme} />
 			</main>
 
