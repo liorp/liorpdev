@@ -1,16 +1,13 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useToolCore } from "../shared/useToolCore";
 import { formatNumber } from "./geometry";
-import init from "./rectangle.wasm?init";
 
-const core = init().catch(() => null);
+const loadCore = async () => (await import("./rectangle.wasm?init")).default();
 
 export default function Rectangle() {
 	const [length, setLength] = useState("330");
 	const [width, setWidth] = useState("132");
-	const [wasm, setWasm] = useState<WebAssembly.Instance | null>();
-	useEffect(() => {
-		void core.then(setWasm);
-	}, []);
+	const wasm = useToolCore(loadCore);
 	const l = Number(length);
 	const w = Number(width);
 	const acres = wasm?.exports.acres as

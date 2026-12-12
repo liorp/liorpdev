@@ -14,6 +14,12 @@ export function Page({ theme, children, className }: Props) {
 		root.style.background = theme.palette.bg;
 		root.style.colorScheme = theme.scheme;
 	}, [theme]);
+	// Resolve deep links only after React has committed the sections.
+	useEffect(() => {
+		const id = decodeURIComponent(location.hash.slice(1));
+		if (id)
+			document.getElementById(id)?.scrollIntoView({ behavior: "instant" });
+	}, []);
 	return (
 		<div
 			{...themed(

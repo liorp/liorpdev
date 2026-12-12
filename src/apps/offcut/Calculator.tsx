@@ -23,11 +23,13 @@ import { type Calculator, keyId } from "./useCalculator";
 /* ---------- Readout: the tape of finished lines, the expression, the value, its conversions ---------- */
 
 export function Readout({
+	hint = "oc-keyboard",
 	calc,
 	ref,
 	className,
 }: {
 	calc: Calculator;
+	hint?: string;
 	ref?: Ref<HTMLDivElement>;
 	className?: string;
 }) {
@@ -60,7 +62,7 @@ export function Readout({
 			tabIndex={0}
 			role="group"
 			aria-label="Calculator"
-			aria-describedby="oc-keyboard"
+			aria-describedby={hint}
 			className={cn("flex flex-col items-stretch", className)}
 		>
 			<div className="flex h-12 flex-col justify-end overflow-hidden md:h-[4.875rem]">

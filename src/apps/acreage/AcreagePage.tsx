@@ -10,7 +10,9 @@ import {
 	Support,
 	TopBar,
 } from "../shared";
+import { ToolSection } from "../shared/ToolSection";
 import { FieldDemo } from "./FieldDemo";
+import Rectangle from "./Rectangle";
 import { app, corn, dusk, gravel, soil, wheat } from "./theme";
 
 // public/acreage/s1.jpg to s4.jpg: area, walk, distance, share.
@@ -186,6 +188,9 @@ export function AcreagePage() {
 					</div>
 				</Section>
 
+				<ToolSection app={app} theme={corn}>
+					<Rectangle />
+				</ToolSection>
 				{/* 5. Price and 6. Support are whole shared sections. */}
 				<PriceTable app={app} theme={soil} className="ac-rows-soil" />
 				<Support app={app} theme={gravel} />

@@ -30,6 +30,56 @@
 			"source": "/framecalc/:path+",
 			"destination": "/offcut/:path+",
 			"permanent": true
+		},
+		{
+			"source": "/offcut/feet-inch-fraction-calculator/",
+			"destination": "/offcut/#tool",
+			"permanent": true
+		},
+		{
+			"source": "/offcut/feet-inch-fraction-calculator",
+			"destination": "/offcut/#tool",
+			"permanent": true
+		},
+		{
+			"source": "/acreage/acreage-calculator/",
+			"destination": "/acreage/#tool",
+			"permanent": true
+		},
+		{
+			"source": "/acreage/acreage-calculator",
+			"destination": "/acreage/#tool",
+			"permanent": true
+		},
+		{
+			"source": "/cashout/tips-hourly-wage-calculator/",
+			"destination": "/cashout/#tool",
+			"permanent": true
+		},
+		{
+			"source": "/cashout/tips-hourly-wage-calculator",
+			"destination": "/cashout/#tool",
+			"permanent": true
+		},
+		{
+			"source": "/heatcheck/wbgt-calculator/",
+			"destination": "/heatcheck/#tool",
+			"permanent": true
+		},
+		{
+			"source": "/heatcheck/wbgt-calculator",
+			"destination": "/heatcheck/#tool",
+			"permanent": true
+		},
+		{
+			"source": "/cuecard/online-teleprompter/",
+			"destination": "/cuecard/#tool",
+			"permanent": true
+		},
+		{
+			"source": "/cuecard/online-teleprompter",
+			"destination": "/cuecard/#tool",
+			"permanent": true
 		}
 	]
 }

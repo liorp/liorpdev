@@ -1,6 +1,8 @@
 import { Footer, Page, PriceTable, Support, TopBar } from "../shared";
+import { ToolSection } from "../shared/ToolSection";
 import { Hero } from "./Hero";
 import { Features, HowItWorks } from "./Sections";
+import ToolControls from "./ToolControls";
 import { app, birch, chalk, graphite } from "./theme";
 
 /** Offcut's landing page: the brief's seven sections, in order. */
@@ -17,6 +19,9 @@ export function OffcutPage() {
 				<HowItWorks />
 				{/* 4. Features */}
 				<Features />
+				<ToolSection app={app} theme={chalk}>
+					<ToolControls />
+				</ToolSection>
 				{/* 5. Price */}
 				<PriceTable app={app} theme={birch} className="bg-app-surface" />
 				{/* 6. Support */}

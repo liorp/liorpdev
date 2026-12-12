@@ -20,7 +20,6 @@ export type AppData = {
 	intent: string;
 	answer: string;
 	tool: {
-		path: string;
 		title: string;
 		answer: string;
 		steps: string[];
@@ -931,7 +930,6 @@ export const apps: Record<Slug, AppData> = {
 		"intent": "Construction calculator app",
 		"answer": "Offcut adds feet, inches and fractions on your phone. Tap a result to reuse it. Tap a conversion to switch units.",
 		"tool": {
-			"path": "/offcut/feet-inch-fraction-calculator/",
 			"title": "Feet and inches fraction calculator",
 			"answer": "Add or subtract lengths in feet, inches and fractions of an inch. The calculator carries every 12 inches into a foot.",
 			"steps": [
@@ -1682,7 +1680,6 @@ export const apps: Record<Slug, AppData> = {
 		"intent": "Tip tracker for servers",
 		"answer": "Cashout logs shifts for servers, bartenders and delivery drivers. It shows hourly earnings after tip-out for each job.",
 		"tool": {
-			"path": "/cashout/tips-hourly-wage-calculator/",
 			"title": "Hourly wage calculator with tips",
 			"answer": "Add your shift pay to your tips and subtract tip-out. Divide by hours worked to get your hourly earnings.",
 			"steps": [
@@ -2595,7 +2592,6 @@ export const apps: Record<Slug, AppData> = {
 		"intent": "WBGT forecast for coaches",
 		"answer": "HeatCheck shows the hourly WBGT forecast from the National Weather Service. Your school’s heat table sets the activity category. The current reading is free.",
 		"tool": {
-			"path": "/heatcheck/wbgt-calculator/",
 			"title": "WBGT calculator",
 			"answer": "In direct sun, WBGT = 0.7 × natural wet bulb + 0.2 × globe + 0.1 × dry bulb. Without solar heat, WBGT = 0.7 × natural wet bulb + 0.3 × globe.",
 			"steps": [
@@ -3307,7 +3303,6 @@ export const apps: Record<Slug, AppData> = {
 		"intent": "Voice teleprompter app",
 		"answer": "Cuecard scrolls your script beside the camera lens. Set the speed or use Voice follow with Pro.",
 		"tool": {
-			"path": "/cuecard/online-teleprompter/",
 			"title": "Online teleprompter",
 			"answer": "Paste your script and set the scrolling speed. Mirror the text for teleprompter glass or read it full screen.",
 			"steps": [
@@ -3975,7 +3970,6 @@ export const apps: Record<Slug, AppData> = {
 		"intent": "Land measurement app",
 		"answer": "Tap the corners of your land on a satellite map. Acreage shows acres, hectares and perimeter as you go. Measuring is free and works without an account.",
 		"tool": {
-			"path": "/acreage/acreage-calculator/",
 			"title": "Acreage calculator",
 			"answer": "Multiply length by width in feet for a rectangular plot. Divide the square feet by 43,560 to get acres.",
 			"steps": [

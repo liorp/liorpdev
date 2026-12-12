@@ -99,6 +99,11 @@ export function TopBar({ app, theme, links = defaultLinks, className }: Props) {
 						aria-label="On this page"
 						className="ml-auto hidden items-center gap-7 text-app-small text-app-muted sm:flex"
 					>
+						{app.tool && (
+							<a className="hidden hover:text-app-text md:inline" href="#tool">
+								{app.slug === "cuecard" ? "Prompter" : "Calculator"}
+							</a>
+						)}
 						{links.map((link) => (
 							<a
 								key={link.href}

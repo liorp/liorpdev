@@ -12,7 +12,9 @@ import {
 	TopBar,
 	themed,
 } from "../shared";
+import { ToolSection } from "../shared/ToolSection";
 import { ShiftCheck } from "./ShiftCheck";
+import ToolControls from "./ToolControls";
 import { app, felt, paper } from "./theme";
 
 // public/cashout/s1.jpg to s4.jpg: shifts and totals, the Log Shift sheet, calendar, Insights.
@@ -190,6 +192,9 @@ export function CashoutPage() {
 						</div>
 					</Section>
 
+					<ToolSection app={app} theme={paper}>
+						<ToolControls />
+					</ToolSection>
 					{/* 5. Price and 6. Support, each below a perforation. */}
 					<PriceTable
 						app={app}
