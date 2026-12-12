@@ -23,7 +23,7 @@
 }
 
 .prompt-at {
-	color: #666;
+	color: #8a8a8a;
 }
 
 .prompt-host {
@@ -102,8 +102,8 @@
 	right: 0;
 	bottom: 0;
 	overflow: hidden;
-	z-index: -1;
-	opacity: 0.03;
+	pointer-events: none;
+	opacity: 0.65;
 }
 
 .profile-behind {
@@ -145,7 +145,7 @@
 }
 
 .bar-empty {
-	color: #333;
+	color: #777;
 }
 
 .usage-pct {

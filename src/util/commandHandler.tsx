@@ -1,204 +1,174 @@
 import type { ReactNode } from "react";
-import { Listing } from "../component";
-import { apps, LIOR_ASCII, projects, skills } from "../const";
+import { AsciiArt, Listing, SkillTag } from "../component";
+import { apps, projects, skills, socialLinks } from "../const";
+import { commandHelp } from "../const/commands";
+import { initialPosts } from "../hook/useBlogPosts";
 
-export const getCommandOutput = (cmd: string): ReactNode => {
-	const trimmed = cmd.trim().toLowerCase();
-	const parts = trimmed.split(/\s+/);
+const NeofetchInfo = () => (
+	<div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-1 mt-4 text-sm">
+		<div>
+			<span className="text-[#ffb000]">OS:</span>{" "}
+			<span className="text-[#888]">Human v2.0</span>
+		</div>
+		<div>
+			<span className="text-[#ffb000]">Role:</span>{" "}
+			<span className="text-[#888]">Cofounder & CTO</span>
+		</div>
+		<div>
+			<span className="text-[#ffb000]">Shell:</span>{" "}
+			<span className="text-[#888]">zsh 6.7</span>
+		</div>
+		<div>
+			<span className="text-[#ffb000]">Specialty:</span>{" "}
+			<span className="text-[#888]">AI Systems & Platforms</span>
+		</div>
+		<div>
+			<span className="text-[#ffb000]">Uptime:</span>{" "}
+			<span className="text-[#888]">20+ years</span>
+		</div>
+		<div>
+			<span className="text-[#ffb000]">Status:</span>{" "}
+			<span className="status-online">
+				<span className="status-dot" />
+				Online
+			</span>
+		</div>
+	</div>
+);
+const AboutContent = () => (
+	<div className="command-output text-[#888] leading-relaxed">
+		Building AI-native products and the platforms behind them.
+		<br />I lead technology from zero to production — setting direction,
+		building teams, and staying close to the code.
+		<br />
+		Hands-on builder. Systems thinker. Operator.
+	</div>
+);
+const ConnectLinks = () => (
+	<div className="command-output flex gap-6 connect-links">
+		{socialLinks.map((link) => (
+			<a
+				key={link.name}
+				href={link.url}
+				target="_blank"
+				rel="noreferrer"
+				className="text-[#00ffff] hover:text-[#00ff41] transition-all glitch"
+			>
+				[{link.icon}] {link.name}
+			</a>
+		))}
+	</div>
+);
+const resumeUrl = "https://blog.liorp.dev/resume/";
+const BlogPosts = ({ posts }: { posts: typeof initialPosts }) => (
+	<div className="command-output">
+		{posts.map(({ url, title, date }) => (
+			<div key={url} className="flex gap-3">
+				<time className="text-[#8a8a8a]">{date}</time>
+				<a href={url} className="truncate" title={title}>
+					{title}
+				</a>
+			</div>
+		))}
+		<div className="mt-2 flex gap-5">
+			<a href="https://blog.liorp.dev/">all posts -&gt;</a>
+			<a href={resumeUrl}>resume -&gt;</a>
+		</div>
+	</div>
+);
+
+export const getCommandOutput = (
+	cmd: string,
+	posts = initialPosts,
+): ReactNode => {
+	const trimmed = cmd.trim().toLowerCase().replace(/\s+/g, " ");
+	const parts = trimmed.split(" ");
 	const baseCmd = parts[0];
-
-	if (trimmed === "help") {
-		return (
-			<div className="text-[#888]">
-				Available commands:
-				<br /> <span className="text-[#00ff41]">help</span> - Show this help
-				message
-				<br /> <span className="text-[#00ff41]">clear</span> - Clear terminal
-				history
-				<br /> <span className="text-[#00ff41]">whoami</span> - Display current
-				user
-				<br /> <span className="text-[#00ff41]">pwd</span> - Print working
-				directory
-				<br /> <span className="text-[#00ff41]">ls</span> - List directory
-				contents
-				<br /> <span className="text-[#00ff41]">cat</span> [file] - Display file
-				contents
-				<br /> <span className="text-[#00ff41]">echo</span> [text] - Print text
-				<br /> <span className="text-[#00ff41]">date</span> - Show current
-				date/time
-				<br /> <span className="text-[#00ff41]">uname</span> - System
-				information
-				<br /> <span className="text-[#00ff41]">history</span> - Show command
-				history
-				<br /> <span className="text-[#00ff41]">neofetch</span> - Display system
-				info
-				<br /> <span className="text-[#00ff41]">about</span> - About me
-				<br /> <span className="text-[#00ff41]">skills</span> - List my skills
-				<br /> <span className="text-[#00ff41]">projects</span> - List my
-				projects
-				<br /> <span className="text-[#00ff41]">contact</span> /{" "}
-				<span className="text-[#00ff41]">connect</span> - Contact links
-			</div>
-		);
-	}
-
-	if (trimmed === "clear") {
-		return "__CLEAR__";
-	}
-
-	if (trimmed === "whoami") {
-		return <span className="text-[#00ff41]">lior</span>;
-	}
-
-	if (trimmed === "pwd") {
-		return <span className="text-[#888]">/home/lior</span>;
-	}
-
-	if (trimmed === "neofetch" || trimmed === "neofetch --ascii") {
-		return (
-			<div>
-				<pre className="ascii-art text-center my-4 terminal-glow">
-					{LIOR_ASCII}
-				</pre>
-				<div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-1 mt-2 text-sm">
-					<div>
-						<span className="text-[#ffb000]">OS:</span>{" "}
-						<span className="text-[#888]">Human v2.0</span>
-					</div>
-					<div>
-						<span className="text-[#ffb000]">Role:</span>{" "}
-						<span className="text-[#888]">CTO at Stealth</span>
-					</div>
-					<div>
-						<span className="text-[#ffb000]">Shell:</span>{" "}
-						<span className="text-[#888]">zsh 6.7</span>
-					</div>
-					<div>
-						<span className="text-[#ffb000]">Specialty:</span>{" "}
-						<span className="text-[#888]">AI Systems & Platforms</span>
-					</div>
-					<div>
-						<span className="text-[#ffb000]">Uptime:</span>{" "}
-						<span className="text-[#888]">20+ years</span>
-					</div>
-					<div>
-						<span className="text-[#ffb000]">Status:</span>{" "}
-						<span className="text-[#00ff41]">● Online</span>
-					</div>
+	const directory = trimmed.match(
+		/^ls (?:-(?:la|l|a) )?(?:[.~]\/)?(skills|projects|apps|blog|connect)\/?$/,
+	)?.[1];
+	switch (directory ?? trimmed) {
+		case "help":
+			return (
+				<div className="text-[#888]">
+					Available commands:
+					{Object.entries(commandHelp).map(([name, description]) => (
+						<div key={name}>
+							<span className="text-[#00ff41]">{name}</span> - {description}
+						</div>
+					))}
 				</div>
-			</div>
-		);
+			);
+		case "clear":
+			return "__CLEAR__";
+		case "replay":
+			return "__REPLAY__";
+		case "whoami":
+			return <span className="text-[#00ff41]">lior</span>;
+		case "pwd":
+			return <span className="text-[#888]">/home/lior</span>;
+		case "neofetch":
+		case "neofetch --ascii":
+			return (
+				<>
+					<AsciiArt />
+					<NeofetchInfo />
+				</>
+			);
+		case "ls":
+		case "ls -la":
+		case "ls -l":
+		case "ls -a":
+			return (
+				<div className="text-[#888]">
+					{[
+						"about.txt",
+						"resume.txt",
+						"skills/",
+						"projects/",
+						"apps/",
+						"blog/",
+						"connect/",
+					].map((name) => (
+						<div key={name}>
+							<span className="text-[#00ffff]">
+								{name.endsWith("/") ? "drwxr-xr-x" : "-rw-r--r--"}
+							</span>{" "}
+							{name}
+						</div>
+					))}
+				</div>
+			);
+		case "skills":
+			return (
+				<div className="command-output flex flex-wrap gap-1 mt-2">
+					{skills.map((skill) => (
+						<SkillTag key={skill}>{skill}</SkillTag>
+					))}
+				</div>
+			);
+		case "projects":
+			return <Listing entries={projects} />;
+		case "apps":
+			return <Listing entries={apps} />;
+		case "blog":
+		case "head -n 3 ~/blog":
+			return <BlogPosts posts={posts} />;
+		case "resume":
+		case "cat resume.txt":
+			return (
+				<div className="text-[#888]">
+					Lior Pollak — Cofounder &amp; CTO building AI-native products, teams,
+					and platforms. <a href={resumeUrl}>resume -&gt;</a>
+				</div>
+			);
+		case "contact":
+		case "connect":
+			return <ConnectLinks />;
+		case "about":
+		case "cat about.txt":
+			return <AboutContent />;
 	}
-
-	if (
-		trimmed === "ls" ||
-		trimmed === "ls -la" ||
-		trimmed === "ls -l" ||
-		trimmed === "ls -a"
-	) {
-		return (
-			<div className="text-[#888]">
-				<span className="text-[#00ffff]">-rw-r--r--</span> about.txt
-				<br />
-				<span className="text-[#00ffff]">drwxr-xr-x</span> skills/
-				<br />
-				<span className="text-[#00ffff]">drwxr-xr-x</span> projects/
-				<br />
-				<span className="text-[#00ffff]">drwxr-xr-x</span> connect/
-			</div>
-		);
-	}
-
-	if (
-		trimmed === "skills" ||
-		trimmed === "ls skills" ||
-		trimmed === "ls skills/" ||
-		trimmed === "ls ./skills/" ||
-		trimmed === "ls -la ./skills/" ||
-		trimmed === "ls -la skills/"
-	) {
-		return (
-			<div className="flex flex-wrap gap-1 mt-1">
-				{skills.map((skill) => (
-					<span key={skill} className="skill-tag">
-						{skill}
-					</span>
-				))}
-			</div>
-		);
-	}
-
-	if (
-		trimmed === "projects" ||
-		trimmed === "ls projects" ||
-		trimmed === "ls projects/" ||
-		trimmed === "ls ./projects/" ||
-		trimmed === "ls -la ./projects/" ||
-		trimmed === "ls -la projects/"
-	) {
-		return <Listing entries={projects} />;
-	}
-
-	if (
-		trimmed === "ls ~/apps" ||
-		trimmed === "ls ~/apps/" ||
-		trimmed === "ls -la ~/apps" ||
-		trimmed === "ls -la ~/apps/"
-	) {
-		return <Listing entries={apps} />;
-	}
-
-	if (
-		trimmed === "contact" ||
-		trimmed === "connect" ||
-		trimmed === "ls connect" ||
-		trimmed === "ls connect/" ||
-		trimmed === "ls ./connect/" ||
-		trimmed === "ls -la ./connect/" ||
-		trimmed === "ls -la connect/"
-	) {
-		return (
-			<div className="flex gap-6 mt-1 connect-links">
-				<a
-					href="https://github.com/liorpdev"
-					target="_blank"
-					rel="noreferrer"
-					className="text-[#00ffff] hover:text-[#00ff41]"
-				>
-					[gh] GitHub
-				</a>
-				<a
-					href="https://linkedin.com/in/liorpolak"
-					target="_blank"
-					rel="noreferrer"
-					className="text-[#00ffff] hover:text-[#00ff41]"
-				>
-					[in] LinkedIn
-				</a>
-				<a
-					href="https://twitter.com/liorpdev"
-					target="_blank"
-					rel="noreferrer"
-					className="text-[#00ffff] hover:text-[#00ff41]"
-				>
-					[tw] Twitter
-				</a>
-			</div>
-		);
-	}
-
-	if (trimmed === "about" || trimmed === "cat about.txt") {
-		return (
-			<div className="text-[#888]">
-				Building AI-native products and the platforms behind them.
-				<br />I lead technology from zero to production — setting direction,
-				building teams, and staying close to the code.
-				<br />
-				Hands-on builder. Systems thinker. Operator.
-			</div>
-		);
-	}
-
 	if (baseCmd === "cat") {
 		const file = parts[1];
 		if (!file) {

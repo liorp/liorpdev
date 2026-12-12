@@ -132,7 +132,7 @@
 	flex: 1;
 	text-align: center;
 	font-size: 12px;
-	color: #666;
+	color: #8a8a8a;
 	font-weight: 500;
 }
 
@@ -180,24 +180,24 @@
 	min-height: 0;
 }
 
-.terminal-body-minimized {
-	min-height: 0;
-	height: 0;
-	padding: 0 24px;
-	opacity: 0;
-	overflow: hidden;
+.terminal-window.terminal-minimized {
+	height: auto;
+}
+
+.terminal-minimized .terminal-body {
+	display: none;
 }
 
 .terminal-footer {
 	border-top: 1px solid var(--term-border);
 	padding: 16px 24px;
 	font-size: 11px;
-	color: #444;
+	color: #888;
 	display: flex;
 	justify-content: space-between;
 }
 
-.terminal-footer-minimized {
+.terminal-minimized .terminal-footer {
 	display: none;
 }
 

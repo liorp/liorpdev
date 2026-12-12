@@ -4,11 +4,8 @@ export const MatrixRain = () => {
 	useEffect(() => {
 		const chars = "01";
 		const fontSize = 14;
-		const columnCount = Math.floor(window.innerWidth / fontSize);
-		const drops: number[] = Array(columnCount)
-			.fill(0)
-			.map(() => Math.random() * -100);
-
+		const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+		let drops: number[] = [];
 		const canvas = document.getElementById(
 			"matrix-canvas",
 		) as HTMLCanvasElement;
@@ -17,8 +14,14 @@ export const MatrixRain = () => {
 		const ctx = canvas.getContext("2d");
 		if (!ctx) return;
 
-		canvas.width = window.innerWidth;
-		canvas.height = window.innerHeight;
+		const resize = () => {
+			canvas.width = window.innerWidth;
+			canvas.height = window.innerHeight;
+			drops = Array.from(
+				{ length: Math.ceil(canvas.width / fontSize) },
+				() => Math.random() * -100,
+			);
+		};
 
 		const draw = () => {
 			ctx.fillStyle = "rgba(10, 10, 10, 0.05)";
@@ -38,15 +41,26 @@ export const MatrixRain = () => {
 			}
 		};
 
-		const interval = setInterval(draw, 50);
-		return () => clearInterval(interval);
+		let interval: number | undefined;
+		const sync = () => {
+			window.clearInterval(interval);
+			if (motion.matches) {
+				ctx.clearRect(0, 0, canvas.width, canvas.height);
+				return;
+			}
+			if (!document.hidden) interval = window.setInterval(draw, 50);
+		};
+		resize();
+		sync();
+		window.addEventListener("resize", resize);
+		motion.addEventListener("change", sync);
+		document.addEventListener("visibilitychange", sync);
+		return () => {
+			window.clearInterval(interval);
+			window.removeEventListener("resize", resize);
+			motion.removeEventListener("change", sync);
+			document.removeEventListener("visibilitychange", sync);
+		};
 	}, []);
-
-	return (
-		<canvas
-			id="matrix-canvas"
-			className="matrix-bg"
-			style={{ position: "fixed", top: 0, left: 0, zIndex: -1 }}
-		/>
-	);
+	return <canvas id="matrix-canvas" className="matrix-bg" />;
 };

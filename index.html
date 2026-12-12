@@ -3,9 +3,9 @@
 
 <head>
     <meta charset="UTF-8" />
-    <link rel="icon" href="/src/favicon.ico" />
+    <link rel="canonical" href="https://liorp.dev/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>lior@dev:~$</title>
+    <title>Lior Pollak — lior@dev:~$</title>
     <script>
         // Escape pressed before the app has loaded: remember it, so the intro starts skipped.
         window.__introKey = (e) => {
@@ -14,17 +14,55 @@
         document.addEventListener('keydown', window.__introKey, true)
         document.addEventListener('keyup', window.__introKey, true)
     </script>
-    <meta property="og:title" content="Lior" />
-    <meta name="description" content="CTO at Stealth building AI-native products, teams, and platforms" />
+    <meta name="description" content="Cofounder &amp; CTO building AI-native products, teams, and platforms." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lior Pollak" />
+    <meta property="og:title" content="Lior Pollak — Cofounder &amp; CTO" />
+    <meta property="og:description" content="Cofounder &amp; CTO building AI-native products, teams, and platforms." />
+    <meta property="og:image" content="https://liorp.dev/og.png" />
     <meta property="og:url" content="https://liorp.dev/" />
-    <meta property="og:description" content="CTO at Stealth building AI-native products, teams, and platforms" />
-    <meta property="og:image" content="/favicon.png" />
-    <meta property="og:locale" content="he_IL" />
-
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@LiorPollak" />
+    <meta name="twitter:creator" content="@LiorPollak" />
+    <meta name="twitter:title" content="Lior Pollak — Cofounder &amp; CTO" />
+    <meta name="twitter:description" content="Cofounder &amp; CTO building AI-native products, teams, and platforms." />
+    <meta name="twitter:image" content="https://liorp.dev/og.png" />
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Person",
+            "@id": "https://liorp.dev/#person",
+            "name": "Lior Pollak",
+            "jobTitle": "Cofounder & CTO",
+            "url": "https://liorp.dev/",
+            "sameAs": [
+                "https://github.com/liorp",
+                "https://www.linkedin.com/in/lior-pollak/",
+                "https://x.com/LiorPollak",
+                "https://blog.liorp.dev/"
+            ]
+        },
+        {
+            "@type": "WebSite",
+            "name": "Lior Pollak",
+            "url": "https://liorp.dev/",
+            "author": {
+                "@id": "https://liorp.dev/#person"
+            }
+        }
+    ]
+}
+    </script>
+    <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="icon" href="/favicon.ico" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <script defer type="application/javascript" src="/klaroConfig.js"></script>
     <script defer data-config="klaroConfig" type="application/javascript"
         src="https://cdn.kiprotect.com/klaro/v0.7.9/klaro.js"></script>
@@ -52,7 +90,16 @@
 </head>
 
 <body>
-    <div id="root"></div>
+    <div id="root"><noscript>
+        <main style="height:100vh;overflow:auto;padding:2rem;max-width:52rem;margin:auto;font-family:monospace">
+            <h1>Lior Pollak</h1>
+            <p>Cofounder &amp; CTO building AI-native products, teams, and platforms. I lead technology from zero to production, building teams and staying close to the code.</p>
+            <h2>Projects</h2><p><a href="https://agent-course.liorp.dev/">agent-course</a> · <a href="https://blog.liorp.dev/">blog</a> · <a href="https://milan.liorp.dev/">milan</a> · <a href="https://hzi.liorp.dev/">hzi</a> · <a href="https://fireplace.liorp.dev/">fireplace</a> · <a href="https://cmprsr.liorp.dev/">cmprsr</a></p>
+            <h2>Apps</h2><p><a href="/evade/">Evade</a> · <a href="/taleme/">TaleMe</a> · <a href="/offcut/">Offcut</a> · <a href="/cashout/">Cashout</a> · <a href="/heatcheck/">HeatCheck</a> · <a href="/cuecard/">Cuecard</a> · <a href="/acreage/">Acreage</a> · <a href="/deepwave/">DeepWave</a> · <a href="/heyfitt/">HeyFitt</a></p>
+            <h2>Writing</h2><p><a href="https://blog.liorp.dev/">Blog</a> · <a href="https://blog.liorp.dev/resume/">Resume</a></p>
+            <h2>Connect</h2><p><a href="https://github.com/liorp">GitHub</a> · <a href="https://www.linkedin.com/in/lior-pollak/">LinkedIn</a> · <a href="https://x.com/LiorPollak">X</a></p>
+        </main>
+    </noscript></div>
     <script type="module" src="/src/main.tsx"></script>
 </body>
 

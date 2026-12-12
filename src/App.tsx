@@ -1,26 +1,6 @@
-import { useEffect, useRef, useState } from "react";
-import {
-	AsciiArt,
-	CommandLine,
-	Listing,
-	MatrixRain,
-	SkillTag,
-	TerminalLine,
-} from "./component";
-import {
-	apps,
-	CMD_APPS,
-	CMD_CAT,
-	CMD_CONNECT,
-	CMD_NEOFETCH,
-	CMD_PROJECTS,
-	CMD_SKILLS,
-	projects,
-	skills,
-	socialLinks,
-	TIMING,
-	TYPING_SPEED,
-} from "./const";
+import { Fragment, useEffect, useRef, useState } from "react";
+import { CommandLine, MatrixRain, Prompt, TerminalLine } from "./component";
+import { cursorDelay, intro, KNOWN_COMMANDS, TYPING_SPEED } from "./const";
 import {
 	SkipContext,
 	useDraggable,
@@ -28,6 +8,7 @@ import {
 	useResizable,
 	useTerminalSize,
 } from "./hook";
+import { useBlogPosts } from "./hook/useBlogPosts";
 import { getCommandOutput, highlightCommand } from "./util";
 
 declare global {
@@ -46,16 +27,24 @@ type HistoryEntry = {
 
 const App = () => {
 	const [showEasterEgg, setShowEasterEgg] = useState(false);
-	const [isMinimized] = useState(false);
+	const [isMinimized, setIsMinimized] = useState(false);
 	const [isMaximized, setIsMaximized] = useState(false);
-	const [isHidden] = useState(false);
-	// Skip shows the whole typed sequence at once. Reduced motion starts skipped, and so does a
-	// visit where Escape was pressed while the page was still loading.
-	const [skipped, setSkipped] = useState(
-		() =>
+	const [isHidden, setIsHidden] = useState(false);
+	const posts = useBlogPosts();
+	const [lastLogin] = useState(() => new Date());
+	const [replayKey, setReplayKey] = useState(0);
+	const [skipped, setSkipped] = useState(() => {
+		if (
 			window.__introSkipped === true ||
-			window.matchMedia("(prefers-reduced-motion: reduce)").matches,
-	);
+			window.matchMedia("(prefers-reduced-motion: reduce)").matches
+		)
+			return true;
+		try {
+			return localStorage.getItem("liorp_intro_seen") === "1";
+		} catch {
+			return false;
+		}
+	});
 	const [typingDone, setTypingDone] = useState(false);
 	const animationComplete = skipped || typingDone;
 	const [userInput, setUserInput] = useState("");
@@ -91,10 +80,31 @@ const App = () => {
 		return () => observer.disconnect();
 	}, []);
 
-	const handleTerminalClick = () => {
-		if (animationComplete && inputRef.current) {
-			inputRef.current.focus();
-		}
+	const replay = () => {
+		window.__introSkipped = false;
+		setSkipped(false);
+		setTypingDone(false);
+		setReplayKey((key) => key + 1);
+		setCommandHistory([]);
+		setHistoryIndex(-1);
+		setUserInput("");
+		terminalBodyRef.current?.scrollTo(0, 0);
+	};
+
+	const handleTerminalClick = (event: React.MouseEvent) => {
+		const target = event.target;
+		if (
+			!(target instanceof Element) ||
+			target.closest("a, button") ||
+			window.getSelection()?.toString()
+		)
+			return;
+		if (
+			window.matchMedia("(pointer: coarse)").matches &&
+			!target.closest(".prompt-row")
+		)
+			return;
+		inputRef.current?.focus();
 	};
 
 	const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -102,7 +112,31 @@ const App = () => {
 	};
 
 	const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
-		if (e.key === "Enter") {
+		if (e.ctrlKey && e.key.toLowerCase() === "l") {
+			e.preventDefault();
+			setCommandHistory([]);
+			setHistoryIndex(-1);
+		} else if (e.ctrlKey && e.key.toLowerCase() === "c") {
+			e.preventDefault();
+			setCommandHistory((prev) => [
+				...prev,
+				{ command: `${userInput}^C`, output: null },
+			]);
+			setUserInput("");
+			setHistoryIndex(-1);
+		} else if (e.key === "Tab" && !e.shiftKey) {
+			const matches = KNOWN_COMMANDS.filter((name) =>
+				name.startsWith(userInput.toLowerCase()),
+			);
+			if (!matches.length) return;
+			e.preventDefault();
+			if (matches.length === 1) setUserInput(matches[0]);
+			else
+				setCommandHistory((prev) => [
+					...prev,
+					{ command: userInput, output: matches.join(" · ") },
+				]);
+		} else if (e.key === "Enter") {
 			const cmd = userInput.trim();
 
 			if (!cmd) {
@@ -111,9 +145,10 @@ const App = () => {
 				return;
 			}
 
-			const output = getCommandOutput(cmd);
+			const output = getCommandOutput(cmd, posts);
 
-			if (output === "__CLEAR__") {
+			if (output === "__REPLAY__") replay();
+			else if (output === "__CLEAR__") {
 				setCommandHistory([]);
 			} else if (output === "__HISTORY__") {
 				const historyOutput = (
@@ -164,15 +199,13 @@ const App = () => {
 
 	useKonami(() => setShowEasterEgg((v) => !v));
 
-	const handleClose = () => {
-		// Disabled
-	};
-
 	const handleMinimize = () => {
-		// Disabled
+		setIsMaximized(false);
+		setIsMinimized((v) => !v);
 	};
 
 	const handleMaximize = () => {
+		setIsMinimized(false);
 		setIsMaximized((v) => !v);
 		if (!isMaximized) {
 			resetPosition();
@@ -180,15 +213,18 @@ const App = () => {
 		}
 	};
 
-	const handleHeaderDoubleClick = () => {
-		handleMaximize();
-	};
-
 	useEffect(() => {
-		if (skipped) return;
-		const timer = setTimeout(() => setTypingDone(true), TIMING.cursor);
+		if (animationComplete) {
+			try {
+				localStorage.setItem("liorp_intro_seen", "1");
+			} catch {
+				/* Storage may be disabled. */
+			}
+			return;
+		}
+		const timer = setTimeout(() => setTypingDone(true), cursorDelay);
 		return () => clearTimeout(timer);
-	}, [skipped]);
+	}, [animationComplete]);
 
 	// Escape does what the Skip button does. The listener sits on the document in the capture
 	// phase, so nothing below it can stop the key first. Key up counts too: a browser that
@@ -222,14 +258,14 @@ const App = () => {
 		return () => clearInterval(interval);
 	}, []);
 
-	const currentDate = new Date().toLocaleDateString("en-US", {
+	const currentDate = lastLogin.toLocaleDateString("en-US", {
 		weekday: "short",
 		year: "numeric",
 		month: "short",
 		day: "numeric",
 	});
 
-	const currentTime = new Date().toLocaleTimeString("en-US", {
+	const currentTime = lastLogin.toLocaleTimeString("en-US", {
 		hour: "2-digit",
 		minute: "2-digit",
 	});
@@ -237,16 +273,18 @@ const App = () => {
 	return (
 		<SkipContext value={skipped}>
 			<div className="profile-behind">
-				<img src="/profile-photo.webp" alt="Lior Polak" />
+				<img src="/profile-photo.webp" alt="Lior Pollak" />
 			</div>
 
-			<div className="terminal-container crt-flicker">
+			<main className="terminal-container crt-flicker">
+				<h1 className="sr-only">Lior Pollak — Cofounder &amp; CTO</h1>
 				<MatrixRain />
 
 				<div className="h-full w-full flex flex-col items-center justify-center relative z-10">
 					<div
 						ref={terminalRef}
-						className={`terminal-window ${isMaximized ? "terminal-maximized" : ""} ${isHidden ? "terminal-hidden" : ""} ${isResizing ? "terminal-resizing" : ""}`}
+						inert={isHidden}
+						className={`terminal-window ${isMinimized ? "terminal-minimized" : ""} ${isMaximized ? "terminal-maximized" : ""} ${isHidden ? "terminal-hidden" : ""} ${isResizing ? "terminal-resizing" : ""}`}
 						style={
 							!isMaximized
 								? {
@@ -256,12 +294,12 @@ const App = () => {
 												? "none"
 												: "transform 0.1s ease-out",
 										...(size.width && { width: size.width }),
-										...(size.height && { height: size.height }),
+										...(!isMinimized && size.height && { height: size.height }),
 									}
 								: undefined
 						}
 					>
-						{!isMaximized && (
+						{!isMaximized && !isMinimized && (
 							<>
 								<div
 									className="resize-handle resize-n"
@@ -301,191 +339,87 @@ const App = () => {
 						<div
 							className={`terminal-header ${!isMaximized ? "terminal-draggable" : ""}`}
 							onMouseDown={handleMouseDown}
-							onDoubleClick={handleHeaderDoubleClick}
+							onDoubleClick={(e) => {
+								if (!(e.target instanceof HTMLButtonElement)) handleMaximize();
+							}}
 						>
 							<button
 								type="button"
+								onMouseDown={(e) => e.stopPropagation()}
 								className="terminal-btn terminal-btn-close"
-								onClick={handleClose}
+								onClick={() => setIsHidden(true)}
 								aria-label="Close"
 							/>
 							<button
 								type="button"
+								onMouseDown={(e) => e.stopPropagation()}
 								className="terminal-btn terminal-btn-minimize"
 								onClick={handleMinimize}
 								aria-label="Minimize"
 							/>
 							<button
 								type="button"
+								onMouseDown={(e) => e.stopPropagation()}
 								className="terminal-btn terminal-btn-maximize"
 								onClick={handleMaximize}
 								aria-label="Maximize"
 							/>
-							<div className="terminal-title max-md:pr-[52px]">
-								lior@dev:~ -- bash -- {terminalSize.cols}x{terminalSize.rows}
+							<div className="terminal-title truncate pr-[64px]">
+								lior@dev:~ -- zsh -- {terminalSize.cols}x{terminalSize.rows}
 							</div>
 						</div>
 
-						{!animationComplete && (
+						{!isMinimized && (
 							<button
 								type="button"
 								className="skill-tag absolute top-1 right-3 cursor-pointer"
-								onClick={() => setSkipped(true)}
-								aria-label="Skip typing animation"
+								onClick={animationComplete ? replay : () => setSkipped(true)}
+								aria-label={
+									animationComplete
+										? "Replay typing animation"
+										: "Skip typing animation"
+								}
 							>
-								skip<span className="hidden md:inline"> [esc]</span>
+								{animationComplete ? (
+									"replay"
+								) : (
+									<>
+										skip<span className="hidden md:inline"> [esc]</span>
+									</>
+								)}
 							</button>
 						)}
 
 						<div
 							ref={terminalBodyRef}
-							className={`terminal-body ${isMinimized ? "terminal-body-minimized" : ""}`}
+							className="terminal-body"
 							onClick={handleTerminalClick}
 						>
-							<div className="mb-6">
-								<TerminalLine delay={TIMING.lastLogin}>
-									<span className="text-[#666]">
-										Last login: {currentDate} {currentTime} on ttys001
-									</span>
-								</TerminalLine>
-
-								<CommandLine
-									command={CMD_NEOFETCH}
-									delay={TIMING.neofetchCmd}
-									typingDelay={TIMING.neofetchTypingDelay}
-									typingSpeed={TYPING_SPEED}
-									cursorUntil={TIMING.neofetchAscii}
-								/>
-
-								<TerminalLine delay={TIMING.neofetchAscii}>
-									<div className="mt-4">
-										<AsciiArt />
-									</div>
-								</TerminalLine>
-
-								<TerminalLine delay={TIMING.neofetchMeta}>
-									<div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-1 mt-4 text-sm">
-										<div>
-											<span className="text-[#ffb000]">OS:</span>{" "}
-											<span className="text-[#888]">Human v2.0</span>
-										</div>
-										<div>
-											<span className="text-[#ffb000]">Role:</span>{" "}
-											<span className="text-[#888]">CTO at Stealth</span>
-										</div>
-										<div>
-											<span className="text-[#ffb000]">Shell:</span>{" "}
-											<span className="text-[#888]">zsh 6.7</span>
-										</div>
-										<div>
-											<span className="text-[#ffb000]">Specialty:</span>{" "}
-											<span className="text-[#888]">
-												AI Systems & Platforms
-											</span>
-										</div>
-										<div>
-											<span className="text-[#ffb000]">Uptime:</span>{" "}
-											<span className="text-[#888]">20+ years</span>
-										</div>
-										<div>
-											<span className="text-[#ffb000]">Status:</span>{" "}
-											<span className="status-online">
-												<span className="status-dot" />
-												Online
-											</span>
-										</div>
+							<div key={replayKey}>
+								<span className="text-[#8a8a8a]">
+									Last login: {currentDate} {currentTime} on ttys001
+								</span>
+								{intro.map(({ command, delay, typingDelay, outputDelay }) => (
+									<Fragment key={command}>
+										<CommandLine
+											command={command}
+											delay={delay}
+											typingDelay={typingDelay}
+											typingSpeed={TYPING_SPEED}
+											cursorUntil={outputDelay}
+										/>
+										<TerminalLine delay={outputDelay}>
+											{getCommandOutput(command, posts)}
+										</TerminalLine>
+									</Fragment>
+								))}
+								<TerminalLine delay={cursorDelay - 100}>
+									<div className="mt-6 text-[#777] text-xs">
+										hint: type 'help' for commands · tab to complete · try the
+										konami code
 									</div>
 								</TerminalLine>
 							</div>
-
-							<CommandLine
-								command={CMD_CAT}
-								delay={TIMING.catCmd}
-								typingDelay={TIMING.catTypingDelay}
-								typingSpeed={TYPING_SPEED}
-								cursorUntil={TIMING.catOutput}
-							/>
-
-							<TerminalLine delay={TIMING.catOutput}>
-								<div className="command-output text-[#888] leading-relaxed">
-									Building AI-native products and the platforms behind them.
-									<br />I lead technology from zero to production — setting
-									direction, building teams, and staying close to the code.
-									<br />
-									Hands-on builder. Systems thinker. Operator.
-								</div>
-							</TerminalLine>
-
-							<CommandLine
-								command={CMD_SKILLS}
-								delay={TIMING.skillsCmd}
-								typingDelay={TIMING.skillsTypingDelay}
-								typingSpeed={TYPING_SPEED}
-								cursorUntil={TIMING.skillsOutput}
-							/>
-
-							<TerminalLine delay={TIMING.skillsOutput}>
-								<div className="command-output flex flex-wrap gap-1 mt-2">
-									{skills.map((skill) => (
-										<SkillTag key={skill}>{skill}</SkillTag>
-									))}
-								</div>
-							</TerminalLine>
-
-							<CommandLine
-								command={CMD_PROJECTS}
-								delay={TIMING.projectsCmd}
-								typingDelay={TIMING.projectsTypingDelay}
-								typingSpeed={TYPING_SPEED}
-								cursorUntil={TIMING.projectsOutput}
-							/>
-
-							<TerminalLine delay={TIMING.projectsOutput}>
-								<Listing entries={projects} />
-							</TerminalLine>
-
-							<CommandLine
-								command={CMD_APPS}
-								delay={TIMING.appsCmd}
-								typingDelay={TIMING.appsTypingDelay}
-								typingSpeed={TYPING_SPEED}
-								cursorUntil={TIMING.appsOutput}
-							/>
-
-							<TerminalLine delay={TIMING.appsOutput}>
-								<Listing entries={apps} />
-							</TerminalLine>
-
-							<CommandLine
-								command={CMD_CONNECT}
-								delay={TIMING.connectCmd}
-								typingDelay={TIMING.connectTypingDelay}
-								typingSpeed={TYPING_SPEED}
-								cursorUntil={TIMING.connectOutput}
-							/>
-
-							<TerminalLine delay={TIMING.connectOutput}>
-								<div className="command-output flex gap-6 connect-links">
-									{socialLinks.map((link) => (
-										<a
-											key={link.name}
-											href={link.url}
-											target="_blank"
-											rel="noreferrer"
-											className="text-[#00ffff] hover:text-[#00ff41] transition-all glitch"
-										>
-											[{link.icon}] {link.name}
-										</a>
-									))}
-								</div>
-							</TerminalLine>
-
-							<TerminalLine delay={TIMING.hint}>
-								<div className="mt-6 text-[#333] text-xs">
-									hint: try the konami code
-								</div>
-							</TerminalLine>
-
 							{showEasterEgg && (
 								<TerminalLine>
 									<div className="mt-4 p-4 border border-[#ff3333] bg-[#ff333310]">
@@ -504,14 +438,7 @@ const App = () => {
 							{commandHistory.map((entry, index) => (
 								<div key={index} className="mb-2">
 									<div>
-										<span className="prompt">
-											<span className="prompt-user">lior</span>
-											<span className="prompt-at">@</span>
-											<span className="prompt-host">dev</span>
-											<span className="prompt-at">:</span>
-											<span className="prompt-path">~</span>
-											<span className="prompt-symbol">$</span>
-										</span>{" "}
+										<Prompt />
 										{highlightCommand(entry.command)}
 									</div>
 									{entry.output && (
@@ -520,39 +447,27 @@ const App = () => {
 								</div>
 							))}
 
-							<TerminalLine delay={TIMING.cursor}>
-								<div className="mt-6">
-									<span className="prompt">
-										<span className="prompt-user">lior</span>
-										<span className="prompt-at">@</span>
-										<span className="prompt-host">dev</span>
-										<span className="prompt-at">:</span>
-										<span className="prompt-path">~</span>
-										<span className="prompt-symbol">$</span>
-									</span>{" "}
-									{animationComplete && (
-										<>
-											{highlightCommand(userInput)}
-											<span className="cursor" />
-											<input
-												ref={inputRef}
-												type="text"
-												value={userInput}
-												onChange={handleInputChange}
-												onKeyDown={handleKeyDown}
-												className="terminal-input"
-												autoComplete="off"
-												spellCheck={false}
-											/>
-										</>
-									)}
+							{animationComplete && (
+								<div className="mt-6 prompt-row">
+									<Prompt />
+									{highlightCommand(userInput)}
+									<span className="cursor" />
+									<input
+										ref={inputRef}
+										aria-label="Terminal command"
+										type="text"
+										value={userInput}
+										onChange={handleInputChange}
+										onKeyDown={handleKeyDown}
+										className="terminal-input"
+										autoComplete="off"
+										spellCheck={false}
+									/>
 								</div>
-							</TerminalLine>
+							)}
 						</div>
 
-						<div
-							className={`terminal-footer ${isMinimized ? "terminal-footer-minimized" : ""}`}
-						>
+						<div className="terminal-footer">
 							<span>PID: 1337</span>
 							<span className="usage-bar">
 								<span className="usage-label">CPU</span>[
@@ -581,13 +496,26 @@ const App = () => {
 						</div>
 					</div>
 
-					<div className="text-center mt-8 text-[#333] text-xs">
-						<span className="text-[#444]">{">"}</span> Crafted with{" "}
-						<span className="text-[#ff3333]">{"<3"}</span> using React +
-						TypeScript
-					</div>
+					{isHidden ? (
+						<button
+							type="button"
+							className="absolute rounded-full border border-[#00ff41] bg-black/90 px-5 py-2 cursor-pointer hover:bg-[#10361b] focus-visible:outline-2"
+							onClick={() => {
+								setIsMinimized(false);
+								setIsHidden(false);
+							}}
+						>
+							$ open terminal
+						</button>
+					) : (
+						<div className="text-center mt-8 text-[#777] text-xs">
+							<span className="text-[#888]">{">"}</span> Crafted with{" "}
+							<span className="text-[#ff3333]">{"<3"}</span> using React +
+							TypeScript
+						</div>
+					)}
 				</div>
-			</div>
+			</main>
 		</SkipContext>
 	);
 };
