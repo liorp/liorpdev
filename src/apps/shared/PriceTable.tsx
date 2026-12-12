@@ -29,8 +29,40 @@ function PriceAmount({ row }: { row: PriceRow }) {
 function SaleLabel({ row }: { row: PriceRow }) {
 	return (
 		row.sale && (
-			<dd className="col-span-full mt-2 text-app-small font-semibold">
-				{row.sale.message}
+			<dd className="col-span-full mt-2 flex items-center gap-2 text-app-small font-semibold">
+				<span className="max-w-full shrink-0">{row.sale.message}</span>
+				<svg
+					aria-hidden="true"
+					className="pointer-events-none -my-2 w-16 min-w-0"
+					viewBox="0 0 64 32"
+				>
+					<g className="sale-snow motion-reduce:hidden" fill="currentColor">
+						<circle cx="5" r="1.5" />
+						<circle cx="14" r="1" />
+						<circle cx="51" r="1.5" />
+						<circle cx="58" r="1" />
+					</g>
+					<g
+						transform="rotate(12 32 16)"
+						fill="#fffaf0"
+						stroke="#171721"
+						strokeWidth="1.5"
+						strokeLinejoin="round"
+					>
+						<path
+							fill="var(--app-accent)"
+							d="M19 22Q23 2 35 3Q44 3 46 14L38 10L41 22Z"
+						/>
+						<path
+							fill="#171721"
+							opacity=".22"
+							stroke="none"
+							d="M32 21L38 10L41 22Z"
+						/>
+						<rect x="16" y="19" width="28" height="8" rx="4" />
+						<circle cx="46" cy="14" r="4.5" />
+					</g>
+				</svg>
 			</dd>
 		)
 	);
