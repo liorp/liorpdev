@@ -6,14 +6,12 @@
 
 .hc-page {
 	--hc-shadow: 20 20 23;
-	--hc-glow: 0.3;
 }
 
 /* Night: the page ground is dark turf. The category colours stay the app's own. */
 .hc-page {
 	@variant app-dark {
 		--hc-shadow: 0 0 0;
-		--hc-glow: 0.36;
 	}
 }
 
@@ -425,17 +423,6 @@
 	font-size: clamp(2.375rem, 1.35rem + 3.6vw, 4.25rem);
 	letter-spacing: -0.025em;
 	line-height: 1.02;
-}
-
-/* A warm glow behind the phone, in the Red of the reading on its screen. */
-.hc-hero-glow {
-	inset: 8% -40% 0;
-	background: radial-gradient(
-		closest-side,
-		rgb(219 46 41 / var(--hc-glow)),
-		rgb(247 148 51 / 0.12) 55%,
-		transparent
-	);
 }
 
 /* The KSI Category 3 bands, 70 to 95 °F, along the foot of the hero. */
