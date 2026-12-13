@@ -1,12 +1,11 @@
-import { apps, type Theme } from "../shared";
+import { apps, designFonts, type Theme } from "../shared";
 import { type Severity, severityFill, severityInk } from "./tables";
 
 export const app = apps.heatcheck;
 
 /** One family, three widths: expanded for the reading and headings, normal for text, narrow for labels. */
-const archivo =
-	'"Archivo Variable", system-ui, -apple-system, "Segoe UI", sans-serif';
-const fonts = { display: archivo, body: archivo, mono: archivo };
+const text = designFonts(app);
+const fonts = { ...text, mono: text.body };
 
 const ink = "#141417";
 

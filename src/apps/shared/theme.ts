@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import { cn } from "@/lib/utils";
+import type { AppData } from "../data.gen";
 import { systemFonts } from "./fonts";
 
 /**
@@ -155,5 +156,21 @@ export function themed(theme: Theme, className?: string) {
 	return {
 		className: cn(themeClass(theme), className),
 		style: themeVars(theme),
+	};
+}
+
+/**
+ * The page's faces from the app's design tokens (design.json in the app repo), the same faces its store screenshots
+ * and the app itself use. Shared logic, per-app values: a page never names its own faces.
+ */
+export function designFonts(app: AppData, mono?: string): Theme["fonts"] {
+	if (!app.design)
+		throw new Error(
+			`${app.slug}: no design tokens in data.gen.ts; run site_build.py`,
+		);
+	return {
+		display: app.design.display.css,
+		body: app.design.text.css,
+		...(mono ? { mono } : {}),
 	};
 }

@@ -1,4 +1,4 @@
-import { apps, pairings, type Theme } from "../shared";
+import { apps, designFonts, type Theme } from "../shared";
 
 export const app = apps.deepwave;
 
@@ -9,10 +9,7 @@ export const colors = {
 	night: "#1B2550",
 };
 
-const fonts = {
-	display: pairings.newsreaderFigtree.display,
-	body: pairings.newsreaderFigtree.body,
-};
+const fonts = designFonts(app);
 
 /**
  * Landing page supports light and dark. The hypnogram bands stay night-dark.
