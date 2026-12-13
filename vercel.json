@@ -2,6 +2,17 @@
 	"bunVersion": "1.x",
 	"redirects": [
 		{
+			"source": "/:path((?!app-ads\\.txt$|ads\\.txt$).*)",
+			"has": [
+				{
+					"type": "host",
+					"value": "liorp.dev"
+				}
+			],
+			"destination": "https://www.liorp.dev/:path",
+			"statusCode": 301
+		},
+		{
 			"source": "/tiplog",
 			"destination": "/cashout",
 			"permanent": true
