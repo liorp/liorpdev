@@ -1,0 +1,11 @@
+# Commit rules match telepa: gitleaks on staged files, Conventional Commits via commitlint. `lefthook install` once per clone.
+pre-commit:
+  commands:
+    gitleaks:
+      run: gitleaks protect --staged --no-banner --redact
+
+# Conventional Commits, same rule as telepa: <type>(scope)?: <lowercase subject>, header <= 100 chars.
+commit-msg:
+  commands:
+    commitlint:
+      run: npx --yes -p @commitlint/cli@21.3.0 -p @commitlint/config-conventional@21.3.0 commitlint --edit {1}
