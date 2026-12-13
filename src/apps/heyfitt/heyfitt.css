@@ -40,6 +40,45 @@
 	color: var(--app-accent);
 }
 
+.hf-online {
+	white-space: nowrap;
+}
+
+/* A chat-style presence dot beside "online". */
+.hf-dot {
+	position: relative;
+	display: inline-block;
+	width: 0.22em;
+	height: 0.22em;
+	margin: 0 0.06em 0.12em 0.1em;
+	border-radius: 9999px;
+	background: #22c55e;
+	vertical-align: middle;
+}
+
+.hf-dot::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	border-radius: inherit;
+	background: inherit;
+	animation: hf-ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes hf-ping {
+	75%,
+	100% {
+		transform: scale(2.6);
+		opacity: 0;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.hf-dot::after {
+		animation: none;
+	}
+}
+
 .hf-hero-stage {
 	position: relative;
 	display: grid;

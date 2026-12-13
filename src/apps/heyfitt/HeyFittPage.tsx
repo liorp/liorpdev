@@ -42,14 +42,20 @@ export function HeyFittPage() {
 					<div>
 						<AppBar app={app} />
 						<h1 className="hf-hero-h1 mt-3 sm:mt-6">
-							Know your protein
+							Your personal trainer
 							<br />
-							<em>before dinner</em>
+							<em>
+								always{" "}
+								<span className="hf-online">
+									<span className="hf-dot" aria-hidden="true" />
+									online
+								</span>
+							</em>
 						</h1>
 						<p className="mt-5 max-w-md text-lg leading-snug text-app-muted md:text-xl">
-							Search 326,000 foods or scan a barcode, enter the grams, and
-							HeyFitt adds up today's protein and calories. Your workouts go in
-							the same log.
+							Pick strength, endurance or mobility and get workout and meal
+							ideas for today. Log food from 326,000 items and watch your
+							protein add up.
 						</p>
 						<div className="mt-6">
 							<StoreButton app={app} theme={theme} />
