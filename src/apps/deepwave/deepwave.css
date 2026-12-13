@@ -85,7 +85,7 @@
 	justify-content: space-between;
 	gap: clamp(1.5rem, 4vw, 3rem);
 }
-.dw-hero-copy h1,
+.dw-hero-copy :is(h1, h2),
 .dw-head h2 {
 	font-family: var(--app-font-display);
 	font-size: clamp(2.8rem, 5vw, 4.5rem);
@@ -97,7 +97,7 @@
 .dw-head h2 {
 	font-size: clamp(2.4rem, 5vw, 4.25rem);
 }
-.dw-hero-copy h1 span,
+.dw-hero-copy :is(h1, h2) span,
 .dw-head h2 span {
 	color: #9cb5ff;
 }
@@ -106,6 +106,31 @@
 	margin: 1.25rem 0 1.75rem;
 	max-width: 28rem;
 	font-size: 1.125rem;
+}
+.dw-hero-copy h2 {
+	font-size: clamp(2.4rem, 5vw, 4.25rem);
+}
+/* Hero and sleep age read as one night sky: the gradient carries on without a rule. */
+.dw-hero {
+	background: linear-gradient(#0b1018, #141e39);
+}
+.dw-hero + .dw-age-hero {
+	padding-top: clamp(2rem, 5vw, 4rem);
+	background: linear-gradient(#141e39, #0b1018);
+}
+.dw-hero-phone {
+	position: relative;
+}
+.dw-hero-phone::before {
+	content: "";
+	position: absolute;
+	inset: 10% 5%;
+	border-radius: 50%;
+	background: radial-gradient(#7f9bff55, transparent 70%);
+	filter: blur(40px);
+}
+.dw-hero-phone > * {
+	position: relative;
 }
 .dw-age-card {
 	border: 1px solid var(--app-line);

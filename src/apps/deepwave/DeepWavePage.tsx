@@ -8,7 +8,7 @@ import {
 	TopBar,
 } from "../shared";
 import { reveal } from "../shared/motion";
-import { Hero } from "./Hero";
+import { Hero, SleepAge } from "./Hero";
 import { Night } from "./Night";
 import { NightMessages } from "./NightMessages";
 import { TagDemo } from "./TagDemo";
@@ -61,6 +61,7 @@ export function DeepWavePage() {
 			<TopBar app={app} theme={theme} />
 			<main id="main">
 				<Hero />
+				<SleepAge />
 				<Night />
 				<NightMessages />
 				<ol className="mx-auto max-w-app px-app-gutter">
