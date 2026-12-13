@@ -1,165 +1,166 @@
-import { useState } from "react";
-import { cn } from "@/lib/utils";
-import { EaseText, Section } from "../shared";
-import { nights, type TagId, tags, weekdays } from "./nights";
-import {
-	compareValues,
-	comparisonSentence,
-	duration,
-	roundHalfEven,
-	verdictLabel,
-} from "./rules";
-import { theme } from "./theme";
+import { useId, useState } from "react";
+import { AppBar, EaseText, PhoneFrame, StoreButton } from "../shared";
+import { reveal } from "../shared/motion";
+import { ageFromShare, ageLabel, awakeShare, duration } from "./rules";
+import { app, theme } from "./theme";
 
-const presets = () =>
-	Object.fromEntries(
-		tags.map((t) => [t.id, new Set<number>(t.preset)]),
-	) as Record<TagId, Set<number>>;
-
-// The tallest bar is the night with the most deep sleep.
-const most = Math.max(...nights.map((n) => n.deep));
-function Stat({
+function Slider({
 	label,
-	minutes,
-	count,
+	value,
+	text,
+	min,
+	max,
+	step,
+	onChange,
 }: {
 	label: string;
-	minutes: number | null;
-	count: number;
+	value: number;
+	text: string;
+	min: number;
+	max: number;
+	step: number;
+	onChange: (v: number) => void;
 }) {
+	const id = useId();
 	return (
-		<div>
-			<dt className="text-app-small text-app-muted">{label}</dt>
-			<dd className="mt-1 font-app-display text-[1.75rem] leading-none font-semibold tabular-nums">
-				<EaseText value={minutes == null ? "No nights" : duration(minutes)} />
-			</dd>
-			<dd className="mt-1 text-app-small text-app-muted">
-				{count} {count === 1 ? "night" : "nights"}
-			</dd>
+		<div className="dw-slider">
+			<div className="flex items-baseline justify-between gap-3">
+				<label htmlFor={id}>{label}</label>
+				<output htmlFor={id}>{text}</output>
+			</div>
+			<input
+				id={id}
+				type="range"
+				min={min}
+				max={max}
+				step={step}
+				value={value}
+				aria-valuetext={text}
+				onChange={(e) => onChange(Number(e.target.value))}
+			/>
 		</div>
 	);
 }
 
-/** Interactive comparison using the app’s rules. */
-export function Hero() {
-	const [tagId, setTagId] = useState<TagId>("caffeine");
-	const [tagged, setTagged] = useState(presets);
-	const tag = tags.find((t) => t.id === tagId) ?? tags[0];
-	const on = tagged[tagId];
-	const result = compareValues(
-		nights.filter((_, i) => on.has(i)).map((n) => n.deep),
-		nights.filter((_, i) => !on.has(i)).map((n) => n.deep),
-	);
+const shot = {
+	src: "/deepwave/hero.webp",
+	width: 640,
+	height: 1391,
+	caption: null,
+};
 
-	const toggle = (i: number) =>
-		setTagged((all) => {
-			const next = new Set(all[tagId]);
-			if (!next.delete(i)) next.add(i);
-			return { ...all, [tagId]: next };
-		});
+export function Hero() {
+	return (
+		<section className="dw-night-hero dw-hero">
+			<div className="mx-auto grid max-w-app items-center gap-10 px-app-gutter pb-12 md:grid-cols-[1.1fr_0.9fr] md:gap-14 md:pb-16">
+				<div className="app-hero-enter dw-hero-copy">
+					<AppBar app={app} className="mb-3 text-[#E3E9FF] sm:mb-5" />
+					<h1>
+						How old is <span>your sleep?</span>
+					</h1>
+					<p>
+						DeepWave reads the sleep your Apple Watch already tracks. See your
+						deep sleep every night, a sleep score, your sleep age, and what late
+						coffee does to all of it.
+					</p>
+					<StoreButton app={app} theme={theme} />
+				</div>
+				<div className="app-hero-enter app-hero-lead dw-hero-phone">
+					<PhoneFrame
+						priority
+						island
+						theme={theme}
+						shot={shot}
+						alt="DeepWave showing 1 h 05 min of deep sleep with the night's stages"
+						className="mx-auto max-w-[19rem]"
+					/>
+				</div>
+			</div>
+		</section>
+	);
+}
+
+/** Sleep age for one night, with the app's formula (rules.ts, ported from core/src/sleep_age.rs). */
+export function SleepAge() {
+	const [you, setYou] = useState(35);
+	const [asleep, setAsleep] = useState(435);
+	const [awake, setAwake] = useState(25);
+	const share = awakeShare({ asleep, awake, appleWatch: true });
+	const raw = ageFromShare(share);
+	const age = Math.min(80, Math.max(20, raw));
+	const gap = Math.abs(age - you);
+	const edge = raw < 20 || raw > 80 ? "At least " : "";
+	const figure = raw > 80 ? "80+" : raw < 20 ? "≤20" : String(age);
+	const versus =
+		age === you
+			? "The same as you."
+			: `${edge}${gap} ${gap === 1 ? "year" : "years"} ${age < you ? "younger" : "older"} than you.`;
 
 	return (
-		<Section
-			theme={theme}
-			title="Try a tag"
-			intro="Each bar shows minutes of deep sleep for one sample night. Pick a tag, then tap a bar to add or remove it."
-			className="border-t border-app-line"
-			innerClassName="max-w-4xl"
-		>
-			<fieldset className="mt-5">
-				<legend className="sr-only">Tag</legend>
-				<div className="flex flex-wrap gap-2">
-					{tags.map((t) => (
-						<label
-							key={t.id}
-							className={cn(
-								"cursor-pointer rounded-app-button border px-3 py-2.5 text-app-small sm:px-4 font-semibold has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-app-text",
-								t.id === tagId
-									? "border-transparent bg-[#F2A65A] text-[#0B1018]"
-									: "border-app-line text-app-text hover:border-[#4C5F8A]",
-							)}
-						>
-							<input
-								type="radio"
-								name="dw-tag"
-								className="sr-only"
-								checked={t.id === tagId}
-								onChange={() => setTagId(t.id)}
-							/>
-							{t.name}
-						</label>
-					))}
+		<section className="dw-night-hero dw-age-hero">
+			<div className="mx-auto grid max-w-app items-center gap-10 px-app-gutter pb-16 md:grid-cols-2 md:gap-14 md:pb-20">
+				<div ref={reveal} className="dw-hero-copy">
+					<h2>
+						Find your <span>sleep age</span>
+					</h2>
+					<p>
+						The age of healthy sleepers in sleep labs who wake as much as you
+						do. Move the sliders to try a night.
+					</p>
 				</div>
-			</fieldset>
-
-			<div
-				aria-hidden="true"
-				className="dw-grid mt-6 text-center text-app-muted text-app-small"
-			>
-				{weekdays.map((day) => (
-					<span key={day}>{day.slice(0, 1)}</span>
-				))}
-			</div>
-			<div className="dw-grid mt-2">
-				{nights.map((night, i) => (
-					<button
-						key={i}
-						type="button"
-						className="dw-night"
-						aria-pressed={on.has(i)}
-						aria-label={`Week ${Math.floor(i / 7) + 1}, ${weekdays[i % 7]}: ${night.deep} minutes deep. ${tag.name}`}
-						onClick={() => toggle(i)}
-					>
-						<span className="dw-minutes" aria-hidden="true">
-							{night.deep}
-						</span>
-						<span
-							className="dw-bar"
-							style={{
-								height: `${Math.round((night.deep / most) * 72)}%`,
-								animationDelay: `${i * 18}ms`,
-							}}
+				<div ref={reveal} className="dw-age-card">
+					<div aria-live="polite">
+						<p className="text-app-small text-app-muted">Your sleep age</p>
+						<p className="dw-age-figure mt-2">
+							<span aria-hidden="true">
+								<EaseText value={figure} />
+							</span>
+							<span className="sr-only">{ageLabel(raw)}</span>
+						</p>
+						<p className="mt-2 text-app-body font-semibold">{versus}</p>
+					</div>
+					<div className="mt-7 grid gap-5">
+						<Slider
+							label="Your age"
+							value={you}
+							text={String(you)}
+							min={18}
+							max={80}
+							step={1}
+							onChange={setYou}
 						/>
-					</button>
-				))}
+						<Slider
+							label="Asleep on a usual night"
+							value={asleep}
+							text={duration(asleep)}
+							min={300}
+							max={570}
+							step={15}
+							onChange={setAsleep}
+						/>
+						<Slider
+							label="Awake during the night"
+							value={awake}
+							text={`${awake} min`}
+							min={0}
+							max={90}
+							step={5}
+							onChange={setAwake}
+						/>
+					</div>
+					<p className="mt-6 text-app-small text-app-muted">
+						The app's formula, with the 10 awake minutes it adds for Apple
+						Watch. In the app it uses your last 30 nights. Sleep age is part of
+						Pro.{" "}
+						<a
+							className="underline underline-offset-4 hover:text-app-text"
+							href="https://doi.org/10.1016/S2213-2600(19)30057-8"
+						>
+							Boulos 2019
+						</a>
+					</p>
+				</div>
 			</div>
-
-			<dl className="mt-6 grid grid-cols-2 gap-4">
-				<Stat
-					label={`With ${tag.name}`}
-					minutes={result.withMedian}
-					count={result.withCount}
-				/>
-				<Stat
-					label="Without"
-					minutes={result.withoutMedian}
-					count={result.withoutCount}
-				/>
-			</dl>
-			<p
-				aria-live="polite"
-				className="mt-4 min-h-[3.25rem] text-pretty text-app-body font-semibold"
-			>
-				<EaseText
-					value={
-						result.difference == null || result.verdict === "notEnough"
-							? comparisonSentence(tag.name, result)
-							: result.verdict === "noClearDifference"
-								? verdictLabel.noClearDifference
-								: `${roundHalfEven(Math.abs(result.difference))} min ${result.difference > 0 ? "more" : "less"} deep sleep.`
-					}
-				/>
-			</p>
-
-			<div className="mt-4 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-t border-app-line pt-4">
-				<button
-					type="button"
-					className="rounded-app-sm py-2 text-app-small font-semibold text-app-text underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-app-text"
-					onClick={() => setTagged(presets)}
-				>
-					Reset tags
-				</button>
-			</div>
-		</Section>
+		</section>
 	);
 }

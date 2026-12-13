@@ -816,7 +816,7 @@ See every night from your Apple Watch for free. Compare deep sleep minutes on ni
 
 Page: https://www.liorp.dev/deepwave/
 Available on: the App Store (iPhone)
-Who it is for: See all nights for free
+Who it is for: How old is your sleep?
 
 App Store: https://apps.apple.com/us/app/deepwave-deep-sleep-trends/id6846098705
 
@@ -934,7 +934,7 @@ Search over 326,000 foods offline. Track your protein and workout minutes in one
 
 Page: https://www.liorp.dev/heyfitt/
 Available on: the App Store (iPhone)
-Who it is for: 326K foods at zero bars
+Who it is for: Your personal trainer, always online
 
 App Store: https://apps.apple.com/us/app/heyfitt-workout-meal-log/id6846424065
 

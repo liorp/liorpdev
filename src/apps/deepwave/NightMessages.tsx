@@ -57,15 +57,15 @@ export function NightMessages() {
 					<MessageWave />
 					<a
 						href="/deepwave/05-messages.webp"
-						className="mx-auto hidden w-[min(100%,11rem)] rounded-[12%/5.5%] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-app-accent sm:mx-0 sm:block sm:w-full"
+						className="mx-auto hidden w-[min(100%,11rem)] rounded-[12%/7%] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-app-accent sm:mx-0 sm:block sm:w-full"
 					>
 						<img
 							src="/deepwave/05-messages.webp"
 							width={552}
-							height={1200}
+							height={962}
 							alt="Night messages scheduled for deep sleep and REM"
 							loading="lazy"
-							className="w-full rounded-[12%/5.5%] border border-app-line shadow-xl"
+							className="dw-shot w-full"
 						/>
 					</a>
 				</div>
