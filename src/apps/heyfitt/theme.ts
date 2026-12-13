@@ -1,10 +1,10 @@
-import { apps, lightTheme, pairings, type Theme } from "../shared";
+import { apps, designFonts, lightTheme, type Theme } from "../shared";
 
 export const app = apps.heyfitt;
 
 /** Cream paper and pine green from the app icon and DESIGN.md. Mint lifts in dark mode. */
 export const theme: Theme = lightTheme(app.accent, {
-	fonts: pairings.archivo,
+	fonts: designFonts(app),
 	palette: {
 		bg: "#fbfaf3",
 		surface: "#edf0d9",

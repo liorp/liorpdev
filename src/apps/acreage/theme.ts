@@ -1,4 +1,4 @@
-import { apps, type Theme } from "../shared";
+import { apps, designFonts, type Theme } from "../shared";
 import { ground as land } from "./land";
 
 export const app = apps.acreage;
@@ -9,10 +9,7 @@ export const app = apps.acreage;
  * Besley is a Clarendon, the face of land-office notices and park signs. Public Sans sets the
  * body. Both are self-hosted (Besley from ./fonts, Public Sans from @fontsource-variable).
  */
-const fonts = {
-	display: '"Besley Variable", "Besley Fallback", ui-serif, Georgia, serif',
-	body: '"Public Sans Variable", system-ui, -apple-system, "Segoe UI", sans-serif',
-};
+const fonts = designFonts(app);
 
 const shape = { radius: "0.875rem", buttonRadius: "0.625rem" };
 

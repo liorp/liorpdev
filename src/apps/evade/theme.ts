@@ -1,14 +1,10 @@
-import { apps, systemFonts, type Theme } from "../shared";
+import { apps, designFonts, type Theme } from "../shared";
 
 export const app = apps.evade;
 
 // The app's own look ("Hazard field", in its DESIGN.md and src/const/colors.ts): a black field,
 // bone type, signal yellow for the primary action, one condensed bold face, square corners.
-const fonts = {
-	// Barlow Condensed Bold is the face the app ships. It is self-hosted from ./fonts (evade.css).
-	display: `"Barlow Condensed", "Arial Narrow", ${systemFonts.sans}`,
-	body: `"Archivo Variable", ${systemFonts.sans}`,
-};
+const fonts = designFonts(app);
 const square = { radius: "0px", buttonRadius: "0px" };
 
 /** The field: the hero, shape race, top bar and footer. */

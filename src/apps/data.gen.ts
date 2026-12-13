@@ -27,6 +27,12 @@ export type Sale = {
 	/** First-year intro offer: sale price once, then regular each year. */
 	kind?: "intro_offer_first_year";
 };
+export type Face = { family: string; file: string; css: string; axes?: Record<string, number> };
+export type Design = {
+	display: Face;
+	text: Face;
+	palette: { ground: string; surface: string; ink: string; muted: string; accent: string; accentDark: string; onAccent: string; em: string };
+};
 export type Screenshot = { src: string; width: number; height: number; caption: string | null };
 export type AppData = {
 	slug: Slug;
@@ -64,6 +70,8 @@ export type AppData = {
 	/** null until Apple's lookup returns the app. Show "Coming to the App Store" until then. */
 	storeUrl: string | null;
 	accent: string;
+	/** The app's design tokens, the same values its store shots and the app use. Landing themes read these. */
+	design: Design | null;
 	/** This app's own support address. The shared pages use `supportEmail`. */
 	supportEmail: string;
 	icon: string | null;
@@ -395,7 +403,32 @@ export const apps: Record<Slug, AppData> = {
 					}
 				]
 			}
-		]
+		],
+		"design": {
+			"display": {
+				"family": "Barlow Condensed",
+				"file": "assets/fonts/BarlowCondensed-Bold.ttf",
+				"css": "\"Barlow Condensed\", \"Arial Narrow\", system-ui, -apple-system, \"Segoe UI\", sans-serif"
+			},
+			"text": {
+				"family": "Archivo",
+				"file": "design/fonts/Archivo-Variable.ttf",
+				"css": "\"Archivo Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+				"axes": {
+					"Weight": 500
+				}
+			},
+			"palette": {
+				"ground": "#0A0A0B",
+				"surface": "#151516",
+				"ink": "#EDEDE6",
+				"muted": "#A8A8A1",
+				"accent": "#FFD400",
+				"accentDark": "#FFD400",
+				"onAccent": "#0A0A0B",
+				"em": "#FFD400"
+			}
+		}
 	},
 	"taleme": {
 		"intent": "You only see the last word",
@@ -762,7 +795,38 @@ export const apps: Record<Slug, AppData> = {
 					}
 				]
 			}
-		]
+		],
+		"design": {
+			"display": {
+				"family": "Fraunces",
+				"file": "public/fonts/Fraunces.ttf",
+				"css": "\"Fraunces\", Georgia, \"Times New Roman\", serif",
+				"axes": {
+					"Weight": 800,
+					"Optical Size": 144,
+					"Softness": 40,
+					"Wonky": 1
+				}
+			},
+			"text": {
+				"family": "Nunito Sans",
+				"file": "public/fonts/NunitoSans.ttf",
+				"css": "\"Nunito Sans Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+				"axes": {
+					"Weight": 650
+				}
+			},
+			"palette": {
+				"ground": "#FBFAF6",
+				"surface": "#F2EFE6",
+				"ink": "#16130F",
+				"muted": "#4A453D",
+				"accent": "#FF4A1C",
+				"accentDark": "#FF4A1C",
+				"onAccent": "#FFFFFF",
+				"em": "#FF4A1C"
+			}
+		}
 	},
 	"offcut": {
 		"intent": "Fractions that match your tape",
@@ -1308,7 +1372,35 @@ export const apps: Record<Slug, AppData> = {
 					}
 				]
 			}
-		]
+		],
+		"design": {
+			"display": {
+				"family": "Big Shoulders Display",
+				"file": "design/fonts/BigShouldersDisplay-Variable.ttf",
+				"css": "\"Big Shoulders Display Variable\", \"Offcut Display Fallback\", \"Arial Narrow\", system-ui, sans-serif",
+				"axes": {
+					"Weight": 800
+				}
+			},
+			"text": {
+				"family": "Archivo",
+				"file": "design/fonts/Archivo-Variable.ttf",
+				"css": "\"Archivo Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+				"axes": {
+					"Weight": 500
+				}
+			},
+			"palette": {
+				"ground": "#F3EEE4",
+				"surface": "#FFFDF8",
+				"ink": "#1E2126",
+				"muted": "#5F636B",
+				"accent": "#2160E0",
+				"accentDark": "#4D88F7",
+				"onAccent": "#FFFFFF",
+				"em": "#2160E0"
+			}
+		}
 	},
 	"cashout": {
 		"intent": "Your hourly rate after tip-out",
@@ -2015,7 +2107,35 @@ export const apps: Record<Slug, AppData> = {
 					}
 				]
 			}
-		]
+		],
+		"design": {
+			"display": {
+				"family": "Besley",
+				"file": "design/fonts/Besley-Variable.ttf",
+				"css": "\"Besley Variable\", ui-serif, Georgia, \"Times New Roman\", serif",
+				"axes": {
+					"Weight": 800
+				}
+			},
+			"text": {
+				"family": "Archivo",
+				"file": "design/fonts/Archivo-Variable.ttf",
+				"css": "\"Archivo Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+				"axes": {
+					"Weight": 500
+				}
+			},
+			"palette": {
+				"ground": "#F3EDDB",
+				"surface": "#FFFDF6",
+				"ink": "#14261C",
+				"muted": "#47584C",
+				"accent": "#17784A",
+				"accentDark": "#3DD68C",
+				"onAccent": "#FFFFFF",
+				"em": "#17784A"
+			}
+		}
 	},
 	"heatcheck": {
 		"intent": "Plan 4 PM practice by noon",
@@ -2550,7 +2670,37 @@ export const apps: Record<Slug, AppData> = {
 					}
 				]
 			}
-		]
+		],
+		"design": {
+			"display": {
+				"family": "Archivo",
+				"file": "design/fonts/Archivo-Variable.ttf",
+				"css": "\"Archivo Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+				"axes": {
+					"Weight": 800,
+					"Width": 112
+				}
+			},
+			"text": {
+				"family": "Archivo",
+				"file": "design/fonts/Archivo-Variable.ttf",
+				"css": "\"Archivo Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+				"axes": {
+					"Weight": 500,
+					"Width": 100
+				}
+			},
+			"palette": {
+				"ground": "#121214",
+				"surface": "#1C1C20",
+				"ink": "#FFFFFF",
+				"muted": "#B5B5BC",
+				"accent": "#DB6117",
+				"accentDark": "#FA8F40",
+				"onAccent": "#FFFFFF",
+				"em": "#FA8F40"
+			}
+		}
 	},
 	"cuecard": {
 		"intent": "Your script waits for you",
@@ -3039,7 +3189,35 @@ export const apps: Record<Slug, AppData> = {
 					}
 				]
 			}
-		]
+		],
+		"design": {
+			"display": {
+				"family": "Radio Canada Big",
+				"file": "design/fonts/RadioCanadaBig-Variable.ttf",
+				"css": "\"Radio Canada Big\", \"Helvetica Neue\", Arial, sans-serif",
+				"axes": {
+					"Weight": 700
+				}
+			},
+			"text": {
+				"family": "Radio Canada",
+				"file": "design/fonts/RadioCanada-Variable.ttf",
+				"css": "\"Radio Canada\", \"Helvetica Neue\", Arial, sans-serif",
+				"axes": {
+					"Weight": 400
+				}
+			},
+			"palette": {
+				"ground": "#000000",
+				"surface": "#161615",
+				"ink": "#F5F0E6",
+				"muted": "#AAA59B",
+				"accent": "#C72921",
+				"accentDark": "#FF4F45",
+				"onAccent": "#FFFFFF",
+				"em": "#FF4F45"
+			}
+		}
 	},
 	"acreage": {
 		"intent": "Tap the corners. See the acres",
@@ -3670,7 +3848,35 @@ export const apps: Record<Slug, AppData> = {
 					}
 				]
 			}
-		]
+		],
+		"design": {
+			"display": {
+				"family": "Besley",
+				"file": "design/fonts/Besley-Variable.ttf",
+				"css": "\"Besley Variable\", \"Besley Fallback\", ui-serif, Georgia, serif",
+				"axes": {
+					"Weight": 800
+				}
+			},
+			"text": {
+				"family": "Public Sans",
+				"file": "design/fonts/PublicSans-Variable.ttf",
+				"css": "\"Public Sans Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+				"axes": {
+					"Weight": 500
+				}
+			},
+			"palette": {
+				"ground": "#12201A",
+				"surface": "#1C3326",
+				"ink": "#FFFFFF",
+				"muted": "#B7CBBE",
+				"accent": "#1F6B3A",
+				"accentDark": "#7BD389",
+				"onAccent": "#FFFFFF",
+				"em": "#FF7A1A"
+			}
+		}
 	},
 	"deepwave": {
 		"intent": "How old is your sleep?",
@@ -4307,7 +4513,36 @@ export const apps: Record<Slug, AppData> = {
 					}
 				]
 			}
-		]
+		],
+		"design": {
+			"display": {
+				"family": "Newsreader",
+				"file": "design/fonts/Newsreader-Variable.ttf",
+				"css": "\"Newsreader Variable\", ui-serif, \"New York\", Georgia, \"Times New Roman\", serif",
+				"axes": {
+					"Weight": 600,
+					"Optical Size": 60
+				}
+			},
+			"text": {
+				"family": "Figtree",
+				"file": "design/fonts/Figtree-Variable.ttf",
+				"css": "\"Figtree Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+				"axes": {
+					"Weight": 450
+				}
+			},
+			"palette": {
+				"ground": "#0B1018",
+				"surface": "#141C3D",
+				"ink": "#F2F5F9",
+				"muted": "#C9D4E7",
+				"accent": "#7F9BFF",
+				"accentDark": "#A5BAFF",
+				"onAccent": "#070A10",
+				"em": "#A5BAFF"
+			}
+		}
 	},
 	"heyfitt": {
 		"intent": "Your personal trainer, always online",
@@ -4717,7 +4952,35 @@ export const apps: Record<Slug, AppData> = {
 					}
 				]
 			}
-		]
+		],
+		"design": {
+			"display": {
+				"family": "Archivo",
+				"file": "design/fonts/Archivo-Variable.ttf",
+				"css": "\"Archivo Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+				"axes": {
+					"Weight": 800
+				}
+			},
+			"text": {
+				"family": "Archivo",
+				"file": "design/fonts/Archivo-Variable.ttf",
+				"css": "\"Archivo Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+				"axes": {
+					"Weight": 500
+				}
+			},
+			"palette": {
+				"ground": "#004634",
+				"surface": "#00573F",
+				"ink": "#FFFFFF",
+				"muted": "#CFEFDD",
+				"accent": "#087961",
+				"accentDark": "#4FD1A8",
+				"onAccent": "#FFFFFF",
+				"em": "#BAFAD5"
+			}
+		}
 	}
 };
 

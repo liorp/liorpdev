@@ -1,4 +1,4 @@
-import { apps, type Theme } from "../shared";
+import { apps, designFonts, type Theme } from "../shared";
 
 export const app = apps.taleme;
 
@@ -13,10 +13,7 @@ export const vermilion = "#ff4a1c";
 
 // Fraunces 900 is the face of the app's wordmark, headings and story text. It is self-hosted
 // from ./fonts (see taleme.css). Figtree stands in for the app's Nunito on controls and body.
-const fonts = {
-	display: '"Fraunces", Georgia, "Times New Roman", serif',
-	body: '"Figtree Variable", system-ui, -apple-system, "Segoe UI", sans-serif',
-};
+const fonts = designFonts(app);
 const shape = { radius: "14px", buttonRadius: "14px" };
 
 /** The hero and the top bar: the app's hand-off screen. Ink on vermilion is 5.5:1. */

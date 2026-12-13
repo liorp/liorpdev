@@ -1,4 +1,4 @@
-import { apps, type Theme } from "../shared";
+import { apps, designFonts, type Theme } from "../shared";
 
 export const app = apps.cuecard;
 
@@ -6,12 +6,9 @@ export const app = apps.cuecard;
 export const ink = "#f5f0e6";
 export const tallyRed = "#ff4f45";
 
-const fonts = {
-	display: '"Radio Canada Big", "Helvetica Neue", Arial, sans-serif',
-	body: '"Radio Canada", "Helvetica Neue", Arial, sans-serif',
-	// Small labels use the text face. The page has no code or data that asks for a mono.
-	mono: '"Radio Canada", "Helvetica Neue", Arial, sans-serif',
-};
+// Small labels use the text face. The page has no code or data that asks for a mono.
+const text = designFonts(app);
+const fonts = { ...text, mono: text.body };
 
 const shape = { radius: "0.5rem", buttonRadius: "999px" };
 

@@ -1,4 +1,4 @@
-import { apps, type Theme } from "../shared";
+import { apps, designFonts, type Theme } from "../shared";
 
 export const app = apps.offcut;
 
@@ -13,11 +13,7 @@ export const colors = {
 	crayon: "#B3261E",
 };
 
-const fonts = {
-	display:
-		'"Big Shoulders Display Variable", "Offcut Display Fallback", "Arial Narrow", system-ui, sans-serif',
-	body: '"Archivo Variable", system-ui, -apple-system, "Segoe UI", sans-serif',
-};
+const fonts = designFonts(app);
 
 const shape = { radius: "0.875rem", buttonRadius: "0.75rem" };
 

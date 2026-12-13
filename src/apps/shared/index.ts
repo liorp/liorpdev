@@ -37,6 +37,7 @@ export { Support } from "./Support";
 export { TopBar } from "./TopBar";
 export {
 	darkTheme,
+	designFonts,
 	lightTheme,
 	paletteFor,
 	readableOn,
