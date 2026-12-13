@@ -243,6 +243,12 @@ Offcut’s free tier covers everyday feet-and-inches math on the phone. Optional
 **Offcut vs Kerf**
 Kerf (App Store id 6833856789) is a free feet-and-inches calculator with glove-friendly keys, offline use, no ads and no subscription, plus framing and concrete tools on its listing. Offcut is a feet-and-inches calculator aimed at tape measure math and bay spacing, with optional Remove Ads and Pro through the store. Source: each app’s App Store listing.
 
+**How do I enter half an inch?**
+Type 1 and tap /2. The calculator stores one half inch and carries into whole inches when the fraction reaches the next inch.
+
+**How do I calculate area?**
+Multiply one length by another. Give each length a unit such as ft or in. Length times length returns an area you can convert under the result.
+
 **How do I enter feet, inches and fractions?**
 Type the number, then its unit: 5 ft 3 in 7 /16 enters 5′ 3 7/16″. The amber row holds the fraction denominators, /2 to /64. The blue row holds ft, in, mm, cm and m. A bare number after feet or inches counts as inches. A number with no unit at all is a plain number (for multiplying, dividing or counting).
 
@@ -272,12 +278,6 @@ The free version shows a banner ad on the Trades and Settings screens. The calcu
 
 **How do I get a refund?**
 Refunds are handled by Apple (reportaproblem.apple.com).
-
-**How do I enter half an inch?**
-Type 1 and tap /2. The calculator stores one half inch and carries into whole inches when the fraction reaches the next inch.
-
-**How do I calculate area?**
-Multiply one length by another. Give each length a unit such as ft or in. Length times length returns an area you can convert under the result.
 
 ## Cashout: Server Tip Log
 
@@ -381,6 +381,12 @@ Yes. Cashout is built for servers, bartenders and delivery drivers. Each job can
 **Cashout vs TipJoy**
 TipJoy’s site says it is iPhone-only (iOS 17+) and keeps tip data on the device with optional iCloud backup. Cashout also keeps shifts on the device with no account, and the portfolio ships Cashout for iOS and Android. Both separate cash, card and tip-out. Source: tipjoy.app and Cashout’s App Store / Play listing plans.
 
+**What counts as tip-out?**
+Enter the tips you shared with coworkers during the shift. Tip-out lowers the hourly rate Cashout reports for that shift.
+
+**Does the hourly rate include wages?**
+Yes. The rate includes base pay plus the tips you kept after tip-out, divided by hours worked.
+
 **How do I log a shift?**
 Tap Log a shift. The first time, enter your job's name and hourly wage. The wage is your base pay before tips. Enter hours, cash tips, card tips and tip-out. Tip-out is what you paid to bussers, bar or hosts. Cashout subtracts it from your tips. Sales and a note are optional. Next time, your last job and its usual hours fill in for you.
 
@@ -413,12 +419,6 @@ Apple handles refunds at reportaproblem.apple.com.
 
 **Where do ads appear?**
 The free version shows a banner on the shifts list. After you save a shift, a full-screen ad may appear. This happens at most once a day and never in your first session. On the Pro screen you can watch an ad to open Insights for 24 hours, or to use Quick entry once. Change your ad privacy choices in Settings, under Privacy Choices, where the law requires it. You can also use iOS Settings, under Privacy & Security and Tracking.
-
-**What counts as tip-out?**
-Enter the tips you shared with coworkers during the shift. Tip-out lowers the hourly rate Cashout reports for that shift.
-
-**Does the hourly rate include wages?**
-Yes. The rate includes base pay plus the tips you kept after tip-out, divided by hours worked.
 
 ## HeatCheck: WBGT for Coaches
 
@@ -505,6 +505,9 @@ HeatCheck Pro adds a practice log with time, WBGT, category and a note. You can 
 **HeatCheck vs Klimo WBGT**
 Klimo WBGT (App Store id 6745461795) is a heat-health app with real-time WBGT, forecasts and guideline support. Its listing says basics are free and Klimo WBGT Plus starts as a subscription. HeatCheck is built around the NWS WBGT forecast plus KSI or ACSM activity tables for coaches, with free current reading and 24-hour forecast. Source: each app’s App Store listing.
 
+**Can I use air temperature alone?**
+No. You also need natural wet bulb and globe temperatures for WBGT. Measure on site if your policy requires a sensor reading.
+
 **What does the HeatCheck number mean?**
 HeatCheck shows the National Weather Service hourly Wet Bulb Globe Temperature (WBGT) forecast for the area around a place. The forecast covers a 2.5 km grid cell. It is a forecast estimate. Turf, shade and wind at your field can change the real value. Measure on site if your policy requires it. Always follow your school's, association's or employer's heat policy. HeatCheck does not give medical advice.
 
@@ -543,9 +546,6 @@ Apple handles refunds at reportaproblem.apple.com.
 
 **Where do ads appear?**
 The free version shows a banner ad on the Log and Settings screens. The reading screen has no ads. On the Places screen you can watch an ad to see the reading for one more place once. Where the law requires it, Google's consent message appears first. You can change your choice in Settings › Privacy choices.
-
-**Can I use air temperature alone?**
-No. You also need natural wet bulb and globe temperatures for WBGT. Measure on site if your policy requires a sensor reading.
 
 ## Cuecard: Voice Teleprompter
 
@@ -633,6 +633,12 @@ Cuecard lets you paste a script and scroll for free. Ads may appear in the free 
 **Cuecard vs Open Prompter**
 Open Prompter (openprompter.app) is a free open-source teleprompter for iPhone and iPad with on-device voice follow and no account. Cuecard is a teleprompter from Lior Polak with optional voice follow on iPhone, fixed-speed scroll and mirrored text for glass. Both keep scripts on the device. Source: openprompter.app and Cuecard’s App Store listing.
 
+**When should I mirror my script?**
+Mirror the text when reading its reflection in teleprompter glass. Leave mirror off when the phone screen faces you directly.
+
+**Can the script follow my voice?**
+The online teleprompter scrolls at the speed you set. Cuecard Pro adds Voice follow on your phone for hands-free prompting.
+
 **How do I add a script?**
 Tap the compose button to write a script, or paste one in. Tap the import button to open a text, Markdown or RTF file from Files.
 
@@ -674,12 +680,6 @@ Apple handles App Store refunds at reportaproblem.apple.com.
 
 **Do I need an account?**
 Cuecard works without an account.
-
-**When should I mirror my script?**
-Mirror the text when reading its reflection in teleprompter glass. Leave mirror off when the phone screen faces you directly.
-
-**Can the script follow my voice?**
-The online teleprompter scrolls at the speed you set. Cuecard Pro adds Voice follow on your phone for hands-free prompting.
 
 ## Acreage: Land Area Measure
 
@@ -772,6 +772,9 @@ Use Distance mode in Acreage. Tap along the fence line on the satellite map. The
 **Acreage vs GPS Fields Area Measure**
 GPS Fields Area Measure (App Store id 1123033235) is a long-running land measure app with GPS walking, manual points, notes and KML, KMZ or Shapefile export. Acreage focuses on tap-to-measure on Apple Maps with no account, free measuring, and optional Pro walk mode plus KML and GeoJSON. Both are estimates, not surveys. Source: each app’s App Store listing.
 
+**How do I measure an irregular plot?**
+Tap the corners on the map in Acreage. Hire a surveyor for legal boundaries or official records.
+
 **How do I measure an area?**
 Search for an address, a place or coordinates (like 42.07, -93.55), or tap the arrow to jump to where you are. In Area mode, tap each corner of your land. Area and perimeter update as you go. Tap the first point (or Close) to close the shape. Drag any point to adjust it. Tap a point to select it and delete it. Undo steps back through every change. Your current shape is kept automatically, even if you leave the app. If the sides of your shape cross, Acreage warns you and offers Fix order.
 
@@ -805,18 +808,15 @@ Works without an account. Measurements, names, notes and your location stay on y
 **Where do I change ad and analytics choices?**
 Ad and analytics choices: Settings › Privacy choices (shown in some regions), and iOS Settings › Privacy & Security › Tracking.
 
-**How do I measure an irregular plot?**
-Tap the corners on the map in Acreage. Hire a surveyor for legal boundaries or official records.
-
 ## DeepWave: Deep Sleep Trends
 
 DeepWave reads sleep stages from Apple Health or Health Connect for people who want to know what moves their deep sleep.
 
-Find what costs you deep sleep. Tag late caffeine and compare nights. Apple Watch users get free history, a sleep score and minute-level differences.
+See every night from your Apple Watch for free. Compare deep sleep minutes on nights with and without late dinners using your own sleep history.
 
 Page: https://www.liorp.dev/deepwave/
 Available on: the App Store (iPhone)
-Who it is for: Find what costs you deep sleep
+Who it is for: See all nights for free
 
 App Store: https://apps.apple.com/us/app/deepwave-deep-sleep-trends/id6846098705
 
@@ -905,6 +905,9 @@ DeepWave reads sleep stages from Apple Health or Health Connect. Wear a tracker 
 **How does DeepWave calculate my sleep score?**
 The score combines regularity, duration and continuity over 14 nights. It appears after 7 nights. Sources are linked in Settings.
 
+**What does sleep age mean?**
+Sleep age matches your awake share to healthy sleepers in published studies. It uses up to 30 nights and appears after 14. Sources are linked in Settings.
+
 **How do I compare nights by tag?**
 Tag an evening on the Sleep tab. Compare shows deep sleep with and without each tag, after 5 nights per group. Pro experiments assign nights at random.
 
@@ -927,13 +930,13 @@ Banners appear on Compare and Settings. Rewarded ads grant one use of a Pro feat
 
 HeyFitt is an offline workout and meal log for people who want food and sessions on the same day.
 
-Meals beside your workouts. Search over 326,000 foods offline, then log calories, protein and training minutes in one journal without an account.
+Search over 326,000 foods offline. Track your protein and workout minutes in one daily log without an account. Try a sample day.
 
 Page: https://www.liorp.dev/heyfitt/
 Available on: the App Store (iPhone)
-Who it is for: Meals beside your workouts
+Who it is for: 326K foods at zero bars
 
-App Store: coming soon
+App Store: https://apps.apple.com/us/app/heyfitt-workout-meal-log/id6846424065
 
 ### What it does
 HeyFitt helps you plan workouts and record meals on your phone.
