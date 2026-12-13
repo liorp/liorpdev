@@ -40,62 +40,18 @@
 	color: var(--app-accent);
 }
 
-.hf-online {
-	white-space: nowrap;
-}
-
-/* A chat-style presence dot beside "online". */
-.hf-dot {
-	position: relative;
-	display: inline-block;
-	width: 0.22em;
-	height: 0.22em;
-	margin: 0 0.06em 0.12em 0.1em;
-	border-radius: 9999px;
-	background: #22c55e;
-	vertical-align: middle;
-}
-
-.hf-dot::after {
-	content: "";
-	position: absolute;
-	inset: 0;
-	border-radius: inherit;
-	background: inherit;
-	animation: hf-ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
-}
-
-@keyframes hf-ping {
-	75%,
-	100% {
-		transform: scale(2.6);
-		opacity: 0;
-	}
-}
-
-@media (prefers-reduced-motion: reduce) {
-	.hf-dot::after {
-		animation: none;
-	}
-}
-
-.hf-hero-stage {
-	position: relative;
-	display: grid;
-	place-items: center;
-	overflow: hidden;
-	border-radius: 1.6rem;
-	padding: clamp(0.5rem, 5%, 2.5rem);
+.hf-band {
+	background: #003f30;
+	color: #fbfaf3;
 }
 
 .hf-protein {
-	position: relative;
-	width: min(100%, 27rem);
+	width: min(100%, 30rem);
 	border-radius: 1.25rem;
 	background: #003f30;
 	color: #fbfaf3;
 	padding: clamp(1rem, 4vw, 1.5rem);
-	box-shadow: 0 24px 48px -12px #0b1e1666;
+	border: 1px solid #ffffff26;
 }
 
 .hf-protein-figure {

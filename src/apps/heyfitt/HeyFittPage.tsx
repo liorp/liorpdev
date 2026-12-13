@@ -2,6 +2,7 @@ import {
 	AppBar,
 	Footer,
 	Page,
+	PhoneFrame,
 	PlanComparison,
 	PriceTable,
 	Section,
@@ -44,13 +45,7 @@ export function HeyFittPage() {
 						<h1 className="hf-hero-h1 mt-3 sm:mt-6">
 							Your personal trainer
 							<br />
-							<em>
-								always{" "}
-								<span className="hf-online">
-									<span className="hf-dot" aria-hidden="true" />
-									online
-								</span>
-							</em>
+							<em>always online</em>
 						</h1>
 						<p className="mt-5 max-w-md text-lg leading-snug text-app-muted md:text-xl">
 							Pick strength, endurance or mobility and get workout and meal
@@ -61,7 +56,7 @@ export function HeyFittPage() {
 							<StoreButton app={app} theme={theme} />
 						</div>
 					</div>
-					<div className="hf-hero-stage">
+					<div className="relative grid aspect-square place-items-center overflow-hidden rounded-[1.6rem]">
 						<img
 							className="absolute inset-0 h-full w-full object-cover"
 							src="/heyfitt/morning.webp"
@@ -71,9 +66,31 @@ export function HeyFittPage() {
 							fetchPriority="high"
 							decoding="async"
 						/>
-						<ProteinDay />
+						<div className="relative w-[39%] -rotate-6">
+							<PhoneFrame
+								priority
+								theme={theme}
+								shot={app.screenshots[0]}
+								alt="HeyFitt showing workout minutes, calories and protein for today"
+								className="border-black shadow-[8px_16px_24px_#181e0a66]"
+							/>
+						</div>
 					</div>
 				</Section>
+				<section id="demo" className="hf-band">
+					<div className="mx-auto grid max-w-app items-center gap-8 px-app-gutter py-12 md:grid-cols-2 md:gap-16 md:py-20">
+						<div>
+							<h2 className="text-app-title font-bold tracking-tight">
+								Watch your protein add up
+							</h2>
+							<p className="mt-3 max-w-md text-lg text-[#c3d9c9]">
+								Tap what you ate today. The numbers come from the same food
+								table the app searches.
+							</p>
+						</div>
+						<ProteinDay />
+					</div>
+				</section>
 				<Walkthrough />
 				<Section theme={theme} title="Free and Pro" id="features">
 					<PlanComparison theme={theme} rows={features} />
