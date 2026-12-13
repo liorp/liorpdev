@@ -61,7 +61,7 @@ export function TagDemo() {
 	return (
 		<Section
 			theme={theme}
-			title="Find what costs you deep sleep"
+			title="Try a tag on sample nights"
 			intro="Each bar shows minutes of deep sleep for one sample night. Pick a tag, then tap a bar to add or remove it."
 			className="border-t border-app-line"
 			innerClassName="max-w-4xl"

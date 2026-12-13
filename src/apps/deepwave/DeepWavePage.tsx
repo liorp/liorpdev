@@ -38,19 +38,11 @@ const gallery = [
 		shots: [["06-sounds", "Pink noise with a 30-minute timer"]],
 	},
 	{
-		title: "See what last night cost you",
-		body: "See how much deep sleep you got. Your sleep score reflects your schedule, sleep duration and time awake.",
-		shots: [
-			["01-sleep", "A night with 65 minutes of deep sleep"],
-			["04-score", "Sleep score with regularity, duration and continuity"],
-		],
-	},
-	{
 		title: "See what late coffee costs you",
-		body: "Follow your deep sleep over 14, 30 or 90 nights. Tag evenings when you had caffeine late. Compare those nights with the rest.",
+		body: "Tag the evenings you had coffee late. DeepWave sets those nights against the rest and tells you the difference in minutes of deep sleep.",
 		shots: [
+			["03-compare", "20 minutes less deep sleep on nights with late caffeine"],
 			["02-trends", "Deep sleep over 14 nights"],
-			["03-compare", "Deep sleep with and without late caffeine"],
 		],
 	},
 ];
