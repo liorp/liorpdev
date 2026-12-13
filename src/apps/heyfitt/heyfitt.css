@@ -40,54 +40,89 @@
 	color: var(--app-accent);
 }
 
-.hf-demo-cta {
-	display: inline-flex;
-	min-height: 3rem;
-	align-items: center;
-	gap: 1rem;
-	border-radius: 9999px;
-	background: #003f30;
-	padding-inline: 1.5rem;
-	font-weight: 600;
-	color: #fff;
+.hf-hero-stage {
+	position: relative;
+	display: grid;
+	place-items: center;
+	overflow: hidden;
+	border-radius: 1.6rem;
+	padding: clamp(0.5rem, 5%, 2.5rem);
 }
 
-.hf-demo-cta:hover {
-	background: var(--app-accent);
-}
-
-.hf-page {
-	@variant app-dark {
-		& .hf-demo-cta {
-			background: var(--app-accent);
-			color: var(--app-on-accent);
-		}
-
-		& .hf-demo-cta:hover {
-			background: var(--app-text);
-			color: var(--app-bg);
-		}
-	}
-}
-
-.hf-day {
+.hf-protein {
+	position: relative;
+	width: min(100%, 27rem);
+	border-radius: 1.25rem;
 	background: #003f30;
 	color: #fbfaf3;
+	padding: clamp(1rem, 4vw, 1.5rem);
+	box-shadow: 0 24px 48px -12px #0b1e1666;
 }
 
-.hf-day-figure {
+.hf-protein-figure {
 	color: #e1fb94;
-	font-size: clamp(2.5rem, 5vw, 4.5rem);
+	font-size: clamp(3.5rem, 7vw, 5rem);
+	font-weight: 800;
 	line-height: 1;
-	letter-spacing: -0.02em;
+	letter-spacing: -0.04em;
+	font-variant-numeric: tabular-nums;
 }
 
-.hf-day label:hover {
-	color: #e1fb94;
+.hf-protein-figure small {
+	font-size: 0.4em;
+	letter-spacing: 0;
 }
 
-.hf-day input[type="checkbox"] {
-	accent-color: #e1fb94;
+.hf-protein-bar {
+	display: flex;
+	gap: 2px;
+	height: 0.75rem;
+	margin-top: 1rem;
+	overflow: hidden;
+	border-radius: 9999px;
+	background: #ffffff1f;
+}
+
+.hf-protein-bar span {
+	background: #e1fb94;
+	transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hf-protein-bar span:nth-child(even) {
+	background: #4fd1a8;
+}
+
+.hf-food {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	gap: 0 0.5rem;
+	min-height: 3.25rem;
+	border: 1px solid #ffffff33;
+	border-radius: 0.75rem;
+	padding: 0.5rem 0.75rem;
+	text-align: left;
+	font-size: 0.875rem;
+	font-weight: 600;
+	transition:
+		background-color 0.15s,
+		color 0.15s;
+}
+
+.hf-food:hover {
+	border-color: #e1fb94;
+}
+
+.hf-food[aria-pressed="true"] {
+	border-color: transparent;
+	background: #e1fb94;
+	color: #003f30;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.hf-protein-bar span,
+	.hf-food {
+		transition: none;
+	}
 }
 
 .hf-walk button[aria-pressed="true"] {

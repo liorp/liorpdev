@@ -107,10 +107,37 @@
 	max-width: 28rem;
 	font-size: 1.125rem;
 }
-.dw-tag-hero .dw-night {
-	height: 3.75rem;
+.dw-age-card {
+	border: 1px solid var(--app-line);
+	border-radius: 1.5rem;
+	background: #0e1526cc;
+	padding: clamp(1.25rem, 3vw, 2rem);
+	box-shadow: 0 30px 80px -30px #7f9bff40;
 }
-.dw-tag-hero + .dw-night-hero {
+.dw-age-figure {
+	font-family: var(--app-font-display);
+	font-size: clamp(4.5rem, 9vw, 7rem);
+	font-weight: 500;
+	line-height: 0.95;
+	letter-spacing: -0.04em;
+	color: #9cb5ff;
+	font-variant-numeric: tabular-nums;
+}
+.dw-slider label {
+	color: var(--app-muted);
+	font-size: 0.95rem;
+}
+.dw-slider output {
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+}
+.dw-slider input {
+	width: 100%;
+	height: 2rem;
+	accent-color: #9cb5ff;
+	cursor: pointer;
+}
+.dw-age-hero + .dw-night-hero {
 	background: linear-gradient(#0b1018, #141e39 60%, #0b1018);
 	border-top: 1px solid var(--app-line);
 }
@@ -279,4 +306,11 @@
 	.dw-message-wave-caption > span:nth-child(2) {
 		display: none;
 	}
+}
+
+/* Store captures are cropped above the floating buttons and tab bar, and fade into the app's own background. */
+.dw-shot {
+	border: 1px solid var(--app-line);
+	border-radius: 12% / 7%;
+	box-shadow: 0 20px 40px -16px #0b101866;
 }

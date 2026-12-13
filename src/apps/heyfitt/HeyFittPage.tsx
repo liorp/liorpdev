@@ -2,7 +2,6 @@ import {
 	AppBar,
 	Footer,
 	Page,
-	PhoneFrame,
 	PlanComparison,
 	PriceTable,
 	Section,
@@ -10,7 +9,7 @@ import {
 	Support,
 	TopBar,
 } from "../shared";
-import { DayLog } from "./DayLog";
+import { ProteinDay } from "./ProteinDay";
 import { app, theme } from "./theme";
 import { Walkthrough } from "./Walkthrough";
 
@@ -43,22 +42,20 @@ export function HeyFittPage() {
 					<div>
 						<AppBar app={app} />
 						<h1 className="hf-hero-h1 mt-3 sm:mt-6">
-							Log lunch
+							Know your protein
 							<br />
-							<em>with no signal</em>
+							<em>before dinner</em>
 						</h1>
-						<p className="mt-5 max-w-sm text-lg leading-snug text-app-muted md:text-xl">
-							Search 326,000 foods offline by name, brand or barcode. Your
-							protein and workout minutes add up in one daily log, no account.
+						<p className="mt-5 max-w-md text-lg leading-snug text-app-muted md:text-xl">
+							Search 326,000 foods or scan a barcode, enter the grams, and
+							HeyFitt adds up today's protein and calories. Your workouts go in
+							the same log.
 						</p>
-						<div className="mt-6 flex flex-wrap items-center gap-5">
-							<a href="#demo" className="hf-demo-cta">
-								Try a sample day <span aria-hidden="true">↓</span>
-							</a>
-							{app.storeUrl && <StoreButton app={app} theme={theme} />}
+						<div className="mt-6">
+							<StoreButton app={app} theme={theme} />
 						</div>
 					</div>
-					<div className="relative grid aspect-square place-items-center overflow-hidden rounded-[1.6rem]">
+					<div className="hf-hero-stage">
 						<img
 							className="absolute inset-0 h-full w-full object-cover"
 							src="/heyfitt/morning.webp"
@@ -68,18 +65,9 @@ export function HeyFittPage() {
 							fetchPriority="high"
 							decoding="async"
 						/>
-						<div className="relative w-[39%] -rotate-6">
-							<PhoneFrame
-								priority
-								theme={theme}
-								shot={app.screenshots[0]}
-								alt="HeyFitt showing workout minutes, calories and protein for today"
-								className="border-black shadow-[8px_16px_24px_#181e0a66]"
-							/>
-						</div>
+						<ProteinDay />
 					</div>
 				</Section>
-				<DayLog />
 				<Walkthrough />
 				<Section theme={theme} title="Free and Pro" id="features">
 					<PlanComparison theme={theme} rows={features} />
