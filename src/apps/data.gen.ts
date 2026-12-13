@@ -3673,9 +3673,9 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"deepwave": {
-		"intent": "See all nights for free",
-		"title": "DeepWave Sleep Tracker | See All Nights for Free",
-		"metaDescription": "See every night from your Apple Watch for free. Compare deep sleep minutes on nights with and without late dinners using your own sleep history.",
+		"intent": "How old is your sleep?",
+		"title": "DeepWave Sleep Tracker | How Old Is Your Sleep?",
+		"metaDescription": "Find your sleep age from the Apple Watch you already wear. See your deep sleep every night, a sleep score, and what late coffee does to it.",
 		"answer": "DeepWave reads sleep stages from Apple Health or Health Connect for people who want to know what moves their deep sleep.",
 		"questions": [
 			{
@@ -4310,9 +4310,9 @@ export const apps: Record<Slug, AppData> = {
 		]
 	},
 	"heyfitt": {
-		"intent": "326K foods at zero bars",
-		"title": "HeyFitt Offline Protein Tracker | 326K Foods at Zero Bars",
-		"metaDescription": "Search over 326,000 foods offline. Track your protein and workout minutes in one daily log without an account. Try a sample day.",
+		"intent": "Your personal trainer, always online",
+		"title": "HeyFitt Workout and Protein Log | Your Personal Trainer, Always Online",
+		"metaDescription": "Your personal trainer, always online. Get workout and meal ideas for your goal, log food from 326,000 items and watch your protein add up.",
 		"answer": "HeyFitt is an offline workout and meal log for people who want food and sessions on the same day.",
 		"questions": [
 			{

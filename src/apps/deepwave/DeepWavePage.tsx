@@ -8,9 +8,10 @@ import {
 	TopBar,
 } from "../shared";
 import { reveal } from "../shared/motion";
-import { Hero } from "./Hero";
+import { Hero, SleepAge } from "./Hero";
 import { Night } from "./Night";
 import { NightMessages } from "./NightMessages";
+import { TagDemo } from "./TagDemo";
 import { app, theme } from "./theme";
 
 const features = [
@@ -45,7 +46,7 @@ const gallery = [
 		],
 	},
 	{
-		title: "Late coffee versus the rest",
+		title: "See what late coffee costs you",
 		body: "Follow your deep sleep over 14, 30 or 90 nights. Tag evenings when you had caffeine late. Compare those nights with the rest.",
 		shots: [
 			["02-trends", "Deep sleep over 14 nights"],
@@ -59,6 +60,8 @@ export function DeepWavePage() {
 		<Page theme={theme}>
 			<TopBar app={app} theme={theme} />
 			<main id="main">
+				<Hero />
+				<SleepAge />
 				<Night />
 				<NightMessages />
 				<ol className="mx-auto max-w-app px-app-gutter">
@@ -87,15 +90,15 @@ export function DeepWavePage() {
 									<a
 										key={file}
 										href={`/deepwave/${file}.webp`}
-										className="rounded-[12%/5.5%] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-app-accent even:mt-8"
+										className="rounded-[12%/7%] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-app-accent even:mt-8"
 									>
 										<img
 											src={`/deepwave/${file}.webp`}
 											width={552}
-											height={1200}
+											height={962}
 											alt={alt}
 											loading="lazy"
-											className="w-full rounded-[12%/5.5%] border border-app-line shadow-xl"
+											className="dw-shot w-full"
 										/>
 									</a>
 								))}
@@ -103,7 +106,7 @@ export function DeepWavePage() {
 						</li>
 					))}
 				</ol>
-				<Hero />
+				<TagDemo />
 				<Section
 					id="features"
 					theme={theme}
