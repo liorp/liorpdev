@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from "react";
-import { AppBar, StoreButton } from "../shared";
 import { paintNight } from "./drawNight";
 import {
 	age,
@@ -9,7 +8,6 @@ import {
 	stageMinutes,
 	totalMinutes,
 } from "./nightData";
-import { app, theme } from "./theme";
 
 const ageNumber = age.ready ? Number(age.label) : Number.NaN;
 const ageText = (fill: number) =>
@@ -144,18 +142,16 @@ export function Night() {
 	return (
 		<section className="dw-night-hero">
 			<div className="dw-head mx-auto max-w-app px-app-gutter">
-				<div className="app-hero-enter dw-headline min-w-0">
-					<AppBar app={app} className="mb-3 text-[#E3E9FF] sm:mb-5" />
-					<h1>
-						See all nights for&nbsp;<span>free</span>
-					</h1>
+				<div className="dw-headline min-w-0">
+					<h2>
+						Every night is <span>free</span> to see
+					</h2>
 				</div>
-				<div className="app-hero-enter app-hero-lead dw-lead">
+				<div className="dw-lead">
 					<p>
-						Compare deep sleep minutes on nights with and without late dinners
-						using your Apple Watch data.
+						Deep, core and REM minutes, a sleep score and a sleep age, from the
+						watch you already wear.
 					</p>
-					<StoreButton app={app} theme={theme} />
 				</div>
 			</div>
 			<div

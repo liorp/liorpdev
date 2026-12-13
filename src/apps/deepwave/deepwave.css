@@ -85,15 +85,34 @@
 	justify-content: space-between;
 	gap: clamp(1.5rem, 4vw, 3rem);
 }
-.dw-head h1 {
+.dw-hero-copy h1,
+.dw-head h2 {
 	font-family: var(--app-font-display);
-	font-size: clamp(2.8rem, 7vw, 6rem);
+	font-size: clamp(2.8rem, 5vw, 4.5rem);
 	font-weight: 500;
 	line-height: 0.98;
 	letter-spacing: -0.035em;
+	text-wrap: balance;
 }
-.dw-head h1 span {
+.dw-head h2 {
+	font-size: clamp(2.4rem, 5vw, 4.25rem);
+}
+.dw-hero-copy h1 span,
+.dw-head h2 span {
 	color: #9cb5ff;
+}
+.dw-hero-copy p {
+	color: var(--app-muted);
+	margin: 1.25rem 0 1.75rem;
+	max-width: 28rem;
+	font-size: 1.125rem;
+}
+.dw-tag-hero .dw-night {
+	height: 3.75rem;
+}
+.dw-tag-hero + .dw-night-hero {
+	background: linear-gradient(#0b1018, #141e39 60%, #0b1018);
+	border-top: 1px solid var(--app-line);
 }
 .dw-head > .dw-lead {
 	max-width: min(23rem, 48%);
@@ -165,8 +184,11 @@
 	color: #f2f5f9;
 }
 @media (max-width: 639px) {
-	.dw-head h1 {
-		font-size: min(15vw, 4.5rem);
+	.dw-hero-copy h1 {
+		font-size: min(13vw, 4rem);
+	}
+	.dw-head h2 {
+		font-size: min(11vw, 3rem);
 	}
 	.dw-head {
 		display: block;

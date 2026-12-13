@@ -59,6 +59,7 @@ export function DeepWavePage() {
 		<Page theme={theme}>
 			<TopBar app={app} theme={theme} />
 			<main id="main">
+				<Hero />
 				<Night />
 				<NightMessages />
 				<ol className="mx-auto max-w-app px-app-gutter">
@@ -103,7 +104,6 @@ export function DeepWavePage() {
 						</li>
 					))}
 				</ol>
-				<Hero />
 				<Section
 					id="features"
 					theme={theme}
