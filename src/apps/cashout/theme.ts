@@ -1,4 +1,4 @@
-import { apps, pairings, type Theme } from "../shared";
+import { apps, designFonts, pairings, type Theme } from "../shared";
 
 export const app = apps.cashout;
 
@@ -9,11 +9,7 @@ export const app = apps.cashout;
  * Besley is a Clarendon, the face of printed checks and ledgers. It is not one of the shared
  * pairings, so its file is self-hosted in ./fonts and declared in cashout.css.
  */
-const fonts = {
-	display: '"Besley Variable", ui-serif, Georgia, "Times New Roman", serif',
-	body: pairings.archivo.body,
-	mono: pairings.schibstedMartian.mono,
-};
+const fonts = designFonts(app, pairings.schibstedMartian.mono);
 
 /** The check: cream paper, green ink. */
 export const paper: Theme = {
