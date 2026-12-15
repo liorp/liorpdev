@@ -114,13 +114,13 @@ applySiteTheme(readSiteTheme());
 <h2 id="taleme">TaleMe: Pass the Word</h2>
 <ul>
 <li>Pass-and-play stories stay only on your device.</li>
-<li>Online play uses an anonymous guest account (random user ID and a token on your device; no email, phone or name). Sessions expire after 90 days without play.</li>
-<li>Nicknames and sentences for online rooms are stored on our server (Cloudflare D1). Sentences aren't sent to other players until they're revealed. Closing a room erases its story.</li>
+<li>Online play uses Firebase Authentication. You can play as a guest with a random identifier or use Apple or Google to recover rooms across devices. When you sign in, Firebase receives your provider identifier and any name or email you share.</li>
+<li>Cloudflare Pages processes game requests. Firestore stores nicknames and sentences. The next writer sees only the last word until the story is complete. Closing a room erases its story.</li>
 <li>Report and block are available. Reports are kept privately for moderation. Blocking someone erases the rooms you shared with them.</li>
-<li>Delete your account any time from Account → Delete account. This erases every room you joined and signs you out.</li>
+<li>Delete your account any time from Account → Delete account. This erases every room you joined, removes your TaleMe device tokens and blocks, and signs you out. Your sign-in for other apps stays available.</li>
 <li>Remove Ads purchases and restores are handled by RevenueCat with an anonymous app user ID and your Apple/Google purchase history.</li>
 <li>Shows AdMob banner ads with Google's consent form. It may ask for tracking permission on iOS, and you can decline.</li>
-<li>No analytics SDK, no crash reporting, and no location, camera, microphone or contacts access.</li>
+<li>Firebase Analytics collects usage events. Remote Config controls app features. We do not send story text to analytics.</li>
 </ul>
 
 <h2 id="offcut">Offcut: Feet Inch Calculator</h2>
