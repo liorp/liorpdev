@@ -1,6 +1,6 @@
-# Lior Polak apps
+# Lior Pollak apps
 
-Mobile apps and free web tools. Developer: Lior Polak.
+Mobile apps and free web tools. Developer: Lior Pollak (seller name Lior Polak).
 
 ## Evade: Dodge the Shapes
 
