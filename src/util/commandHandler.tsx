@@ -159,7 +159,7 @@ export const getCommandOutput = (
 		case "cat resume.txt":
 			return (
 				<div className="text-(--term-muted)">
-					Lior Pollak — Cofounder &amp; CTO building AI-native products, teams,
+					Lior Polak — Cofounder &amp; CTO building AI-native products, teams,
 					and platforms. <a href={resumeUrl}>resume -&gt;</a>
 				</div>
 			);
