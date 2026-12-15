@@ -294,11 +294,11 @@ const App = () => {
 				Skip to content
 			</a>
 			<div className="profile-behind">
-				<img src="/profile-photo.webp" alt="Lior Pollak" />
+				<img src="/profile-photo.webp" alt="Lior Polak" />
 			</div>
 
 			<main id="main" className="terminal-container crt-flicker">
-				<h1 className="sr-only">Lior Pollak — Cofounder &amp; CTO</h1>
+				<h1 className="sr-only">Lior Polak — Cofounder &amp; CTO</h1>
 				<MatrixRain />
 
 				<div className="h-full w-full flex flex-col items-center justify-center relative z-10">
