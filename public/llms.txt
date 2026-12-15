@@ -1,8 +1,8 @@
-# Lior Pollak
+# Lior Polak
 
-> Mobile apps and free web tools by Lior Pollak (also spelled Lior Polak, the seller name on the App Store and Google Play).
+> Mobile apps and free web tools by Lior Polak.
 
-Lior Pollak is a cofounder and CTO who builds AI-native products. Lior makes small iPhone and Android apps under that name.
+Lior Polak is a cofounder and CTO who builds AI-native products. Lior makes small iPhone and Android apps under that name.
 Home: https://www.liorp.dev/ · GitHub: https://github.com/liorp · LinkedIn: https://www.linkedin.com/in/lior-pollak/ · App Store developer page: https://apps.apple.com/us/developer/lior-pollak/id6846003346
 
 ## Apps
