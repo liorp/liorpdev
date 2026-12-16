@@ -1,30 +1,140 @@
 @reference "../shared/app.css";
 
+/* Archivo at full width for display type: the app's own face, set like aviation signage. */
+.lw-page h1,
+.lw-page h2,
+.lw-page h3 {
+	font-variation-settings: "wdth" 125;
+}
+
+.lw-page h2 {
+	font-weight: 800;
+	letter-spacing: -0.035em;
+}
+
 .lw-page .lw-hero-h1 {
-	font-size: clamp(2.4rem, 1.4rem + 3.4vw, 4.1rem);
-	letter-spacing: -0.03em;
-	line-height: 1.02;
+	font-size: clamp(2.6rem, 1.3rem + 4.6vw, 5.2rem);
+	font-weight: 900;
+	letter-spacing: -0.045em;
+	line-height: 0.95;
 }
 
-.lw-sky {
-	background:
-		radial-gradient(circle at 70% 42%, #f6c453 0 18%, transparent 19%),
-		linear-gradient(#8fd0ea, #d7efc4 70%, #2f6d62);
+/* Hills fade into the page below the hero. */
+.lw-hero::after {
+	content: "";
+	position: absolute;
+	inset: auto 0 0;
+	z-index: -1;
+	height: 5rem;
+	background: linear-gradient(transparent, rgb(8 36 59 / 0.35));
 }
 
-.lw-fly {
-	box-shadow: inset 4px 0 0 #1f7a4a;
+.lw-hero-phone {
+	box-shadow: 0 30px 60px -20px rgb(8 36 59 / 0.55);
+	transform: translateY(1.5rem) rotate(-4deg);
 }
 
-.lw-caution {
-	box-shadow: inset 4px 0 0 #b86a12;
+/* Instrument readout: the checks as mono tags. */
+.lw-readout li {
+	border: 1px solid rgb(20 36 44 / 0.25);
+	border-radius: 0.35rem;
+	background: rgb(255 250 243 / 0.6);
+	padding: 0.3rem 0.6rem;
+	font-family: "Martian Mono Variable", ui-monospace, monospace;
+	font-size: 0.72rem;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	backdrop-filter: blur(6px);
 }
 
-.lw-nofly {
-	box-shadow: inset 4px 0 0 #a33b32;
+/* How it works: waypoints on a dashed flight path. */
+.lw-path {
+	position: relative;
+}
+
+@media (min-width: 48rem) {
+	.lw-path::before {
+		content: "";
+		position: absolute;
+		top: 1.4rem;
+		left: 1.4rem;
+		right: 0;
+		border-top: 2px dashed var(--app-line);
+	}
+}
+
+.lw-waypoint {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+}
+
+.lw-waypoint span {
+	display: grid;
+	place-items: center;
+	width: 2.8rem;
+	height: 2.8rem;
+	border-radius: 999px;
+	background: var(--app-accent);
+	color: var(--app-on-accent);
+	font-family: "Martian Mono Variable", ui-monospace, monospace;
+	font-size: 0.85rem;
+	font-weight: 600;
+	box-shadow: 0 0 0 6px var(--app-bg);
+}
+
+.lw-shot {
+	background: #d3e8ec;
+}
+
+:root[data-theme="dark"] .lw-shot {
+	background: #12354b;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme="light"]) .lw-shot {
+		background: #12354b;
+	}
+}
+
+/* Verdict cards take the verdict's colour, like the hour cells in the app. */
+.lw-page li.lw-fly {
+	border-color: rgb(52 168 104 / 0.7);
+	background: rgb(52 168 104 / 0.2);
+}
+
+.lw-page li.lw-caution {
+	border-color: rgb(230 150 50 / 0.75);
+	background: rgb(230 150 50 / 0.2);
+}
+
+.lw-page li.lw-nofly {
+	border-color: rgb(226 96 84 / 0.75);
+	background: rgb(226 96 84 / 0.2);
 }
 
 .lw-page :focus-visible {
 	outline: 3px solid var(--app-text);
 	outline-offset: 3px;
+}
+
+/* Wide screens: push the art right so the drone flies clear of the phone. */
+@media (min-width: 64rem) {
+	.lw-sky {
+		transform: scale(1.15);
+		transform-origin: 100% 100%;
+	}
+}
+
+.lw-page :is(h2, h3) {
+	text-wrap: balance;
+}
+
+.lw-page p {
+	text-wrap: pretty;
+}
+
+.lw-page figcaption {
+	text-wrap: balance;
 }

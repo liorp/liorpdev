@@ -10,9 +10,10 @@ import {
 	StoreButton,
 	Support,
 	TopBar,
+	themed,
 } from "../shared";
 import { reveal } from "../shared/motion";
-import { app, theme } from "./theme";
+import { app, dusk, theme } from "./theme";
 import { WindDial } from "./WindDial";
 
 const [mapShot, standShot, bestShot] = app.screenshots;
@@ -58,29 +59,47 @@ export function WindholdPage() {
 		<Page theme={theme} className="wh-page">
 			<TopBar app={app} theme={theme} />
 			<main id="main">
-				<section className="overflow-x-clip">
-					<div className="mx-auto grid max-w-app items-center gap-x-app-gap gap-y-10 px-app-gutter pt-[clamp(2rem,1rem+3vw,3.5rem)] pb-[clamp(3rem,1.5rem+4vw,4.5rem)] lg:grid-cols-2">
-						<div>
+				{/* Dark in both modes: the photo is first light, before the sit. */}
+				<section
+					{...themed(
+						dusk,
+						"wh-hero relative isolate overflow-hidden bg-app-bg text-app-text",
+					)}
+				>
+					{/* dawn.webp: made with Gemini image generation through AGY on 2026-12-16 from a
+					    written prompt (foggy field, an empty ladder stand; no people, no animals, no text). */}
+					<img
+						src="/windhold/dawn.webp"
+						srcSet="/windhold/dawn-760.webp 760w, /windhold/dawn.webp 1344w"
+						sizes="100vw"
+						width={1344}
+						height={756}
+						alt=""
+						fetchPriority="high"
+						decoding="async"
+						className="wh-photo absolute inset-0 -z-20 size-full object-cover object-[40%_50%] lg:object-[70%_50%]"
+					/>
+					<div className="mx-auto grid max-w-app gap-y-12 px-app-gutter pt-[clamp(3rem,1rem+6vw,7rem)] lg:min-h-[min(88svh,56rem)] lg:grid-cols-[minmax(0,1fr)_16rem] lg:gap-x-[clamp(4rem,16vw,18rem)]">
+						<div className="self-end lg:pb-28">
 							<AppBar app={app} />
-							<h1 className="wh-hero-h1 mt-3 max-w-[18ch] text-balance font-app-display font-extrabold sm:mt-6">
+							<h1 className="wh-hero-h1 mt-5 max-w-[14ch] text-balance font-app-display sm:mt-7">
 								{app.intent}
 							</h1>
-							<p className="mt-5 max-w-[34rem] text-pretty text-app-lead text-app-muted">
+							<p className="mt-6 max-w-[31rem] text-pretty text-app-lead">
 								Windhold draws the scent cone for every stand you pin and reads
 								the wind for your next morning or evening sit.
 							</p>
-							<StoreButton app={app} theme={theme} className="mt-7" />
+							<StoreButton app={app} theme={dusk} className="mt-8" />
 						</div>
-						<div className="wh-field relative mx-auto grid aspect-square w-full max-w-xl place-items-center overflow-hidden rounded-[1.6rem]">
-							<div className="relative w-[42%] -rotate-3">
-								<PhoneFrame
-									shot={heroShot(app)}
-									alt="Windhold morning sit: Cedar ridge Good and Creek bend Bad, with scent cones on the map"
-									theme={theme}
-									priority
-									island
-								/>
-							</div>
+						<div className="mx-auto w-[min(64vw,16rem)] self-end lg:mx-0">
+							<PhoneFrame
+								shot={heroShot(app)}
+								alt="Windhold morning sit: Cedar ridge Good and Creek bend Bad, with scent cones on the map"
+								theme={dusk}
+								priority
+								island
+								className="wh-hero-phone"
+							/>
 						</div>
 					</div>
 				</section>
@@ -89,36 +108,40 @@ export function WindholdPage() {
 					theme={theme}
 					title="Turn the wind, watch the verdict flip"
 					intro="The deer side is north and the walk-in is south. Drag the handle where you want the scent to go, or move the sliders. This sample uses the same cone rules as the app. It is not today's forecast."
-					className="bg-app-surface"
+					className="wh-topo"
 				>
 					<WindDial />
 				</Section>
 
-				<Section theme={theme} title="How it works" className="pb-0">
-					<ol className="grid gap-x-app-gap gap-y-app-stack md:grid-cols-3">
+				<Section theme={theme} title="How it works">
+					<ol className="grid gap-y-[clamp(3rem,2rem+4vw,6rem)]">
 						{steps.map((step, i) => (
-							<li ref={reveal} key={step.title} className="flex flex-col">
-								<div className="flex-1 pb-8">
+							<li
+								ref={reveal}
+								key={step.title}
+								className="wh-step grid items-center gap-x-app-gap gap-y-8 md:grid-cols-2"
+							>
+								<div className="md:px-[8%]">
 									<p
 										aria-hidden="true"
-										className="grid size-10 place-items-center rounded-full bg-app-accent font-app-display text-app-body font-bold text-app-on-accent"
+										className="wh-num font-app-display leading-none"
 									>
-										{i + 1}
+										{String(i + 1).padStart(2, "0")}
 									</p>
-									<h3 className="mt-5 font-app-display text-app-heading font-bold">
+									<h3 className="mt-4 font-app-display text-app-title">
 										<span className="sr-only">Step {i + 1}: </span>
 										{step.title}
 									</h3>
-									<p className="mt-2 max-w-[26rem] text-app-body text-app-muted">
+									<p className="mt-4 max-w-[28rem] text-app-lead text-app-muted">
 										{step.body}
 									</p>
 								</div>
-								<div className="max-h-[24rem] overflow-hidden rounded-t-app-lg bg-app-surface px-6 pt-8 md:max-h-[27rem] lg:px-8 lg:pt-10">
+								<div className="wh-shot max-h-[30rem] overflow-hidden rounded-t-app-lg px-8 pt-10">
 									<PhoneFrame
 										shot={step.shot}
 										alt={step.alt}
 										theme={theme}
-										className="mx-auto max-w-[16.5rem] lg:max-w-[18rem]"
+										className="mx-auto max-w-[17rem]"
 									/>
 								</div>
 							</li>

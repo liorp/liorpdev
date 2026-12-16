@@ -1,8 +1,6 @@
-import { apps, designFonts, type Theme } from "../shared";
+import { apps, type Theme } from "../shared";
 
 export const app = apps.windhold;
-
-const fonts = designFonts(app);
 
 /** Field paper from the map screen. Night uses the store-art pine. */
 export const theme: Theme = {
@@ -28,7 +26,19 @@ export const theme: Theme = {
 			onAccent: "#04241c",
 		},
 	},
-	fonts,
-	radius: "0.9rem",
+	// Bitter (OFL), a sturdy slab like a field guide, for display. Public Sans (OFL) for text.
+	fonts: {
+		display: '"Bitter Variable", ui-serif, Georgia, serif',
+		body: '"Public Sans Variable", system-ui, -apple-system, sans-serif',
+	},
+	radius: "0.5rem",
 	buttonRadius: "999px",
+};
+
+/** The hero keeps the pine palette in light mode too: the photo is first light. */
+export const dusk: Theme = {
+	...theme,
+	scheme: "dark",
+	palette: { ...theme.palette, ...theme.dark?.palette },
+	dark: undefined,
 };
