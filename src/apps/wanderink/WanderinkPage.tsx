@@ -10,12 +10,26 @@ import {
 	StoreButton,
 	Support,
 	TopBar,
+	themed,
 } from "../shared";
 import { reveal } from "../shared/motion";
 import { InkMap } from "./InkMap";
-import { app, theme } from "./theme";
+import { app, paper, theme } from "./theme";
 
 const [mapShot, listShot, statsShot] = app.screenshots;
+
+// The headline is the listing's intent; the word "inked" gets the ink.
+const [beforeInk, afterInk] = app.intent.split("inked");
+const headline =
+	afterInk === undefined ? (
+		app.intent
+	) : (
+		<>
+			{beforeInk}
+			<span className="wi-ink">inked</span>
+			{afterInk}
+		</>
+	);
 
 const steps = [
 	{
@@ -64,29 +78,47 @@ export function WanderinkPage() {
 		<Page theme={theme} className="wi-page">
 			<TopBar app={app} theme={theme} />
 			<main id="main">
-				<section className="overflow-x-clip">
-					<div className="mx-auto grid max-w-app items-center gap-x-app-gap gap-y-10 px-app-gutter pt-[clamp(2rem,1rem+3vw,3.5rem)] pb-[clamp(3rem,1.5rem+4vw,4.5rem)] lg:grid-cols-2">
-						<div>
-							<AppBar app={app} />
-							<h1 className="wi-hero-h1 mt-3 max-w-[16ch] text-balance font-app-display font-extrabold sm:mt-6">
-								{app.intent}
-							</h1>
-							<p className="mt-5 max-w-[34rem] text-pretty text-app-lead text-app-muted">
-								Tap a country to mark it visited, lived or want. Counts, iCloud
-								sync and export are free.
-							</p>
-							<StoreButton app={app} theme={theme} className="mt-7" />
-						</div>
-						<div className="wi-paper relative mx-auto grid aspect-square w-full max-w-xl place-items-center overflow-hidden rounded-[1.6rem]">
-							<div className="relative w-[42%] rotate-3">
-								<PhoneFrame
-									shot={heroShot(app)}
-									alt="Wanderink map with 9 of 242 countries and 1 of 50 US states marked"
-									theme={theme}
-									priority
-									island
-								/>
-							</div>
+				{/* Paper in both modes: the map art is a sheet on a desk. */}
+				<section
+					{...themed(
+						paper,
+						"wi-hero relative overflow-x-clip bg-app-bg text-app-text",
+					)}
+				>
+					<div className="mx-auto flex max-w-app flex-col items-center px-app-gutter pt-[clamp(2.5rem,1rem+5vw,5.5rem)] text-center">
+						<AppBar app={app} />
+						<h1 className="wi-hero-h1 mt-6 max-w-[15ch] text-balance font-app-display sm:mt-8">
+							{headline}
+						</h1>
+						<p className="mt-6 max-w-[32rem] text-pretty text-app-lead text-app-muted">
+							Tap a country to mark it visited, lived or want. Counts, iCloud
+							sync and export are free.
+						</p>
+						<StoreButton app={app} theme={paper} className="mt-8" />
+					</div>
+					<div className="relative mx-auto mt-[clamp(2.5rem,1rem+4vw,4.5rem)] max-w-[80rem] px-app-gutter pb-[clamp(3rem,1rem+6vw,7rem)]">
+						{/* map.webp: made with Gemini image generation through AGY on 2026-12-16 from a
+						    written prompt (inked world map on paper, a pen; no people, no lettering). */}
+						<img
+							src="/wanderink/map.webp"
+							srcSet="/wanderink/map-760.webp 760w, /wanderink/map.webp 1344w"
+							sizes="(min-width: 80rem) 76rem, 100vw"
+							width={1344}
+							height={756}
+							alt=""
+							fetchPriority="high"
+							decoding="async"
+							className="wi-sheet block h-auto w-full"
+						/>
+						<div className="relative mx-auto -mt-[18%] w-[min(62vw,17rem)] lg:absolute lg:right-[7%] lg:bottom-[clamp(1rem,4vw,4rem)] lg:mt-0 lg:w-[clamp(13rem,19vw,17rem)]">
+							<PhoneFrame
+								shot={heroShot(app)}
+								alt="Wanderink map with 9 of 242 countries and 1 of 50 US states marked"
+								theme={paper}
+								priority
+								island
+								className="wi-hero-phone"
+							/>
 						</div>
 					</div>
 				</section>
@@ -100,32 +132,29 @@ export function WanderinkPage() {
 					<InkMap />
 				</Section>
 
-				<Section theme={theme} title="How it works" className="pb-0">
-					<ol className="grid gap-x-app-gap gap-y-app-stack md:grid-cols-3">
+				<Section theme={theme} title="How it works">
+					<ol className="grid gap-x-app-gap gap-y-[clamp(3.5rem,2rem+5vw,5rem)] md:grid-cols-3">
 						{steps.map((step, i) => (
 							<li ref={reveal} key={step.title} className="flex flex-col">
-								<div className="flex-1 pb-8">
+								<div className="wi-taped mx-auto w-[min(70vw,15.5rem)]">
+									<PhoneFrame shot={step.shot} alt={step.alt} theme={theme} />
+								</div>
+								<div className="mt-10 flex gap-4">
 									<p
 										aria-hidden="true"
-										className="grid size-10 place-items-center rounded-full bg-app-accent font-app-display text-app-body font-bold text-app-on-accent"
+										className="font-app-display text-[2.75rem] leading-none text-app-accent"
 									>
 										{i + 1}
 									</p>
-									<h3 className="mt-5 font-app-display text-app-heading font-bold">
-										<span className="sr-only">Step {i + 1}: </span>
-										{step.title}
-									</h3>
-									<p className="mt-2 max-w-[26rem] text-app-body text-app-muted">
-										{step.body}
-									</p>
-								</div>
-								<div className="max-h-[24rem] overflow-hidden rounded-t-app-lg bg-app-surface px-6 pt-8 md:max-h-[27rem] lg:px-8 lg:pt-10">
-									<PhoneFrame
-										shot={step.shot}
-										alt={step.alt}
-										theme={theme}
-										className="mx-auto max-w-[16.5rem] lg:max-w-[18rem]"
-									/>
+									<div>
+										<h3 className="font-app-display text-app-heading">
+											<span className="sr-only">Step {i + 1}: </span>
+											{step.title}
+										</h3>
+										<p className="mt-2 max-w-[26rem] text-app-body text-app-muted">
+											{step.body}
+										</p>
+									</div>
 								</div>
 							</li>
 						))}

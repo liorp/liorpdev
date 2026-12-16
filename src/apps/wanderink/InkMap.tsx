@@ -63,7 +63,7 @@ export function InkMap() {
 				<label className="min-w-[16rem] flex-1">
 					<span className="sr-only">Search countries</span>
 					<input
-						className="h-11 w-full rounded-app border border-app-line bg-app-surface px-3 text-app-body"
+						className="h-11 w-full rounded-app border border-app-line bg-app-surface px-3 placeholder:text-app-muted text-app-body"
 						value={query}
 						placeholder="Search a country"
 						onChange={(event) => setQuery(event.target.value)}
