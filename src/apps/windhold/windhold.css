@@ -1,0 +1,97 @@
+@reference "../shared/app.css";
+
+.wh-page .wh-hero-h1 {
+	font-size: clamp(2.2rem, 1.15rem + 3vw, 3.7rem);
+	letter-spacing: -0.03em;
+	line-height: 1.05;
+}
+
+.wh-field {
+	background: linear-gradient(#6e8f55, #c4b48a 55%, #efe6d4);
+}
+
+.wh-good {
+	background: #e5f4ea;
+	color: #145c32;
+}
+
+.wh-bad {
+	background: #f8e4e1;
+	color: #8d2b24;
+}
+
+.wh-ground {
+	fill: #d7e2c8;
+}
+
+.wh-deer {
+	fill: #c47a2c;
+	opacity: 0.55;
+}
+
+.wh-cone-good {
+	fill: #1d7a45;
+	opacity: 0.45;
+}
+
+.wh-cone-bad {
+	fill: #a33b32;
+	opacity: 0.5;
+}
+
+.wh-walk {
+	stroke: #1c2418;
+	stroke-width: 2;
+	stroke-dasharray: 4 4;
+}
+
+.wh-stand {
+	fill: #1c2418;
+}
+
+.wh-handle {
+	fill: #fffaf3;
+	stroke: #1c2418;
+	stroke-width: 2;
+}
+
+.wh-label {
+	fill: #1c2418;
+	font-size: 13px;
+}
+
+.wh-preset {
+	min-height: 2.75rem;
+	border-radius: var(--app-radius);
+	border: 1px solid var(--app-line);
+	background: var(--app-surface);
+	padding: 0.4rem 0.9rem;
+	text-align: left;
+	font-weight: 600;
+}
+
+.wh-page :focus-visible {
+	outline: 3px solid var(--app-text);
+	outline-offset: 3px;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme="light"]) .wh-good {
+		background: #143528;
+		color: #d7f5e4;
+	}
+	:root:not([data-theme="light"]) .wh-bad {
+		background: #3a1c1a;
+		color: #f6d2ce;
+	}
+}
+
+[data-theme="dark"] .wh-good {
+	background: #143528;
+	color: #d7f5e4;
+}
+
+[data-theme="dark"] .wh-bad {
+	background: #3a1c1a;
+	color: #f6d2ce;
+}

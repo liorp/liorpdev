@@ -1,0 +1,122 @@
+{
+	"app": "acreage",
+	"releases": [
+		{
+			"version": "1.2.1",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 10,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 8,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"The map shows how many more corners you need to measure an area.",
+					"After the first point of a line, the map prompts you to add the next point."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		},
+		{
+			"version": "1.2.0",
+			"date": "2026-12-15",
+			"platforms": {
+				"ios": {
+					"build": 9,
+					"status": "live"
+				},
+				"android": {
+					"versionCode": 7,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					{
+						"text": "Sign in with Apple or Google to sync area and length units across devices.",
+						"platforms": ["ios"]
+					},
+					{
+						"text": "Sign in with Google to sync area and length units across devices.",
+						"platforms": ["android"]
+					},
+					"Delete your account in Settings. Your plots stay on this device."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		},
+		{
+			"version": "1.1.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 8,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 6,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Choose System, Light or Dark in Settings.",
+					"Compare Yearly and Monthly plans on the Pro screen.",
+					"See your first-year price and renewal price together.",
+					"Headings and measurements use a refreshed typeface.",
+					"See which map mode is active.",
+					"Find Restore in the Purchases section of Settings."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					"Perimeter and estimate details have separate controls.",
+					{
+						"text": "Tapping the point count keeps your distance units unchanged.",
+						"platforms": ["ios"]
+					},
+					{
+						"text": "The share format fits on its own line at larger sizes.",
+						"platforms": ["ios"]
+					},
+					{
+						"text": "Search text stays readable at larger sizes.",
+						"platforms": ["ios"]
+					}
+				]
+			}
+		},
+		{
+			"version": "1.0.0",
+			"date": "2026-12-12",
+			"platforms": {
+				"ios": {
+					"build": 6,
+					"status": "live"
+				},
+				"android": {
+					"versionCode": 3,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Tap corners on a satellite map to measure a field.",
+					"Check the perimeter before you order fencing."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		}
+	]
+}
