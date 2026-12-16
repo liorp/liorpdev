@@ -2,6 +2,30 @@
 	"app": "offcut",
 	"releases": [
 		{
+			"version": "1.3.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 12,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 12,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"The redesigned calculator gives long answers more room.",
+					"Review your tape beside the keypad on wider screens.",
+					"Offcut asks before deleting a saved result."
+				]
+			},
+			"fixes": {
+				"en-US": ["Rounded measurements keep their rounding mark in new saves."]
+			}
+		},
+		{
 			"version": "1.2.0",
 			"date": null,
 			"platforms": {
