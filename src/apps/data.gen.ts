@@ -1003,7 +1003,7 @@ export const apps: Record<Slug, AppData> = {
 		"design": {
 			"display": {
 				"family": "Fraunces",
-				"file": "public/fonts/Fraunces.ttf",
+				"file": "web/public/fonts/Fraunces.ttf",
 				"css": "\"Fraunces\", Georgia, \"Times New Roman\", serif",
 				"axes": {
 					"Weight": 800,
@@ -1014,7 +1014,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			"text": {
 				"family": "Nunito Sans",
-				"file": "public/fonts/NunitoSans.ttf",
+				"file": "web/public/fonts/NunitoSans.ttf",
 				"css": "\"Nunito Sans Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
 				"axes": {
 					"Weight": 650
