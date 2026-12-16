@@ -2,6 +2,29 @@
 	"app": "acreage",
 	"releases": [
 		{
+			"version": "1.3.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 11,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 11,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"See area and perimeter together in the new map layout.",
+					"Recognize saved plots by their boundary shapes."
+				]
+			},
+			"fixes": {
+				"en-US": ["Acreage now asks before deleting a saved plot."]
+			}
+		},
+		{
 			"version": "1.2.1",
 			"date": null,
 			"platforms": {
