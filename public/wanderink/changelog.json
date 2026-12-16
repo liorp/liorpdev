@@ -1,0 +1,29 @@
+{
+	"app": "wanderink",
+	"releases": [
+		{
+			"version": "1.0.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 1,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 1,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Tap the map to mark visited, lived and want.",
+					"Counts, iCloud sync, CSV export and CSV import are free.",
+					"Pro adds trip dates, notes, charts, a poster and map color themes."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		}
+	]
+}

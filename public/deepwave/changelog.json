@@ -1,0 +1,156 @@
+{
+	"app": "deepwave",
+	"releases": [
+		{
+			"version": "1.3.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 14,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 14,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Try sample nights and return to your own data from the Sleep tab.",
+					"If you’re 65 or older, you can adjust the duration score from its details."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		},
+		{
+			"version": "1.2.0",
+			"date": "2026-12-15",
+			"platforms": {
+				"ios": {
+					"build": 13,
+					"status": "live"
+				},
+				"android": {
+					"versionCode": 13,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					{
+						"text": "Sign in with Apple or Google to sync sound settings across devices.",
+						"platforms": ["ios"]
+					},
+					{
+						"text": "Sign in with Google to sync sound settings across devices.",
+						"platforms": ["android"]
+					},
+					"Your noise color, volume and timer follow you. Tags, evening logs and messages stay local.",
+					"Choose Delete account in Settings. Your data stays on this device."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					{
+						"text": "Sleep stages are easier to read at larger text sizes.",
+						"platforms": ["ios"]
+					}
+				]
+			}
+		},
+		{
+			"version": "1.1.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 12,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 12,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Compare Yearly and Monthly plans on the purchase screen.",
+					"Updated type and colors across DeepWave.",
+					"Messages has its own tab.",
+					"Choose which message plays tonight.",
+					"Find Trends on the Sleep screen.",
+					{
+						"text": "Ask Siri how you slept last night.",
+						"platforms": ["ios"]
+					},
+					"Set a wake alarm from Settings.",
+					{
+						"text": "Erase all app data from Settings.",
+						"platforms": ["ios"]
+					},
+					{
+						"text": "Open the app’s page in iPhone Settings.",
+						"platforms": ["ios"]
+					},
+					"Tap a night on the chart to see your deep sleep.",
+					"Short animations show changes in your sleep summary.",
+					"Find privacy and support options in separate sections of Settings."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					"Settings menus stay clear of the tab bar.",
+					"Trends and Compare text has stronger contrast."
+				]
+			}
+		},
+		{
+			"version": "1.0.1",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 5,
+					"status": "in_review"
+				},
+				"android": {
+					"versionCode": 6,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Choose System, Light or Dark in Settings.",
+					"Find a larger Night messages card in Sleep and Sounds."
+				]
+			},
+			"fixes": {
+				"en-US": ["Buttons have more space above the tab bar."]
+			}
+		},
+		{
+			"version": "1.0.0",
+			"date": "2026-12-12",
+			"platforms": {
+				"ios": {
+					"build": 3,
+					"status": "live"
+				},
+				"android": {
+					"versionCode": 3,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"See how much deep sleep your watch recorded.",
+					"Compare nights with and without late coffee.",
+					"Write or record your own night messages."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		}
+	]
+}

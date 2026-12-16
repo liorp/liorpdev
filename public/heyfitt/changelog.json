@@ -1,0 +1,119 @@
+{
+	"app": "heyfitt",
+	"releases": [
+		{
+			"version": "1.3.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 7,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 5,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Set a workout goal, meal preference and weekly minutes from Today.",
+					"Choose a free starter week or start logging right away."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		},
+		{
+			"version": "1.2.0",
+			"date": "2026-12-15",
+			"platforms": {
+				"ios": {
+					"build": 6,
+					"status": "live"
+				},
+				"android": {
+					"versionCode": 4,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					{
+						"text": "Sign in with Apple or Google.",
+						"platforms": ["ios"]
+					},
+					{
+						"text": "Sign in with Google.",
+						"platforms": ["android"]
+					},
+					"Sync your training plans across devices.",
+					"In Settings, tap Delete account to remove your synced data."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					{
+						"text": "Chart labels in Progress are easier to read.",
+						"platforms": ["ios"]
+					}
+				]
+			}
+		},
+		{
+			"version": "1.1.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 4,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 3,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Compare Yearly and Monthly plans on the purchase screen.",
+					"Updated type and colors across HeyFitt.",
+					"Tap a chart to see a day’s totals.",
+					"Hear chart values with a screen reader.",
+					"See a short animation when you save an entry.",
+					"Find reminders and data controls together in Settings."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					"Pro plan text and prices are easier to read.",
+					"Settings rows stay readable at larger text sizes."
+				]
+			}
+		},
+		{
+			"version": "1.0.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 2,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 2,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Plan workouts and log your training time.",
+					"Search for food offline by name, brand or barcode.",
+					"Track calories, protein and weight in your journal.",
+					"Set a daily reminder to log your meals."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		}
+	]
+}

@@ -79,7 +79,7 @@ export type AppData = {
 	/** How to use the app, purchases and restore, refunds, contact. */
 	support: RichSection[];
 };
-export type Slug = "evade" | "taleme" | "offcut" | "cashout" | "heatcheck" | "cuecard" | "acreage" | "deepwave" | "heyfitt";
+export type Slug = "evade" | "taleme" | "offcut" | "cashout" | "heatcheck" | "cuecard" | "acreage" | "deepwave" | "heyfitt" | "liftwind" | "wanderink" | "windhold";
 
 export const supportEmail = "support@liorp.dev";
 
@@ -119,8 +119,8 @@ export const apps: Record<Slug, AppData> = {
 		"slug": "evade",
 		"name": "Evade: Dodge the Shapes",
 		"shortName": "Evade",
-		"subtitle": "Quick Reflex Survival",
-		"pitch": "Drag to dodge six shapes and earn diamonds for cosmetics.",
+		"subtitle": "Quick one-finger reflex runs",
+		"pitch": "Dodge six shapes with one finger. Earn diamonds for new shapes and trails.",
 		"description": [
 			{
 				"title": null,
@@ -129,7 +129,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Evade is an arcade game for players who enjoy dodging shapes."
+								"text": "Slip through the gap. Keep the run."
 							}
 						]
 					},
@@ -137,53 +137,153 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Hold and drag to move. Six shapes move at three speeds. Lift your finger to end the run."
+								"text": "For players who chase high scores with one finger."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Dodge six shapes at three speeds. Lifting your finger ends the run."
 							}
 						]
 					}
 				]
 			},
 			{
-				"title": "Features",
+				"title": "Read the Shapes",
 				"blocks": [
 					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Collect shields, bonus points and 3x score multipliers."
-								}
-							],
-							[
-								{
-									"text": "Avoid red octagons that make your player bigger."
-								}
-							],
-							[
-								{
-									"text": "Earn 1 diamond for every 100 points."
-								}
-							],
-							[
-								{
-									"text": "Spend diamonds on colors, shapes, trails, glows and themes."
-								}
-							],
-							[
-								{
-									"text": "Choose a left-handed or right-handed layout."
-								}
-							],
-							[
-								{
-									"text": "Play with touch, a keyboard or a controller."
-								}
-							],
-							[
-								{
-									"text": "Play without an account. Your progress is saved on this device. On Android, you can sign in with Google to sync progress."
-								}
-							]
+						"type": "p",
+						"content": [
+							{
+								"text": "Circles and hexagons move slowly."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Squares and diamonds move faster."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Watch for triangles and stars. They move the fastest."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Beat Your Best",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Grab a shield to survive one hit."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The 3x booster triples your points for 5 seconds."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Dodge red octagons. They make you a bigger target."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Compare your best runs on the High Scores screen."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Choose Your Shape",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Earn 1 diamond for every 100 points."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Spend diamonds on new shapes or colors."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Add a trail or change the background."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Play Offline",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Start without an account. Evade saves progress on your device."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Sign in with Apple or Google to sync progress."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Choose a left-handed or right-handed layout."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Appearance",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Choose System, Light or Dark in Settings."
+							}
 						]
 					}
 				]
@@ -195,7 +295,47 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Evade is free to play with ads. Remove Ads is an optional one-time purchase that turns off all ads. You can restore it in Settings. Optional packs contain 100, 500 or 1,500 diamonds. Each pack is a consumable purchase. The store shows your local price before you buy."
+								"text": "Evade is free to play with ads."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Remove Ads turns off all ads with one purchase."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Restore it in Settings."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Optional packs contain 100, 500 or 1,500 diamonds."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Each pack is a consumable purchase."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The store shows your local price before you buy."
 							}
 						]
 					},
@@ -220,6 +360,14 @@ export const apps: Record<Slug, AppData> = {
 							{
 								"text": "https://liorp.dev/privacy/#evade",
 								"href": "https://liorp.dev/privacy/#evade"
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Made by Lior Polak, an independent app developer."
 							}
 						]
 					}
@@ -253,13 +401,13 @@ export const apps: Record<Slug, AppData> = {
 				"src": "/evade/s1.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": null
+				"caption": "Slip through the gap"
 			},
 			{
 				"src": "/evade/s2.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": null
+				"caption": "Start a run offline"
 			},
 			{
 				"src": "/evade/s3.jpg",
@@ -465,8 +613,8 @@ export const apps: Record<Slug, AppData> = {
 		"slug": "taleme",
 		"name": "TaleMe: Pass the Word",
 		"shortName": "TaleMe",
-		"subtitle": "Write a story blind",
-		"pitch": "Write a story together, one hidden sentence at a time.",
+		"subtitle": "Hidden story game for parties",
+		"pitch": "Write a story with friends. Pass only the last word to the next player.",
 		"description": [
 			{
 				"title": null,
@@ -475,120 +623,176 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "TaleMe is a party word game for 1 to 5 players. Each player writes one sentence, and the next player sees only its last word. After ten turns, the full story is revealed line by line with each author's name."
+								"text": "You only see the last word."
 							}
-						]
-					}
-				]
-			},
-			{
-				"title": "Pass and Play",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Pass a phone or tablet around the table with no account or internet connection."
-								}
-							],
-							[
-								{
-									"text": "Write a sentence using the single word clue, then hand the phone to the next player."
-								}
-							],
-							[
-								{
-									"text": "After ten sentences, reveal and share the finished story."
-								}
-							]
-						]
-					}
-				]
-			},
-			{
-				"title": "Play Online with Friends",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Create a private room and send an invite link to people you know."
-								}
-							],
-							[
-								{
-									"text": "Each player writes on their own device. Hidden sentences stay on the server until the story ends."
-								}
-							],
-							[
-								{
-									"text": "Rooms are invite-only, with no public feed or matchmaking."
-								}
-							],
-							[
-								{
-									"text": "Report or block any player, and delete your account and joined rooms in Account."
-								}
-							]
-						]
-					}
-				]
-			},
-			{
-				"title": "Accounts",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Guest play stays available."
-								}
-							],
-							[
-								{
-									"text": "Sign in with Apple on iPhone or iPad, or Google on iOS, Android and web."
-								}
-							],
-							[
-								{
-									"text": "Add Google sign-in to an Apple account before moving to Android."
-								}
-							],
-							[
-								{
-									"text": "Recover online rooms on another device. Local stories stay on the device."
-								}
-							]
-						]
-					}
-				]
-			},
-			{
-				"title": "Name This Story",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "On compatible iPhones running iOS 26 or later, tap Name this story on the reveal screen to generate a short title."
-								}
-							],
-							[
-								{
-									"text": "Runs on your iPhone. Your story is not sent anywhere."
-								}
-							]
 						]
 					},
 					{
 						"type": "p",
 						"content": [
 							{
+								"text": "For friends and family who write a story together."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "After 10 turns, read it aloud and see who wrote each line."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Play Offline",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Play solo or share one device with up to 4 friends."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Write a sentence and tap Pass the word to hide it."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Local play works without an account."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Invite Friends Online",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Share a private room code so everyone can use their own device."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Play as a guest or sign in to recover rooms across devices."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "You can report or block players in Room options."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Share Your Story",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Send the finished story to friends from the reveal screen."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "On supported iPhones with Apple Intelligence, tap Name this story."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Your iPhone suggests a title on device with iOS 26 or later."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Appearance",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Choose System, Light or Dark in Settings."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Plans",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
 								"text": "Free to play."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Remove Ads is a one-time purchase."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Terms: "
+							},
+							{
+								"text": "https://liorp.dev/terms/",
+								"href": "https://liorp.dev/terms/"
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Privacy: "
+							},
+							{
+								"text": "https://liorp.dev/privacy/#taleme",
+								"href": "https://liorp.dev/privacy/#taleme"
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Made by Lior Polak, an independent app developer."
 							}
 						]
 					}
@@ -640,7 +844,7 @@ export const apps: Record<Slug, AppData> = {
 				"src": "/taleme/s4.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": null
+				"caption": "Invite a private room"
 			}
 		],
 		"support": [
@@ -823,7 +1027,7 @@ export const apps: Record<Slug, AppData> = {
 				"muted": "#4A453D",
 				"accent": "#FF4A1C",
 				"accentDark": "#FF4A1C",
-				"onAccent": "#FFFFFF",
+				"onAccent": "#16130F",
 				"em": "#FF4A1C"
 			}
 		}
@@ -890,8 +1094,8 @@ export const apps: Record<Slug, AppData> = {
 		"slug": "offcut",
 		"name": "Offcut: Feet Inch Calculator",
 		"shortName": "Offcut",
-		"subtitle": "Fractions for framing & trades",
-		"pitch": "Calculate a cut in feet and inches. Tap a result to reuse it, or switch to metric. The free calculator works offline.",
+		"subtitle": "Fractions that match your tape",
+		"pitch": "Enter 5 ft 3 7/16 in the way it reads on your tape. Divide 12 feet by 16 inches to count 9 bays. Works offline on this phone.",
 		"description": [
 			{
 				"title": null,
@@ -900,65 +1104,110 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Offcut calculates feet, inches and fractions for carpenters, framers and DIY builders."
+								"text": "Fractions that match your tape."
 							}
-						]
-					}
-				]
-			},
-			{
-				"title": "Calculator",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Enter 5 ft 3 7/16 in with six taps."
-								}
-							],
-							[
-								{
-									"text": "Add, subtract, multiply and divide measurements with exact fractions."
-								}
-							],
-							[
-								{
-									"text": "Set rounding from 1/2 to 1/64 inch."
-								}
-							],
-							[
-								{
-									"text": "Multiply length by width for area. Multiply by depth for volume."
-								}
-							],
-							[
-								{
-									"text": "Divide 12 ft by 16 in to count 9 bays."
-								}
-							],
-							[
-								{
-									"text": "Switch between imperial and metric units by tapping a conversion."
-								}
-							],
-							[
-								{
-									"text": "Tap a result on the tape to reuse it."
-								}
-							],
-							[
-								{
-									"text": "Share the tape as text."
-								}
-							]
 						]
 					},
 					{
 						"type": "p",
 						"content": [
 							{
-								"text": "Calculations work offline and stay on your device. Offcut works without an account. The calculator is free. Free users may see ads on Trades and Settings. When available, watch an ad to use a tool once."
+								"text": "For carpenters and DIY builders who cut in feet and inches."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Add lengths, divide a wall into bays, and reuse results from the tape."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Add Feet and Inches",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Enter 5 ft 3 7/16 in with six taps."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Add and subtract lengths with exact fractions."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Set rounding from 1/2 to 1/64 inch."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Tap a conversion to switch to metric."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Reuse a result from the tape or share the tape as text."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Plan a Job",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Divide 12 feet by 16 inches to count 9 bays."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Multiply length by width to get square feet."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Multiply by depth to get concrete volume in cubic yards."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Appearance",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Choose System, Light or Dark in Settings."
 							}
 						]
 					}
@@ -968,68 +1217,101 @@ export const apps: Record<Slug, AppData> = {
 				"title": "Offcut Pro",
 				"blocks": [
 					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Rafter & Triangle. Enter two of rise, run, diagonal and pitch to calculate the rest."
-								}
-							],
-							[
-								{
-									"text": "Stairs. Find riser height, tread count, total run and stringer length."
-								}
-							],
-							[
-								{
-									"text": "Board Feet. Calculate lumber volume and cost."
-								}
-							],
-							[
-								{
-									"text": "Concrete. Estimate cubic yards and bags for slabs or columns."
-								}
-							],
-							[
-								{
-									"text": "Studs & Plates. Count studs and plate boards for a wall."
-								}
-							],
-							[
-								{
-									"text": "Save results by name and export them as CSV."
-								}
-							],
-							[
-								{
-									"text": "Pro turns off ads."
-								}
-							]
+						"type": "p",
+						"content": [
+							{
+								"text": "Enter run and pitch to find rafter length and cut angles."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Calculate riser height and stringer length for stairs."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Price lumber by the board foot."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Estimate concrete bags for slabs or columns."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Count wall studs and plate boards at your chosen spacing."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Save results by name and export them as CSV."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Both Pro plans turn off ads."
+							}
 						]
 					}
 				]
 			},
 			{
-				"title": "US Prices",
+				"title": "Free Access",
 				"blocks": [
 					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Pro Yearly costs $9.99 a year. Eligible new subscribers get a 7-day free trial."
-								}
-							],
-							[
-								{
-									"text": "Pro Monthly costs $2.99 a month."
-								}
-							],
-							[
-								{
-									"text": "Remove Ads costs $2.99 once. Trade tools and saved results require Pro."
-								}
-							]
+						"type": "p",
+						"content": [
+							{
+								"text": "Calculations stay on your device."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "You may see ads on Trades and Settings."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "When available, watch an ad to use a trade tool once."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Plans",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro is a monthly or yearly subscription. New subscribers may get an introductory offer on yearly, such as a free trial or a lower first year. The App Store shows the current offer before you buy. Remove Ads is a one-time purchase."
+							}
 						]
 					}
 				]
@@ -1041,7 +1323,15 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Pro renews automatically until canceled. Apple charges your Apple Account when you confirm a paid subscription. A free trial converts to a paid yearly subscription unless canceled. Cancel at least 24 hours before the trial or billing period ends. Apple charges for renewal within 24 hours before the period ends. Manage or cancel in Settings under Apple Account, then Subscriptions."
+								"text": "Pro renews automatically until canceled. Apple charges your Apple Account when you confirm a paid subscription. An introductory offer converts to the regular yearly price unless canceled. Cancel at least 24 hours before the offer or billing period ends. Apple charges for renewal within 24 hours before the period ends. Manage or cancel in Settings under Apple Account, then Subscriptions."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Made by Lior Polak, an independent app developer."
 							}
 						]
 					},
@@ -1100,7 +1390,7 @@ export const apps: Record<Slug, AppData> = {
 		"prices": {
 			"removeAds": 2.99,
 			"monthly": 2.99,
-			"yearly": 9.99,
+			"yearly": 19.99,
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846024582",
@@ -1113,25 +1403,25 @@ export const apps: Record<Slug, AppData> = {
 				"src": "/offcut/s1.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Feet, inches and fractions with exact math"
+				"caption": "Fractions from your tape"
 			},
 			{
 				"src": "/offcut/s2.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Area and volume in one chain"
+				"caption": "Concrete in cubic yards"
 			},
 			{
 				"src": "/offcut/s3.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Rafter length from run and pitch"
+				"caption": "Rafter length from pitch"
 			},
 			{
 				"src": "/offcut/s4.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Stairs from total rise"
+				"caption": "Riser height and stringer"
 			}
 		],
 		"support": [
@@ -1464,8 +1754,8 @@ export const apps: Record<Slug, AppData> = {
 		"slug": "cashout",
 		"name": "Cashout: Server Tip Log",
 		"shortName": "Cashout",
-		"subtitle": "Shift income & hourly earnings",
-		"pitch": "See what you earn per hour after tip-out. Track each job separately and back up your shifts without an account.",
+		"subtitle": "Hourly pay after tip-out",
+		"pitch": "See what you kept after tip-out on Friday night. Compare Friday and Saturday hourly pay before you pick up another shift.",
 		"description": [
 			{
 				"title": null,
@@ -1474,20 +1764,36 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Cashout tracks tips and hourly earnings for servers, bartenders and delivery drivers."
+								"text": "Know your real hourly rate after tip-out."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "For servers, bartenders and delivery drivers who track tips by shift."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Log wages and the tips you keep, then compare days before you take another shift."
 							}
 						]
 					}
 				]
 			},
 			{
-				"title": "Log a Shift",
+				"title": "Log Tips by Job",
 				"blocks": [
 					{
 						"type": "p",
 						"content": [
 							{
-								"text": "Enter your hours, cash tips, card tips and tip-out."
+								"text": "Save a different hourly wage for each job."
 							}
 						]
 					},
@@ -1495,7 +1801,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Add sales and notes if you want."
+								"text": "Start a shift timer or enter your hours later."
 							}
 						]
 					},
@@ -1503,20 +1809,36 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Check the details and tap Save."
+								"text": "Log cash and card tips separately."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Subtract tip-out and add sales if you track them."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Add a note to remember a busy night or delivery route."
 							}
 						]
 					}
 				]
 			},
 			{
-				"title": "Free Features",
+				"title": "Check Your Earnings",
 				"blocks": [
 					{
 						"type": "p",
 						"content": [
 							{
-								"text": "See weekly, monthly and yearly totals."
+								"text": "Tap a date on the calendar to review your shifts."
 							}
 						]
 					},
@@ -1524,7 +1846,15 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Check your hourly rate with wages and tips combined."
+								"text": "Choose when your workweek starts."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Compare totals by week, month or year."
 							}
 						]
 					},
@@ -1535,49 +1865,17 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Share an earnings card or your year in review."
 							}
 						]
-					},
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Browse daily earnings on a calendar."
-							}
-						]
-					},
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Track multiple jobs with different hourly wages."
-							}
-						]
-					},
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "See tips as a percentage of sales."
-							}
-						]
-					},
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Choose the first day of your workweek."
-							}
-						]
 					}
 				]
 			},
 			{
-				"title": "Your Data",
+				"title": "Back Up Your Shifts",
 				"blocks": [
 					{
 						"type": "p",
 						"content": [
 							{
-								"text": "Cashout saves shifts on your iPhone without an account."
+								"text": "Save shifts on your device without an account."
 							}
 						]
 					},
@@ -1585,7 +1883,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Export a backup file from Settings."
+								"text": "Export a backup file."
 							}
 						]
 					},
@@ -1593,7 +1891,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Import a backup to add shifts without deleting existing entries."
+								"text": "Import a backup without deleting existing shifts."
 							}
 						]
 					},
@@ -1608,13 +1906,26 @@ export const apps: Record<Slug, AppData> = {
 				]
 			},
 			{
+				"title": "Appearance",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Choose System, Light or Dark in Settings."
+							}
+						]
+					}
+				]
+			},
+			{
 				"title": "Cashout Pro",
 				"blocks": [
 					{
 						"type": "p",
 						"content": [
 							{
-								"text": "Compare hourly rates across weekdays."
+								"text": "Find which day of the week pays the most per hour."
 							}
 						]
 					},
@@ -1654,7 +1965,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Type a shift in one sentence and check the form before saving."
+								"text": "Describe a shift in one sentence. Review the details before saving."
 							}
 						]
 					},
@@ -1662,7 +1973,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Both Pro plans remove ads."
+								"text": "Both plans remove ads."
 							}
 						]
 					}
@@ -1675,7 +1986,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "The free version shows banner ads. Full-screen ads are limited to one per day after your first session."
+								"text": "The free version shows banner ads."
 							}
 						]
 					},
@@ -1683,7 +1994,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Watch a rewarded ad for 24 hours of Insights."
+								"text": "After your first session, full-screen ads appear at most once daily."
 							}
 						]
 					},
@@ -1691,20 +2002,28 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Other rewards include one use of Quick entry, income goals or CSV export."
+								"text": "Watch an ad for 24 hours of Insights."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Other ad rewards give one use of Quick entry, income goals or CSV export."
 							}
 						]
 					}
 				]
 			},
 			{
-				"title": "Prices",
+				"title": "Plans",
 				"blocks": [
 					{
 						"type": "p",
 						"content": [
 							{
-								"text": "Pro Yearly normally costs $9.99 a year after a 7-day free trial for eligible new subscribers."
+								"text": "Pro is a monthly or yearly subscription. Eligible new subscribers may get an introductory offer on Pro Yearly."
 							}
 						]
 					},
@@ -1712,7 +2031,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Pro Monthly costs $1.99 a month."
+								"text": "The App Store shows the current price and offer before you buy."
 							}
 						]
 					},
@@ -1720,7 +2039,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Remove Ads costs $2.99 once and includes only the free features."
+								"text": "Remove Ads is a one-time purchase."
 							}
 						]
 					},
@@ -1728,7 +2047,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Prices are in US dollars and vary by country."
+								"text": "There is no lifetime purchase."
 							}
 						]
 					}
@@ -1741,7 +2060,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Apple charges your Apple Account when you confirm a purchase or when your free trial ends."
+								"text": "Apple charges your Apple Account when you confirm a purchase or when a free trial ends."
 							}
 						]
 					},
@@ -1766,6 +2085,14 @@ export const apps: Record<Slug, AppData> = {
 						"content": [
 							{
 								"text": "Manage or cancel subscriptions in your Apple Account settings."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Made by Lior Polak, an independent app developer."
 							}
 						]
 					},
@@ -1823,8 +2150,8 @@ export const apps: Record<Slug, AppData> = {
 		],
 		"prices": {
 			"removeAds": 2.99,
-			"monthly": 1.99,
-			"yearly": 6.99,
+			"monthly": 2.99,
+			"yearly": 19.99,
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846025073",
@@ -1837,25 +2164,25 @@ export const apps: Record<Slug, AppData> = {
 				"src": "/cashout/s1.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": null
+				"caption": "Your rate after tip-out"
 			},
 			{
 				"src": "/cashout/s2.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": null
+				"caption": "Friday vs Saturday"
 			},
 			{
 				"src": "/cashout/s3.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": null
+				"caption": "A wage for each job"
 			},
 			{
 				"src": "/cashout/s4.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": null
+				"caption": "What each day paid"
 			}
 		],
 		"support": [
@@ -2199,8 +2526,8 @@ export const apps: Record<Slug, AppData> = {
 		"slug": "heatcheck",
 		"name": "HeatCheck: WBGT for Coaches",
 		"shortName": "HeatCheck",
-		"subtitle": "Wet Bulb Globe Temperature",
-		"pitch": "The WBGT forecast for your field, with the activity category from your school's heat table. The current reading is free.",
+		"subtitle": "Plan 4 PM practice by noon",
+		"pitch": "See the WBGT forecast for 4 PM before lunch. Compare 4 PM and 6 PM under your heat table. The 24-hour forecast stays open.",
 		"description": [
 			{
 				"title": null,
@@ -2428,7 +2755,7 @@ export const apps: Record<Slug, AppData> = {
 		"prices": {
 			"removeAds": 2.99,
 			"monthly": 2.99,
-			"yearly": 9.99,
+			"yearly": 19.99,
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846025098",
@@ -2441,25 +2768,25 @@ export const apps: Record<Slug, AppData> = {
 				"src": "/heatcheck/s1.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "WBGT for this hour"
+				"caption": "Heat on your field now"
 			},
 			{
 				"src": "/heatcheck/s2.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "The next 24 hours"
+				"caption": "4 PM beside 6 PM"
 			},
 			{
 				"src": "/heatcheck/s3.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Practice log with PDF and CSV export"
+				"caption": "Your school's heat table"
 			},
 			{
 				"src": "/heatcheck/s4.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Choose a KSI or ACSM heat table"
+				"caption": "Log the meter reading"
 			}
 		],
 		"support": [
@@ -2695,7 +3022,7 @@ export const apps: Record<Slug, AppData> = {
 				"surface": "#1C1C20",
 				"ink": "#FFFFFF",
 				"muted": "#B5B5BC",
-				"accent": "#DB6117",
+				"accent": "#9E4500",
 				"accentDark": "#FA8F40",
 				"onAccent": "#FFFFFF",
 				"em": "#FA8F40"
@@ -2764,8 +3091,8 @@ export const apps: Record<Slug, AppData> = {
 		"slug": "cuecard",
 		"name": "Cuecard: Voice Teleprompter",
 		"shortName": "Cuecard",
-		"subtitle": "Autocue for video & speeches",
-		"pitch": "Read beside the camera lens. Set your pace or mirror the text for teleprompter glass. Pro adds Voice follow and recording.",
+		"subtitle": "Script beside the lens",
+		"pitch": "Scroll your script next to the camera. Pause and it waits. Voice follow in Pro scrolls as you speak. Videos save without a watermark.",
 		"description": [
 			{
 				"title": null,
@@ -2774,103 +3101,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Cuecard helps presenters read scripts beside the camera. Tap Prompt, then Play to scroll. Tap the text to pause. Drag to find your place."
-							}
-						]
-					}
-				]
-			},
-			{
-				"title": "Free Features",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Write a script, paste text or import a file from Files."
-								}
-							],
-							[
-								{
-									"text": "Adjust text size, speed and side margins."
-								}
-							],
-							[
-								{
-									"text": "Set the reading line near the lens."
-								}
-							],
-							[
-								{
-									"text": "Choose a countdown before you start."
-								}
-							],
-							[
-								{
-									"text": "Mirror text for teleprompter glass."
-								}
-							],
-							[
-								{
-									"text": "Read in portrait or landscape."
-								}
-							],
-							[
-								{
-									"text": "Control scrolling with a Bluetooth keyboard or page turner."
-								}
-							],
-							[
-								{
-									"text": "Export your scripts as text files."
-								}
-							]
-						]
-					},
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Cuecard works without an account. Scripts stay on your iPhone until you export or share them."
-							}
-						]
-					}
-				]
-			},
-			{
-				"title": "Cuecard Pro",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Voice follow scrolls as you speak and waits when you pause."
-								}
-							],
-							[
-								{
-									"text": "Record yourself with the front camera and microphone. Videos save to Photos without a watermark. You can add a Cuecard end card when sharing a copy."
-								}
-							],
-							[
-								{
-									"text": "Tighten a script or split it into short lines. Review the result before replacing your text."
-								}
-							],
-							[
-								{
-									"text": "Read and edit without ads."
-								}
-							]
-						]
-					},
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Voice follow uses speech recognition on your iPhone. If your language is unavailable, you can still use Scroll. Script tools require Apple Intelligence and run on your iPhone."
+								"text": "Your script scrolls beside the lens."
 							}
 						]
 					},
@@ -2878,33 +3109,251 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "The free version shows ads on Scripts and after some sessions. Ads stay out of the prompter. When available, a short ad gives you one use of Voice follow or a script tool."
+								"text": "For people who read to a camera or a room."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pause between lines and the script waits. Voice follow in Pro keeps your place as you speak."
 							}
 						]
 					}
 				]
 			},
 			{
-				"title": "US Prices",
+				"title": "Read Near the Lens",
 				"blocks": [
 					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Pro Yearly costs $14.99 a year. When the App Store offers the trial, eligible new subscribers get 7 days free, then pay $14.99 a year."
-								}
-							],
-							[
-								{
-									"text": "Pro Monthly costs $3.99 a month."
-								}
-							],
-							[
-								{
-									"text": "Remove Ads costs $3.99 once. It removes ads only."
-								}
-							]
+						"type": "p",
+						"content": [
+							{
+								"text": "Move the reading line closer to your camera."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Adjust text size and side margins."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Set a countdown before you start."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Tap to pause or drag to find your place."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Mirror mode flips text for teleprompter glass."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Read in portrait or landscape."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Control scrolling with a Bluetooth keyboard or page turner."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Your Script Library",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Write a script or paste a draft."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Import plain text, Markdown or RTF files."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Check the word count and estimated reading time as you write."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Export scripts as text files."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Your scripts sync across devices when you sign in."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Cuecard works without an account."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Appearance",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Choose System, Light or Dark in Settings."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Record With Cuecard Pro",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Read while recording with the front camera and microphone."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Save videos to Photos without a watermark."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Add an optional Cuecard end card to a shared copy."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Voice Follow and Script Tools",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro uses speech recognition on your iPhone to follow your place."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Use fixed speed scrolling if your language is unavailable."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "With Apple Intelligence, Pro can shorten drafts or split long lines."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Review edits before replacing your script."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Ads",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro removes ads. The free version keeps ads outside the prompter."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Ads appear on Scripts and after some sessions."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "When available, watch a short ad for one use of Voice follow or a script tool."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Plans",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro is a monthly or yearly subscription. New subscribers may get an introductory offer on yearly, such as a free trial or a lower first year. The App Store shows the current offer before you buy. Remove Ads is a one-time purchase."
+							}
 						]
 					}
 				]
@@ -2916,7 +3365,15 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "The App Store shows your local price and trial terms before purchase. Apple charges your Apple Account. Subscriptions renew automatically unless canceled at least 24 hours before the current period ends. To manage or cancel, open Settings on your iPhone. Tap your name, then Subscriptions."
+								"text": "The App Store shows your local price and any introductory offer before purchase. Apple charges your Apple Account. Subscriptions renew automatically unless canceled at least 24 hours before the current period ends. To manage or cancel, open Settings on your iPhone. Tap your name, then Subscriptions."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Made by Lior Polak, an independent app developer."
 							}
 						]
 					},
@@ -2974,8 +3431,8 @@ export const apps: Record<Slug, AppData> = {
 		],
 		"prices": {
 			"removeAds": 2.99,
-			"monthly": 3.99,
-			"yearly": 14.99,
+			"monthly": 2.99,
+			"yearly": 19.99,
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846025416",
@@ -2994,19 +3451,19 @@ export const apps: Record<Slug, AppData> = {
 				"src": "/cuecard/s2.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Voice follow scrolls as you speak"
+				"caption": "Pauses wait with you"
 			},
 			{
 				"src": "/cuecard/s3.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Mirror mode for teleprompter glass"
+				"caption": "Ready for teleprompter glass"
 			},
 			{
 				"src": "/cuecard/s4.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Write, paste or import scripts"
+				"caption": "Sign in to sync scripts"
 			}
 		],
 		"support": [
@@ -3281,8 +3738,8 @@ export const apps: Record<Slug, AppData> = {
 		"slug": "acreage",
 		"name": "Acreage: Land Area Measure",
 		"shortName": "Acreage",
-		"subtitle": "GPS field & fence perimeter",
-		"pitch": "Tap the corners of your land on a satellite map. Read acres, hectares and perimeter as you go. Measuring is free and works without an account.",
+		"subtitle": "Field size from corners",
+		"pitch": "Tap the corners of a pasture to see acres and perimeter. Switch to Distance for a fence line. Save three plots on this phone.",
 		"description": [
 			{
 				"title": null,
@@ -3291,68 +3748,119 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Acreage measures land area and perimeter on a satellite map. It is for landowners, farmers, fencers, landscapers and roofers."
+								"text": "Tap the corners. See the acres."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "For farmers and landowners who need field size and fence length."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Measure on a satellite map without an account."
 							}
 						]
 					}
 				]
 			},
 			{
-				"title": "Free features",
+				"title": "Measure a Field",
 				"blocks": [
 					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Satellite and hybrid map from Apple Maps."
-								}
-							],
-							[
-								{
-									"text": "Search an address, a place or coordinates. Jump to your location."
-								}
-							],
-							[
-								{
-									"text": "Tap to drop points. Drag to adjust. Undo any step."
-								}
-							],
-							[
-								{
-									"text": "Tap the first point to close the shape."
-								}
-							],
-							[
-								{
-									"text": "Area in acres, hectares, square feet and square meters."
-								}
-							],
-							[
-								{
-									"text": "Perimeter in feet, meters, miles and kilometers."
-								}
-							],
-							[
-								{
-									"text": "Distance mode for fence lines, ditches and driveways."
-								}
-							],
-							[
-								{
-									"text": "Your current shape is saved automatically."
-								}
-							],
-							[
-								{
-									"text": "Save 3 measurements on your iPhone."
-								}
-							],
-							[
-								{
-									"text": "Share the figures and coordinates as text."
-								}
-							]
+						"type": "p",
+						"content": [
+							{
+								"text": "Search by address, place name or coordinates."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Drag a corner to adjust the outline. Undo any step."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Tap the first corner to close the shape."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Read area in acres, hectares, square feet or square meters."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Measure a fence line in feet or meters."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Switch to miles or kilometers for longer distances."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Save and Share",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Acreage saves your current draft automatically."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Name and save three measurements."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Share figures and coordinates as text."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Appearance",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Choose System, Light or Dark in Settings."
+							}
 						]
 					}
 				]
@@ -3361,43 +3869,59 @@ export const apps: Record<Slug, AppData> = {
 				"title": "Acreage Pro",
 				"blocks": [
 					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Walk the boundary with GPS while the app is open."
-								}
-							],
-							[
-								{
-									"text": "Save unlimited measurements with names and notes."
-								}
-							],
-							[
-								{
-									"text": "Share a satellite picture with the figures."
-								}
-							],
-							[
-								{
-									"text": "Export KML for Google Earth and GeoJSON for GIS."
-								}
-							],
-							[
-								{
-									"text": "See side lengths on the map."
-								}
-							],
-							[
-								{
-									"text": "Pro removes ads."
-								}
-							],
-							[
-								{
-									"text": "Watch a short ad to walk one boundary or share one export."
-								}
-							]
+						"type": "p",
+						"content": [
+							{
+								"text": "Walk a boundary with GPS. Keep the app open while walking."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "See the length of each side on the map."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Save unlimited measurements and add notes about gates or fence posts."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Share a picture of your plot with its measurements."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Export KML for Google Earth or GeoJSON for mapping software."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro removes ads."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "When available, watch a short ad for one walk or export."
+							}
 						]
 					}
 				]
@@ -3409,33 +3933,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Area is computed on the WGS84 ellipsoid, the model of the Earth that GPS uses. The calculation is within 0.01% at any latitude. Imagery can be a few meters off. Phone GPS is usually within 3 to 10 meters. The app shows what that means for your plot. This is an estimate. Hire a surveyor for legal boundaries."
-							}
-						]
-					}
-				]
-			},
-			{
-				"title": "Privacy",
-				"blocks": [
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Acreage works without an account. Measurements, notes and your location stay on your iPhone. The free version shows a banner on the Saved list. It sometimes shows an ad after you save or share. Ads never appear while you measure."
-							}
-						]
-					}
-				]
-			},
-			{
-				"title": "Prices",
-				"blocks": [
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Remove Ads is a one-time purchase. It removes ads only."
+								"text": "Map imagery and GPS readings can shift by several meters."
 							}
 						]
 					},
@@ -3443,20 +3941,110 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Pro Monthly and Pro Yearly are auto-renewing subscriptions."
+								"text": "Use these measurements as estimates."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Hire a surveyor for legal boundaries."
 							}
 						]
 					}
 				]
 			},
 			{
-				"title": "Subscription terms",
+				"title": "Privacy and Ads",
 				"blocks": [
 					{
 						"type": "p",
 						"content": [
 							{
-								"text": "Payment is charged to your Apple Account at confirmation. A subscription renews automatically at the same price. Cancel at least 24 hours before the end of the current period to stop renewal. Your account is charged for renewal within 24 hours before the period ends. Manage or cancel subscriptions in Settings > Apple Account > Subscriptions."
+								"text": "Acreage stores your plots and notes on your iPhone."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The free version shows banner ads on the Saved list."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "You may see an ad after saving or sharing."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Plans",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro is a monthly or yearly subscription. New subscribers may get an introductory offer on yearly, such as a free trial or a lower first year. The App Store shows the current offer before you buy. Remove Ads is a one-time purchase."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Subscription Terms",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Apple charges your Apple Account when you confirm a paid subscription."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Subscriptions renew automatically at the regular price shown before you subscribe, unless cancelled at least 24 hours before the period ends."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Cancel at least 24 hours before the current period ends."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Apple charges for renewal within the final 24 hours."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Manage or cancel subscriptions in Settings under Apple Account, then Subscriptions."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Made by Lior Polak, an independent app developer."
 							}
 						]
 					},
@@ -3514,8 +4102,8 @@ export const apps: Record<Slug, AppData> = {
 		],
 		"prices": {
 			"removeAds": 2.99,
-			"monthly": 4.99,
-			"yearly": 9.99,
+			"monthly": 2.99,
+			"yearly": 19.99,
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846025501",
@@ -3528,25 +4116,25 @@ export const apps: Record<Slug, AppData> = {
 				"src": "/acreage/s1.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Measure land area in acres"
+				"caption": "Acres as you tap"
 			},
 			{
 				"src": "/acreage/s2.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Walk the fence line with GPS"
+				"caption": "Walk the boundary"
 			},
 			{
 				"src": "/acreage/s3.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Measure fence and field distances"
+				"caption": "Fence line length"
 			},
 			{
 				"src": "/acreage/s4.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Share a picture, KML or GeoJSON"
+				"caption": "Share the plot map"
 			}
 		],
 		"support": [
@@ -3921,8 +4509,8 @@ export const apps: Record<Slug, AppData> = {
 		"slug": "deepwave",
 		"name": "DeepWave: Deep Sleep Trends",
 		"shortName": "DeepWave",
-		"subtitle": "Score, age and night messages",
-		"pitch": "Your deep sleep each night, a sleep score and a sleep age, from the watch you already wear. Every night is free to see.",
+		"subtitle": "Your words overnight",
+		"pitch": "Record a short message and DeepWave plays it during predicted Deep sleep or REM. Tag late coffee and see what your own Deep sleep does.",
 		"description": [
 			{
 				"title": null,
@@ -3931,7 +4519,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "DeepWave shows how much deep sleep you got each night, with a sleep score and a sleep age, from the watch you already wear."
+								"text": "Hear your own words overnight."
 							}
 						]
 					},
@@ -3939,220 +4527,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "It reads the sleep your Apple Watch or tracker saved in Apple Health. No new hardware, no account, and every night is free to see."
-							}
-						]
-					}
-				]
-			},
-			{
-				"title": "Deep sleep, night by night",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Deep, core and REM minutes for every night, beside your own usual"
-								}
-							],
-							[
-								{
-									"text": "Trends over 14, 30 and 90 nights"
-								}
-							],
-							[
-								{
-									"text": "A yearly recap with your deep sleep trend and tag comparisons"
-								}
-							],
-							[
-								{
-									"text": "Bed time, wake time and time awake"
-								}
-							]
-						]
-					}
-				]
-			},
-			{
-				"title": "Sleep score",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "One number from 0 to 100 for regularity, duration and continuity"
-								}
-							],
-							[
-								{
-									"text": "Based on Phillips 2017, Windred 2024, Hirshkowitz 2015 and Ohayon 2017"
-								}
-							],
-							[
-								{
-									"text": "Open Sleep score to see each part"
-								}
-							]
-						]
-					}
-				]
-			},
-			{
-				"title": "Sleep age",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "The age at which healthy sleepers in sleep labs are awake for the same share of the night as you"
-								}
-							],
-							[
-								{
-									"text": "Based on Boulos 2019 and Mitterling 2015"
-								}
-							]
-						]
-					}
-				]
-			},
-			{
-				"title": "Tags and comparisons",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Tag an evening in one tap: late caffeine, alcohol, exercise, a late meal, or your own tag"
-								}
-							],
-							[
-								{
-									"text": "See your deep sleep on nights with a tag beside nights without it"
-								}
-							],
-							[
-								{
-									"text": "Run an experiment: the app picks the nights at random and shows the result"
-								}
-							]
-						]
-					}
-				]
-			},
-			{
-				"title": "Night messages",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Your own words, played quietly while you sleep"
-								}
-							],
-							[
-								{
-									"text": "Write up to 5 messages or record them in your own voice"
-								}
-							],
-							[
-								{
-									"text": "Choose deep sleep, dreams (REM), or both. Based on Hu 2020 and Konkoly 2021"
-								}
-							],
-							[
-								{
-									"text": "Messages stop when the phone is moved or unlocked"
-								}
-							]
-						]
-					}
-				]
-			},
-			{
-				"title": "Sounds",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Pink, white and brown noise with a sleep timer and a fade out"
-								}
-							],
-							[
-								{
-									"text": "Keeps playing with the screen off"
-								}
-							]
-						]
-					}
-				]
-			},
-			{
-				"title": "On your Home Screen",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Home screen and Lock Screen widgets"
-								}
-							],
-							[
-								{
-									"text": "Morning notification and bedtime reminder, if you turn them on"
-								}
-							]
-						]
-					}
-				]
-			},
-			{
-				"title": "Private",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Preview a tag finding or yearly recap before sharing the image"
-								}
-							],
-							[
-								{
-									"text": "DeepWave processes sleep and heart data on your device"
-								}
-							],
-							[
-								{
-									"text": "No health data is sent to ads or analytics"
-								}
-							],
-							[
-								{
-									"text": "Works without an account. Export and import your log as a file"
-								}
-							]
-						]
-					}
-				]
-			},
-			{
-				"title": "Free and Pro",
-				"blocks": [
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Free, with no time limit: every night, the deep sleep trend, tags and comparisons, the sleep score, sounds, writing and testing your messages and widgets."
+								"text": "DeepWave plays messages you write or record during predicted Deep sleep and REM."
 							}
 						]
 					},
@@ -4160,7 +4535,20 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Pro adds sleep age, night messages played overnight, experiments, and trends for REM, core sleep, time asleep, time awake, heart rate, heart rate variability, breathing rate and wrist temperature. Pro removes ads."
+								"text": "For Apple Watch users who already have sleep stages in Health."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Messages",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Write or record up to 5 messages and test them on this phone."
 							}
 						]
 					},
@@ -4168,7 +4556,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "US prices: Pro Yearly $14.99 a year with a 7-day free trial for new subscribers, Pro Monthly $3.99 a month. Remove Ads is a separate one-time purchase of $2.99."
+								"text": "Choose Deep sleep, Dreams (REM), or both."
 							}
 						]
 					},
@@ -4176,7 +4564,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Every paper is listed with a link in Settings, under Sources. DeepWave is a wellness app. It does not diagnose, treat or prevent any condition."
+								"text": "Playback times come from your past nights."
 							}
 						]
 					},
@@ -4184,7 +4572,324 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Subscription terms: Pro Monthly and Pro Yearly renew automatically at the price shown. Payment is charged to your Apple Account when you confirm the purchase. A free trial converts to a paid subscription when it ends. A subscription renews unless you cancel at least 24 hours before the end of the current period. Manage or cancel it in your Apple Account settings."
+								"text": "Messages stay on your device."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Why Messages",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Your brain replays the day while you sleep. In sleep-lab studies, a sound tied to something people learned, played again in Deep sleep, made that memory stronger by morning."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Use it for a phrase you are learning, a line you want to remember, or the goal you want on your mind tomorrow."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Compare your nights",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Tag late caffeine, exercise or a late meal in one tap."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Add your own tags for other habits."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Compare median Deep sleep on nights with and without each tag."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "See the difference in minutes."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Read your sleep chart",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "See when your watch recorded Deep, Core and REM sleep."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Compare last night with your usual Deep sleep across 30 nights."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Chart 14, 30 or 90 nights."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Understand your score",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Get a score out of 100 based on the past 14 nights."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Regularity counts for up to 40 points."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Duration and continuity each count for up to 30 points."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "See the full references in Settings under Sources."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Set a sleep timer",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Play pink, white or brown noise."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Choose the volume and let the sound fade out."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Appearance",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Choose System, Light or Dark in Settings."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Your data",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "DeepWave works without an account."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "It processes health data on your device."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Ads and analytics receive no health data."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Export your evening log and import it on another device."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "DeepWave is a wellness app. It does not diagnose, treat or prevent any condition."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "DeepWave Pro",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro plays your messages overnight and removes ads."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Test a habit over 10, 14 or 20 nights."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "DeepWave picks the nights at random and compares the results."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "See your sleep age."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Chart REM and Core sleep, plus time asleep and awake."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Track heart rate and heart rate variability when available."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "See breathing rate and wrist temperature if your device records them."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Remove Ads is also available as a one-time purchase."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Subscription terms",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Apple charges your Apple Account when you confirm a paid purchase."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro Monthly and Pro Yearly renew automatically at the price shown."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Cancel at least 24 hours before the billing period ends."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Manage or cancel your subscription in your Apple Account settings."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Made by Lior Polak, an independent app developer."
 							}
 						]
 					},
@@ -4242,8 +4947,8 @@ export const apps: Record<Slug, AppData> = {
 		],
 		"prices": {
 			"removeAds": 2.99,
-			"monthly": 3.99,
-			"yearly": 9.99,
+			"monthly": 2.99,
+			"yearly": 19.99,
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6846098705",
@@ -4256,25 +4961,25 @@ export const apps: Record<Slug, AppData> = {
 				"src": "/deepwave/s1.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Your deep sleep, every night"
+				"caption": null
 			},
 			{
 				"src": "/deepwave/s2.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "A sleep score from three parts"
+				"caption": "Late caffeine and deep sleep"
 			},
 			{
 				"src": "/deepwave/s3.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Sleep age"
+				"caption": null
 			},
 			{
 				"src": "/deepwave/s4.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "Tag evenings, compare nights"
+				"caption": null
 			}
 		],
 		"support": [
@@ -4537,7 +5242,7 @@ export const apps: Record<Slug, AppData> = {
 				"surface": "#141C3D",
 				"ink": "#F2F5F9",
 				"muted": "#C9D4E7",
-				"accent": "#7F9BFF",
+				"accent": "#274BA8",
 				"accentDark": "#A5BAFF",
 				"onAccent": "#070A10",
 				"em": "#A5BAFF"
@@ -4584,7 +5289,7 @@ export const apps: Record<Slug, AppData> = {
 		"name": "HeyFitt: Workout & Meal Log",
 		"shortName": "HeyFitt",
 		"subtitle": "Track protein, weight and time",
-		"pitch": "Pick a workout, record a meal and see your daily totals. Your journal works offline.",
+		"pitch": "Type “Walk 30 min” to log a workout. Ask “Protein today” to check your total. Both work offline for free.",
 		"description": [
 			{
 				"title": null,
@@ -4593,8 +5298,38 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "HeyFitt helps you plan workouts and record meals on your phone."
+								"text": "Start with a chair and a wall. HeyFitt guides your first 15-minute workout and tracks your meals. Type “Walk 30 min” and check the details before saving. Ask “Protein today” to see how much you logged."
 							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Free on Every Phone",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Check totals for today or the last 7 days."
+								}
+							],
+							[
+								{
+									"text": "Look up your latest weight."
+								}
+							],
+							[
+								{
+									"text": "Type “10 min strength” to find a short workout."
+								}
+							],
+							[
+								{
+									"text": "See this week’s charts in Progress."
+								}
+							]
 						]
 					}
 				]
@@ -4627,7 +5362,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Set a daily reminder for a time you choose."
+									"text": "Choose when to get daily progress, workout and meal reminders."
 								}
 							]
 						]
@@ -4642,7 +5377,22 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Choose strength, endurance or mobility."
+									"text": "Follow 60 illustrated exercises with step-by-step instructions."
+								}
+							],
+							[
+								{
+									"text": "Start with 3 free weekly plans. Swap exercises, change sets and move training days."
+								}
+							],
+							[
+								{
+									"text": "Follow a session with timed rests. Review your minutes before saving."
+								}
+							],
+							[
+								{
+									"text": "See your weekly aerobic minutes and strength days."
 								}
 							],
 							[
@@ -4652,7 +5402,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Open a suggestion and change the details to match your day."
+									"text": "Choose a date and log a suggested workout or meal."
 								}
 							]
 						]
@@ -4675,37 +5425,22 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Take or choose a meal photo to suggest a name or scan a nutrition label. Check the serving size before saving."
+									"text": "Choose from 9 more plans, including dumbbell workouts and intervals."
 								}
 							],
 							[
 								{
-									"text": "On supported devices, turn a sentence into an editable entry with Apple Foundation Models."
+									"text": "Take or choose a meal photo to read a nutrition label. Check the serving size before saving."
 								}
 							],
 							[
 								{
-									"text": "Compare four weeks of activity and weight."
-								}
-							]
-						]
-					}
-				]
-			},
-			{
-				"title": "US Prices",
-				"blocks": [
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Pro Yearly costs $9.99 a year. Eligible new subscribers get a 7-day free trial."
+									"text": "Compare 4 weeks or 3 months in Progress."
 								}
 							],
 							[
 								{
-									"text": "Pro Monthly costs $2.99 a month."
+									"text": "On supported phones, describe an entry in a longer sentence. Your phone reads the details locally. Review the draft before saving."
 								}
 							]
 						]
@@ -4720,6 +5455,14 @@ export const apps: Record<Slug, AppData> = {
 						"content": [
 							{
 								"text": "Pro renews automatically until canceled. Apple charges your Apple Account when you confirm a paid subscription. A free trial converts to a paid yearly subscription unless canceled. Cancel at least 24 hours before the trial or billing period ends. Apple charges for renewal within 24 hours before the period ends. Manage or cancel in Settings under Apple Account, then Subscriptions."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Made by Lior Polak, an independent app developer."
 							}
 						]
 					},
@@ -4838,7 +5581,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Open Plan and select a goal and food preference. Tap a suggestion to edit it. Save only what you completed."
+								"text": "Open Plan and select a goal and food preference. Tap a suggestion. Log it for today or choose another day."
 							}
 						]
 					}
@@ -4885,7 +5628,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "With Pro, tap Meal photo to take or choose a picture. Check the suggested name and printed nutrition values before saving. Quick text uses a supported on-device language model. Manual entry is free. Turn on Daily reminder in Settings to choose a time."
+								"text": "With Pro, tap Meal photo to take or choose a picture. Check the suggested name and printed nutrition values before saving. Type “Walk 30 min” in Today for free. Tap Save entry to add the walk. Ask “Minutes today” to check your total. Open Plan to choose a starter week or follow an exercise guide. In Settings, choose times for daily progress, workout and meal reminders."
 							}
 						]
 					}
@@ -4911,7 +5654,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Pro includes meal photos, quick text on supported devices and four weeks of trends."
+								"text": "Pro includes meal photos, longer sentences on supported phones and charts for 4 weeks or 3 months."
 							}
 						]
 					},
@@ -4979,6 +5722,1928 @@ export const apps: Record<Slug, AppData> = {
 				"accentDark": "#4FD1A8",
 				"onAccent": "#FFFFFF",
 				"em": "#BAFAD5"
+			}
+		}
+	},
+	"liftwind": {
+		"intent": "Can I fly right now?",
+		"title": "Liftwind Drone Weather | Can I Fly Right Now?",
+		"metaDescription": "Can I fly right now? Liftwind checks wind, gusts, rain, cloud, Kp and daylight against your drone's limits, using National Weather Service forecasts.",
+		"answer": "Liftwind shows drone pilots in the US the National Weather Service forecast for where they stand, judged against the limits they set for their drone.",
+		"questions": [
+			{
+				"q": "Can I fly my drone right now?",
+				"a": "Open Liftwind at the spot and read the verdict for this hour. It checks wind, gusts, wind higher up, rain chance, cloud cover, temperature, Kp and daylight against your limits. The verdict is Fly, Caution or No fly, and the next 6 hours are free every day."
+			},
+			{
+				"q": "What wind is too windy to fly a drone?",
+				"a": "There is no single number. A sub-250 g drone and a large camera drone need different limits. Liftwind starts from a preset for your class of drone, then judges each hour against the limits you set. The failing check is named with its value and your limit."
+			},
+			{
+				"q": "Where does Liftwind get its forecast?",
+				"a": "The National Weather Service supplies wind, gusts, wind higher up, rain chance, cloud cover and temperature. NOAA SWPC supplies the planetary K index. Sunrise, sunset and civil twilight are computed on your phone. Coverage is the United States and its territories."
+			},
+			{
+				"q": "Does Liftwind work outside the US?",
+				"a": "Kp and daylight work anywhere. The weather forecast needs National Weather Service coverage, which is the United States and its territories. Outside that area the app says the forecast is not available."
+			},
+			{
+				"q": "Is Liftwind free?",
+				"a": "The verdict for this hour and the forecast for the next 6 hours are free every day, with no time limit. Pro Monthly or Pro Yearly adds the 7-day hourly forecast, unlimited saved spots, flyable alerts and widgets. Remove Ads is a one-time purchase."
+			},
+			{
+				"q": "What is Kp for drone flying?",
+				"a": "Kp is the planetary K index, a forecast of geomagnetic activity from NOAA SWPC. Liftwind compares it with the maximum Kp you set for your drone. Wind, rain and daylight are judged the same way, against your own limits."
+			}
+		],
+		"tool": null,
+		"slug": "liftwind",
+		"name": "Liftwind: Drone Weather",
+		"shortName": "Liftwind",
+		"subtitle": "Wind, gusts, Kp before you fly",
+		"pitch": "Can I fly right now? Liftwind checks wind, gusts, wind higher up, rain, cloud, Kp and daylight against your drone's limits. The next 6 hours stay free every day.",
+		"description": [
+			{
+				"title": null,
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Can I fly right now?"
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Liftwind gives drone pilots in the US one verdict for the spot where they stand. It covers this hour and the next 6."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "This Hour",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Wind, gusts, wind higher up, rain chance, cloud cover, temperature, Kp and daylight."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Each one is checked against a limit you set for your drone."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Each failing check shows its value, your limit and the reason."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The hour gets Fly, Caution or No fly."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The next flyable window appears below it."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Your Drone, Your Limits",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Start from a sub-250 g, mid-size folding or large camera drone preset."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Edit any limit: max wind speed, max gust, max wind higher up, max rain chance, min temperature, max Kp and daylight only."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "One preset and your own limits are free."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "The Hours Ahead",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Hours shows one row per hour with the verdict and the check that fails."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The next 6 hours are free every day, with no time limit."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro adds the 7-day hourly forecast."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Saved Spots",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Save the places you fly and see today's best window for each."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "One saved spot is free. Pro adds unlimited spots."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Forecast Sources",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The National Weather Service supplies wind, gusts, wind higher up, rain chance, cloud cover and temperature."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "NOAA SWPC supplies the planetary K index forecast."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Sunrise, sunset and civil twilight are computed on your device."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Visibility and ceiling appear when the forecast has them."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Coverage",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The weather forecast covers the United States and its territories."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Outside National Weather Service coverage, Liftwind says so and still shows Kp and daylight."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Free and Pro",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Free covers the verdict now, the next 6 hours, every check, one saved spot and your own limits."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro Monthly and Pro Yearly add the 7-day hourly forecast and unlimited saved spots."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "You also get a flyable alert for a window you choose, Home and Lock Screen widgets, and no ads."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro Yearly includes a 7-day free trial for new subscribers."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Remove Ads is a one-time purchase that removes ads only."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Your Data",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Saved spots, limits and presets stay on your device."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Liftwind works without an account."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The free version shows ads."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Any purchase removes ads."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Plans",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro is a monthly or yearly subscription. The App Store shows the current price and any offer before you buy."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Subscription Terms",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Apple charges your Apple Account when you confirm a purchase."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro subscriptions renew automatically unless canceled at least 24 hours before the current period ends."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Manage or cancel your subscription in your Apple Account settings."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Terms of Use: "
+							},
+							{
+								"text": "https://liorp.dev/terms/",
+								"href": "https://liorp.dev/terms/"
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Privacy Policy: "
+							},
+							{
+								"text": "https://liorp.dev/privacy/#liftwind",
+								"href": "https://liorp.dev/privacy/#liftwind"
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Liftwind is a planning aid. Check your aircraft, your airspace and the conditions on site before you fly."
+							}
+						]
+					}
+				]
+			}
+		],
+		"sale": null,
+		"pricePhases": [
+			{
+				"removeAds": 2.99,
+				"monthly": 2.99,
+				"yearly": 19.99,
+				"yearlyTrialDays": 7
+			}
+		],
+		"prices": {
+			"removeAds": 2.99,
+			"monthly": 2.99,
+			"yearly": 19.99,
+			"yearlyTrialDays": 7
+		},
+		"appStoreId": "6848051852",
+		"storeUrl": null,
+		"accent": "#006160",
+		"supportEmail": "liftwind@liorp.dev",
+		"icon": "/liftwind/icon.png",
+		"screenshots": [
+			{
+				"src": "/liftwind/s1.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": null
+			},
+			{
+				"src": "/liftwind/s2.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": null
+			},
+			{
+				"src": "/liftwind/s3.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": null
+			},
+			{
+				"src": "/liftwind/s4.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": null
+			}
+		],
+		"support": [
+			{
+				"title": "Use it",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Open Liftwind where you plan to fly. Tap Use current location or pick a saved spot. The Now screen shows this hour's verdict and the next flyable window."
+								}
+							],
+							[
+								{
+									"text": "Choose a drone preset on first launch. Start from a sub-250 g, mid-size folding or large camera drone preset."
+								}
+							],
+							[
+								{
+									"text": "Edit a limit and every hour is judged against it. A failing check shows its value and your limit."
+								}
+							],
+							[
+								{
+									"text": "The verdict for this hour and the forecast for the next 6 hours are free every day, with no time limit."
+								}
+							],
+							[
+								{
+									"text": "Hours lists the next 6 hours free, or 7 days with Pro."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Forecast",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "The National Weather Service supplies the weather forecast for wind, gusts, wind higher up, rain chance, cloud cover and temperature."
+								}
+							],
+							[
+								{
+									"text": "NOAA SWPC supplies the Kp forecast. Liftwind compares it with the maximum Kp you set."
+								}
+							],
+							[
+								{
+									"text": "Sunrise, sunset and civil twilight are computed on your device."
+								}
+							],
+							[
+								{
+									"text": "Liftwind forecasts the weather in the United States and its territories. Outside that coverage the app says so, and Kp and daylight still show."
+								}
+							],
+							[
+								{
+									"text": "Liftwind is a planning aid. Check your aircraft, your airspace and the conditions on site before you fly."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Your data",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Saved spots, limits and presets stay on your device. Liftwind works without an account."
+								}
+							],
+							[
+								{
+									"text": "Liftwind sends the coordinates of a spot to the National Weather Service, rounded to two decimal places, to request the forecast. The Kp request carries no coordinates."
+								}
+							],
+							[
+								{
+									"text": "The free version shows ads. Any purchase removes ads."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Purchases",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Pro Monthly and Pro Yearly add the 7-day hourly forecast, unlimited saved spots, a flyable alert and Home and Lock Screen widgets."
+								}
+							],
+							[
+								{
+									"text": "A flyable alert checks a saved spot in the window you choose. One saved spot is free. Pro adds unlimited spots."
+								}
+							],
+							[
+								{
+									"text": "Remove Ads is a one-time purchase. It removes ads and leaves Pro features locked."
+								}
+							],
+							[
+								{
+									"text": "Pro Yearly includes a 7-day free trial for new subscribers. The App Store shows the current price and any offer before you buy."
+								}
+							],
+							[
+								{
+									"text": "Subscriptions renew automatically unless you cancel at least 24 hours before the period ends. Manage or cancel a subscription in your Apple Account settings."
+								}
+							],
+							[
+								{
+									"text": "On a new iPhone, tap Restore Purchases in Settings with the same Apple Account."
+								}
+							],
+							[
+								{
+									"text": "Apple handles refunds at "
+								},
+								{
+									"text": "reportaproblem.apple.com",
+									"href": "https://reportaproblem.apple.com"
+								},
+								{
+									"text": "."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Contact",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Email "
+							},
+							{
+								"text": "liftwind@liorp.dev",
+								"href": "mailto:liftwind@liorp.dev"
+							},
+							{
+								"text": " with your device model and app version. The version is at the bottom of Settings. See also "
+							},
+							{
+								"text": "general support",
+								"href": "/support/"
+							},
+							{
+								"text": ", the "
+							},
+							{
+								"text": "Privacy Policy",
+								"href": "/privacy/#liftwind"
+							},
+							{
+								"text": " and the "
+							},
+							{
+								"text": "Terms of Use",
+								"href": "/terms/"
+							},
+							{
+								"text": "."
+							}
+						]
+					}
+				]
+			}
+		],
+		"design": {
+			"display": {
+				"family": "Archivo",
+				"file": "design/fonts/Archivo-Variable.ttf",
+				"css": "\"Archivo Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+				"axes": {
+					"Weight": 800,
+					"Width": 112
+				}
+			},
+			"text": {
+				"family": "Archivo",
+				"file": "design/fonts/Archivo-Variable.ttf",
+				"css": "\"Archivo Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+				"axes": {
+					"Weight": 500,
+					"Width": 100
+				}
+			},
+			"palette": {
+				"ground": "#08243B",
+				"surface": "#12354B",
+				"ink": "#FFFFFF",
+				"muted": "#B5B5BC",
+				"accent": "#006160",
+				"accentDark": "#40E0C9",
+				"onAccent": "#FFFFFF",
+				"em": "#40E0C9"
+			}
+		}
+	},
+	"wanderink": {
+		"intent": "Every country you have been, inked onto one map",
+		"title": "Wanderink Countries Visited Map | Tap the Countries You Have Been",
+		"metaDescription": "Tap the countries you have been and the map fills in. All 242 countries and 50 US states are free, with iCloud sync and CSV export on your phone.",
+		"answer": "Wanderink is a countries visited map. Tap a country to mark it visited, lived or want, and the counts add up.",
+		"questions": [
+			{
+				"q": "What do visited, lived and want mean?",
+				"a": "Visited is a place you have been. Lived is a place you stayed in. Want is a place on your list. Each tap on a country moves it to the next state, and a fourth tap clears it. Visited and lived count toward your total. Want stays on the list."
+			},
+			{
+				"q": "What is free in Wanderink?",
+				"a": "Marking every country and US state, the counts, iCloud sync, and CSV and JSON export and import are free. The free version shows a banner ad on List and Stats. Pro adds the extra state maps, dates, notes, the timeline and chart, the poster image, color themes and the widget."
+			},
+			{
+				"q": "Where does the Wanderink map come from?",
+				"a": "Country and state outlines come from Natural Earth 1:50m public domain data, simplified and bundled with the app. Country names are in English. Borders follow the Natural Earth default view, noted in About."
+			},
+			{
+				"q": "Can I move my map to a new phone?",
+				"a": "Sign in to iCloud and turn on iCloud sync in Settings. On the new phone, install Wanderink and turn sync on. For a copy outside iCloud, export CSV or JSON on the old phone and import it on the new one."
+			}
+		],
+		"tool": null,
+		"slug": "wanderink",
+		"name": "Wanderink: Countries Visited",
+		"shortName": "Wanderink",
+		"subtitle": "Your travel map, free to keep",
+		"pitch": "Tap the countries you have been and the map fills in. All 242 countries and 50 US states are free, with iCloud sync and CSV export.",
+		"description": [
+			{
+				"title": null,
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Tap the countries you have been. Your map fills in."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "For travelers who keep a country and state count."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Tap to Mark",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Tap a country to cycle visited, lived, want, or clear."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Zoom to states for the US, Canada, Australia, Mexico, Brazil and India."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "US states are free. The other five countries are Pro."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Counts",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "See countries visited and percent of the world."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "See US states out of 50 and UN members out of 193."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro adds a year timeline and a continent chart."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "List and Search",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Search a list grouped by continent and check places off."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro adds first and last visit dates and a note for each place."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Sync and Export",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "iCloud sync keeps the map on your devices."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Export CSV or JSON and import them back at any time."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Sync, export and import are free."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Share",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Free share shows your count as text."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro adds a poster image of the map with your counts, and map color themes."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Ads",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The free version shows a banner ad on List and Stats."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Remove Ads is a one-time purchase."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Map Data",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Country and state outlines come from Natural Earth 1:50m public domain data, built into the app."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Country names are in English."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Borders follow the Natural Earth default view, noted in About."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The data covers the whole world, so there is no region limit."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The app works without a network."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Plans",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro Monthly and Pro Yearly are subscriptions."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro Yearly may include a free trial for new subscribers."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The App Store shows the current offer before you buy."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Remove Ads is a one-time purchase and leaves Pro features locked."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Subscription Terms",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Apple charges your Apple Account when you confirm a purchase."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "An introductory offer converts to the regular price when it ends."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Subscriptions renew automatically unless canceled at least 24 hours before the current period ends."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Manage or cancel your subscription in your Apple Account settings."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Terms of Use: "
+							},
+							{
+								"text": "https://liorp.dev/terms/",
+								"href": "https://liorp.dev/terms/"
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Privacy Policy: "
+							},
+							{
+								"text": "https://liorp.dev/privacy/#wanderink",
+								"href": "https://liorp.dev/privacy/#wanderink"
+							}
+						]
+					}
+				]
+			}
+		],
+		"sale": null,
+		"pricePhases": [
+			{
+				"removeAds": 2.99,
+				"monthly": 2.99,
+				"yearly": 19.99,
+				"yearlyTrialDays": 7
+			}
+		],
+		"prices": {
+			"removeAds": 2.99,
+			"monthly": 2.99,
+			"yearly": 19.99,
+			"yearlyTrialDays": 7
+		},
+		"appStoreId": "6848052094",
+		"storeUrl": null,
+		"accent": "#006C68",
+		"supportEmail": "wanderink@liorp.dev",
+		"icon": "/wanderink/icon.png",
+		"screenshots": [
+			{
+				"src": "/wanderink/s1.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": null
+			},
+			{
+				"src": "/wanderink/s2.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": null
+			},
+			{
+				"src": "/wanderink/s3.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": null
+			},
+			{
+				"src": "/wanderink/s4.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": null
+			}
+		],
+		"support": [
+			{
+				"title": "Use it",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Tap a country on Map to cycle visited, lived, want and clear. A fourth tap clears it."
+								}
+							],
+							[
+								{
+									"text": "Each tap moves the country to the next state. Visited is a place you have been. Lived is a place you stayed in. Want is a place on your list."
+								}
+							],
+							[
+								{
+									"text": "Search the list grouped by continent and check places off. Stats shows countries visited, percent of the world, US states out of 50 and UN members out of 193."
+								}
+							],
+							[
+								{
+									"text": "Zoom to states for the US on the free map. Canada, Australia, Mexico, Brazil and India state maps are Pro."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "What is free",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Free, with no time limit: marking, counts, sync, export and import."
+								}
+							],
+							[
+								{
+									"text": "Marking every country and US state is free. iCloud sync, CSV export and JSON export and import are free. The free version shows a banner ad on List and Stats."
+								}
+							],
+							[
+								{
+									"text": "Pro adds state maps for Canada, Australia, Mexico, Brazil and India, a year timeline, a continent chart, visit dates, notes, a poster image, map color themes and a Home Screen widget."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Map data",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Natural Earth 1:50m public domain data supplies country and state outlines, simplified and bundled with the app. Country names are in English."
+								}
+							],
+							[
+								{
+									"text": "Borders follow the Natural Earth default view, noted in About."
+								}
+							],
+							[
+								{
+									"text": "The map data covers the whole world, so marking, counts and the list work without a network."
+								}
+							],
+							[
+								{
+									"text": "There is no region limit."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Your data",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Your map stays in iCloud and on your device. The developer has no access to your iCloud storage."
+								}
+							],
+							[
+								{
+									"text": "Ads and privacy choices leave every free feature available. Google's consent form appears where the law requires it. You can change it in Settings."
+								}
+							],
+							[
+								{
+									"text": "Turn on iCloud sync in Settings, then install Wanderink on the new phone and turn sync on."
+								}
+							],
+							[
+								{
+									"text": "Export CSV or JSON and import it on the new phone when you want a copy outside iCloud."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Purchases",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Subscriptions renew automatically unless canceled at least 24 hours before the current period ends."
+								}
+							],
+							[
+								{
+									"text": "Manage or cancel in your Apple Account settings. Removing the app does not cancel a subscription."
+								}
+							],
+							[
+								{
+									"text": "Restore Purchases sits on the purchase screen and in Settings."
+								}
+							],
+							[
+								{
+									"text": "On a new phone, sign in with the same Apple Account and tap Restore Purchases."
+								}
+							],
+							[
+								{
+									"text": "Remove Ads is a one-time purchase and leaves Pro features locked. Apple handles refunds at "
+								},
+								{
+									"text": "reportaproblem.apple.com",
+									"href": "https://reportaproblem.apple.com"
+								},
+								{
+									"text": "."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Contact",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Email "
+							},
+							{
+								"text": "wanderink@liorp.dev",
+								"href": "mailto:wanderink@liorp.dev"
+							},
+							{
+								"text": " with your device model and app version. The version is at the bottom of Settings. See also "
+							},
+							{
+								"text": "general support",
+								"href": "/support/"
+							},
+							{
+								"text": ", the "
+							},
+							{
+								"text": "Privacy Policy",
+								"href": "/privacy/#wanderink"
+							},
+							{
+								"text": " and the "
+							},
+							{
+								"text": "Terms of Use",
+								"href": "/terms/"
+							},
+							{
+								"text": "."
+							}
+						]
+					}
+				]
+			}
+		],
+		"design": {
+			"display": {
+				"family": "system-ui",
+				"file": "",
+				"css": "system-ui, sans-serif"
+			},
+			"text": {
+				"family": "system-ui",
+				"file": "",
+				"css": "system-ui, sans-serif"
+			},
+			"palette": {
+				"ground": "#103C48",
+				"surface": "#0A2B38",
+				"ink": "#FFFFFF",
+				"muted": "#B9D2D6",
+				"accent": "#006C68",
+				"accentDark": "#62DFBE",
+				"onAccent": "#FFFFFF",
+				"em": "#FFDF91"
+			}
+		}
+	},
+	"windhold": {
+		"intent": "Know which stand to sit before you leave the truck",
+		"title": "Windhold Hunting Wind and Scent | Know Which Stand to Sit Before You Leave the Truck",
+		"metaDescription": "Know which stand to sit before you leave the truck. Windhold draws the scent cone from National Weather Service wind and calls the next sit Good, Mixed or Bad.",
+		"answer": "Windhold shows hunters which stand the wind favors for the next sit. It draws the scent cone for each stand from the National Weather Service forecast.",
+		"questions": [
+			{
+				"q": "What is free in Windhold?",
+				"a": "Two stands, today's wind, the scent cone and the Good, Mixed or Bad verdict for each stand. There is no time limit. The free version shows a banner ad on the Stand screen."
+			},
+			{
+				"q": "Where does the Windhold wind forecast come from?",
+				"a": "Wind speed, gust and direction come from the National Weather Service, hourly. Elevation comes from the USGS Elevation Point Query Service. Sunrise and sunset are computed on your device. Windhold covers stands in the United States."
+			},
+			{
+				"q": "Why does wind from the north blow scent south?",
+				"a": "Wind direction is named for where it comes from. Wind from the north travels south, so the cone and your scent go south from the stand."
+			},
+			{
+				"q": "How do I restore Windhold Pro on a new phone?",
+				"a": "Tap Restore Purchases on the Pro screen or in Settings, with the same Apple Account. Cancel a subscription in your Apple Account settings under Subscriptions. Pro stays on until the paid period ends."
+			}
+		],
+		"tool": null,
+		"slug": "windhold",
+		"name": "Windhold: Hunting Wind & Scent",
+		"shortName": "Windhold",
+		"subtitle": "Which stand to sit today",
+		"pitch": "Know which stand to sit before you leave the truck. Each stand gets a scent cone from the NWS wind and a Good, Mixed or Bad call for the next sit.",
+		"description": [
+			{
+				"title": null,
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Know which stand to sit before you leave the truck."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "For hunters in the US who sit stands and blinds."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Windhold draws the scent cone downwind of each stand and marks which one the wind favors this morning or evening."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Scent Cone",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pin a stand or blind and the cone draws downwind from it."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The cone widens when the wind is light and gusty, and it reaches farther in a stronger wind."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Wind from the north blows scent south. The rule is printed on the cone screen."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Stand Verdict",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Set the way you walk in and the side the deer come from."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Windhold marks each stand Good, Mixed or Bad, with the hours that fit."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Open a stand for the hour by hour verdict, the bearings and your notes."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Best Stand",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro ranks your stands for a morning or evening sit over the next 7 days."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Choose the sit window and read the order before you leave."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Thermal Shift",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro estimates the thermal shift from the slope at your stand."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "About an hour after sunrise, air rises uphill. After sunset, air sinks downhill."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The rule is printed on screen. Wind above about 8 mph overpowers the thermal."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Alert the Evening Before",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro sends an alert the evening before when a stand's wind is right."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Free Plan",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pin up to 2 stands with no time limit."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "See today's wind, the scent cone and the verdict for each stand."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Windhold Pro",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pin unlimited stands."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "See the 7-day forecast and the best stand for each sit."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Read the thermal shift estimate and the evening alert."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Ads are off."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Where the Data Comes From",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Wind speed, gust and direction come from the National Weather Service, hourly."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Elevation comes from the USGS Elevation Point Query Service."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Sunrise and sunset are computed on your device."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Windhold covers stands in the United States."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Estimate",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The cone is an estimate from the forecast wind. Terrain, cover and thermals change where scent travels. Check the wind at the stand before you sit."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Your Data and Ads",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Windhold works without an account."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Stands and bearings stay on your device."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The free version shows a banner ad on the Stand screen."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Plans",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pro Monthly and Pro Yearly include every Pro feature. New subscribers may start Pro Yearly with a free trial. The App Store shows the offer before you buy."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Remove Ads is a one-time purchase. It removes ads and leaves Pro features locked."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Subscription Terms",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Apple charges your Apple Account when you confirm a purchase. A free trial converts to the regular price when it ends. Pro subscriptions renew automatically unless canceled at least 24 hours before the current period ends. Manage or cancel your subscription in your Apple Account settings."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Terms of Use: "
+							},
+							{
+								"text": "https://liorp.dev/terms/",
+								"href": "https://liorp.dev/terms/"
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Privacy Policy: "
+							},
+							{
+								"text": "https://liorp.dev/privacy/#windhold",
+								"href": "https://liorp.dev/privacy/#windhold"
+							}
+						]
+					}
+				]
+			}
+		],
+		"sale": null,
+		"pricePhases": [
+			{
+				"removeAds": 2.99,
+				"monthly": 2.99,
+				"yearly": 19.99,
+				"yearlyTrialDays": 7
+			}
+		],
+		"prices": {
+			"removeAds": 2.99,
+			"monthly": 2.99,
+			"yearly": 19.99,
+			"yearlyTrialDays": 7
+		},
+		"appStoreId": "6848052379",
+		"storeUrl": null,
+		"accent": "#0A6152",
+		"supportEmail": "windhold@liorp.dev",
+		"icon": "/windhold/icon.png",
+		"screenshots": [
+			{
+				"src": "/windhold/s1.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": null
+			},
+			{
+				"src": "/windhold/s2.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": null
+			},
+			{
+				"src": "/windhold/s3.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": null
+			},
+			{
+				"src": "/windhold/s4.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": null
+			}
+		],
+		"support": [
+			{
+				"title": "Use it",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Tap the map to save a stand or blind, then open it and set the way you walk in and the side the deer come from."
+								}
+							],
+							[
+								{
+									"text": "Windhold draws the scent cone downwind from the forecast wind. Wind from the north blows scent south, and that rule is printed on the cone screen."
+								}
+							],
+							[
+								{
+									"text": "Each stand is marked Good when the cone clears the deer side, and Bad when the cone covers that side. Mixed means some hours fit and some do not. Each verdict shows the hours that fit."
+								}
+							],
+							[
+								{
+									"text": "Windhold is free with up to 2 stands, with no time limit. You get today's wind, the scent cone and the verdict for each stand. The free version shows a banner ad on the Stand screen."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Forecast",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Wind speed, gust and direction come from the National Weather Service gridpoint forecast, hourly."
+								}
+							],
+							[
+								{
+									"text": "Elevation comes from the USGS Elevation Point Query Service. Pro uses it for the slope at your stand."
+								}
+							],
+							[
+								{
+									"text": "Sunrise and sunset are computed on your device from the NOAA solar equations."
+								}
+							],
+							[
+								{
+									"text": "Windhold covers stands in the United States. A stand outside National Weather Service coverage shows no verdict."
+								}
+							],
+							[
+								{
+									"text": "The cone is an estimate from the forecast wind. Terrain, cover and thermals change where scent travels. Check the wind at the stand before you sit."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Pro",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Pro ranks your stands for a morning or evening sit over the next 7 days."
+								}
+							],
+							[
+								{
+									"text": "Pro estimates the thermal shift from the slope at your stand. About an hour after sunrise, air rises uphill. After sunset, air sinks downhill. Wind above about 8 mph overpowers the thermal."
+								}
+							],
+							[
+								{
+									"text": "Pro sends an alert the evening before when a stand's wind is right. The alert is a local notification."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Your data",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Windhold has no account and no sign in. Your stands, bearings and notes stay on your device."
+								}
+							],
+							[
+								{
+									"text": "Selecting a point sends its latitude and longitude, rounded to four decimal places, to the National Weather Service. Pro also sends the stand and four nearby sample coordinates to the USGS elevation service. Map providers receive the map area you are viewing."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Purchases",
+				"blocks": [
+					{
+						"type": "list",
+						"items": [
+							[
+								{
+									"text": "Open the Settings app, tap your Apple Account, then Subscriptions, and choose Windhold to cancel. Pro stays on until the current period ends."
+								}
+							],
+							[
+								{
+									"text": "On a new iPhone, tap Restore Purchases on the Pro screen or in Settings. Use the same Apple Account you bought with. Pro and Remove Ads both restore this way."
+								}
+							],
+							[
+								{
+									"text": "Remove Ads is a one-time purchase. It removes ads and leaves Pro features locked."
+								}
+							],
+							[
+								{
+									"text": "Apple handles refunds at "
+								},
+								{
+									"text": "reportaproblem.apple.com",
+									"href": "https://reportaproblem.apple.com"
+								},
+								{
+									"text": "."
+								}
+							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Contact",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Email "
+							},
+							{
+								"text": "windhold@liorp.dev",
+								"href": "mailto:windhold@liorp.dev"
+							},
+							{
+								"text": " with your device model and app version, shown at the bottom of Settings. See also "
+							},
+							{
+								"text": "general support",
+								"href": "/support/"
+							},
+							{
+								"text": ", the "
+							},
+							{
+								"text": "Privacy Policy",
+								"href": "/privacy/#windhold"
+							},
+							{
+								"text": " and the "
+							},
+							{
+								"text": "Terms of Use",
+								"href": "/terms/"
+							},
+							{
+								"text": "."
+							}
+						]
+					}
+				]
+			}
+		],
+		"design": {
+			"display": {
+				"family": "system-ui",
+				"file": "",
+				"css": "system-ui, -apple-system, sans-serif",
+				"axes": {
+					"Weight": 750,
+					"Width": 100
+				}
+			},
+			"text": {
+				"family": "system-ui",
+				"file": "",
+				"css": "system-ui, -apple-system, sans-serif",
+				"axes": {
+					"Weight": 450,
+					"Width": 100
+				}
+			},
+			"palette": {
+				"ground": "#0C2E2A",
+				"surface": "#183C36",
+				"ink": "#FFFFFF",
+				"muted": "#BCCFC7",
+				"accent": "#0A6152",
+				"accentDark": "#69D9B3",
+				"onAccent": "#FFFFFF",
+				"em": "#FFB347"
 			}
 		}
 	}

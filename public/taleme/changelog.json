@@ -1,0 +1,34 @@
+{
+	"app": "taleme",
+	"releases": [
+		{
+			"version": "1.0.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 15,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 13,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Pass the phone and write one sentence per turn.",
+					"See only the last word until the story unfolds after ten turns.",
+					"Invite friends to a private room.",
+					"Choose System, Light or Dark in Settings.",
+					{
+						"text": "Name this story on supported Apple Intelligence devices.",
+						"platforms": ["ios"]
+					}
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		}
+	]
+}

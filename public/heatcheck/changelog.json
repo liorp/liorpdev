@@ -1,0 +1,128 @@
+{
+	"app": "heatcheck",
+	"releases": [
+		{
+			"version": "1.2.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 17,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 10,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					{
+						"text": "Sign in with Apple or Google.",
+						"platforms": ["ios"]
+					},
+					{
+						"text": "Sign in with Google.",
+						"platforms": ["android"]
+					},
+					"Sync your practice log and saved fields across devices.",
+					"Tap Delete account in Settings to remove your cloud copy. Your data stays on this device."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					{
+						"text": "Large text fits better in Settings on iPad.",
+						"platforms": ["ios"]
+					}
+				]
+			}
+		},
+		{
+			"version": "1.1.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 16,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 9,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Compare Yearly and Monthly plans on the purchase screen.",
+					"Updated type and colors across HeatCheck.",
+					"Short animations show changes to readings and alerts.",
+					{
+						"text": "Ask Siri about heat on your field.",
+						"platforms": ["ios"]
+					},
+					"Open HeatCheck from Settings shortcuts."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					"Settings menus stay clear of the tab bar.",
+					"Forecast and log text has stronger contrast."
+				]
+			}
+		},
+		{
+			"version": "1.0.1",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 14,
+					"status": "in_review"
+				},
+				"android": {
+					"versionCode": 7,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Choose System, Light or Dark in Settings.",
+					"See your first-year price and renewal price together."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					{
+						"text": "Forecast details and log entries have more contrast.",
+						"platforms": ["ios"]
+					},
+					{
+						"text": "The Save button is easier to read when unavailable.",
+						"platforms": ["android"]
+					}
+				]
+			}
+		},
+		{
+			"version": "1.0.0",
+			"date": "2026-12-12",
+			"platforms": {
+				"ios": {
+					"build": 12,
+					"status": "live"
+				},
+				"android": {
+					"versionCode": 6,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Check the hourly heat forecast for your field.",
+					"Compare practice times by heat category."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		}
+	]
+}

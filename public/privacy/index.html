@@ -35,7 +35,7 @@ applySiteTheme(readSiteTheme());
 </button>
 </nav>
 <h1>Privacy Policy</h1>
-<p class="muted">Applies to all apps and games published by Lior Polak · Last updated December 12, 2026</p>
+<p class="muted">Applies to all apps and games published by Lior Polak · Last updated December 16, 2026</p>
 
 <p>This policy covers every mobile app, game and website published by Lior Polak ("we", "us"), including <a href="#evade">Evade</a> and <a href="#taleme">TaleMe</a>. Not every app uses every service listed here. Each app's App Store and Google Play privacy labels show exactly what that app collects.</p>
 
@@ -126,18 +126,20 @@ applySiteTheme(readSiteTheme());
 <h2 id="offcut">Offcut: Feet Inch Calculator</h2>
 <ul>
 <li>Offcut works without an account. Calculations, tape entries, saved results and preferences stay on your device. You can clear the tape and delete saved results. You choose what to share and where to send it.</li>
+<li>Optional sign-in (Sign in with Apple or Google on iPhone; Google on Android) keeps your tape and saved results on your account across devices. Delete account in Settings removes the cloud copy and keeps data on this device.</li>
 <li>Google AdMob can show banners on Trades and Settings. A full-screen ad may appear after you clear the tape. You can watch an ad to use a locked tool once. Pro and Remove Ads turn off ads.</li>
 <li>Google shows a consent form where required. On iPhone and iPad, Apple may ask for tracking permission. If you decline, AdMob cannot use your Apple advertising identifier. On Android, you can manage your advertising ID in system settings. Offcut Settings offers privacy choices where available.</li>
 <li>AdMob may collect device identifiers, ad views and interactions. It may also collect crash logs, performance data and approximate location from your IP address. Google uses this information for advertising, measurement and fraud prevention.</li>
 <li>Google Analytics for Firebase records screens, sessions, completed tasks and paywall views. It also records purchases, plan status, rewarded unlocks, shares and rating requests. It uses an app instance ID, device information and approximate location. Events exclude your measurements, results and saved names.</li>
 <li>Firebase Remote Config supplies settings such as ad limits and paywall layout. It uses a Firebase installation ID and collects diagnostic data.</li>
-<li>RevenueCat manages purchases and restores through Apple In-App Purchase or Google Play Billing. It receives an anonymous identifier and purchase history. It may infer your country from your IP address. Your payment details stay with your store.</li>
+<li>Firebase Authentication and Cloud Firestore back optional sign-in. After you sign in, your email address (from Apple or Google) and a user ID identify your account. Synced tape lines and saved results are stored under your account.</li>
+<li>RevenueCat manages purchases and restores through Apple In-App Purchase or Google Play Billing. It receives an anonymous identifier, or your Firebase user ID after optional sign-in, and purchase history. It may infer your country from your IP address. Your payment details stay with your store.</li>
 <li>Feedback opens an email draft with your app version, device model and operating system version. You can edit it before sending. If you send it, we receive your message and email address at <a href="mailto:offcut@liorp.dev">offcut@liorp.dev</a>.</li>
 </ul>
 
 <h2 id="cashout">Cashout: Server Tip Log</h2>
 <ul>
-<li>Cashout saves shifts, jobs, wages, tips, sales, notes and goals on your device. You can use it without an account. Your device backup can include these records.</li>
+<li>Cashout saves shifts, jobs, wages, tips, sales, notes and goals on your device. You can use it without an account. Optional sign-in (Sign in with Apple or Google on iPhone; Google on Android) keeps shifts, jobs and non-device settings on your account across devices. Your device backup can include these records. Delete account in Settings removes the cloud copy and keeps data on this device.</li>
 <li>On Android, Cashout uses Google Play services to sync your records and Pro status with your paired Wear OS watch. The watch sends tips back to your phone. Sync uses encrypted Bluetooth or an end-to-end encrypted connection through Google Cloud.</li>
 <li>Quick entry processes your text on supported devices. It uses Apple Intelligence on iPhone and Google ML Kit on Android. ML Kit collects usage and diagnostic information.</li>
 <li>You choose where to send backup files, CSV exports and feedback. Widgets and active shift updates can show earnings outside the app.</li>
@@ -150,59 +152,94 @@ applySiteTheme(readSiteTheme());
 
 <h2 id="heatcheck">HeatCheck: WBGT for Coaches</h2>
 <ul>
-<li>HeatCheck works without an account. Your saved places, heat table and practice log stay on your device. The log holds times, readings, categories and notes. You choose whether to share an export.</li>
+<li>HeatCheck works without an account. Your saved places, heat table and practice log stay on your device. Optional sign-in (Sign in with Apple or Google on iPhone; Google on Android) keeps the practice log and saved fields on your account across devices. The log holds times, readings, categories and notes. You choose whether to share an export. Delete account in Settings removes the cloud copy and keeps data on this device.</li>
 <li>HeatCheck sends rounded coordinates directly to the US National Weather Service (api.weather.gov). It rounds your current or selected location to two decimal places, about 1 km. The <a href="https://www.weather.gov/privacy">National Weather Service privacy policy</a> applies.</li>
 <li>Location permission is optional. You can search for a place instead. Search text goes to Apple Maps on iPhone and iPad. On Android it goes to the device’s Android Geocoder service.</li>
 <li>Google AdMob serves ads in the free version. Google’s consent form appears where required. You can change consent in Settings under Privacy choices where available. On iPhone and iPad, declining tracking prevents access to Apple’s advertising identifier. AdMob can collect device identifiers, usage data, approximate location from your IP address and diagnostics. Google uses these to deliver and measure ads and prevent fraud. Any purchase removes ads.</li>
 <li>Google Analytics for Firebase records screen views, completed tasks, purchases and plan status. It also records sessions, app version and device model. It derives approximate location from your IP address. HeatCheck does not send coordinates, place names, notes or readings to Analytics.</li>
 <li>Firebase Remote Config downloads settings for ads and offers. It uses the same Firebase installation identifier as Analytics.</li>
-<li>Forecast alerts are local notifications scheduled on your device. HeatCheck has no server of its own.</li>
-<li>RevenueCat manages purchases and subscription access. Apple or Google processes payments. RevenueCat receives purchase history and an anonymous app user identifier.</li>
+<li>Forecast alerts are local notifications scheduled on your device. Signed-in sync uses Firebase Auth and Cloud Firestore in the shared lior-apps project; each user can only read and write their own data.</li>
+<li>RevenueCat manages purchases and subscription access. Apple or Google processes payments. RevenueCat receives purchase history under an anonymous app user identifier, or your Firebase Auth user id after optional sign-in.</li>
 <li>Feedback opens a draft with your app and device details. You decide whether to send it.</li>
 </ul>
 
 <h2 id="cuecard">Cuecard</h2>
 <ul>
-<li>Cuecard works without an account. Scripts and settings stay on your device unless you export or share them.</li>
+<li>Cuecard works without an account. Scripts and settings stay on your device unless you sign in, export or share them.</li>
+<li>Optional sign-in (Apple or Google on iPhone; Google on Android) keeps your scripts on all your devices. You can delete your account in Settings. Deleting removes synced cloud data and keeps the copy on the device.</li>
 <li>Voice follow recognizes speech on supported iPhone and Android devices. It processes your voice locally.</li>
 <li>Script tools use Apple Intelligence on iPhone or ML Kit on supported Android devices. They process your script locally.</li>
 <li>Recording uses the camera and microphone. Videos include your voice and save to Photos on iPhone or Gallery on Android. Cuecard does not read your existing photos.</li>
 <li>Google AdMob shows ads on the script list and after some sessions. Rewarded ads are optional. Google asks for consent where required. You can decline tracking on iPhone. Buying any plan removes ads.</li>
 <li>Firebase Analytics counts usage such as sessions and purchases. Firebase Remote Config sets limits such as ad frequency. Both use a Firebase installation ID. Neither receives script text or speech.</li>
-<li>Apple or Google Play handles purchases. RevenueCat checks your purchase history under a random ID to confirm access.</li>
+<li>Apple or Google Play handles purchases. RevenueCat checks your purchase history under a random ID, or your signed-in account id, to confirm access.</li>
 </ul>
 
 <h2 id="acreage">Acreage: Land Area Measure</h2>
 <ul>
-<li>Acreage works without an account. Measurements, their names and notes, and saved shapes are stored on your device only. Deleting the app deletes them. Nothing you measure is sent to us.</li>
+<li>Acreage works without an account. Measurements, their names and notes, and saved shapes are stored on your device. Optional sign-in (Sign in with Apple or Google on iPhone; Google on Android) keeps saved measurements and unit preferences on your account across devices. Delete account in Settings removes the cloud copy and keeps data on this device. Deleting the app deletes the on-device copy.</li>
 <li>Location is used while the app is open. It centres the map and, in Walk mode, records a boundary as you walk. It stays on your device. The app does not use location in the background.</li>
 <li>Map tiles and address search come from Apple Maps (MapKit) under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Search text goes to Apple. We do not receive it.</li>
 <li>Analytics: the app uses Google Analytics for Firebase to count a few actions (finishing a save, sharing, viewing the Pro screen, unlocking a feature with an ad, purchases, screens viewed) and your plan (free, Remove Ads or Pro) together with device, app-version and approximate-location information derived from IP address and a random app-instance ID. It never sends coordinates, addresses, names, notes, areas or lengths. Analytics data is not linked to your identity.</li>
 <li>Remote Config: the app downloads settings from Google Firebase Remote Config (for example how often ads may appear, or which Pro screen layout to show). The request uses the same random Firebase installation ID as Analytics and carries no measurement data.</li>
 <li>Advertising: the free version shows a Google AdMob banner on the Saved list, at most a few full-screen ads a day after you finish saving or sharing, and an optional rewarded ad you choose to watch to use a Pro feature once. Before any ad is requested, after a completed measurement the app explains ad privacy, then shows Google's consent form where required (for example in the EEA, the UK and Switzerland) and then Apple's App Tracking Transparency prompt. If you decline tracking, the app doesn't access your device's advertising identifier (IDFA). AdMob may still collect device and usage information to serve and measure ads and prevent fraud, as described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. You can change your choice in Settings › Privacy choices.</li>
-<li>Purchases (Remove Ads, Pro Monthly, Pro Yearly) are processed by Apple. RevenueCat receives your purchase history under a random ID, to know which purchases are active; it has no name or email. Pro and Remove Ads remove all ads. The ads SDK does not start for those users.</li>
+<li>Purchases (Remove Ads, Pro Monthly, Pro Yearly) are processed by Apple. RevenueCat receives your purchase history under a random ID, or your account ID after optional sign-in, to know which purchases are active. Pro and Remove Ads remove all ads. The ads SDK does not start for those users.</li>
 </ul>
 
 <h2 id="deepwave">DeepWave: Deep Sleep Trends</h2>
 <ul>
-<li>DeepWave works without an account and has no server of its own.</li>
-<li>Health data: with your permission the app reads sleep, heart rate, heart rate variability, breathing rate and wrist temperature from Apple Health on iPhone and iPad, or from Health Connect on Android. It only reads. This data, and the sleep score, sleep age and comparisons computed from it, stay on your device. They are not sent to us, to advertising or analytics services, or to any other company, and they are not stored in iCloud by the app.</li>
-<li>Your tags, evening log and settings stay on your device. You can export them to a file and import that file on another device. Deleting the app deletes them.</li>
+<li>DeepWave works without an account. Sign in to sync your sound settings. Deleting the account in Settings keeps your local data.</li>
+<li>Health data: with your permission the app reads sleep, heart rate, heart rate variability, breathing rate and wrist temperature from Apple Health on iPhone and iPad, or from Health Connect on Android. It only reads. Raw Health samples stay on your device and are never uploaded. Sleep score, sleep age and comparisons computed from them are not sent to advertising or analytics services.</li>
+<li>Only noise color, volume and timer preferences sync through Firebase Auth and Cloud Firestore. Tags, evening logs and night messages stay out of account sync. You can also export a portable log file and import it on another device. Deleting the app deletes local data.</li>
 <li>Watch: the last 14 night summaries and your tag list travel directly between your phone and your own paired watch.</li>
-<li>Night messages: the text you write and the recordings you make stay on your device. Typed messages are spoken by the device's own voice, on the device. The microphone is used only while you record a message. The app uses motion sensing only to stop messages when the phone is moved, and to notice a shake for feedback.</li>
+<li>Messages: the text you write and the recordings you make stay on your device. Typed messages are spoken by the device's own voice, on the device. The microphone is used only while you record a message. The app uses motion sensing only to stop messages when the phone is moved, and to notice a shake for feedback.</li>
 <li>Advertising: the free version shows Google AdMob ads. A banner shows on the Compare and Settings screens. You can choose to watch a rewarded ad to use a Pro feature once. Google's consent form appears first where the law requires it. Then, on iPhone and iPad, the app asks for tracking permission (App Tracking Transparency). If you decline, the advertising identifier (IDFA) is not used. AdMob may collect device and usage information, approximate location from your IP address, and diagnostics. Google uses this to show and measure ads. No ad request carries health data, tags or anything derived from them. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a>.</li>
 <li>Analytics: the app uses Google Analytics for Firebase. It counts screen views and a few actions: task completed, paywall viewed, rewarded ad watched, rating prompt shown and purchases. Each action carries fixed values such as "evening_logged". The app sets a "plan" property such as free or pro_yearly. It never sends a tag name, a night, a minute count, a score, a sleep age, a message or any health value. Firebase also records sessions, app version and device model, and derives approximate location from your IP address.</li>
 <li>Remote Config: the app downloads settings from Firebase Remote Config, such as how often ads may appear. This uses the same Firebase installation identifier as Analytics.</li>
-<li>Purchases: Apple and Google handle payment. RevenueCat checks purchases and restores with an anonymous app user ID. It receives no health data.</li>
+<li>Purchases: Apple and Google handle payment. RevenueCat checks purchases and restores. When signed in, RevenueCat uses your account uid so Pro can follow you across devices. It receives no health data.</li>
 <li>Notifications: the bedtime reminder and the morning notification are local notifications scheduled on your device.</li>
 <li>Feedback: Send feedback opens your own mail app with the app version, device model and system version in the message. Nothing is sent until you press send.</li>
 <li>DeepWave does not use the camera, contacts, photos or precise location.</li>
 </ul>
 
 <h2 id="heyfitt">HeyFitt</h2>
-<p>HeyFitt saves your journal and preferences on your device. HeyFitt processes the meal photo you choose on your device and does not save the image in your journal. Optional reminders are scheduled locally and show no journal data. Quick text uses Apple Foundation Models or Google ML Kit to process text on your device. ML Kit collects usage and diagnostic information. The app sends no journal entries or prompts to advertising, analytics or purchase services. You choose where an exported CSV goes. Anyone with the file can read it.</p>
-<p>Firebase Analytics and Remote Config use app activity, installation identifiers and device information for usage reports and feature settings. RevenueCat uses an anonymous identifier and purchase history to check access and restore purchases.</p>
+<p>HeyFitt saves your journal and preferences on your device. You can use it without an account. Optional sign-in (Sign in with Apple or Google on iPhone; Google on Android) keeps training plans on your account across devices. Delete account in Settings removes the cloud copy and keeps data on this device. HeyFitt processes the meal photo you choose on your device and does not save the image in your journal. Optional notifications are scheduled locally. Daily progress can show workout and meal totals on the lock screen. Entry names stay private. On supported devices, Pro uses Apple Foundation Models or Google ML Kit to process text on your device. ML Kit collects usage and diagnostic information. The app sends no journal entries or prompts to advertising or analytics. You choose where an exported CSV goes. Anyone with the file can read it.</p>
+<p>Firebase Analytics and Remote Config use app activity, installation identifiers and device information for usage reports and feature settings. RevenueCat uses an anonymous identifier (or your account id after sign-in) and purchase history to check access and restore purchases.</p>
 <p>Delete individual entries in History. Deleting the app removes its local journal. Delete exported copies separately. For privacy questions, email <a href="mailto:heyfitt@liorp.dev">heyfitt@liorp.dev</a>.</p>
+
+<h2 id="liftwind">Liftwind: Drone Weather</h2>
+<ul>
+<li>Liftwind works without an account. Saved spots, drone limits, presets and the last forecast for a spot stay on your device. Deleting the app deletes them. The system can clear a cached forecast. A Home Screen or Lock Screen widget reads that saved forecast on the device.</li>
+<li>Weather: Liftwind sends coordinates rounded to two decimal places (about 1 km) to the US National Weather Service at api.weather.gov to request the hourly forecast. The <a href="https://www.weather.gov/privacy">National Weather Service privacy policy</a> applies. The planetary K index request goes to NOAA SWPC and carries no coordinates.</li>
+<li>Location permission is optional. You can open a saved spot instead of using current location. Place search on iPhone and iPad goes to Apple Maps. On Android it goes to the device Geocoder.</li>
+<li>Advertising: the free version shows ads from Google AdMob. Device identifiers, advertising data, product interaction and coarse location can be linked to you and used for tracking when you allow tracking. On iPhone and iPad, declining tracking keeps the advertising identifier (IDFA) unused. Google's consent form appears where the law requires it. You can change that choice in Settings. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a>. Any purchase removes ads.</li>
+<li>Analytics: Google Analytics for Firebase records screen views, a few actions, purchases and plan status, plus sessions, app version and device model. It derives approximate location from your IP address. Liftwind does not send precise coordinates, spot names, limits or preset lists to Analytics. Crash data, performance data and other diagnostics are not used for tracking.</li>
+<li>Remote Config: the app downloads settings from Firebase Remote Config. The request uses the same Firebase installation identifier as Analytics.</li>
+<li>Purchases: Apple or Google processes payment. RevenueCat receives purchase history under an anonymous app user identifier. It has no name or email. Purchase history is not used for tracking.</li>
+<li>Feedback opens a draft in your mail app with the app version and device model. Nothing is sent until you send it. For privacy questions, email <a href="mailto:liftwind@liorp.dev">liftwind@liorp.dev</a>.</li>
+</ul>
+
+<h2 id="wanderink">Wanderink: Countries Visited</h2>
+<ul>
+<li>Wanderink works without an account on our servers. The countries, states, dates and notes you mark stay on your device. On Apple devices, iCloud sync can keep that map in your private iCloud storage. We cannot read that storage. You choose where an exported CSV or JSON file goes, and anyone with the file can read it.</li>
+<li>Wanderink does not ask for location permission. The map outlines are bundled in the app from Natural Earth public domain data.</li>
+<li>Advertising: the free version shows a Google AdMob banner on List and Stats. Device identifiers, advertising data, product interaction and coarse location can be linked to you and used for tracking when you allow tracking. Declining tracking, or the consent form where the law requires it, leaves every free feature available. On iPhone and iPad, declining tracking keeps the advertising identifier (IDFA) unused. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a>. Remove Ads and Pro both remove ads.</li>
+<li>Analytics: Google Analytics for Firebase records screen views, a few actions, purchases and plan status, plus sessions, app version and device model. It derives approximate location from your IP address. Wanderink does not send your country list, dates or notes to Analytics.</li>
+<li>Remote Config: the app downloads settings from Firebase Remote Config with the same Firebase installation identifier as Analytics.</li>
+<li>Purchases: Apple or Google processes payment. RevenueCat receives purchase history under an anonymous app user identifier. Purchase history is not used for tracking. Crash data, performance data and other diagnostics are not used for tracking.</li>
+<li>For privacy questions, email <a href="mailto:wanderink@liorp.dev">wanderink@liorp.dev</a>.</li>
+</ul>
+
+<h2 id="windhold">Windhold: Hunting Wind &amp; Scent</h2>
+<ul>
+<li>Windhold works without an account. Stand names, bearings and notes stay on your device. Deleting the app deletes them. Windhold does not ask for your device location. You pin a stand by tapping the map. Alerts are local notifications scheduled on the device.</li>
+<li>Weather: selecting a point sends its latitude and longitude, rounded to four decimal places, to the US National Weather Service at api.weather.gov. The <a href="https://www.weather.gov/privacy">National Weather Service privacy policy</a> applies. With Pro, the app also sends the stand and four nearby sample coordinates to the USGS Elevation Point Query Service at epqs.nationalmap.gov to estimate the slope. The map provider receives the map area on screen. On iPhone and iPad that provider is Apple Maps. On Android it is Google Maps when configured, otherwise MapLibre with public USGS imagery.</li>
+<li>Advertising: the free version shows a Google AdMob banner on the Stand screen. Device identifiers, advertising data, product interaction and coarse location can be linked to you and used for tracking when you allow tracking. Declining tracking leaves every free feature available. On iPhone and iPad, declining tracking keeps the advertising identifier (IDFA) unused. Google's consent form appears where the law requires it. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a>. Any purchase removes ads.</li>
+<li>Analytics: Google Analytics for Firebase records screen views, a few actions, purchases and plan status, plus sessions, app version and device model. It derives approximate location from your IP address. Windhold does not send stand names, bearings, notes or a stand list to Analytics. The coordinates sent for a forecast are not sent to Analytics.</li>
+<li>Remote Config: the app downloads settings from Firebase Remote Config with the same Firebase installation identifier as Analytics.</li>
+<li>Purchases: Apple or Google processes payment. RevenueCat receives purchase history under an anonymous app user identifier. Purchase history is not used for tracking. Crash data, performance data and other diagnostics are not used for tracking.</li>
+<li>For privacy questions, email <a href="mailto:windhold@liorp.dev">windhold@liorp.dev</a>.</li>
+</ul>
 <!-- /app-sections -->
 
 <h2>Changes</h2>
