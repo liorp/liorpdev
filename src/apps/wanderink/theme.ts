@@ -1,34 +1,39 @@
-import { apps, designFonts, type Theme } from "../shared";
+import { apps, type Theme } from "../shared";
 
 export const app = apps.wanderink;
 
-const fonts = designFonts(app);
-
-/** Paper and navy from the map screen. Night uses the store-art teal. */
+/** Cream laid paper and navy pen, cobalt ink for visited. Night is the ink bottle. */
 export const theme: Theme = {
 	scheme: "light",
 	palette: {
-		bg: "#f3eee4",
-		surface: "#fffaf2",
-		text: "#142033",
-		muted: "#3d4d63",
-		line: "#ddd3c4",
-		accent: "#0c4f4c",
+		bg: "#f4ede0",
+		surface: "#fbf6ec",
+		text: "#16233b",
+		muted: "#45526a",
+		line: "#dccfb8",
+		accent: "#2457b5",
 		onAccent: "#ffffff",
 	},
 	dark: {
 		scheme: "dark",
 		palette: {
-			bg: "#0a2b38",
-			surface: "#123c48",
-			text: "#ffffff",
-			muted: "#c5d5d8",
-			line: "#24525c",
-			accent: "#62dfbe",
-			onAccent: "#04241f",
+			bg: "#0f1a2c",
+			surface: "#17253b",
+			text: "#f4ede0",
+			muted: "#c3cad6",
+			line: "#2b3b55",
+			accent: "#8fb2f2",
+			onAccent: "#0b1730",
 		},
 	},
-	fonts,
-	radius: "0.9rem",
+	// Gloock (OFL) for display: a high-contrast ink serif. Hanken Grotesk (OFL) for text.
+	fonts: {
+		display: '"Gloock", ui-serif, Georgia, serif',
+		body: '"Hanken Grotesk Variable", system-ui, -apple-system, sans-serif',
+	},
+	radius: "0.6rem",
 	buttonRadius: "999px",
 };
+
+/** The hero keeps the paper palette in dark mode: the map art is a sheet in daylight. */
+export const paper: Theme = { ...theme, dark: undefined };

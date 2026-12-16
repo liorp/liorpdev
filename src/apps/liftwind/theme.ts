@@ -32,3 +32,15 @@ export const theme: Theme = {
 	radius: "0.9rem",
 	buttonRadius: "999px",
 };
+
+/** The hero: the sky art is daylight, so it keeps the light palette in dark mode too. */
+export const sky: Theme = { ...theme, dark: undefined };
+
+/** The demo band: the store-art navy in both modes, like an instrument panel. */
+export const night: Theme = {
+	...theme,
+	scheme: "dark",
+	// Muted text tinted toward the navy instead of a neutral grey.
+	palette: { ...theme.palette, ...theme.dark?.palette, muted: "#bcd3e0" },
+	dark: undefined,
+};

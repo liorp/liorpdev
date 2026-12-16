@@ -1,15 +1,76 @@
 @reference "../shared/app.css";
 
-.wi-page .wi-hero-h1 {
-	font-size: clamp(2.25rem, 1.2rem + 3.2vw, 3.8rem);
-	letter-spacing: -0.03em;
-	line-height: 1.05;
+/* Gloock has one weight. Never fake a bold. */
+.wi-page :is(h1, h2, h3, .font-app-display) {
+	font-weight: 400;
+	font-synthesis: none;
 }
 
-.wi-paper {
-	background:
-		linear-gradient(#1a3358 0 28%, transparent 28%),
-		linear-gradient(#f3e6cf, #e7d3ae);
+.wi-page .wi-hero-h1 {
+	font-size: clamp(2.5rem, 1.3rem + 3.9vw, 4.4rem);
+	letter-spacing: -0.02em;
+	line-height: 1.02;
+}
+
+/* "inked": a cobalt word with a brush stroke under it. */
+.wi-ink {
+	position: relative;
+	color: #2457b5;
+	white-space: nowrap;
+}
+
+.wi-ink::after {
+	content: "";
+	position: absolute;
+	left: -0.04em;
+	right: -0.06em;
+	bottom: 0.02em;
+	height: 0.16em;
+	border-radius: 40% 60% 55% 45%;
+	background: #2457b5;
+	opacity: 0.28;
+	transform: rotate(-1.5deg);
+}
+
+/* The map art as a sheet lying on the desk. */
+.wi-sheet {
+	border-radius: 3px;
+	box-shadow:
+		0 1px 2px rgb(22 35 59 / 0.12),
+		0 24px 50px -24px rgb(22 35 59 / 0.35);
+	transform: rotate(-0.6deg);
+}
+
+.wi-hero-phone {
+	box-shadow: 0 30px 60px -18px rgb(22 35 59 / 0.5);
+	transform: rotate(4deg);
+}
+
+/* Journal steps: each screen taped into the page, tilted a little. */
+.wi-taped {
+	position: relative;
+	transform: rotate(-2deg);
+}
+
+li:nth-child(2) > .wi-taped {
+	transform: rotate(1.5deg);
+}
+
+li:nth-child(3) > .wi-taped {
+	transform: rotate(-1deg);
+}
+
+.wi-taped::before {
+	content: "";
+	position: absolute;
+	z-index: 1;
+	top: -0.9rem;
+	left: 50%;
+	width: 6.5rem;
+	height: 1.8rem;
+	background: rgb(232 216 182 / 0.82);
+	box-shadow: 0 1px 2px rgb(22 35 59 / 0.15);
+	transform: translateX(-50%) rotate(-3deg);
 }
 
 .wi-text-btn {
@@ -30,4 +91,12 @@
 .wi-page :focus-visible {
 	outline: 3px solid var(--app-text);
 	outline-offset: 3px;
+}
+
+.wi-page :is(h2, h3) {
+	text-wrap: balance;
+}
+
+.wi-page p {
+	text-wrap: pretty;
 }

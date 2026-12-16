@@ -10,12 +10,24 @@ import {
 	StoreButton,
 	Support,
 	TopBar,
+	themed,
 } from "../shared";
 import { reveal } from "../shared/motion";
 import { GustHours } from "./GustHours";
-import { app, theme } from "./theme";
+import { app, night, sky, theme } from "./theme";
 
 const [nowShot, hoursShot, spotsShot, limitsShot] = app.screenshots;
+
+const checks = [
+	"Wind",
+	"Gusts",
+	"Wind higher up",
+	"Rain",
+	"Cloud",
+	"Temperature",
+	"Kp",
+	"Daylight",
+];
 
 const steps = [
 	{
@@ -67,55 +79,78 @@ export function LiftwindPage() {
 		<Page theme={theme} className="lw-page">
 			<TopBar app={app} theme={theme} />
 			<main id="main">
-				<section className="relative isolate overflow-x-clip">
-					<div className="mx-auto grid max-w-app items-center gap-x-app-gap gap-y-10 px-app-gutter pt-[clamp(2rem,1rem+3vw,3.5rem)] pb-[clamp(3rem,1.5rem+4vw,4.5rem)] lg:grid-cols-2">
-						<div>
+				{/* Light in both modes: the sky art is a daytime scene. */}
+				<section
+					{...themed(
+						sky,
+						"lw-hero relative isolate overflow-hidden bg-app-bg text-app-text",
+					)}
+				>
+					{/* sky.webp: made with Gemini image generation through AGY on 2026-12-16 from a
+					    written prompt (screen-print sky, pines, a small drone; no people, no text). */}
+					<img
+						src="/liftwind/sky.webp"
+						srcSet="/liftwind/sky-760.webp 760w, /liftwind/sky.webp 1344w"
+						sizes="100vw"
+						width={1344}
+						height={756}
+						alt=""
+						fetchPriority="high"
+						decoding="async"
+						className="lw-sky absolute inset-0 -z-10 size-full object-cover object-[64%_70%]"
+					/>
+					<div className="mx-auto grid max-w-app gap-y-12 px-app-gutter pt-[clamp(2.5rem,1rem+5vw,6rem)] lg:min-h-[min(86svh,54rem)] lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-x-[clamp(4rem,14vw,16rem)]">
+						<div className="lg:pb-24">
 							<AppBar app={app} />
-							<h1 className="lw-hero-h1 mt-3 max-w-[14ch] text-balance font-app-display font-extrabold sm:mt-6">
+							<h1 className="lw-hero-h1 mt-5 max-w-[11ch] text-balance font-app-display sm:mt-8">
 								{app.intent}
 							</h1>
-							<p className="mt-5 max-w-[34rem] text-pretty text-app-lead text-app-muted">
-								Liftwind reads the National Weather Service forecast for where
-								you stand. It checks that forecast against your drone's limits
-								and gives one verdict for this hour and the next 6.
+							<p className="mt-6 max-w-[31rem] text-pretty text-app-lead">
+								Liftwind checks the National Weather Service forecast for where
+								you stand against your drone's limits, then gives one verdict
+								for this hour and the next 6.
 							</p>
-							<StoreButton app={app} theme={theme} className="mt-7" />
+							<StoreButton app={app} theme={sky} className="mt-8" />
+							<ul
+								aria-label="What every hour is checked for"
+								className="lw-readout mt-10 flex max-w-[34rem] flex-wrap gap-2"
+							>
+								{checks.map((check) => (
+									<li key={check}>{check}</li>
+								))}
+							</ul>
 						</div>
-						<div className="lw-sky relative mx-auto grid aspect-square w-full max-w-xl place-items-center overflow-hidden rounded-[1.6rem]">
-							<div className="relative w-[42%] -rotate-6">
-								<PhoneFrame
-									shot={heroShot(app)}
-									alt="Liftwind at a field: Fly from now to 14:00, with wind 6.8 mph and gusts 11.2 mph"
-									theme={theme}
-									priority
-									island
-								/>
-							</div>
+						<div className="mx-auto w-[min(68vw,17rem)] self-end lg:mx-0">
+							<PhoneFrame
+								shot={heroShot(app)}
+								alt="Liftwind at a field: Fly from now to 14:00, with wind 6.8 mph and gusts 11.2 mph"
+								theme={sky}
+								priority
+								island
+								className="lw-hero-phone"
+							/>
 						</div>
 					</div>
 				</section>
 
 				<Section
-					theme={theme}
+					theme={night}
 					title="Set the gust limit, watch the hours change"
 					intro="These six hours are a sample afternoon, not a live forecast. Drag the gust limit. A check fails when the value is past your limit. A wind value within 10% of its limit is Caution."
-					className="bg-app-surface"
+					className="bg-app-bg"
 				>
 					<GustHours />
 				</Section>
 
 				<Section theme={theme} title="How it works" className="pb-0">
-					<ol className="grid gap-x-app-gap gap-y-app-stack md:grid-cols-3">
+					<ol className="lw-path grid gap-x-app-gap gap-y-app-stack md:grid-cols-3">
 						{steps.map((step, i) => (
 							<li ref={reveal} key={step.title} className="flex flex-col">
-								<div className="flex-1 pb-8">
-									<p
-										aria-hidden="true"
-										className="grid size-10 place-items-center rounded-full bg-app-accent font-app-display text-app-body font-bold text-app-on-accent"
-									>
-										{i + 1}
-									</p>
-									<h3 className="mt-5 font-app-display text-app-heading font-bold">
+								<p aria-hidden="true" className="lw-waypoint">
+									<span>{String(i + 1).padStart(2, "0")}</span>
+								</p>
+								<div className="flex-1 pt-6 pb-8">
+									<h3 className="font-app-display text-app-heading font-bold">
 										<span className="sr-only">Step {i + 1}: </span>
 										{step.title}
 									</h3>
@@ -123,7 +158,7 @@ export function LiftwindPage() {
 										{step.body}
 									</p>
 								</div>
-								<div className="max-h-[24rem] overflow-hidden rounded-t-app-lg bg-app-surface px-6 pt-8 md:max-h-[27rem] lg:px-8 lg:pt-10">
+								<div className="lw-shot max-h-[24rem] overflow-hidden rounded-t-app-lg px-6 pt-8 md:max-h-[27rem] lg:px-8 lg:pt-10">
 									<PhoneFrame
 										shot={step.shot}
 										alt={step.alt}

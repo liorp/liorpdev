@@ -1,9 +1,93 @@
 @reference "../shared/app.css";
 
+.wh-page :is(h1, h2, h3) {
+	font-weight: 800;
+	letter-spacing: -0.02em;
+}
+
 .wh-page .wh-hero-h1 {
-	font-size: clamp(2.2rem, 1.15rem + 3vw, 3.7rem);
-	letter-spacing: -0.03em;
-	line-height: 1.05;
+	font-size: clamp(2.4rem, 1.3rem + 3.4vw, 4.1rem);
+	line-height: 1;
+	text-wrap: balance;
+}
+
+/* First light: the photo darkened on the text side and faded into the page below. */
+.wh-hero::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	background:
+		linear-gradient(
+			180deg,
+			rgb(8 22 19 / 0.55),
+			rgb(8 22 19 / 0.1) 30%,
+			rgb(8 22 19 / 0.25) 70%,
+			rgb(12 46 42 / 0.95)
+		),
+		linear-gradient(
+			90deg,
+			rgb(8 22 19 / 0.75),
+			rgb(8 22 19 / 0.35) 50%,
+			transparent 75%
+		);
+}
+
+@media (min-width: 64rem) {
+	/* Push the photo left so the ladder stand stays clear of the phone. */
+	.wh-photo {
+		transform: scale(1.2);
+		transform-origin: 100% 60%;
+	}
+}
+
+.wh-hero-phone {
+	box-shadow: 0 30px 70px -15px rgb(0 0 0 / 0.65);
+	transform: translateY(2rem) rotate(3deg);
+}
+
+/* Blaze orange: the one hunting colour, kept to numerals and marks. */
+.wh-num {
+	color: #b8471a;
+	font-size: clamp(3.5rem, 2rem + 5vw, 6rem);
+	font-weight: 800;
+	font-variant-numeric: tabular-nums;
+}
+
+.wh-step:nth-child(even) > :first-child {
+	order: 2;
+}
+
+@media (max-width: 47.99rem) {
+	.wh-step:nth-child(even) > :first-child {
+		order: 0;
+	}
+}
+
+.wh-shot {
+	background-color: var(--app-surface);
+	background-image: var(--wh-contours);
+}
+
+/* Topographic contours, drawn with two sets of rings. */
+.wh-page {
+	--wh-contour-ink: rgb(28 36 24 / 0.05);
+	--wh-contours:
+		repeating-radial-gradient(
+			ellipse 60% 45% at 18% 30%,
+			transparent 0 38px,
+			var(--wh-contour-ink) 38px 39px
+		),
+		repeating-radial-gradient(
+			ellipse 50% 60% at 85% 80%,
+			transparent 0 31px,
+			var(--wh-contour-ink) 31px 32px
+		);
+}
+
+.wh-topo {
+	background-color: var(--app-surface);
+	background-image: var(--wh-contours);
 }
 
 .wh-field {
@@ -76,6 +160,12 @@
 }
 
 @media (prefers-color-scheme: dark) {
+	:root:not([data-theme="light"]) .wh-page {
+		--wh-contour-ink: rgb(105 217 179 / 0.06);
+	}
+	:root:not([data-theme="light"]) .wh-num {
+		color: #f07a3c;
+	}
 	:root:not([data-theme="light"]) .wh-good {
 		background: #143528;
 		color: #d7f5e4;
@@ -86,6 +176,14 @@
 	}
 }
 
+[data-theme="dark"] .wh-page {
+	--wh-contour-ink: rgb(105 217 179 / 0.06);
+}
+
+[data-theme="dark"] .wh-num {
+	color: #f07a3c;
+}
+
 [data-theme="dark"] .wh-good {
 	background: #143528;
 	color: #d7f5e4;
@@ -94,4 +192,25 @@
 [data-theme="dark"] .wh-bad {
 	background: #3a1c1a;
 	color: #f6d2ce;
+}
+
+/* Phones: the text runs the full width, so the photo is darkened evenly. */
+@media (max-width: 63.99rem) {
+	.wh-hero::before {
+		background:
+			linear-gradient(
+				180deg,
+				rgb(8 22 19 / 0.5),
+				rgb(8 22 19 / 0.55) 60%,
+				rgb(12 46 42 / 0.95)
+			), rgb(8 22 19 / 0.2);
+	}
+}
+
+.wh-page :is(h2, h3) {
+	text-wrap: balance;
+}
+
+.wh-page p {
+	text-wrap: pretty;
 }
