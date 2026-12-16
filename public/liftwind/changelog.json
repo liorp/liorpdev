@@ -15,11 +15,7 @@
 				}
 			},
 			"highlights": {
-				"en-US": [
-					"The verdict for this hour, with every check against your limits.",
-					"The next 6 hours stay free every day.",
-					"Pro adds the 7-day hourly forecast, saved spots, alerts and widgets."
-				]
+				"en-US": ["Compare hourly wind, rain and Kp with your drone limits."]
 			},
 			"fixes": {
 				"en-US": []

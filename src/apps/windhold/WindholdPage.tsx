@@ -40,18 +40,19 @@ const steps = [
 ];
 
 const matrix: { label: string; detail?: string; free: boolean }[] = [
-	{ label: "Up to 2 stands", free: true },
-	{ label: "Today's wind, the scent cone and the verdict", free: true },
+	{
+		label: "Two stands with today's wind, scent cone and verdict",
+		free: true,
+	},
 	{ label: "Hour by hour verdict for today", free: true },
-	{ label: "Walk-in and deer bearings, with notes", free: true },
-	{ label: "Unlimited stands", free: false },
-	{ label: "The 7-day forecast and the best stand for each sit", free: false },
+	{ label: "The best stand for each sit, 7 days ahead", free: false },
 	{
 		label: "Thermal shift estimate from the slope",
 		detail: "Wind above about 8 mph overpowers the thermal.",
 		free: false,
 	},
 	{ label: "An alert the evening before", free: false },
+	{ label: "Unlimited stands", free: false },
 ];
 
 export function WindholdPage() {
@@ -157,9 +158,8 @@ export function WindholdPage() {
 				>
 					<PlanComparison rows={matrix} theme={theme} />
 					<p className="mt-8 max-w-app-text text-app-body text-app-muted">
-						The free version shows a banner ad on the Stand screen. The cone is
-						an estimate from the forecast wind. Check the wind at the stand
-						before you sit.
+						The cone is an estimate from the forecast wind. Check the wind at
+						the stand before you sit.
 					</p>
 				</Section>
 

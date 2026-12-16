@@ -1148,12 +1148,14 @@ Manage or cancel your subscription in your Apple Account settings.
 Terms of Use: https://liorp.dev/terms/
 Privacy Policy: https://liorp.dev/privacy/#liftwind
 Liftwind is a planning aid. Check your aircraft, your airspace and the conditions on site before you fly.
+Made by Lior Polak, an independent app developer.
 
 ### Price model
 Free to download. Optional Remove Ads and/or Pro subscriptions are sold through the App Store or Google Play. No lifetime Pro purchase.
 - Remove Ads is a one-time purchase.
 - Pro Monthly is a subscription that renews each month.
 - Pro Yearly is a subscription that renews each year. New subscribers may get a 7-day free trial outside sale windows.
+- Winter sale: first year of Pro Yearly $13.49 (regular $19.99), 2026-12-18 to 2027-01-31.
 
 ### Privacy
 See https://www.liorp.dev/privacy/#liftwind. Most data stays on the device. No account is required unless the app says otherwise.
@@ -1258,12 +1260,14 @@ Subscriptions renew automatically unless canceled at least 24 hours before the c
 Manage or cancel your subscription in your Apple Account settings.
 Terms of Use: https://liorp.dev/terms/
 Privacy Policy: https://liorp.dev/privacy/#wanderink
+Made by Lior Polak, an independent app developer.
 
 ### Price model
 Free to download. Optional Remove Ads and/or Pro subscriptions are sold through the App Store or Google Play. No lifetime Pro purchase.
 - Remove Ads is a one-time purchase.
 - Pro Monthly is a subscription that renews each month.
 - Pro Yearly is a subscription that renews each year. New subscribers may get a 7-day free trial outside sale windows.
+- Winter sale: first year of Pro Yearly $13.49 (regular $19.99), 2026-12-16 to 2027-01-31.
 
 ### Privacy
 See https://www.liorp.dev/privacy/#wanderink. Most data stays on the device. No account is required unless the app says otherwise.
@@ -1358,18 +1362,20 @@ Windhold works without an account.
 Stands and bearings stay on your device.
 The free version shows a banner ad on the Stand screen.
 Plans
-Pro Monthly and Pro Yearly include every Pro feature. New subscribers may start Pro Yearly with a free trial. The App Store shows the offer before you buy.
+Pro Monthly and Pro Yearly include every Pro feature. The App Store shows the price and any current offer before you buy.
 Remove Ads is a one-time purchase. It removes ads and leaves Pro features locked.
 Subscription Terms
-Apple charges your Apple Account when you confirm a purchase. A free trial converts to the regular price when it ends. Pro subscriptions renew automatically unless canceled at least 24 hours before the current period ends. Manage or cancel your subscription in your Apple Account settings.
+Apple charges your Apple Account when you confirm a purchase. Pro subscriptions renew automatically unless canceled at least 24 hours before the current period ends. Manage or cancel your subscription in your Apple Account settings.
 Terms of Use: https://liorp.dev/terms/
 Privacy Policy: https://liorp.dev/privacy/#windhold
+Made by Lior Polak, an independent app developer.
 
 ### Price model
 Free to download. Optional Remove Ads and/or Pro subscriptions are sold through the App Store or Google Play. No lifetime Pro purchase.
 - Remove Ads is a one-time purchase.
 - Pro Monthly is a subscription that renews each month.
 - Pro Yearly is a subscription that renews each year. New subscribers may get a 7-day free trial outside sale windows.
+- Winter sale: first year of Pro Yearly $13.49 (regular $19.99), 2026-12-16 to 2027-01-31.
 
 ### Privacy
 See https://www.liorp.dev/privacy/#windhold. Most data stays on the device. No account is required unless the app says otherwise.

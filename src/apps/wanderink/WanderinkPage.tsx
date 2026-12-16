@@ -46,7 +46,7 @@ const steps = [
 	},
 	{
 		title: "Keep the list",
-		body: "Search the list by continent, then export CSV or JSON when you want a copy outside the app.",
+		body: "Every country in one list, grouped by continent, with your marks.",
 		shot: listShot,
 		alt: "Wanderink list of countries grouped by continent",
 	},
@@ -54,22 +54,11 @@ const steps = [
 
 const matrix: { label: string; detail?: string; free: boolean }[] = [
 	{ label: "All 242 countries, marked visited, lived or want", free: true },
-	{ label: "US states", free: true },
-	{
-		label:
-			"Counts, percent of the world, US states out of 50, UN members out of 193",
-		free: true,
-	},
-	{ label: "iCloud sync", free: true },
-	{ label: "CSV and JSON export and import", free: true },
-	{
-		label:
-			"States and provinces for Canada, Australia, Mexico, Brazil and India",
-		free: false,
-	},
-	{ label: "A year timeline and a continent chart", free: false },
-	{ label: "First and last visit dates and a note", free: false },
-	{ label: "A poster image and map color themes", free: false },
+	{ label: "Your count and percent of the world", free: true },
+	{ label: "Your map on every device with iCloud", free: true },
+	{ label: "Visit dates and a note for each country", free: false },
+	{ label: "A year by year timeline of your trips", free: false },
+	{ label: "A poster of your map and map color themes", free: false },
 	{ label: "Home Screen widget", free: false },
 ];
 
@@ -91,8 +80,8 @@ export function WanderinkPage() {
 							{headline}
 						</h1>
 						<p className="mt-6 max-w-[32rem] text-pretty text-app-lead text-app-muted">
-							Tap a country to mark it visited, lived or want. Counts, iCloud
-							sync and export are free.
+							Tap a country to mark it visited, lived or want, and watch your
+							map fill in.
 						</p>
 						<StoreButton app={app} theme={paper} className="mt-8" />
 					</div>
@@ -165,20 +154,9 @@ export function WanderinkPage() {
 					id="features"
 					theme={theme}
 					title="The whole world stays free to mark"
-					intro="Pro adds the other state maps, dates, notes, charts, a poster and themes."
+					intro="Pro adds dates, notes, a timeline of your trips, a poster and themes."
 				>
 					<PlanComparison rows={matrix} theme={theme} />
-					<div className="mt-8 max-w-app-text space-y-4 text-app-body text-app-muted">
-						<p>
-							The free version shows a banner ad on List and Stats. Remove Ads
-							is a one-time purchase and leaves Pro features locked.
-						</p>
-						<p>
-							Country and state outlines come from Natural Earth 1:50m public
-							domain data, bundled with the app. The map covers the whole world
-							and works without a network.
-						</p>
-					</div>
 				</Section>
 
 				<PriceTable app={app} theme={theme} className="bg-app-surface" />

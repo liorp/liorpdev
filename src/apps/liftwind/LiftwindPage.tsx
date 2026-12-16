@@ -51,26 +51,19 @@ const steps = [
 ];
 
 const matrix: { label: string; detail?: string; free: boolean }[] = [
-	{ label: "The verdict for this hour", free: true },
 	{
-		label: "The next 6 hours, every day",
-		detail: "No time limit.",
+		label: "Fly, Caution or No fly for the next 6 hours",
+		detail: "Every day, no time limit.",
 		free: true,
 	},
-	{
-		label:
-			"Wind, gusts, wind higher up, rain, cloud, temperature, Kp and daylight",
-		free: true,
-	},
-	{ label: "One drone preset and your own limits", free: true },
-	{ label: "One saved spot", free: true },
+	{ label: "Limits set for your own drone", free: true },
 	{ label: "The 7-day hourly forecast", free: false },
-	{ label: "Unlimited saved spots", free: false },
 	{
 		label: "An alert when a saved spot turns flyable",
 		detail: "You choose the window.",
 		free: false,
 	},
+	{ label: "Unlimited saved spots", free: false },
 	{ label: "Home and Lock Screen widgets", free: false },
 ];
 
@@ -181,10 +174,6 @@ export function LiftwindPage() {
 						<div>
 							<PlanComparison rows={matrix} theme={theme} />
 							<div className="mt-8 max-w-app-text space-y-4 text-app-body text-app-muted">
-								<p>
-									The free version shows ads. Any purchase removes them. Remove
-									Ads is a one-time purchase and leaves Pro features locked.
-								</p>
 								<p>
 									The forecast covers the United States and its territories. Kp
 									comes from NOAA SWPC. Outside coverage, the app still shows Kp

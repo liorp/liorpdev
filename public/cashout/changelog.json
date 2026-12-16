@@ -2,6 +2,31 @@
 	"app": "cashout",
 	"releases": [
 		{
+			"version": "1.3.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 13,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 13,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"See your take-home pay and hourly rate together on a redesigned diner plate.",
+					"Compare hourly rates by weekday in Insights."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					"When you add a shift from the calendar, Cashout now uses the day you selected."
+				]
+			}
+		},
+		{
 			"version": "1.2.0",
 			"date": null,
 			"platforms": {
