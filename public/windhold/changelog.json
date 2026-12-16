@@ -1,0 +1,29 @@
+{
+	"app": "windhold",
+	"releases": [
+		{
+			"version": "1.0.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 1,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 1,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"A scent cone and a Good, Mixed or Bad verdict for each stand today.",
+					"Pro ranks the best stand for each sit over the next 7 days.",
+					"Pro adds a thermal shift estimate and an alert the evening before."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		}
+	]
+}

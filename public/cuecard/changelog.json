@@ -1,0 +1,168 @@
+{
+	"app": "cuecard",
+	"releases": [
+		{
+			"version": "1.3.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 16,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 12,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Tap Play beside a script in your library to start rehearsing."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					{
+						"text": "Recording waits for the camera to be ready when you tap Play.",
+						"platforms": ["ios"]
+					}
+				]
+			}
+		},
+		{
+			"version": "1.2.0",
+			"date": "2026-12-15",
+			"platforms": {
+				"ios": {
+					"build": 14,
+					"status": "live"
+				},
+				"android": {
+					"versionCode": 11,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					{
+						"text": "Sign in with Apple or Google to sync scripts across devices.",
+						"platforms": ["ios"]
+					},
+					{
+						"text": "Sign in with Google to sync scripts across devices.",
+						"platforms": ["android"]
+					},
+					"To delete your account, tap Delete account in Settings."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					{
+						"text": "Settings and prompter controls adapt to larger text.",
+						"platforms": ["ios"]
+					},
+					{
+						"text": "Settings now opens full screen on iPad.",
+						"platforms": ["ios"]
+					}
+				]
+			}
+		},
+		{
+			"version": "1.1.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 12,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 9,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Browse Pro plans on a clearer layout.",
+					"Cuecard uses its own type and colors throughout."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					"The Pro screen keeps clearer contrast.",
+					{
+						"text": "Appearance uses the system menu on iPhone.",
+						"platforms": ["ios"]
+					}
+				]
+			}
+		},
+		{
+			"version": "1.0.1",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 11,
+					"status": "in_review"
+				},
+				"android": {
+					"versionCode": 7,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Choose System, Light or Dark in Settings.",
+					"See your first-year price and renewal price together.",
+					"Settings gives your plan its own section.",
+					{
+						"text": "Export all scripts opens the share sheet in one tap.",
+						"platforms": ["ios"]
+					},
+					{
+						"text": "Copy the support address if email won’t open.",
+						"platforms": ["ios"]
+					}
+				]
+			},
+			"fixes": {
+				"en-US": [
+					"Settings adapts to larger text.",
+					"The prompter follows your theme.",
+					"An empty library shows one New Script button.",
+					"Split into lines groups words into phrases.",
+					{
+						"text": "Tighten trims scripts more reliably.",
+						"platforms": ["ios"]
+					},
+					{
+						"text": "Long script titles wrap in the library.",
+						"platforms": ["android"]
+					}
+				]
+			}
+		},
+		{
+			"version": "1.0.0",
+			"date": "2026-12-12",
+			"platforms": {
+				"ios": {
+					"build": 8,
+					"status": "live"
+				},
+				"android": {
+					"versionCode": 5,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Set the scrolling speed for your script.",
+					"Use voice follow in Pro to scroll as you speak."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		}
+	]
+}

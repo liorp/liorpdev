@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windhold changelog</title>
+<meta name="description" content="Version notes for Windhold.">
+<link rel="canonical" href="https://www.liorp.dev/windhold/changelog/">
+<meta name="theme-color" content="#fffaf0" data-light="#fffaf0" data-dark="#0a0a0b">
+<script>
+function applySiteTheme(choice) {
+    const dark = choice === "dark" || (choice !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+    const mode = dark ? "dark" : "light";
+    document.documentElement.dataset.theme = mode;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    meta.content = meta.dataset[mode];
+    return dark;
+}
+function readSiteTheme() {
+    try { return localStorage.getItem("liorp_theme"); } catch {}
+}
+applySiteTheme(readSiteTheme());
+</script>
+<link rel="stylesheet" href="/site.css">
+<script defer src="/site-theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+<nav aria-label="Site"><a href="/">liorp.dev</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a>
+<button type="button" hidden aria-label="Use dark theme" aria-pressed="false">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g>
+<path class="moon" d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/>
+</svg>
+</button>
+</nav>
+<h1>Windhold changelog</h1>
+<p class="muted"><a href="/windhold/">Windhold</a></p>
+<article id="v1.0.0"><h2>Version 1.0.0</h2><p class="muted">Not released yet</p><ul><li>A scent cone and a Good, Mixed or Bad verdict for each stand today.</li><li>Pro ranks the best stand for each sit over the next 7 days.</li><li>Pro adds a thermal shift estimate and an alert the evening before.</li></ul></article>
+</main>
+</body>
+</html>

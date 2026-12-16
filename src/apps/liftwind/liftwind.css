@@ -1,0 +1,30 @@
+@reference "../shared/app.css";
+
+.lw-page .lw-hero-h1 {
+	font-size: clamp(2.4rem, 1.4rem + 3.4vw, 4.1rem);
+	letter-spacing: -0.03em;
+	line-height: 1.02;
+}
+
+.lw-sky {
+	background:
+		radial-gradient(circle at 70% 42%, #f6c453 0 18%, transparent 19%),
+		linear-gradient(#8fd0ea, #d7efc4 70%, #2f6d62);
+}
+
+.lw-fly {
+	box-shadow: inset 4px 0 0 #1f7a4a;
+}
+
+.lw-caution {
+	box-shadow: inset 4px 0 0 #b86a12;
+}
+
+.lw-nofly {
+	box-shadow: inset 4px 0 0 #a33b32;
+}
+
+.lw-page :focus-visible {
+	outline: 3px solid var(--app-text);
+	outline-offset: 3px;
+}

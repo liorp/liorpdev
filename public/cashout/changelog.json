@@ -1,0 +1,71 @@
+{
+	"app": "cashout",
+	"releases": [
+		{
+			"version": "1.2.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 12,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 8,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					{
+						"text": "Sign in with Apple or Google to sync shifts, jobs and settings across devices.",
+						"platforms": ["ios"]
+					},
+					{
+						"text": "Sign in with Google to sync shifts, jobs and settings across devices.",
+						"platforms": ["android"]
+					},
+					"Tap Delete account in Settings. Your data stays on this device.",
+					"Set your currency, job and hourly wage before timing your first shift."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		},
+		{
+			"version": "1.0.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 10,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 6,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Log cash tips, card tips and tip-out for each shift.",
+					"See your hourly rate after tip-out.",
+					"Compare weekly and monthly earnings.",
+					"Choose System, Light or Dark in Settings.",
+					"Compare Yearly and Monthly plans on a clearer Pro screen.",
+					"A refreshed look across shifts, Insights and Settings.",
+					"Share an earnings card or your year in review.",
+					"Short animations show when your earnings totals change.",
+					{
+						"text": "Open the app’s page in iPhone Settings.",
+						"platforms": ["ios"]
+					},
+					"Tap a bar in Insights to see your earnings.",
+					"Find account and support options in separate sections of Settings."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		}
+	]
+}

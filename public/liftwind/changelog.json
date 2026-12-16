@@ -1,0 +1,29 @@
+{
+	"app": "liftwind",
+	"releases": [
+		{
+			"version": "1.0.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 1,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 1,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"The verdict for this hour, with every check against your limits.",
+					"The next 6 hours stay free every day.",
+					"Pro adds the 7-day hourly forecast, saved spots, alerts and widgets."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		}
+	]
+}

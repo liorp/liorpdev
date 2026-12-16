@@ -109,6 +109,24 @@ export const apps: Project[] = [
 		url: "/heyfitt/",
 		icon: "/heyfitt/icon.png",
 	},
+	{
+		name: "Liftwind",
+		description: "Wind, gusts and Kp against your drone's limits.",
+		url: "/liftwind/",
+		icon: "/liftwind/icon.png",
+	},
+	{
+		name: "Wanderink",
+		description: "A map of every country you have been.",
+		url: "/wanderink/",
+		icon: "/wanderink/icon.png",
+	},
+	{
+		name: "Windhold",
+		description: "Which hunting stand the wind favors today.",
+		url: "/windhold/",
+		icon: "/windhold/icon.png",
+	},
 ];
 
 export const skills = [

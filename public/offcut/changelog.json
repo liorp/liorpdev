@@ -1,0 +1,121 @@
+{
+	"app": "offcut",
+	"releases": [
+		{
+			"version": "1.2.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 11,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 8,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					{
+						"text": "Sign in with Apple or Google.",
+						"platforms": ["ios"]
+					},
+					{
+						"text": "Sign in with Google.",
+						"platforms": ["android"]
+					},
+					"Keep your tape and saved results in sync across devices.",
+					"Tap Delete account in Settings to remove the cloud copy. Your data stays on this device.",
+					"Offcut has new colors and lettering."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					{
+						"text": "Settings and trade results are easier to read with larger text.",
+						"platforms": ["ios"]
+					},
+					{
+						"text": "The iPad sidebar shows the selected Saved results label with higher contrast.",
+						"platforms": ["ios"]
+					}
+				]
+			}
+		},
+		{
+			"version": "1.1.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 9,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 7,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Compare Yearly and Monthly plans on the purchase screen.",
+					"Erase all app data from Settings.",
+					{
+						"text": "Open the app’s page in iPhone Settings.",
+						"platforms": ["ios"]
+					},
+					"Compare plans at larger text sizes.",
+					"Short animations show when a calculation changes."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					"Pro plan text and prices are easier to read.",
+					"Stairs labels stay readable at larger text sizes."
+				]
+			}
+		},
+		{
+			"version": "1.0.1",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 7,
+					"status": "in_review"
+				},
+				"android": {
+					"versionCode": 5,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": ["Choose System, Light or Dark in Settings."]
+			},
+			"fixes": {
+				"en-US": ["The last row now scrolls clear of the tab bar."]
+			}
+		},
+		{
+			"version": "1.0.0",
+			"date": "2026-12-12",
+			"platforms": {
+				"ios": {
+					"build": 5,
+					"status": "live"
+				},
+				"android": {
+					"versionCode": 3,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Add feet and inches with exact fractions.",
+					"Reuse earlier results from the tape."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		}
+	]
+}

@@ -1,0 +1,33 @@
+@reference "../shared/app.css";
+
+.wi-page .wi-hero-h1 {
+	font-size: clamp(2.25rem, 1.2rem + 3.2vw, 3.8rem);
+	letter-spacing: -0.03em;
+	line-height: 1.05;
+}
+
+.wi-paper {
+	background:
+		linear-gradient(#1a3358 0 28%, transparent 28%),
+		linear-gradient(#f3e6cf, #e7d3ae);
+}
+
+.wi-text-btn {
+	display: inline-flex;
+	align-items: center;
+	min-height: 2.75rem;
+	border-radius: var(--app-radius);
+	border: 1px solid var(--app-line);
+	background: var(--app-surface);
+	padding: 0.4rem 0.9rem;
+	font-weight: 600;
+}
+
+.wi-text-btn:disabled {
+	opacity: 0.45;
+}
+
+.wi-page :focus-visible {
+	outline: 3px solid var(--app-text);
+	outline-offset: 3px;
+}

@@ -15,20 +15,38 @@ Who it is for: Slip through the gap
 App Store: coming soon
 
 ### What it does
-Evade is an arcade game for players who enjoy dodging shapes.
-Hold and drag to move. Six shapes move at three speeds. Lift your finger to end the run.
-Features
-- Collect shields, bonus points and 3x score multipliers.
-- Avoid red octagons that make your player bigger.
-- Earn 1 diamond for every 100 points.
-- Spend diamonds on colors, shapes, trails, glows and themes.
-- Choose a left-handed or right-handed layout.
-- Play with touch, a keyboard or a controller.
-- Play without an account. Your progress is saved on this device. On Android, you can sign in with Google to sync progress.
+Slip through the gap. Keep the run.
+For players who chase high scores with one finger.
+Dodge six shapes at three speeds. Lifting your finger ends the run.
+Read the Shapes
+Circles and hexagons move slowly.
+Squares and diamonds move faster.
+Watch for triangles and stars. They move the fastest.
+Beat Your Best
+Grab a shield to survive one hit.
+The 3x booster triples your points for 5 seconds.
+Dodge red octagons. They make you a bigger target.
+Compare your best runs on the High Scores screen.
+Choose Your Shape
+Earn 1 diamond for every 100 points.
+Spend diamonds on new shapes or colors.
+Add a trail or change the background.
+Play Offline
+Start without an account. Evade saves progress on your device.
+Sign in with Apple or Google to sync progress.
+Choose a left-handed or right-handed layout.
+Appearance
+Choose System, Light or Dark in Settings.
 Price
-Evade is free to play with ads. Remove Ads is an optional one-time purchase that turns off all ads. You can restore it in Settings. Optional packs contain 100, 500 or 1,500 diamonds. Each pack is a consumable purchase. The store shows your local price before you buy.
+Evade is free to play with ads.
+Remove Ads turns off all ads with one purchase.
+Restore it in Settings.
+Optional packs contain 100, 500 or 1,500 diamonds.
+Each pack is a consumable purchase.
+The store shows your local price before you buy.
 Terms https://liorp.dev/terms/
 Privacy https://liorp.dev/privacy/#evade
+Made by Lior Polak, an independent app developer.
 
 ### Price model
 Free to download. Optional Remove Ads and/or Pro subscriptions are sold through the App Store or Google Play. No lifetime Pro purchase.
@@ -91,25 +109,29 @@ Who it is for: You only see the last word
 App Store: coming soon
 
 ### What it does
-TaleMe is a party word game for 1 to 5 players. Each player writes one sentence, and the next player sees only its last word. After ten turns, the full story is revealed line by line with each author's name.
-Pass and Play
-- Pass a phone or tablet around the table with no account or internet connection.
-- Write a sentence using the single word clue, then hand the phone to the next player.
-- After ten sentences, reveal and share the finished story.
-Play Online with Friends
-- Create a private room and send an invite link to people you know.
-- Each player writes on their own device. Hidden sentences stay on the server until the story ends.
-- Rooms are invite-only, with no public feed or matchmaking.
-- Report or block any player, and delete your account and joined rooms in Account.
-Accounts
-- Guest play stays available.
-- Sign in with Apple on iPhone or iPad, or Google on iOS, Android and web.
-- Add Google sign-in to an Apple account before moving to Android.
-- Recover online rooms on another device. Local stories stay on the device.
-Name This Story
-- On compatible iPhones running iOS 26 or later, tap Name this story on the reveal screen to generate a short title.
-- Runs on your iPhone. Your story is not sent anywhere.
+You only see the last word.
+For friends and family who write a story together.
+After 10 turns, read it aloud and see who wrote each line.
+Play Offline
+Play solo or share one device with up to 4 friends.
+Write a sentence and tap Pass the word to hide it.
+Local play works without an account.
+Invite Friends Online
+Share a private room code so everyone can use their own device.
+Play as a guest or sign in to recover rooms across devices.
+You can report or block players in Room options.
+Share Your Story
+Send the finished story to friends from the reveal screen.
+On supported iPhones with Apple Intelligence, tap Name this story.
+Your iPhone suggests a title on device with iOS 26 or later.
+Appearance
+Choose System, Light or Dark in Settings.
+Plans
 Free to play.
+Remove Ads is a one-time purchase.
+Terms: https://liorp.dev/terms/
+Privacy: https://liorp.dev/privacy/#taleme
+Made by Lior Polak, an independent app developer.
 
 ### Price model
 Free to download. Optional Remove Ads and/or Pro subscriptions are sold through the App Store or Google Play. No lifetime Pro purchase.
@@ -169,31 +191,38 @@ Who it is for: Fractions that match your tape
 App Store: https://apps.apple.com/us/app/offcut-feet-inch-calculator/id6846024582
 
 ### What it does
-Offcut calculates feet, inches and fractions for carpenters, framers and DIY builders.
-Calculator
-- Enter 5 ft 3 7/16 in with six taps.
-- Add, subtract, multiply and divide measurements with exact fractions.
-- Set rounding from 1/2 to 1/64 inch.
-- Multiply length by width for area. Multiply by depth for volume.
-- Divide 12 ft by 16 in to count 9 bays.
-- Switch between imperial and metric units by tapping a conversion.
-- Tap a result on the tape to reuse it.
-- Share the tape as text.
-Calculations work offline and stay on your device. Offcut works without an account. The calculator is free. Free users may see ads on Trades and Settings. When available, watch an ad to use a tool once.
+Fractions that match your tape.
+For carpenters and DIY builders who cut in feet and inches.
+Add lengths, divide a wall into bays, and reuse results from the tape.
+Add Feet and Inches
+Enter 5 ft 3 7/16 in with six taps.
+Add and subtract lengths with exact fractions.
+Set rounding from 1/2 to 1/64 inch.
+Tap a conversion to switch to metric.
+Reuse a result from the tape or share the tape as text.
+Plan a Job
+Divide 12 feet by 16 inches to count 9 bays.
+Multiply length by width to get square feet.
+Multiply by depth to get concrete volume in cubic yards.
+Appearance
+Choose System, Light or Dark in Settings.
 Offcut Pro
-- Rafter & Triangle. Enter two of rise, run, diagonal and pitch to calculate the rest.
-- Stairs. Find riser height, tread count, total run and stringer length.
-- Board Feet. Calculate lumber volume and cost.
-- Concrete. Estimate cubic yards and bags for slabs or columns.
-- Studs & Plates. Count studs and plate boards for a wall.
-- Save results by name and export them as CSV.
-- Pro turns off ads.
-US Prices
-- Pro Yearly costs $9.99 a year. Eligible new subscribers get a 7-day free trial.
-- Pro Monthly costs $2.99 a month.
-- Remove Ads costs $2.99 once. Trade tools and saved results require Pro.
+Enter run and pitch to find rafter length and cut angles.
+Calculate riser height and stringer length for stairs.
+Price lumber by the board foot.
+Estimate concrete bags for slabs or columns.
+Count wall studs and plate boards at your chosen spacing.
+Save results by name and export them as CSV.
+Both Pro plans turn off ads.
+Free Access
+Calculations stay on your device.
+You may see ads on Trades and Settings.
+When available, watch an ad to use a trade tool once.
+Plans
+Pro is a monthly or yearly subscription. New subscribers may get an introductory offer on yearly, such as a free trial or a lower first year. The App Store shows the current offer before you buy. Remove Ads is a one-time purchase.
 Subscription Terms
-Pro renews automatically until canceled. Apple charges your Apple Account when you confirm a paid subscription. A free trial converts to a paid yearly subscription unless canceled. Cancel at least 24 hours before the trial or billing period ends. Apple charges for renewal within 24 hours before the period ends. Manage or cancel in Settings under Apple Account, then Subscriptions.
+Pro renews automatically until canceled. Apple charges your Apple Account when you confirm a paid subscription. An introductory offer converts to the regular yearly price unless canceled. Cancel at least 24 hours before the offer or billing period ends. Apple charges for renewal within 24 hours before the period ends. Manage or cancel in Settings under Apple Account, then Subscriptions.
+Made by Lior Polak, an independent app developer.
 Terms of Use: https://liorp.dev/terms/
 Privacy Policy: https://liorp.dev/privacy/#offcut
 
@@ -292,46 +321,51 @@ Who it is for: Your hourly rate after tip-out
 App Store: coming soon
 
 ### What it does
-Cashout tracks tips and hourly earnings for servers, bartenders and delivery drivers.
-Log a Shift
-Enter your hours, cash tips, card tips and tip-out.
-Add sales and notes if you want.
-Check the details and tap Save.
-Free Features
-See weekly, monthly and yearly totals.
-Check your hourly rate with wages and tips combined.
+Know your real hourly rate after tip-out.
+For servers, bartenders and delivery drivers who track tips by shift.
+Log wages and the tips you keep, then compare days before you take another shift.
+Log Tips by Job
+Save a different hourly wage for each job.
+Start a shift timer or enter your hours later.
+Log cash and card tips separately.
+Subtract tip-out and add sales if you track them.
+Add a note to remember a busy night or delivery route.
+Check Your Earnings
+Tap a date on the calendar to review your shifts.
+Choose when your workweek starts.
+Compare totals by week, month or year.
 Share an earnings card or your year in review.
-Browse daily earnings on a calendar.
-Track multiple jobs with different hourly wages.
-See tips as a percentage of sales.
-Choose the first day of your workweek.
-Your Data
-Cashout saves shifts on your iPhone without an account.
-Export a backup file from Settings.
-Import a backup to add shifts without deleting existing entries.
+Back Up Your Shifts
+Save shifts on your device without an account.
+Export a backup file.
+Import a backup without deleting existing shifts.
 Cashout does not give tax advice.
+Appearance
+Choose System, Light or Dark in Settings.
 Cashout Pro
-Compare hourly rates across weekdays.
+Find which day of the week pays the most per hour.
 Compare weekly and monthly trends.
 Set weekly and monthly income goals.
 Export a year of shifts as a CSV file.
 Use Quick entry on supported iPhones with Apple Intelligence.
-Type a shift in one sentence and check the form before saving.
-Both Pro plans remove ads.
+Describe a shift in one sentence. Review the details before saving.
+Both plans remove ads.
 Ads
-The free version shows banner ads. Full-screen ads are limited to one per day after your first session.
-Watch a rewarded ad for 24 hours of Insights.
-Other rewards include one use of Quick entry, income goals or CSV export.
-Prices
-Pro Yearly normally costs $9.99 a year after a 7-day free trial for eligible new subscribers.
-Pro Monthly costs $1.99 a month.
-Remove Ads costs $2.99 once and includes only the free features.
-Prices are in US dollars and vary by country.
+The free version shows banner ads.
+After your first session, full-screen ads appear at most once daily.
+Watch an ad for 24 hours of Insights.
+Other ad rewards give one use of Quick entry, income goals or CSV export.
+Plans
+Pro is a monthly or yearly subscription. Eligible new subscribers may get an introductory offer on Pro Yearly.
+The App Store shows the current price and offer before you buy.
+Remove Ads is a one-time purchase.
+There is no lifetime purchase.
 Subscription Terms
-Apple charges your Apple Account when you confirm a purchase or when your free trial ends.
+Apple charges your Apple Account when you confirm a purchase or when a free trial ends.
 Subscriptions renew automatically unless canceled at least 24 hours before renewal.
 Apple charges for renewal within 24 hours before the current period ends.
 Manage or cancel subscriptions in your Apple Account settings.
+Made by Lior Polak, an independent app developer.
 Terms of Use: https://liorp.dev/terms/
 Privacy Policy: https://liorp.dev/privacy/#cashout
 
@@ -560,30 +594,44 @@ Who it is for: Your script waits for you
 App Store: https://apps.apple.com/us/app/cuecard-voice-teleprompter/id6846025416
 
 ### What it does
-Cuecard helps presenters read scripts beside the camera. Tap Prompt, then Play to scroll. Tap the text to pause. Drag to find your place.
-Free Features
-- Write a script, paste text or import a file from Files.
-- Adjust text size, speed and side margins.
-- Set the reading line near the lens.
-- Choose a countdown before you start.
-- Mirror text for teleprompter glass.
-- Read in portrait or landscape.
-- Control scrolling with a Bluetooth keyboard or page turner.
-- Export your scripts as text files.
-Cuecard works without an account. Scripts stay on your iPhone until you export or share them.
-Cuecard Pro
-- Voice follow scrolls as you speak and waits when you pause.
-- Record yourself with the front camera and microphone. Videos save to Photos without a watermark. You can add a Cuecard end card when sharing a copy.
-- Tighten a script or split it into short lines. Review the result before replacing your text.
-- Read and edit without ads.
-Voice follow uses speech recognition on your iPhone. If your language is unavailable, you can still use Scroll. Script tools require Apple Intelligence and run on your iPhone.
-The free version shows ads on Scripts and after some sessions. Ads stay out of the prompter. When available, a short ad gives you one use of Voice follow or a script tool.
-US Prices
-- Pro Yearly costs $14.99 a year. When the App Store offers the trial, eligible new subscribers get 7 days free, then pay $14.99 a year.
-- Pro Monthly costs $3.99 a month.
-- Remove Ads costs $3.99 once. It removes ads only.
+Your script scrolls beside the lens.
+For people who read to a camera or a room.
+Pause between lines and the script waits. Voice follow in Pro keeps your place as you speak.
+Read Near the Lens
+Move the reading line closer to your camera.
+Adjust text size and side margins.
+Set a countdown before you start.
+Tap to pause or drag to find your place.
+Mirror mode flips text for teleprompter glass.
+Read in portrait or landscape.
+Control scrolling with a Bluetooth keyboard or page turner.
+Your Script Library
+Write a script or paste a draft.
+Import plain text, Markdown or RTF files.
+Check the word count and estimated reading time as you write.
+Export scripts as text files.
+Your scripts sync across devices when you sign in.
+Cuecard works without an account.
+Appearance
+Choose System, Light or Dark in Settings.
+Record With Cuecard Pro
+Read while recording with the front camera and microphone.
+Save videos to Photos without a watermark.
+Add an optional Cuecard end card to a shared copy.
+Voice Follow and Script Tools
+Pro uses speech recognition on your iPhone to follow your place.
+Use fixed speed scrolling if your language is unavailable.
+With Apple Intelligence, Pro can shorten drafts or split long lines.
+Review edits before replacing your script.
+Ads
+Pro removes ads. The free version keeps ads outside the prompter.
+Ads appear on Scripts and after some sessions.
+When available, watch a short ad for one use of Voice follow or a script tool.
+Plans
+Pro is a monthly or yearly subscription. New subscribers may get an introductory offer on yearly, such as a free trial or a lower first year. The App Store shows the current offer before you buy. Remove Ads is a one-time purchase.
 Subscription Terms
-The App Store shows your local price and trial terms before purchase. Apple charges your Apple Account. Subscriptions renew automatically unless canceled at least 24 hours before the current period ends. To manage or cancel, open Settings on your iPhone. Tap your name, then Subscriptions.
+The App Store shows your local price and any introductory offer before purchase. Apple charges your Apple Account. Subscriptions renew automatically unless canceled at least 24 hours before the current period ends. To manage or cancel, open Settings on your iPhone. Tap your name, then Subscriptions.
+Made by Lior Polak, an independent app developer.
 Terms of Use: https://liorp.dev/terms/
 Privacy Policy: https://liorp.dev/privacy/#cuecard
 
@@ -694,35 +742,47 @@ Who it is for: Tap the corners. See the acres
 App Store: https://apps.apple.com/us/app/acreage-land-area-measure/id6846025501
 
 ### What it does
-Acreage measures land area and perimeter on a satellite map. It is for landowners, farmers, fencers, landscapers and roofers.
-Free features
-- Satellite and hybrid map from Apple Maps.
-- Search an address, a place or coordinates. Jump to your location.
-- Tap to drop points. Drag to adjust. Undo any step.
-- Tap the first point to close the shape.
-- Area in acres, hectares, square feet and square meters.
-- Perimeter in feet, meters, miles and kilometers.
-- Distance mode for fence lines, ditches and driveways.
-- Your current shape is saved automatically.
-- Save 3 measurements on your iPhone.
-- Share the figures and coordinates as text.
+Tap the corners. See the acres.
+For farmers and landowners who need field size and fence length.
+Measure on a satellite map without an account.
+Measure a Field
+Search by address, place name or coordinates.
+Drag a corner to adjust the outline. Undo any step.
+Tap the first corner to close the shape.
+Read area in acres, hectares, square feet or square meters.
+Measure a fence line in feet or meters.
+Switch to miles or kilometers for longer distances.
+Save and Share
+Acreage saves your current draft automatically.
+Name and save three measurements.
+Share figures and coordinates as text.
+Appearance
+Choose System, Light or Dark in Settings.
 Acreage Pro
-- Walk the boundary with GPS while the app is open.
-- Save unlimited measurements with names and notes.
-- Share a satellite picture with the figures.
-- Export KML for Google Earth and GeoJSON for GIS.
-- See side lengths on the map.
-- Pro removes ads.
-- Watch a short ad to walk one boundary or share one export.
+Walk a boundary with GPS. Keep the app open while walking.
+See the length of each side on the map.
+Save unlimited measurements and add notes about gates or fence posts.
+Share a picture of your plot with its measurements.
+Export KML for Google Earth or GeoJSON for mapping software.
+Pro removes ads.
+When available, watch a short ad for one walk or export.
 Accuracy
-Area is computed on the WGS84 ellipsoid, the model of the Earth that GPS uses. The calculation is within 0.01% at any latitude. Imagery can be a few meters off. Phone GPS is usually within 3 to 10 meters. The app shows what that means for your plot. This is an estimate. Hire a surveyor for legal boundaries.
-Privacy
-Acreage works without an account. Measurements, notes and your location stay on your iPhone. The free version shows a banner on the Saved list. It sometimes shows an ad after you save or share. Ads never appear while you measure.
-Prices
-Remove Ads is a one-time purchase. It removes ads only.
-Pro Monthly and Pro Yearly are auto-renewing subscriptions.
-Subscription terms
-Payment is charged to your Apple Account at confirmation. A subscription renews automatically at the same price. Cancel at least 24 hours before the end of the current period to stop renewal. Your account is charged for renewal within 24 hours before the period ends. Manage or cancel subscriptions in Settings > Apple Account > Subscriptions.
+Map imagery and GPS readings can shift by several meters.
+Use these measurements as estimates.
+Hire a surveyor for legal boundaries.
+Privacy and Ads
+Acreage stores your plots and notes on your iPhone.
+The free version shows banner ads on the Saved list.
+You may see an ad after saving or sharing.
+Plans
+Pro is a monthly or yearly subscription. New subscribers may get an introductory offer on yearly, such as a free trial or a lower first year. The App Store shows the current offer before you buy. Remove Ads is a one-time purchase.
+Subscription Terms
+Apple charges your Apple Account when you confirm a paid subscription.
+Subscriptions renew automatically at the regular price shown before you subscribe, unless cancelled at least 24 hours before the period ends.
+Cancel at least 24 hours before the current period ends.
+Apple charges for renewal within the final 24 hours.
+Manage or cancel subscriptions in Settings under Apple Account, then Subscriptions.
+Made by Lior Polak, an independent app developer.
 Terms of Use: https://liorp.dev/terms/
 Privacy Policy: https://liorp.dev/privacy/#acreage
 
@@ -812,7 +872,7 @@ Ad and analytics choices: Settings › Privacy choices (shown in some regions), 
 
 DeepWave reads sleep stages from Apple Health or Health Connect for people who want to know what moves their deep sleep.
 
-See every night from your Apple Watch for free. Compare deep sleep minutes on nights with and without late dinners using your own sleep history.
+Find your sleep age from the Apple Watch you already wear. See your deep sleep every night, a sleep score, and what late coffee does to it.
 
 Page: https://www.liorp.dev/deepwave/
 Available on: the App Store (iPhone)
@@ -821,46 +881,57 @@ Who it is for: How old is your sleep?
 App Store: https://apps.apple.com/us/app/deepwave-deep-sleep-trends/id6846098705
 
 ### What it does
-DeepWave shows how much deep sleep you got each night, with a sleep score and a sleep age, from the watch you already wear.
-It reads the sleep your Apple Watch or tracker saved in Apple Health. No new hardware, no account, and every night is free to see.
-Deep sleep, night by night
-- Deep, core and REM minutes for every night, beside your own usual
-- Trends over 14, 30 and 90 nights
-- A yearly recap with your deep sleep trend and tag comparisons
-- Bed time, wake time and time awake
-Sleep score
-- One number from 0 to 100 for regularity, duration and continuity
-- Based on Phillips 2017, Windred 2024, Hirshkowitz 2015 and Ohayon 2017
-- Open Sleep score to see each part
-Sleep age
-- The age at which healthy sleepers in sleep labs are awake for the same share of the night as you
-- Based on Boulos 2019 and Mitterling 2015
-Tags and comparisons
-- Tag an evening in one tap: late caffeine, alcohol, exercise, a late meal, or your own tag
-- See your deep sleep on nights with a tag beside nights without it
-- Run an experiment: the app picks the nights at random and shows the result
-Night messages
-- Your own words, played quietly while you sleep
-- Write up to 5 messages or record them in your own voice
-- Choose deep sleep, dreams (REM), or both. Based on Hu 2020 and Konkoly 2021
-- Messages stop when the phone is moved or unlocked
-Sounds
-- Pink, white and brown noise with a sleep timer and a fade out
-- Keeps playing with the screen off
-On your Home Screen
-- Home screen and Lock Screen widgets
-- Morning notification and bedtime reminder, if you turn them on
-Private
-- Preview a tag finding or yearly recap before sharing the image
-- DeepWave processes sleep and heart data on your device
-- No health data is sent to ads or analytics
-- Works without an account. Export and import your log as a file
-Free and Pro
-Free, with no time limit: every night, the deep sleep trend, tags and comparisons, the sleep score, sounds, writing and testing your messages and widgets.
-Pro adds sleep age, night messages played overnight, experiments, and trends for REM, core sleep, time asleep, time awake, heart rate, heart rate variability, breathing rate and wrist temperature. Pro removes ads.
-US prices: Pro Yearly $14.99 a year with a 7-day free trial for new subscribers, Pro Monthly $3.99 a month. Remove Ads is a separate one-time purchase of $2.99.
-Every paper is listed with a link in Settings, under Sources. DeepWave is a wellness app. It does not diagnose, treat or prevent any condition.
-Subscription terms: Pro Monthly and Pro Yearly renew automatically at the price shown. Payment is charged to your Apple Account when you confirm the purchase. A free trial converts to a paid subscription when it ends. A subscription renews unless you cancel at least 24 hours before the end of the current period. Manage or cancel it in your Apple Account settings.
+Hear your own words overnight.
+DeepWave plays messages you write or record during predicted Deep sleep and REM.
+For Apple Watch users who already have sleep stages in Health.
+Messages
+Write or record up to 5 messages and test them on this phone.
+Choose Deep sleep, Dreams (REM), or both.
+Playback times come from your past nights.
+Messages stay on your device.
+Why Messages
+Your brain replays the day while you sleep. In sleep-lab studies, a sound tied to something people learned, played again in Deep sleep, made that memory stronger by morning.
+Use it for a phrase you are learning, a line you want to remember, or the goal you want on your mind tomorrow.
+Compare your nights
+Tag late caffeine, exercise or a late meal in one tap.
+Add your own tags for other habits.
+Compare median Deep sleep on nights with and without each tag.
+See the difference in minutes.
+Read your sleep chart
+See when your watch recorded Deep, Core and REM sleep.
+Compare last night with your usual Deep sleep across 30 nights.
+Chart 14, 30 or 90 nights.
+Understand your score
+Get a score out of 100 based on the past 14 nights.
+Regularity counts for up to 40 points.
+Duration and continuity each count for up to 30 points.
+See the full references in Settings under Sources.
+Set a sleep timer
+Play pink, white or brown noise.
+Choose the volume and let the sound fade out.
+Appearance
+Choose System, Light or Dark in Settings.
+Your data
+DeepWave works without an account.
+It processes health data on your device.
+Ads and analytics receive no health data.
+Export your evening log and import it on another device.
+DeepWave is a wellness app. It does not diagnose, treat or prevent any condition.
+DeepWave Pro
+Pro plays your messages overnight and removes ads.
+Test a habit over 10, 14 or 20 nights.
+DeepWave picks the nights at random and compares the results.
+See your sleep age.
+Chart REM and Core sleep, plus time asleep and awake.
+Track heart rate and heart rate variability when available.
+See breathing rate and wrist temperature if your device records them.
+Remove Ads is also available as a one-time purchase.
+Subscription terms
+Apple charges your Apple Account when you confirm a paid purchase.
+Pro Monthly and Pro Yearly renew automatically at the price shown.
+Cancel at least 24 hours before the billing period ends.
+Manage or cancel your subscription in your Apple Account settings.
+Made by Lior Polak, an independent app developer.
 Terms of Use: https://liorp.dev/terms/
 Privacy Policy: https://liorp.dev/privacy/#deepwave
 
@@ -930,7 +1001,7 @@ Banners appear on Compare and Settings. Rewarded ads grant one use of a Pro feat
 
 HeyFitt is an offline workout and meal log for people who want food and sessions on the same day.
 
-Search over 326,000 foods offline. Track your protein and workout minutes in one daily log without an account. Try a sample day.
+Your personal trainer, always online. Get workout and meal ideas for your goal, log food from 326,000 items and watch your protein add up.
 
 Page: https://www.liorp.dev/heyfitt/
 Available on: the App Store (iPhone)
@@ -939,27 +1010,34 @@ Who it is for: Your personal trainer, always online
 App Store: https://apps.apple.com/us/app/heyfitt-workout-meal-log/id6846424065
 
 ### What it does
-HeyFitt helps you plan workouts and record meals on your phone.
+Start with a chair and a wall. HeyFitt guides your first 15-minute workout and tracks your meals. Type “Walk 30 min” and check the details before saving. Ask “Protein today” to see how much you logged.
+Free on Every Phone
+- Check totals for today or the last 7 days.
+- Look up your latest weight.
+- Type “10 min strength” to find a short workout.
+- See this week’s charts in Progress.
 Daily Log
 - Track workout minutes, calories and protein.
 - Search over 326,000 foods offline by name, brand or barcode. Choose a food and enter grams to calculate your portion.
 - Record weight in kilograms, water and mood.
 - Edit an entry in History or export your journal as CSV.
-- Set a daily reminder for a time you choose.
+- Choose when to get daily progress, workout and meal reminders.
 Plan
-- Choose strength, endurance or mobility.
+- Follow 60 illustrated exercises with step-by-step instructions.
+- Start with 3 free weekly plans. Swap exercises, change sets and move training days.
+- Follow a session with timed rests. Review your minutes before saving.
+- See your weekly aerobic minutes and strength days.
 - Pick mixed, vegetarian or vegan meal ideas.
-- Open a suggestion and change the details to match your day.
+- Choose a date and log a suggested workout or meal.
 Your journal works offline without an account. Review nutrition values before saving. HeyFitt is a personal log for general wellness.
 HeyFitt Pro
-- Take or choose a meal photo to suggest a name or scan a nutrition label. Check the serving size before saving.
-- On supported devices, turn a sentence into an editable entry with Apple Foundation Models.
-- Compare four weeks of activity and weight.
-US Prices
-- Pro Yearly costs $9.99 a year. Eligible new subscribers get a 7-day free trial.
-- Pro Monthly costs $2.99 a month.
+- Choose from 9 more plans, including dumbbell workouts and intervals.
+- Take or choose a meal photo to read a nutrition label. Check the serving size before saving.
+- Compare 4 weeks or 3 months in Progress.
+- On supported phones, describe an entry in a longer sentence. Your phone reads the details locally. Review the draft before saving.
 Subscription Terms
 Pro renews automatically until canceled. Apple charges your Apple Account when you confirm a paid subscription. A free trial converts to a paid yearly subscription unless canceled. Cancel at least 24 hours before the trial or billing period ends. Apple charges for renewal within 24 hours before the period ends. Manage or cancel in Settings under Apple Account, then Subscriptions.
+Made by Lior Polak, an independent app developer.
 Terms of Use: https://liorp.dev/terms/
 Privacy Policy: https://liorp.dev/privacy/#heyfitt
 Nutrition data from OpenNutrition (https://www.opennutrition.app) and © Open Food Facts contributors (https://world.openfoodfacts.org). Licenses and data at https://liorp.dev/heyfitt/data/
@@ -993,19 +1071,342 @@ Yes. HeyFitt keeps food and training on the same day view. Search foods offline,
 HeyFitt keeps the journal on the device. Meal photos you choose for quick text are processed on the device and are not saved in the journal. Ads and analytics services do not receive journal entries.
 
 **How do I choose a plan?**
-Open Plan and select a goal and food preference. Tap a suggestion to edit it. Save only what you completed.
+Open Plan and select a goal and food preference. Tap a suggestion. Log it for today or choose another day.
 
 **How do I log a meal?**
 Open Today to record a workout or meal. In Meal, tap Find nutrition facts. Search by food, brand or barcode, select a match, enter grams and tap Apply to meal. Review before saving. Data from OpenNutrition and © Open Food Facts contributors. Data and licenses.
 
 **Why is quick entry missing?**
-With Pro, tap Meal photo to take or choose a picture. Check the suggested name and printed nutrition values before saving. Quick text uses a supported on-device language model. Manual entry is free. Turn on Daily reminder in Settings to choose a time.
+With Pro, tap Meal photo to take or choose a picture. Check the suggested name and printed nutrition values before saving. Type “Walk 30 min” in Today for free. Tap Save entry to add the walk. Ask “Minutes today” to check your total. Open Plan to choose a starter week or follow an exercise guide. In Settings, choose times for daily progress, workout and meal reminders.
 
 **How do I change or export a record?**
 Tap a record in History to edit or delete it. Export your journal before deleting the app. The CSV contains private information.
 
 **What does Pro include and how do I restore it?**
-Pro includes meal photos, quick text on supported devices and four weeks of trends. Open Settings and choose Restore Purchases. Use the same store account you used to pay.
+Pro includes meal photos, longer sentences on supported phones and charts for 4 weeks or 3 months. Open Settings and choose Restore Purchases. Use the same store account you used to pay.
 
 **How do I request a refund?**
 Request a refund from Apple or Google Play.
+
+## Liftwind: Drone Weather
+
+Liftwind shows drone pilots in the US the National Weather Service forecast for where they stand, judged against the limits they set for their drone.
+
+Can I fly right now? Liftwind checks wind, gusts, rain, cloud, Kp and daylight against your drone's limits, using National Weather Service forecasts.
+
+Page: https://www.liorp.dev/liftwind/
+Available on: the App Store (iPhone)
+Who it is for: Can I fly right now?
+
+App Store: coming soon
+
+### What it does
+Can I fly right now?
+Liftwind gives drone pilots in the US one verdict for the spot where they stand. It covers this hour and the next 6.
+This Hour
+Wind, gusts, wind higher up, rain chance, cloud cover, temperature, Kp and daylight.
+Each one is checked against a limit you set for your drone.
+Each failing check shows its value, your limit and the reason.
+The hour gets Fly, Caution or No fly.
+The next flyable window appears below it.
+Your Drone, Your Limits
+Start from a sub-250 g, mid-size folding or large camera drone preset.
+Edit any limit: max wind speed, max gust, max wind higher up, max rain chance, min temperature, max Kp and daylight only.
+One preset and your own limits are free.
+The Hours Ahead
+Hours shows one row per hour with the verdict and the check that fails.
+The next 6 hours are free every day, with no time limit.
+Pro adds the 7-day hourly forecast.
+Saved Spots
+Save the places you fly and see today's best window for each.
+One saved spot is free. Pro adds unlimited spots.
+Forecast Sources
+The National Weather Service supplies wind, gusts, wind higher up, rain chance, cloud cover and temperature.
+NOAA SWPC supplies the planetary K index forecast.
+Sunrise, sunset and civil twilight are computed on your device.
+Visibility and ceiling appear when the forecast has them.
+Coverage
+The weather forecast covers the United States and its territories.
+Outside National Weather Service coverage, Liftwind says so and still shows Kp and daylight.
+Free and Pro
+Free covers the verdict now, the next 6 hours, every check, one saved spot and your own limits.
+Pro Monthly and Pro Yearly add the 7-day hourly forecast and unlimited saved spots.
+You also get a flyable alert for a window you choose, Home and Lock Screen widgets, and no ads.
+Pro Yearly includes a 7-day free trial for new subscribers.
+Remove Ads is a one-time purchase that removes ads only.
+Your Data
+Saved spots, limits and presets stay on your device.
+Liftwind works without an account.
+The free version shows ads.
+Any purchase removes ads.
+Plans
+Pro is a monthly or yearly subscription. The App Store shows the current price and any offer before you buy.
+Subscription Terms
+Apple charges your Apple Account when you confirm a purchase.
+Pro subscriptions renew automatically unless canceled at least 24 hours before the current period ends.
+Manage or cancel your subscription in your Apple Account settings.
+Terms of Use: https://liorp.dev/terms/
+Privacy Policy: https://liorp.dev/privacy/#liftwind
+Liftwind is a planning aid. Check your aircraft, your airspace and the conditions on site before you fly.
+
+### Price model
+Free to download. Optional Remove Ads and/or Pro subscriptions are sold through the App Store or Google Play. No lifetime Pro purchase.
+- Remove Ads is a one-time purchase.
+- Pro Monthly is a subscription that renews each month.
+- Pro Yearly is a subscription that renews each year. New subscribers may get a 7-day free trial outside sale windows.
+
+### Privacy
+See https://www.liorp.dev/privacy/#liftwind. Most data stays on the device. No account is required unless the app says otherwise.
+
+### FAQ
+**Can I fly my drone right now?**
+Open Liftwind at the spot and read the verdict for this hour. It checks wind, gusts, wind higher up, rain chance, cloud cover, temperature, Kp and daylight against your limits. The verdict is Fly, Caution or No fly, and the next 6 hours are free every day.
+
+**What wind is too windy to fly a drone?**
+There is no single number. A sub-250 g drone and a large camera drone need different limits. Liftwind starts from a preset for your class of drone, then judges each hour against the limits you set. The failing check is named with its value and your limit.
+
+**Where does Liftwind get its forecast?**
+The National Weather Service supplies wind, gusts, wind higher up, rain chance, cloud cover and temperature. NOAA SWPC supplies the planetary K index. Sunrise, sunset and civil twilight are computed on your phone. Coverage is the United States and its territories.
+
+**Does Liftwind work outside the US?**
+Kp and daylight work anywhere. The weather forecast needs National Weather Service coverage, which is the United States and its territories. Outside that area the app says the forecast is not available.
+
+**Is Liftwind free?**
+The verdict for this hour and the forecast for the next 6 hours are free every day, with no time limit. Pro Monthly or Pro Yearly adds the 7-day hourly forecast, unlimited saved spots, flyable alerts and widgets. Remove Ads is a one-time purchase.
+
+**What is Kp for drone flying?**
+Kp is the planetary K index, a forecast of geomagnetic activity from NOAA SWPC. Liftwind compares it with the maximum Kp you set for your drone. Wind, rain and daylight are judged the same way, against your own limits.
+
+**What is free in Liftwind?**
+The verdict for this hour and the forecast for the next 6 hours are free every day, with no time limit. Open Liftwind where you plan to fly. Tap Use current location or pick a saved spot. The Now screen shows this hour's verdict and the next flyable window. Hours lists the next 6 hours free, or 7 days with Pro.
+
+**Where does the forecast come from?**
+The National Weather Service supplies the weather forecast for wind, gusts, wind higher up, rain chance, cloud cover and temperature. NOAA SWPC supplies the Kp forecast. Liftwind compares it with the maximum Kp you set. Sunrise, sunset and civil twilight are computed on your device.
+
+**Where does Liftwind work?**
+Liftwind forecasts the weather in the United States and its territories. Outside that coverage the app says so, and Kp and daylight still show.
+
+**What stays on my phone?**
+Saved spots, limits and presets stay on your device. Liftwind works without an account. Liftwind sends the coordinates of a spot to the National Weather Service, rounded to two decimal places, to request the forecast. The Kp request carries no coordinates. The free version shows ads. Any purchase removes ads.
+
+**How do I set limits for my drone?**
+Choose a drone preset on first launch. Start from a sub-250 g, mid-size folding or large camera drone preset. Edit a limit and every hour is judged against it. A failing check shows its value and your limit.
+
+**How do flyable alerts work?**
+A flyable alert checks a saved spot in the window you choose. One saved spot is free. Pro adds unlimited spots.
+
+**How do I restore my purchases?**
+On a new iPhone, tap Restore Purchases in Settings with the same Apple Account.
+
+**How do I cancel a subscription?**
+Subscriptions renew automatically unless you cancel at least 24 hours before the period ends. Manage or cancel a subscription in your Apple Account settings. Pro Monthly and Pro Yearly add the 7-day hourly forecast, unlimited saved spots, a flyable alert and Home and Lock Screen widgets. Remove Ads is a one-time purchase. It removes ads and leaves Pro features locked. Pro Yearly includes a 7-day free trial for new subscribers. The App Store shows the current price and any offer before you buy. Apple handles refunds at reportaproblem.apple.com.
+
+**Is the verdict a clearance to fly?**
+Liftwind is a planning aid. Check your aircraft, your airspace and the conditions on site before you fly.
+
+## Wanderink: Countries Visited
+
+Wanderink is a countries visited map. Tap a country to mark it visited, lived or want, and the counts add up.
+
+Tap the countries you have been and the map fills in. All 242 countries and 50 US states are free, with iCloud sync and CSV export on your phone.
+
+Page: https://www.liorp.dev/wanderink/
+Available on: the App Store (iPhone)
+Who it is for: Every country you have been, inked onto one map
+
+App Store: coming soon
+
+### What it does
+Tap the countries you have been. Your map fills in.
+For travelers who keep a country and state count.
+Tap to Mark
+Tap a country to cycle visited, lived, want, or clear.
+Zoom to states for the US, Canada, Australia, Mexico, Brazil and India.
+US states are free. The other five countries are Pro.
+Counts
+See countries visited and percent of the world.
+See US states out of 50 and UN members out of 193.
+Pro adds a year timeline and a continent chart.
+List and Search
+Search a list grouped by continent and check places off.
+Pro adds first and last visit dates and a note for each place.
+Sync and Export
+iCloud sync keeps the map on your devices.
+Export CSV or JSON and import them back at any time.
+Sync, export and import are free.
+Share
+Free share shows your count as text.
+Pro adds a poster image of the map with your counts, and map color themes.
+Ads
+The free version shows a banner ad on List and Stats.
+Remove Ads is a one-time purchase.
+Map Data
+Country and state outlines come from Natural Earth 1:50m public domain data, built into the app.
+Country names are in English.
+Borders follow the Natural Earth default view, noted in About.
+The data covers the whole world, so there is no region limit.
+The app works without a network.
+Plans
+Pro Monthly and Pro Yearly are subscriptions.
+Pro Yearly may include a free trial for new subscribers.
+The App Store shows the current offer before you buy.
+Remove Ads is a one-time purchase and leaves Pro features locked.
+Subscription Terms
+Apple charges your Apple Account when you confirm a purchase.
+An introductory offer converts to the regular price when it ends.
+Subscriptions renew automatically unless canceled at least 24 hours before the current period ends.
+Manage or cancel your subscription in your Apple Account settings.
+Terms of Use: https://liorp.dev/terms/
+Privacy Policy: https://liorp.dev/privacy/#wanderink
+
+### Price model
+Free to download. Optional Remove Ads and/or Pro subscriptions are sold through the App Store or Google Play. No lifetime Pro purchase.
+- Remove Ads is a one-time purchase.
+- Pro Monthly is a subscription that renews each month.
+- Pro Yearly is a subscription that renews each year. New subscribers may get a 7-day free trial outside sale windows.
+
+### Privacy
+See https://www.liorp.dev/privacy/#wanderink. Most data stays on the device. No account is required unless the app says otherwise.
+
+### FAQ
+**What do visited, lived and want mean?**
+Visited is a place you have been. Lived is a place you stayed in. Want is a place on your list. Each tap on a country moves it to the next state, and a fourth tap clears it. Visited and lived count toward your total. Want stays on the list.
+
+**What is free in Wanderink?**
+Marking every country and US state, the counts, iCloud sync, and CSV and JSON export and import are free. The free version shows a banner ad on List and Stats. Pro adds the extra state maps, dates, notes, the timeline and chart, the poster image, color themes and the widget.
+
+**Where does the Wanderink map come from?**
+Country and state outlines come from Natural Earth 1:50m public domain data, simplified and bundled with the app. Country names are in English. Borders follow the Natural Earth default view, noted in About.
+
+**Can I move my map to a new phone?**
+Sign in to iCloud and turn on iCloud sync in Settings. On the new phone, install Wanderink and turn sync on. For a copy outside iCloud, export CSV or JSON on the old phone and import it on the new one.
+
+**How do I cancel my Wanderink subscription?**
+Subscriptions renew automatically unless canceled at least 24 hours before the current period ends. Manage or cancel in your Apple Account settings. Removing the app does not cancel a subscription. Remove Ads is a one-time purchase and leaves Pro features locked. Apple handles refunds at reportaproblem.apple.com.
+
+**How do I restore my purchases?**
+Restore Purchases sits on the purchase screen and in Settings. On a new phone, sign in with the same Apple Account and tap Restore Purchases.
+
+**What is free in Wanderink?**
+Free, with no time limit: marking, counts, sync, export and import. Marking every country and US state is free. iCloud sync, CSV export and JSON export and import are free. The free version shows a banner ad on List and Stats. Pro adds state maps for Canada, Australia, Mexico, Brazil and India, a year timeline, a continent chart, visit dates, notes, a poster image, map color themes and a Home Screen widget.
+
+**Where does the map data come from?**
+Natural Earth 1:50m public domain data supplies country and state outlines, simplified and bundled with the app. Country names are in English. Borders follow the Natural Earth default view, noted in About.
+
+**What data leaves my phone?**
+Your map stays in iCloud and on your device. The developer has no access to your iCloud storage. Ads and privacy choices leave every free feature available. Google's consent form appears where the law requires it. You can change it in Settings.
+
+**Does Wanderink work in my country?**
+The map data covers the whole world, so marking, counts and the list work without a network. There is no region limit.
+
+**What do visited, lived and want mean?**
+Tap a country on Map to cycle visited, lived, want and clear. A fourth tap clears it. Each tap moves the country to the next state. Visited is a place you have been. Lived is a place you stayed in. Want is a place on your list. Search the list grouped by continent and check places off. Stats shows countries visited, percent of the world, US states out of 50 and UN members out of 193. Zoom to states for the US on the free map. Canada, Australia, Mexico, Brazil and India state maps are Pro.
+
+**How do I move my map to a new phone?**
+Turn on iCloud sync in Settings, then install Wanderink on the new phone and turn sync on. Export CSV or JSON and import it on the new phone when you want a copy outside iCloud.
+
+## Windhold: Hunting Wind & Scent
+
+Windhold shows hunters which stand the wind favors for the next sit. It draws the scent cone for each stand from the National Weather Service forecast.
+
+Know which stand to sit before you leave the truck. Windhold draws the scent cone from National Weather Service wind and calls the next sit Good, Mixed or Bad.
+
+Page: https://www.liorp.dev/windhold/
+Available on: the App Store (iPhone)
+Who it is for: Know which stand to sit before you leave the truck
+
+App Store: coming soon
+
+### What it does
+Know which stand to sit before you leave the truck.
+For hunters in the US who sit stands and blinds.
+Windhold draws the scent cone downwind of each stand and marks which one the wind favors this morning or evening.
+Scent Cone
+Pin a stand or blind and the cone draws downwind from it.
+The cone widens when the wind is light and gusty, and it reaches farther in a stronger wind.
+Wind from the north blows scent south. The rule is printed on the cone screen.
+Stand Verdict
+Set the way you walk in and the side the deer come from.
+Windhold marks each stand Good, Mixed or Bad, with the hours that fit.
+Open a stand for the hour by hour verdict, the bearings and your notes.
+Best Stand
+Pro ranks your stands for a morning or evening sit over the next 7 days.
+Choose the sit window and read the order before you leave.
+Thermal Shift
+Pro estimates the thermal shift from the slope at your stand.
+About an hour after sunrise, air rises uphill. After sunset, air sinks downhill.
+The rule is printed on screen. Wind above about 8 mph overpowers the thermal.
+Alert the Evening Before
+Pro sends an alert the evening before when a stand's wind is right.
+Free Plan
+Pin up to 2 stands with no time limit.
+See today's wind, the scent cone and the verdict for each stand.
+Windhold Pro
+Pin unlimited stands.
+See the 7-day forecast and the best stand for each sit.
+Read the thermal shift estimate and the evening alert.
+Ads are off.
+Where the Data Comes From
+Wind speed, gust and direction come from the National Weather Service, hourly.
+Elevation comes from the USGS Elevation Point Query Service.
+Sunrise and sunset are computed on your device.
+Windhold covers stands in the United States.
+Estimate
+The cone is an estimate from the forecast wind. Terrain, cover and thermals change where scent travels. Check the wind at the stand before you sit.
+Your Data and Ads
+Windhold works without an account.
+Stands and bearings stay on your device.
+The free version shows a banner ad on the Stand screen.
+Plans
+Pro Monthly and Pro Yearly include every Pro feature. New subscribers may start Pro Yearly with a free trial. The App Store shows the offer before you buy.
+Remove Ads is a one-time purchase. It removes ads and leaves Pro features locked.
+Subscription Terms
+Apple charges your Apple Account when you confirm a purchase. A free trial converts to the regular price when it ends. Pro subscriptions renew automatically unless canceled at least 24 hours before the current period ends. Manage or cancel your subscription in your Apple Account settings.
+Terms of Use: https://liorp.dev/terms/
+Privacy Policy: https://liorp.dev/privacy/#windhold
+
+### Price model
+Free to download. Optional Remove Ads and/or Pro subscriptions are sold through the App Store or Google Play. No lifetime Pro purchase.
+- Remove Ads is a one-time purchase.
+- Pro Monthly is a subscription that renews each month.
+- Pro Yearly is a subscription that renews each year. New subscribers may get a 7-day free trial outside sale windows.
+
+### Privacy
+See https://www.liorp.dev/privacy/#windhold. Most data stays on the device. No account is required unless the app says otherwise.
+
+### FAQ
+**What is free in Windhold?**
+Two stands, today's wind, the scent cone and the Good, Mixed or Bad verdict for each stand. There is no time limit. The free version shows a banner ad on the Stand screen.
+
+**Where does the Windhold wind forecast come from?**
+Wind speed, gust and direction come from the National Weather Service, hourly. Elevation comes from the USGS Elevation Point Query Service. Sunrise and sunset are computed on your device. Windhold covers stands in the United States.
+
+**Why does wind from the north blow scent south?**
+Wind direction is named for where it comes from. Wind from the north travels south, so the cone and your scent go south from the stand.
+
+**How do I restore Windhold Pro on a new phone?**
+Tap Restore Purchases on the Pro screen or in Settings, with the same Apple Account. Cancel a subscription in your Apple Account settings under Subscriptions. Pro stays on until the paid period ends.
+
+**How do I cancel my subscription?**
+Open the Settings app, tap your Apple Account, then Subscriptions, and choose Windhold to cancel. Pro stays on until the current period ends. Remove Ads is a one-time purchase. It removes ads and leaves Pro features locked. Apple handles refunds at reportaproblem.apple.com.
+
+**How do I restore my purchases?**
+On a new iPhone, tap Restore Purchases on the Pro screen or in Settings. Use the same Apple Account you bought with. Pro and Remove Ads both restore this way.
+
+**What can I use for free?**
+Windhold is free with up to 2 stands, with no time limit. You get today's wind, the scent cone and the verdict for each stand. The free version shows a banner ad on the Stand screen.
+
+**Where does the wind forecast come from?**
+Wind speed, gust and direction come from the National Weather Service gridpoint forecast, hourly. Elevation comes from the USGS Elevation Point Query Service. Pro uses it for the slope at your stand. Sunrise and sunset are computed on your device from the NOAA solar equations. The cone is an estimate from the forecast wind. Terrain, cover and thermals change where scent travels. Check the wind at the stand before you sit.
+
+**What data does Windhold collect?**
+Windhold has no account and no sign in. Your stands, bearings and notes stay on your device. Selecting a point sends its latitude and longitude, rounded to four decimal places, to the National Weather Service. Pro also sends the stand and four nearby sample coordinates to the USGS elevation service. Map providers receive the map area you are viewing.
+
+**Does Windhold work outside the United States?**
+Windhold covers stands in the United States. A stand outside National Weather Service coverage shows no verdict.
+
+**How does the stand verdict work?**
+Windhold draws the scent cone downwind from the forecast wind. Wind from the north blows scent south, and that rule is printed on the cone screen. Each stand is marked Good when the cone clears the deer side, and Bad when the cone covers that side. Mixed means some hours fit and some do not. Each verdict shows the hours that fit. Tap the map to save a stand or blind, then open it and set the way you walk in and the side the deer come from.
+
+**What is the thermal shift estimate?**
+Pro estimates the thermal shift from the slope at your stand. About an hour after sunrise, air rises uphill. After sunset, air sinks downhill. Wind above about 8 mph overpowers the thermal. Pro ranks your stands for a morning or evening sit over the next 7 days. Pro sends an alert the evening before when a stand's wind is right. The alert is a local notification.
