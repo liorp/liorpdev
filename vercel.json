@@ -1,5 +1,6 @@
 {
 	"bunVersion": "1.x",
+	"trailingSlash": true,
 	"redirects": [
 		{
 			"source": "/:path((?!app-ads\\.txt$|ads\\.txt$).*)",
