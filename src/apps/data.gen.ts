@@ -346,8 +346,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Terms "
 							},
 							{
-								"text": "https://liorp.dev/terms/",
-								"href": "https://liorp.dev/terms/"
+								"text": "https://www.liorp.dev/terms/",
+								"href": "https://www.liorp.dev/terms/"
 							}
 						]
 					},
@@ -358,8 +358,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Privacy "
 							},
 							{
-								"text": "https://liorp.dev/privacy/#evade",
-								"href": "https://liorp.dev/privacy/#evade"
+								"text": "https://www.liorp.dev/privacy/#evade",
+								"href": "https://www.liorp.dev/privacy/#evade"
 							}
 						]
 					},
@@ -771,8 +771,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Terms: "
 							},
 							{
-								"text": "https://liorp.dev/terms/",
-								"href": "https://liorp.dev/terms/"
+								"text": "https://www.liorp.dev/terms/",
+								"href": "https://www.liorp.dev/terms/"
 							}
 						]
 					},
@@ -783,8 +783,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Privacy: "
 							},
 							{
-								"text": "https://liorp.dev/privacy/#taleme",
-								"href": "https://liorp.dev/privacy/#taleme"
+								"text": "https://www.liorp.dev/privacy/#taleme",
+								"href": "https://www.liorp.dev/privacy/#taleme"
 							}
 						]
 					},
@@ -1342,8 +1342,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Terms of Use: "
 							},
 							{
-								"text": "https://liorp.dev/terms/",
-								"href": "https://liorp.dev/terms/"
+								"text": "https://www.liorp.dev/terms/",
+								"href": "https://www.liorp.dev/terms/"
 							}
 						]
 					},
@@ -1354,8 +1354,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Privacy Policy: "
 							},
 							{
-								"text": "https://liorp.dev/privacy/#offcut",
-								"href": "https://liorp.dev/privacy/#offcut"
+								"text": "https://www.liorp.dev/privacy/#offcut",
+								"href": "https://www.liorp.dev/privacy/#offcut"
 							}
 						]
 					}
@@ -1584,7 +1584,7 @@ export const apps: Record<Slug, AppData> = {
 								},
 								{
 									"text": "Terms of Use",
-									"href": "https://liorp.dev/terms/"
+									"href": "https://www.liorp.dev/terms/"
 								},
 								{
 									"text": "."
@@ -2103,8 +2103,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Terms of Use: "
 							},
 							{
-								"text": "https://liorp.dev/terms/",
-								"href": "https://liorp.dev/terms/"
+								"text": "https://www.liorp.dev/terms/",
+								"href": "https://www.liorp.dev/terms/"
 							}
 						]
 					},
@@ -2115,8 +2115,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Privacy Policy: "
 							},
 							{
-								"text": "https://liorp.dev/privacy/#cashout",
-								"href": "https://liorp.dev/privacy/#cashout"
+								"text": "https://www.liorp.dev/privacy/#cashout",
+								"href": "https://www.liorp.dev/privacy/#cashout"
 							}
 						]
 					}
@@ -2707,8 +2707,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Terms of Use: "
 							},
 							{
-								"text": "https://liorp.dev/terms/",
-								"href": "https://liorp.dev/terms/"
+								"text": "https://www.liorp.dev/terms/",
+								"href": "https://www.liorp.dev/terms/"
 							}
 						]
 					},
@@ -2719,8 +2719,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Privacy Policy: "
 							},
 							{
-								"text": "https://liorp.dev/privacy/#heatcheck",
-								"href": "https://liorp.dev/privacy/#heatcheck"
+								"text": "https://www.liorp.dev/privacy/#heatcheck",
+								"href": "https://www.liorp.dev/privacy/#heatcheck"
 							}
 						]
 					}
@@ -3384,8 +3384,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Terms of Use: "
 							},
 							{
-								"text": "https://liorp.dev/terms/",
-								"href": "https://liorp.dev/terms/"
+								"text": "https://www.liorp.dev/terms/",
+								"href": "https://www.liorp.dev/terms/"
 							}
 						]
 					},
@@ -3396,8 +3396,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Privacy Policy: "
 							},
 							{
-								"text": "https://liorp.dev/privacy/#cuecard",
-								"href": "https://liorp.dev/privacy/#cuecard"
+								"text": "https://www.liorp.dev/privacy/#cuecard",
+								"href": "https://www.liorp.dev/privacy/#cuecard"
 							}
 						]
 					}
@@ -4055,8 +4055,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Terms of Use: "
 							},
 							{
-								"text": "https://liorp.dev/terms/",
-								"href": "https://liorp.dev/terms/"
+								"text": "https://www.liorp.dev/terms/",
+								"href": "https://www.liorp.dev/terms/"
 							}
 						]
 					},
@@ -4067,8 +4067,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Privacy Policy: "
 							},
 							{
-								"text": "https://liorp.dev/privacy/#acreage",
-								"href": "https://liorp.dev/privacy/#acreage"
+								"text": "https://www.liorp.dev/privacy/#acreage",
+								"href": "https://www.liorp.dev/privacy/#acreage"
 							}
 						]
 					}
@@ -4337,14 +4337,14 @@ export const apps: Record<Slug, AppData> = {
 							[
 								{
 									"text": "Terms of Use",
-									"href": "https://liorp.dev/terms/"
+									"href": "https://www.liorp.dev/terms/"
 								},
 								{
 									"text": " · "
 								},
 								{
 									"text": "Privacy Policy",
-									"href": "https://liorp.dev/privacy/#acreage"
+									"href": "https://www.liorp.dev/privacy/#acreage"
 								}
 							],
 							[
@@ -4900,8 +4900,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Terms of Use: "
 							},
 							{
-								"text": "https://liorp.dev/terms/",
-								"href": "https://liorp.dev/terms/"
+								"text": "https://www.liorp.dev/terms/",
+								"href": "https://www.liorp.dev/terms/"
 							}
 						]
 					},
@@ -4912,8 +4912,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Privacy Policy: "
 							},
 							{
-								"text": "https://liorp.dev/privacy/#deepwave",
-								"href": "https://liorp.dev/privacy/#deepwave"
+								"text": "https://www.liorp.dev/privacy/#deepwave",
+								"href": "https://www.liorp.dev/privacy/#deepwave"
 							}
 						]
 					}
@@ -5473,8 +5473,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Terms of Use: "
 							},
 							{
-								"text": "https://liorp.dev/terms/",
-								"href": "https://liorp.dev/terms/"
+								"text": "https://www.liorp.dev/terms/",
+								"href": "https://www.liorp.dev/terms/"
 							}
 						]
 					},
@@ -5485,8 +5485,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Privacy Policy: "
 							},
 							{
-								"text": "https://liorp.dev/privacy/#heyfitt",
-								"href": "https://liorp.dev/privacy/#heyfitt"
+								"text": "https://www.liorp.dev/privacy/#heyfitt",
+								"href": "https://www.liorp.dev/privacy/#heyfitt"
 							}
 						]
 					},
@@ -5511,8 +5511,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "). Licenses and data at "
 							},
 							{
-								"text": "https://liorp.dev/heyfitt/data/",
-								"href": "https://liorp.dev/heyfitt/data/"
+								"text": "https://www.liorp.dev/heyfitt/data/",
+								"href": "https://www.liorp.dev/heyfitt/data/"
 							}
 						]
 					}
@@ -5612,7 +5612,7 @@ export const apps: Record<Slug, AppData> = {
 							},
 							{
 								"text": "Data and licenses",
-								"href": "https://liorp.dev/heyfitt/data/"
+								"href": "https://www.liorp.dev/heyfitt/data/"
 							},
 							{
 								"text": "."
@@ -6095,8 +6095,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Terms of Use: "
 							},
 							{
-								"text": "https://liorp.dev/terms/",
-								"href": "https://liorp.dev/terms/"
+								"text": "https://www.liorp.dev/terms/",
+								"href": "https://www.liorp.dev/terms/"
 							}
 						]
 					},
@@ -6107,8 +6107,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Privacy Policy: "
 							},
 							{
-								"text": "https://liorp.dev/privacy/#liftwind",
-								"href": "https://liorp.dev/privacy/#liftwind"
+								"text": "https://www.liorp.dev/privacy/#liftwind",
+								"href": "https://www.liorp.dev/privacy/#liftwind"
 							}
 						]
 					},
@@ -6732,8 +6732,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Terms of Use: "
 							},
 							{
-								"text": "https://liorp.dev/terms/",
-								"href": "https://liorp.dev/terms/"
+								"text": "https://www.liorp.dev/terms/",
+								"href": "https://www.liorp.dev/terms/"
 							}
 						]
 					},
@@ -6744,8 +6744,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Privacy Policy: "
 							},
 							{
-								"text": "https://liorp.dev/privacy/#wanderink",
-								"href": "https://liorp.dev/privacy/#wanderink"
+								"text": "https://www.liorp.dev/privacy/#wanderink",
+								"href": "https://www.liorp.dev/privacy/#wanderink"
 							}
 						]
 					},
@@ -7394,8 +7394,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Terms of Use: "
 							},
 							{
-								"text": "https://liorp.dev/terms/",
-								"href": "https://liorp.dev/terms/"
+								"text": "https://www.liorp.dev/terms/",
+								"href": "https://www.liorp.dev/terms/"
 							}
 						]
 					},
@@ -7406,8 +7406,8 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Privacy Policy: "
 							},
 							{
-								"text": "https://liorp.dev/privacy/#windhold",
-								"href": "https://liorp.dev/privacy/#windhold"
+								"text": "https://www.liorp.dev/privacy/#windhold",
+								"href": "https://www.liorp.dev/privacy/#windhold"
 							}
 						]
 					},

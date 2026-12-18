@@ -44,8 +44,8 @@ Restore it in Settings.
 Optional packs contain 100, 500 or 1,500 diamonds.
 Each pack is a consumable purchase.
 The store shows your local price before you buy.
-Terms https://liorp.dev/terms/
-Privacy https://liorp.dev/privacy/#evade
+Terms https://www.liorp.dev/terms/
+Privacy https://www.liorp.dev/privacy/#evade
 Made by Lior Polak, an independent app developer.
 
 ### Price model
@@ -129,8 +129,8 @@ Choose System, Light or Dark in Settings.
 Plans
 Free to play.
 Remove Ads is a one-time purchase.
-Terms: https://liorp.dev/terms/
-Privacy: https://liorp.dev/privacy/#taleme
+Terms: https://www.liorp.dev/terms/
+Privacy: https://www.liorp.dev/privacy/#taleme
 Made by Lior Polak, an independent app developer.
 
 ### Price model
@@ -223,8 +223,8 @@ Pro is a monthly or yearly subscription. New subscribers may get an introductory
 Subscription Terms
 Pro renews automatically until canceled. Apple charges your Apple Account when you confirm a paid subscription. An introductory offer converts to the regular yearly price unless canceled. Cancel at least 24 hours before the offer or billing period ends. Apple charges for renewal within 24 hours before the period ends. Manage or cancel in Settings under Apple Account, then Subscriptions.
 Made by Lior Polak, an independent app developer.
-Terms of Use: https://liorp.dev/terms/
-Privacy Policy: https://liorp.dev/privacy/#offcut
+Terms of Use: https://www.liorp.dev/terms/
+Privacy Policy: https://www.liorp.dev/privacy/#offcut
 
 ### Price model
 Free to download. Optional Remove Ads and/or Pro subscriptions are sold through the App Store or Google Play. No lifetime Pro purchase.
@@ -366,8 +366,8 @@ Subscriptions renew automatically unless canceled at least 24 hours before renew
 Apple charges for renewal within 24 hours before the current period ends.
 Manage or cancel subscriptions in your Apple Account settings.
 Made by Lior Polak, an independent app developer.
-Terms of Use: https://liorp.dev/terms/
-Privacy Policy: https://liorp.dev/privacy/#cashout
+Terms of Use: https://www.liorp.dev/terms/
+Privacy Policy: https://www.liorp.dev/privacy/#cashout
 
 ### Price model
 Free to download. Optional Remove Ads and/or Pro subscriptions are sold through the App Store or Google Play. No lifetime Pro purchase.
@@ -490,8 +490,8 @@ Prices in the US:
 Safety: the number is a National Weather Service forecast for a 2.5 km area. Turf, shade and wind at your field can change it. Measure on site if your policy requires it. Always follow your school's, association's or employer's heat policy. HeatCheck does not give medical advice.
 Works in the United States and its territories where the National Weather Service publishes a WBGT forecast. Works without an account. Your places and log stay on your iPhone.
 Subscription terms: Pro Monthly and Pro Yearly renew automatically at the price shown. Payment is charged to your Apple Account when you confirm the purchase. A free trial converts to a paid subscription when it ends. A subscription renews unless you cancel at least 24 hours before the end of the current period. Manage or cancel it in your Apple Account settings.
-Terms of Use: https://liorp.dev/terms/
-Privacy Policy: https://liorp.dev/privacy/#heatcheck
+Terms of Use: https://www.liorp.dev/terms/
+Privacy Policy: https://www.liorp.dev/privacy/#heatcheck
 
 ### Price model
 Free to download. Optional Remove Ads and/or Pro subscriptions are sold through the App Store or Google Play. No lifetime Pro purchase.
@@ -632,8 +632,8 @@ Pro is a monthly or yearly subscription. New subscribers may get an introductory
 Subscription Terms
 The App Store shows your local price and any introductory offer before purchase. Apple charges your Apple Account. Subscriptions renew automatically unless canceled at least 24 hours before the current period ends. To manage or cancel, open Settings on your iPhone. Tap your name, then Subscriptions.
 Made by Lior Polak, an independent app developer.
-Terms of Use: https://liorp.dev/terms/
-Privacy Policy: https://liorp.dev/privacy/#cuecard
+Terms of Use: https://www.liorp.dev/terms/
+Privacy Policy: https://www.liorp.dev/privacy/#cuecard
 
 ### Price model
 Free to download. Optional Remove Ads and/or Pro subscriptions are sold through the App Store or Google Play. No lifetime Pro purchase.
@@ -783,8 +783,8 @@ Cancel at least 24 hours before the current period ends.
 Apple charges for renewal within the final 24 hours.
 Manage or cancel subscriptions in Settings under Apple Account, then Subscriptions.
 Made by Lior Polak, an independent app developer.
-Terms of Use: https://liorp.dev/terms/
-Privacy Policy: https://liorp.dev/privacy/#acreage
+Terms of Use: https://www.liorp.dev/terms/
+Privacy Policy: https://www.liorp.dev/privacy/#acreage
 
 ### Price model
 Free to download. Optional Remove Ads and/or Pro subscriptions are sold through the App Store or Google Play. No lifetime Pro purchase.
@@ -932,8 +932,8 @@ Pro Monthly and Pro Yearly renew automatically at the price shown.
 Cancel at least 24 hours before the billing period ends.
 Manage or cancel your subscription in your Apple Account settings.
 Made by Lior Polak, an independent app developer.
-Terms of Use: https://liorp.dev/terms/
-Privacy Policy: https://liorp.dev/privacy/#deepwave
+Terms of Use: https://www.liorp.dev/terms/
+Privacy Policy: https://www.liorp.dev/privacy/#deepwave
 
 ### Price model
 Free to download. Optional Remove Ads and/or Pro subscriptions are sold through the App Store or Google Play. No lifetime Pro purchase.
@@ -1038,9 +1038,9 @@ HeyFitt Pro
 Subscription Terms
 Pro renews automatically until canceled. Apple charges your Apple Account when you confirm a paid subscription. A free trial converts to a paid yearly subscription unless canceled. Cancel at least 24 hours before the trial or billing period ends. Apple charges for renewal within 24 hours before the period ends. Manage or cancel in Settings under Apple Account, then Subscriptions.
 Made by Lior Polak, an independent app developer.
-Terms of Use: https://liorp.dev/terms/
-Privacy Policy: https://liorp.dev/privacy/#heyfitt
-Nutrition data from OpenNutrition (https://www.opennutrition.app) and © Open Food Facts contributors (https://world.openfoodfacts.org). Licenses and data at https://liorp.dev/heyfitt/data/
+Terms of Use: https://www.liorp.dev/terms/
+Privacy Policy: https://www.liorp.dev/privacy/#heyfitt
+Nutrition data from OpenNutrition (https://www.opennutrition.app) and © Open Food Facts contributors (https://world.openfoodfacts.org). Licenses and data at https://www.liorp.dev/heyfitt/data/
 
 ### Price model
 Free to download. Pricing details are on the App Store when the app is live.
@@ -1145,8 +1145,8 @@ Subscription Terms
 Apple charges your Apple Account when you confirm a purchase.
 Pro subscriptions renew automatically unless canceled at least 24 hours before the current period ends.
 Manage or cancel your subscription in your Apple Account settings.
-Terms of Use: https://liorp.dev/terms/
-Privacy Policy: https://liorp.dev/privacy/#liftwind
+Terms of Use: https://www.liorp.dev/terms/
+Privacy Policy: https://www.liorp.dev/privacy/#liftwind
 Liftwind is a planning aid. Check your aircraft, your airspace and the conditions on site before you fly.
 Made by Lior Polak, an independent app developer.
 
@@ -1258,8 +1258,8 @@ Apple charges your Apple Account when you confirm a purchase.
 An introductory offer converts to the regular price when it ends.
 Subscriptions renew automatically unless canceled at least 24 hours before the current period ends.
 Manage or cancel your subscription in your Apple Account settings.
-Terms of Use: https://liorp.dev/terms/
-Privacy Policy: https://liorp.dev/privacy/#wanderink
+Terms of Use: https://www.liorp.dev/terms/
+Privacy Policy: https://www.liorp.dev/privacy/#wanderink
 Made by Lior Polak, an independent app developer.
 
 ### Price model
@@ -1366,8 +1366,8 @@ Pro Monthly and Pro Yearly include every Pro feature. The App Store shows the pr
 Remove Ads is a one-time purchase. It removes ads and leaves Pro features locked.
 Subscription Terms
 Apple charges your Apple Account when you confirm a purchase. Pro subscriptions renew automatically unless canceled at least 24 hours before the current period ends. Manage or cancel your subscription in your Apple Account settings.
-Terms of Use: https://liorp.dev/terms/
-Privacy Policy: https://liorp.dev/privacy/#windhold
+Terms of Use: https://www.liorp.dev/terms/
+Privacy Policy: https://www.liorp.dev/privacy/#windhold
 Made by Lior Polak, an independent app developer.
 
 ### Price model
