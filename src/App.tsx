@@ -385,7 +385,7 @@ const App = () => {
 								onClick={handleMaximize}
 								aria-label="Maximize"
 							/>
-							<div className="terminal-title truncate pr-[104px]">
+							<div className="terminal-title truncate pr-26">
 								lior@dev:~ -- zsh -- {terminalSize.cols}x{terminalSize.rows}
 							</div>
 						</div>
@@ -396,7 +396,7 @@ const App = () => {
 						{!isMinimized && (
 							<button
 								type="button"
-								className="skill-tag absolute top-[10px] right-[52px] min-h-6 min-w-11 cursor-pointer"
+								className="skill-tag terminal-replay"
 								onClick={animationComplete ? replay : () => setSkipped(true)}
 								aria-label={
 									animationComplete
