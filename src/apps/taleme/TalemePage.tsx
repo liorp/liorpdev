@@ -172,6 +172,12 @@ export function TalemePage() {
 									theme={vermilionTheme}
 									className="tm-store"
 								/>
+								<a
+									href="https://taleme.liorp.dev"
+									className="text-app-small font-semibold underline underline-offset-4"
+								>
+									Play in your browser
+								</a>
 								<p className="max-w-[17rem] text-app-small font-semibold">
 									Free to play. Pass and play works offline and without an
 									account.
