@@ -46,7 +46,7 @@
 
 .ascii-art {
 	font-family: "JetBrains Mono", monospace;
-	font-size: 10px;
+	font-size: 12px;
 	line-height: 1.2;
 	color: var(--term-green);
 	white-space: pre;
@@ -156,10 +156,6 @@
 }
 
 @media (max-width: 768px) {
-	.ascii-art {
-		font-size: 6px;
-	}
-
 	.connect-links {
 		flex-wrap: wrap;
 		gap: 8px 16px;

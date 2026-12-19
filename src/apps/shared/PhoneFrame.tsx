@@ -64,7 +64,7 @@ export function PhoneFrame({
 				alt={alt}
 				loading={priority ? "eager" : "lazy"}
 				fetchPriority={priority ? "high" : "auto"}
-				decoding="async"
+				decoding={priority ? "sync" : "async"}
 				className="block h-auto w-full rounded-[13%/6%]"
 			/>
 			{island && (

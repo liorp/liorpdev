@@ -60,15 +60,14 @@ export function HeyFittPage() {
 						<img
 							className="absolute inset-0 h-full w-full object-cover"
 							src="/heyfitt/morning.webp"
-							width={800}
-							height={800}
+							width={700}
+							height={700}
 							alt=""
 							fetchPriority="high"
-							decoding="async"
+							decoding="sync"
 						/>
 						<div className="relative w-[39%] -rotate-6">
 							<PhoneFrame
-								priority
 								theme={theme}
 								shot={app.screenshots[0]}
 								alt="HeyFitt showing workout minutes, calories and protein for today"

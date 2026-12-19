@@ -25,12 +25,11 @@ const upperFirst = (word: string) => {
 /** True when the visitor asked the system for less motion. Follows the setting live. */
 function usePrefersReducedMotion() {
 	const query = "(prefers-reduced-motion: reduce)";
-	const [reduced, setReduced] = useState(
-		() => window.matchMedia(query).matches,
-	);
+	const [reduced, setReduced] = useState(false);
 	useEffect(() => {
 		const media = window.matchMedia(query);
 		const update = () => setReduced(media.matches);
+		update();
 		media.addEventListener("change", update);
 		return () => media.removeEventListener("change", update);
 	}, []);

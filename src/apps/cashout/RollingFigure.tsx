@@ -15,11 +15,9 @@ type Props = {
  * It is hidden from screen readers: put the same value in text next to it.
  */
 export function RollingFigure({ value, className }: Props) {
-	// Start every digit at 0 and roll to the value after the first paint. With reduced motion
-	// the digits start in place.
-	const [rolled, setRolled] = useState(
-		() => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
-	);
+	// Start every digit at 0 so the server HTML matches the first client paint, then roll.
+	// Reduced motion drops the transition in cashout.css, so the snap is instant.
+	const [rolled, setRolled] = useState(false);
 	useEffect(() => {
 		const frame = requestAnimationFrame(() => setRolled(true));
 		return () => cancelAnimationFrame(frame);
