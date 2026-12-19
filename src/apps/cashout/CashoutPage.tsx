@@ -125,18 +125,17 @@ export function CashoutPage() {
 								<img
 									className="absolute inset-0 h-full w-full object-cover"
 									src="/cashout/shift.webp"
-									width={800}
-									height={800}
+									width={700}
+									height={700}
 									alt=""
 									fetchPriority="high"
-									decoding="async"
+									decoding="sync"
 								/>
 								<div className="relative w-[39%] -rotate-6">
 									<PhoneFrame
 										shot={heroShot(app)}
 										alt={heroAlt}
 										theme={paper}
-										priority
 										island
 										bezel="#06150e"
 										className="tl-phone"

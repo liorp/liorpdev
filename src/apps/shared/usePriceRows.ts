@@ -3,9 +3,27 @@ import {
 	type AppData,
 	activeSale,
 	localDateString,
-	priceRows,
+	priceRowsForDate,
 	upcomingSale,
 } from "./data";
+
+declare global {
+	interface Window {
+		/** Calendar day baked into prerendered HTML. First paint uses it. */
+		__PRERENDERED_ON?: string;
+	}
+}
+
+function firstDay(): string {
+	return (
+		(typeof window !== "undefined" && window.__PRERENDERED_ON) ||
+		localDateString(new Date())
+	);
+}
+
+function dateForDay(day: string): Date {
+	return new Date(`${day}T12:00:00`);
+}
 
 /** True when midnight may flip the phase or sale the visitor sees. */
 function hasUpcomingBoundary(app: AppData, now: Date): boolean {
@@ -18,13 +36,17 @@ function hasUpcomingBoundary(app: AppData, now: Date): boolean {
 
 // Refresh an open page at local midnight and when a sleeping tab becomes visible.
 export function usePriceRows(app: AppData) {
-	const [now, setNow] = useState(() => new Date());
-	const rows = priceRows(app, now);
-	const watch = hasUpcomingBoundary(app, now);
+	const [today, setToday] = useState(firstDay);
+	const rows = priceRowsForDate(app, today);
+	useEffect(() => {
+		const live = localDateString(new Date());
+		if (live !== today) setToday(live);
+	}, [today]);
+	const watch = hasUpcomingBoundary(app, dateForDay(today));
 	useEffect(() => {
 		if (!watch) return;
-		const refresh = () => setNow(new Date());
-		const midnight = new Date(now);
+		const refresh = () => setToday(localDateString(new Date()));
+		const midnight = new Date();
 		midnight.setHours(24, 0, 0, 0);
 		const timer = window.setTimeout(refresh, midnight.getTime() - Date.now());
 		document.addEventListener("visibilitychange", refresh);
@@ -32,6 +54,6 @@ export function usePriceRows(app: AppData) {
 			window.clearTimeout(timer);
 			document.removeEventListener("visibilitychange", refresh);
 		};
-	}, [watch, now]);
+	}, [watch]);
 	return rows;
 }

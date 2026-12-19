@@ -1,4 +1,4 @@
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 import {
 	AppBar,
 	Footer,
@@ -10,6 +10,7 @@ import {
 	StoreButton,
 	Support,
 	TopBar,
+	usePrefersReducedMotion,
 } from "../shared";
 import { ToolSection } from "../shared/ToolSection";
 import { FieldDemo } from "./FieldDemo";
@@ -57,7 +58,7 @@ const features = [
 const out = [0.16, 1, 0.3, 1] as const;
 
 export function AcreagePage() {
-	const still = useReducedMotion();
+	const still = usePrefersReducedMotion();
 	return (
 		<Page theme={corn} className="ac-page">
 			{/* 1. Top bar */}

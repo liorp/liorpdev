@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
 	AppBar,
 	Footer,
@@ -82,15 +82,19 @@ const matrix: { label: string; detail?: string; free: boolean }[] = [
 const startTenths = 810;
 
 export function HeatCheckPage() {
-	// The demo opens on the table the screenshots show, on a Green reading of 81 °F. Unless the
-	// visitor asked for reduced motion, the marker runs up to it from the start of the scale.
+	// The demo opens on the KSI Category 3 table. The marker runs from 70 °F up to 81 °F.
 	const [tableId, setTableId] = useState<GuidelineTableID>("ksiCategory3");
-	const [intro] = useState(() =>
-		window.matchMedia("(prefers-reduced-motion: reduce)").matches
-			? null
-			: { from: 700, to: startTenths },
-	);
-	const [tenths, setTenths] = useState(intro ? intro.from : startTenths);
+	// First paint is the same on the server and in the browser. Reduced motion snaps after hydrate.
+	const [intro, setIntro] = useState<{ from: number; to: number } | null>({
+		from: 700,
+		to: startTenths,
+	});
+	const [tenths, setTenths] = useState(700);
+	useEffect(() => {
+		if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+		setIntro(null);
+		setTenths(startTenths);
+	}, []);
 	const table = tableById(tableId);
 
 	return (
@@ -119,18 +123,17 @@ export function HeatCheckPage() {
 							<img
 								className="absolute inset-0 h-full w-full object-cover"
 								src="/heatcheck/field.webp"
-								width={800}
-								height={800}
+								width={700}
+								height={700}
 								alt=""
 								fetchPriority="high"
-								decoding="async"
+								decoding="sync"
 							/>
 							<div className="relative w-[39%] -rotate-6">
 								<PhoneFrame
 									shot={heroShot(app)}
 									alt="HeatCheck at Lakeside High practice field: WBGT this hour 91°F, Red, KSI Cat 3, with the table’s guidance and the next 24 hours"
 									theme={theme}
-									priority
 									island
 									className="hc-hero-phone"
 								/>

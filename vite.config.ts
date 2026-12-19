@@ -119,6 +119,8 @@ export default defineConfig({
 		alias: { "@": resolve(root, "src") },
 	},
 	build: {
+		// Modulepreload pulls every JS chunk at high priority and starves the hero image.
+		modulePreload: false,
 		rollupOptions: {
 			input: {
 				main: resolve(root, "index.html"),
