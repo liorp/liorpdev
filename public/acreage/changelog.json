@@ -2,6 +2,29 @@
 	"app": "acreage",
 	"releases": [
 		{
+			"version": "1.4.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 12,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 12,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Every screen now shares one look: the same type, spacing and cards throughout.",
+					"Panels open as sheets you close with one X."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		},
+		{
 			"version": "1.3.0",
 			"date": null,
 			"platforms": {

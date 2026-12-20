@@ -2,6 +2,77 @@
 	"app": "heyfitt",
 	"releases": [
 		{
+			"version": "1.6.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 13,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 13,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Log or ask from a bar at the bottom of Today, with examples to start from.",
+					"Progress and History now share one tab, so there are four tabs instead of five.",
+					"Cleaner Plan screen, and suggestion buttons stay in one row at larger text sizes.",
+					"Reminder times sit beside each reminder, and data credits moved into Licenses in Settings."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		},
+		{
+			"version": "1.5.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 9,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 9,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"One calm look on every screen: the same type, cards and spacing throughout.",
+					"Exercise library, templates and editors open as sheets with a close button."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		},
+		{
+			"version": "1.4.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 8,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 8,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Log a walk today to move the walker through the park.",
+					"See workout durations when you choose a plan."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		},
+		{
 			"version": "1.3.0",
 			"date": null,
 			"platforms": {

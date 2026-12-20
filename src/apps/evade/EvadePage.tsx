@@ -4,25 +4,25 @@ import { Hero } from "./Hero";
 import { SpeedLanes } from "./Shapes";
 import { app, bone, signal, theme } from "./theme";
 
-const [play, tutorial, playLater] = app.screenshots;
+const [play, menu, shop] = app.screenshots;
 const moves = [
 	{
-		shot: tutorial,
-		alt: "The tutorial shows a circle, a diamond and a triangle.",
-		title: "Finger down to live",
-		body: "Drag to steer. Lift your finger and the run ends.",
+		shot: menu,
+		alt: "Evade home screen with the Play button.",
+		title: "Start a run",
+		body: "Tap Play, then hold your finger on the screen.",
 	},
 	{
 		shot: play,
-		alt: "The green dot dodges a hexagon on the way to a 3x booster.",
-		title: "Catch a 3x booster",
-		body: "You get triple points for five seconds.",
+		alt: "The green dot and the prompt to hold and drag to play.",
+		title: "Dodge the shapes",
+		body: "Drag to steer. Lift your finger and the run ends.",
 	},
 	{
-		shot: playLater,
-		alt: "Stars close in on the green dot above a red pickup.",
-		title: "Slip the next gap",
-		body: "Watch for stars after 20 seconds. They move faster than diamonds.",
+		shot: shop,
+		alt: "The shop shows a circle equipped and other shapes available for diamonds.",
+		title: "Choose a new shape",
+		body: "Spend the diamonds you earn on shapes and trails in the shop.",
 	},
 ];
 

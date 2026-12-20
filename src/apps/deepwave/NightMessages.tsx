@@ -1,8 +1,9 @@
 import { themed } from "../shared";
 import { MessageWave } from "./MessageWave";
-import { theme } from "./theme";
+import { app, theme } from "./theme";
 
 export function NightMessages() {
+	const shot = app.screenshots[4];
 	return (
 		<section
 			id="night-messages"
@@ -56,14 +57,14 @@ export function NightMessages() {
 				<div className="grid min-w-0 grid-cols-1 items-end gap-5 sm:grid-cols-[minmax(0,1fr)_minmax(6.25rem,9.5rem)] sm:gap-5">
 					<MessageWave />
 					<a
-						href="/deepwave/05-messages.webp"
+						href={shot.src}
 						className="mx-auto hidden w-[min(100%,11rem)] rounded-[12%/7%] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-app-accent sm:mx-0 sm:block sm:w-full"
 					>
 						<img
-							src="/deepwave/05-messages.webp"
-							width={552}
-							height={962}
-							alt="Night messages scheduled for deep sleep and REM"
+							src={shot.src}
+							width={shot.width}
+							height={shot.height}
+							alt="Night message controls with deep sleep and REM stages"
 							loading="lazy"
 							className="dw-shot w-full"
 						/>

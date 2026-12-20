@@ -67,13 +67,13 @@ Evade is a one-thumb dodge game. Shapes chase the green dot and you drag to stay
 Collect boosters during a run to change how the green dot moves or how shapes behave for a short time. Debuffs do the opposite when you hit them. Read each pickup’s effect on the tutorial screen. Diamonds you earn can buy more help in the shop between runs.
 
 **Does Evade work offline?**
-Yes. After you install Evade, play without a network. Scores and unlocks stay on the device. Purchases need a store connection to buy or restore Remove Ads and diamond packs. Use Restore Purchases on a new phone with the same Apple or Google account.
+Yes. After you install Evade, play without a network. Sign in to sync progress across devices. Purchases need a store connection to buy or restore Remove Ads and diamond packs. Use Restore Purchases on a new phone with the same Apple or Google account.
 
 **What one-finger dodge game is on the App Store?**
 Evade is a one-finger arcade game. Drag the green dot through gaps as shapes fall. Points rise for every shape you avoid. It runs offline after install. Remove Ads is a one-time purchase.
 
 **Is Evade good for short arcade sessions?**
-Yes. A run ends when you lift your finger or hit a shape, so sessions stay short. Six shapes at three speeds and boosters change the pace. High scores stay on the device.
+Yes. A run ends when you lift your finger or hit a shape, so sessions stay short. Six shapes at three speeds and boosters change the pace.
 
 **How do I play?**
 Touch anywhere and keep holding. Drag to move your player. Lifting your finger ends the run. Shapes chase you briefly, then fly straight off the screen. Each one you outlast scores points.
@@ -288,7 +288,7 @@ Length × length gives an area, × a third length gives a volume. Length ÷ leng
 Each result lists its conversions underneath. Tap one to show results that way. Set fraction precision and default units in Settings.
 
 **How does the tape work?**
-The tape keeps your results. Tap a line to reuse its value. Long-press a line to copy or delete it. Share the whole tape from the tape header or Settings.
+The tape keeps your results. Sign in to sync your tape and saved results across devices. Tap a line to reuse its value. Long-press a line to copy or delete it. Share the whole tape from the tape header or Settings.
 
 **How do the trade tools work?**
 Rafter & Triangle: fill any two of rise, run, diagonal and pitch (inches of rise per 12 of run). Stairs: total rise from finished floor to finished floor, maximum riser (7 3/4″ by default) and tread depth. Always check your local building code. Board Feet, Concrete and Studs & Plates: bare numbers use the unit shown in each tool's note. Type ′ ″ ft in mm or m to use another unit. Tap a dimension in any result to send it to the calculator. Save results by name and export them as CSV.
@@ -404,7 +404,7 @@ Tip-out is the share of tips you give coworkers such as bussers, bartenders or h
 Tap Log a shift, pick the job, and enter hours, wages, tips and tip-out. Cashout stores each shift on the phone and totals the week. Add more jobs when you work more than one place. Pro adds Quick entry and longer history for busy weeks.
 
 **What tip tracker shows hourly rate for servers?**
-Cashout logs hours, cash tips, card tips and tip-out for each shift, then shows hourly pay with wage included. It works without an account. Data stays on the phone. It is not tax advice.
+Cashout logs hours, cash tips, card tips and tip-out for each shift, then shows hourly pay with wage included. It works without an account. Sign in to sync shifts and jobs across devices. It is not tax advice.
 
 **How do I track tip-out and real hourly pay?**
 Enter tip-out as its own field when you save a shift. Cashout subtracts tip-out before it computes take-home and hourly rate. Keep cash and card tips separate so paycheck checks stay clear.
@@ -413,7 +413,7 @@ Enter tip-out as its own field when you save a shift. Cashout subtracts tip-out 
 Yes. Cashout is built for servers, bartenders and delivery drivers. Each job can have its own wage. The calendar shows shifts by day. Free covers totals and the calendar. Pro adds comparisons, goals and CSV export.
 
 **Cashout vs TipJoy**
-TipJoy’s site says it is iPhone-only (iOS 17+) and keeps tip data on the device with optional iCloud backup. Cashout also keeps shifts on the device with no account, and the portfolio ships Cashout for iOS and Android. Both separate cash, card and tip-out. Source: tipjoy.app and Cashout’s App Store / Play listing plans.
+TipJoy’s site says it is iPhone-only (iOS 17+) and keeps tip data on the device with optional iCloud backup. Cashout works offline and offers optional account sync for shifts and jobs. Both separate cash, card and tip-out. Source: tipjoy.app and Cashout’s App Store / Play listing plans.
 
 **What counts as tip-out?**
 Enter the tips you shared with coworkers during the shift. Tip-out lowers the hourly rate Cashout reports for that shift.
@@ -434,7 +434,7 @@ Add more jobs in Settings, under Jobs and wages. Each job has its own wage. A ne
 Tap any shift to edit or delete it. Pick the day your pay week starts in Settings.
 
 **How do I back up my shifts?**
-Cashout works without an account. Your shifts are saved on your iPhone. They are included in your iPhone's iCloud or computer backup. In Settings, Export Backup saves one file with all your data. Keep it in Files, iCloud Drive or email. In Settings, Import Backup adds the shifts from a backup file. Shifts you already have stay as they are. Importing the same file twice is safe. Deleting the app deletes its data. Export a backup first.
+Cashout works without an account. Sign in to sync your shifts and jobs across devices. In Settings, Export Backup saves one file with all your data. Keep it in Files, iCloud Drive or email. In Settings, Import Backup adds the shifts from a backup file. Shifts you already have stay as they are. Importing the same file twice is safe. Deleting the app deletes its data. Export a backup first.
 
 **What is free, and what does Cashout Pro add?**
 The free version logs shifts, shows totals and the calendar, and makes backups. These have no limits. Cashout Pro adds best day of the week, trend charts, income goals, CSV export for taxes and Quick entry. It also removes all ads. Remove Ads is a one-time purchase. It removes ads and keeps the free features. It does not include Pro features.
@@ -488,7 +488,7 @@ Prices in the US:
 - Pro Monthly: $2.99 a month.
 - Remove Ads: $2.99 once. Pro features stay locked.
 Safety: the number is a National Weather Service forecast for a 2.5 km area. Turf, shade and wind at your field can change it. Measure on site if your policy requires it. Always follow your school's, association's or employer's heat policy. HeatCheck does not give medical advice.
-Works in the United States and its territories where the National Weather Service publishes a WBGT forecast. Works without an account. Your places and log stay on your iPhone.
+Works in the United States and its territories where the National Weather Service publishes a WBGT forecast. Works without an account. Sign in to sync saved fields and your practice log across devices.
 Subscription terms: Pro Monthly and Pro Yearly renew automatically at the price shown. Payment is charged to your Apple Account when you confirm the purchase. A free trial converts to a paid subscription when it ends. A subscription renews unless you cancel at least 24 hours before the end of the current period. Manage or cancel it in your Apple Account settings.
 Terms of Use: https://www.liorp.dev/terms/
 Privacy Policy: https://www.liorp.dev/privacy/#heatcheck
@@ -573,7 +573,7 @@ Forecast alerts use the last forecast the app downloaded. They refresh when you 
 On a new iPhone, use Restore Purchases in Settings with the same Apple Account.
 
 **Where is my practice log stored?**
-Your practice log is stored only on your iPhone. Export it from the Log tab. Existing entries can always be exported, with or without Pro.
+Your practice log stays on your iPhone unless you sign in. Sign in to sync your log and saved fields across devices. Export it from the Log tab. Existing entries can always be exported, with or without Pro.
 
 **How do I get a refund?**
 Apple handles refunds at reportaproblem.apple.com.
@@ -670,7 +670,7 @@ Cuecard Pro listens as you speak and advances the script with Voice follow. Spee
 Start near your natural speaking pace, then nudge slower if you rush. Faster speeds suit short lines you already know. Adjust while the prompter runs so the current line stays near the center. Save the speed with the script in Cuecard for the next take.
 
 **Is there a teleprompter app that follows my voice?**
-Cuecard can scroll by voice on iPhone when you allow the microphone. It matches what you say to the script and moves the line. You can also set a fixed scroll speed. Scripts stay on the device.
+Cuecard can scroll by voice on iPhone when you allow the microphone. It matches what you say to the script and moves the line. You can also set a fixed scroll speed. Sign in to sync scripts across devices.
 
 **What teleprompter works for YouTube recording?**
 Cuecard is a teleprompter for reading to a camera or a room. Paste a script, mirror the text if you use glass, and scroll by speed or by voice. It works without an account. Record with your usual camera app beside it.
@@ -679,7 +679,7 @@ Cuecard is a teleprompter for reading to a camera or a room. Paste a script, mir
 Cuecard lets you paste a script and scroll for free. Ads may appear in the free version. Pro unlocks longer scripts and extra controls through the App Store. Restore Purchases brings Pro back on a new phone.
 
 **Cuecard vs Open Prompter**
-Open Prompter (openprompter.app) is a free open-source teleprompter for iPhone and iPad with on-device voice follow and no account. Cuecard is a teleprompter from Lior Polak with optional voice follow on iPhone, fixed-speed scroll and mirrored text for glass. Both keep scripts on the device. Source: openprompter.app and Cuecard’s App Store listing.
+Open Prompter (openprompter.app) is a free open-source teleprompter for iPhone and iPad with on-device voice follow and no account. Cuecard is a teleprompter from Lior Polak with optional voice follow on iPhone, fixed-speed scroll and mirrored text for glass. Cuecard can sync scripts when you sign in. Source: openprompter.app and Cuecard’s App Store listing.
 
 **When should I mirror my script?**
 Mirror the text when reading its reflection in teleprompter glass. Leave mirror off when the phone screen faces you directly.
@@ -700,7 +700,7 @@ Mirror flips the text so it reads correctly in teleprompter glass.
 A Bluetooth keyboard or page turner works. Space starts and pauses. The arrow keys move the text.
 
 **Where are my scripts stored?**
-Export all scripts as text files from Settings. Scripts are stored only on your iPhone.
+Export all scripts as text files from Settings. Sign in to sync scripts across devices.
 
 **How does voice follow work?**
 Voice follow listens as you read and scrolls to match. It waits when you pause and finds your place after an ad-lib. Speech recognition runs on your iPhone. Audio is not sent anywhere. If your language has no on-device model, Cuecard tells you and you can keep using scroll mode.
@@ -824,7 +824,7 @@ Map taps follow the satellite imagery and mapping data on the device. Accuracy i
 Acreage lets you tap field corners on a satellite map and read acres, hectares and perimeter as you go. Measuring is free and needs no account. Walk mode with GPS is a Pro feature. Results are estimates. Hire a surveyor for legal boundaries.
 
 **Can I measure land area without an account?**
-Yes. Acreage opens to the map with no sign-up. Your current shape stays on the phone. You can save a small number of measurements for free. Pro raises the save limit and adds walk mode and exports.
+Yes. Acreage opens to the map with no sign-up. Sign in to sync saved measurements and units across devices. You can save a small number of measurements for free. Pro raises the save limit and adds walk mode and exports.
 
 **How do I measure fence length on a map?**
 Use Distance mode in Acreage. Tap along the fence line on the satellite map. The length updates as you add points. Area mode is for closed shapes such as a field or lot.
@@ -863,7 +863,7 @@ On a new or reset iPhone, tap Restore Purchases in Settings. Use the same Apple 
 Refunds are handled by Apple (reportaproblem.apple.com).
 
 **Where are my measurements stored?**
-Works without an account. Measurements, names, notes and your location stay on your iPhone. Deleting the app deletes them. Use Share to keep a copy.
+Works without an account. Sign in to sync saved measurements and unit preferences across devices. Deleting the app removes local copies. Use Share to keep a copy.
 
 **Where do I change ad and analytics choices?**
 Ad and analytics choices: Settings › Privacy choices (shown in some regions), and iOS Settings › Privacy & Security › Tracking.
@@ -959,7 +959,7 @@ Sleep age compares your recent sleep pattern with typical patterns for different
 DeepWave reads sleep you already store in Apple Health or Health Connect. A wearable or phone sleep tracker that writes those stages is enough. The app does not replace your tracker. It summarizes deep sleep, scores and tags once the Health data is available on the device.
 
 **What app shows deep sleep trends from Apple Health?**
-DeepWave reads sleep stages from Apple Health on iPhone or Health Connect on Android. It charts deep sleep over days and weeks so you can see what moved with habits you log. Health data stays on the device.
+DeepWave reads sleep stages from Apple Health on iPhone or Health Connect on Android. It charts deep sleep over days and weeks so you can see what moved with habits you log. Health data stays on the device. Sign in to sync sound settings.
 
 **Is there an app that plays sounds during deep sleep?**
 DeepWave focuses on reading sleep stages and trends from Health data. It is not a white-noise player that starts sounds when deep sleep begins. Use it to review deep sleep after the night, then adjust habits you track in the app.
@@ -992,20 +992,20 @@ Pink, white or brown noise plays with the screen off. Set the volume and sleep t
 Free includes sleep history, the score, tags, deep sleep trends, sounds and the watch app. Pro adds sleep age, messages, experiments and more measures. Every purchase removes ads. Subscriptions renew until cancelled. Cancel at least 24 hours before renewal in Apple Account settings or Google Play subscriptions. Use Restore Purchases in Settings with the purchasing Apple or Google account. Purchases stay on their original store platform. Request Apple refunds at reportaproblem.apple.com. Request Google Play refunds from your order history.
 
 **Where does DeepWave store my data?**
-Sleep data stays on your device. No account is required. Export and Import in Settings transfer your evening log. Import merges logs. Messages and recordings stay on the original device.
+Sleep data stays on your device. Sign in to sync sound settings across devices. Export and Import in Settings transfer your evening log. Import merges logs. Messages and recordings stay on the original device.
 
 **Where do ads appear?**
 Banners appear on Compare and Settings. Rewarded ads grant one use of a Pro feature. Change consent in Settings, Privacy choices.
 
 ## HeyFitt: Workout & Meal Log
 
-HeyFitt is an offline workout and meal log for people who want food and sessions on the same day.
+HeyFitt lets you plan workouts and log meals offline. Sign in to sync your training plan across devices.
 
-Your personal trainer, always online. Get workout and meal ideas for your goal, log food from 326,000 items and watch your protein add up.
+Plan your workouts and track protein from 326,000 foods. Sign in to sync training plans across devices. Your daily journal stays on your phone.
 
 Page: https://www.liorp.dev/heyfitt/
 Available on: the App Store (iPhone)
-Who it is for: Your personal trainer, always online
+Who it is for: Plan your week and track your protein
 
 App Store: https://apps.apple.com/us/app/heyfitt-workout-meal-log/id6846424065
 
@@ -1050,19 +1050,19 @@ See https://www.liorp.dev/privacy/#heyfitt. Most data stays on the device. No ac
 
 ### FAQ
 **What is HeyFitt?**
-HeyFitt is an offline workout and meal log for your phone. You plan sessions, log meals, and track protein, minutes and weight without creating an account. Data stays on the device until you export it. Pro unlocks more history and restore across phones through the App Store or Google Play.
+HeyFitt is a workout and meal log for iPhone. Plan your week and track workout minutes and protein each day.
 
 **How do I log workouts offline?**
-Open today’s plan and mark each exercise as you finish it. HeyFitt stores the session on your phone, so logging works without a network. Enter sets, minutes or notes in the journal. Sync or export later when you have a connection if you want a backup outside the device.
+Open today’s plan and mark each exercise as you finish it. HeyFitt saves the session in your journal on this device. Export a CSV to keep a copy.
 
 **Can I track protein without an account?**
 Yes. Log meals and protein totals on the day view with no sign-up. HeyFitt keeps daily totals for protein and other macros you enter. Your journal stays on the phone. You can change or export records from the journal without creating a cloud profile.
 
 **Does HeyFitt work without the internet?**
-Yes. Planning workouts and logging meals runs on the device. You do not need an account or a live connection for daily use. Purchases and restore need the store when you buy Pro. After that, the offline log keeps working the same way on the phone.
+Yes. You can plan workouts and log meals offline. Connect to the internet to sync plans or restore purchases.
 
-**What offline workout and meal log needs no account?**
-HeyFitt is an offline workout and meal log. You plan sessions, log meals from an on-device food search, and track protein, minutes and weight without creating an account. Export when you want a backup.
+**What does HeyFitt sync across devices?**
+Sign in with the same account on each device to sync your training plan. Journal entries and daily targets stay on each device. Export your journal as a CSV before switching phones.
 
 **Can I log calories and workouts on the same day without signing up?**
 Yes. HeyFitt keeps food and training on the same day view. Search foods offline, log the meal, then mark exercises as you finish them. Nothing requires a cloud profile for daily use.

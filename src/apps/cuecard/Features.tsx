@@ -44,7 +44,7 @@ export function Features() {
 				</div>
 				<PhoneFrame
 					shot={app.screenshots[1]}
-					alt="Cuecard shows the words you’ve read in gray as you speak."
+					alt="Cuecard with Voice follow selected and a script ready to read."
 					theme={glass}
 					className="mx-auto lg:mr-0"
 				/>

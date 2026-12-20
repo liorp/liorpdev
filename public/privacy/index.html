@@ -105,7 +105,7 @@ applySiteTheme(readSiteTheme());
 <!-- app-sections -->
 <h2 id="evade">Evade</h2>
 <ul>
-<li>No account. Scores, settings, diamonds, cosmetics and a random purchase-wallet ID stay on your device.</li>
+<li>You can play without an account. Sign in with Apple or Google to sync progress. Firebase Authentication handles sign-in. Cloud Firestore stores scores, settings, cosmetics and purchase records under your user ID. Delete account in Settings removes your synced data and account.</li>
 <li>Uses Firebase Analytics, and may use PostHog, for gameplay analytics.</li>
 <li>Shows AdMob ads with Google's consent form. It doesn't request tracking permission, so it doesn't access the IDFA.</li>
 <li>Purchases (Remove Ads, diamond packs) are verified by our Cloudflare server using the transaction details and the random wallet ID.</li>

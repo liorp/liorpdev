@@ -20,27 +20,24 @@ import { ShiftCheck } from "./ShiftCheck";
 import ToolControls from "./ToolControls";
 import { app, felt, paper } from "./theme";
 
-// public/cashout/s1.jpg to s4.jpg: shifts and totals, the Log Shift sheet, calendar, Insights.
-const [totalsShot, logShot, calendarShot, insightsShot] = app.screenshots;
-const totalsAlt =
-	"The Shifts screen for the week of Dec 6 to Dec 12, 2026: earned $538.70, $21.55 per hour, 25 hours, tips kept $445.00";
-// public/cashout/hero.webp is the current store screenshot 01-week.png.
+// public/cashout/s1.jpg to s4.jpg: shifts and totals, Insights, the Log Shift sheet, calendar.
+const [totalsShot, insightsShot, logShot, calendarShot] = app.screenshots;
 const heroAlt =
-	"Cashout's Shifts screen for the week of Dec 6 to Dec 12, 2026: earned $718.29, $22.45 per hour, 32 hours, tips kept $608.00";
+	"Cashout's Shifts screen for the week of Dec 13 to Dec 19, 2026: earned $718.29, $22.45 per hour, 32 hours, tips kept $608.00";
 
 // How it works. The wording is the store listing's and the app's support text.
 const steps = [
 	{
-		title: "Log Friday’s tip-out",
+		title: "Log your tip-out",
 		body: "Your job and usual hours fill in for you. Type your tips and tap Save.",
 		shot: logShot,
-		alt: "The Log Shift screen: Juniper Bar, 5.5 hours, cash tips 64, card tips 187.40 and tip-out 25",
+		alt: "The Log Shift screen: Harbor Grill, 6 hours, cash tips 64, card tips 187.40 and tip-out 25",
 	},
 	{
 		title: "Hourly rate after tip-out",
 		body: "Check wages and tips by week, month or year. Your hourly rate includes both.",
 		shot: totalsShot,
-		alt: totalsAlt,
+		alt: heroAlt,
 	},
 	{
 		title: "Friday versus Saturday",
@@ -228,9 +225,9 @@ export function CashoutPage() {
 								Cashout works without an account.
 							</h3>
 							<p className="max-w-app-text text-pretty text-app-body text-app-muted">
-								Cashout saves shifts on your iPhone. Export a backup file from
-								Settings. Import a backup to add shifts without deleting
-								existing entries.
+								Sign in to sync shifts and jobs across devices. Export a backup
+								file from Settings. Import a backup to add shifts without
+								deleting existing entries.
 							</p>
 						</div>
 					</Section>
