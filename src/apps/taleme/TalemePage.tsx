@@ -249,7 +249,7 @@ export function TalemePage() {
 						<ShotFrame
 							shot={{
 								...room,
-								alt: "An online waiting room: Maya hosts and one seat is open",
+								alt: "Room rules before joining an online game with friends",
 								tone: "outline",
 							}}
 							tilt="1.5deg"

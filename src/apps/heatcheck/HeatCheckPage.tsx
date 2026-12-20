@@ -212,7 +212,7 @@ export function HeatCheckPage() {
 						<figure className="mx-auto lg:mx-0 lg:justify-self-end">
 							<PhoneFrame
 								shot={logShot}
-								alt="HeatCheck practice log with a button to add the first entry"
+								alt="HeatCheck practice log with dated field readings, categories and an export button"
 								theme={theme}
 							/>
 							<figcaption className="mt-4 max-w-[17.5rem] text-app-small text-app-muted">

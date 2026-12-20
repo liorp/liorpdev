@@ -71,7 +71,7 @@ export function HeyFittPage() {
 								theme={theme}
 								shot={heroShot(app)}
 								priority
-								alt="HeyFitt showing workout minutes, calories and protein for today"
+								alt="Today in HeyFitt with workout and meal totals above the quick entry bar"
 								className="border-black shadow-[8px_16px_24px_#181e0a66]"
 							/>
 						</div>

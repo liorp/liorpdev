@@ -23,7 +23,7 @@ import { app, felt, paper } from "./theme";
 // public/cashout/s1.jpg to s4.jpg: shifts and totals, Insights, the Log Shift sheet, calendar.
 const [totalsShot, insightsShot, logShot, calendarShot] = app.screenshots;
 const heroAlt =
-	"Cashout's Shifts screen for the week of Dec 13 to Dec 19, 2026: earned $718.29, $22.45 per hour, 32 hours, tips kept $608.00";
+	"Cashout's Shifts screen for the week of Dec 13 to Dec 19, 2026: earned $936.27, $23.70 per hour, 39.5 hours, tips kept $810.00";
 
 // How it works. The wording is the store listing's and the app's support text.
 const steps = [
@@ -31,7 +31,7 @@ const steps = [
 		title: "Log your tip-out",
 		body: "Your job and usual hours fill in for you. Type your tips and tap Save.",
 		shot: logShot,
-		alt: "The Log Shift screen: Harbor Grill, 6 hours, cash tips 64, card tips 187.40 and tip-out 25",
+		alt: "The Log Shift screen: Harbor Grill, 7.5 hours, cash tips 64, card tips 187.40 and tip-out 25",
 	},
 	{
 		title: "Hourly rate after tip-out",

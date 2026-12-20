@@ -24,10 +24,10 @@ type Step = {
 const steps: Step[] = [
 	{
 		title: "Type the number, then its unit",
-		body: "5 ft 3 in 7 /16 enters 5′ 3 7/16″. The amber row holds the fractions, /2 to /64. The blue row holds ft, in, mm, cm and m.",
+		body: "5 ft 3 in 7 /16 enters 5′ 3 7/16″. The amber row holds the fractions, /2 to /64. The green row holds ft, in, mm, cm and m.",
 		shot: calculatorShot,
-		from: 270,
-		alt: "The app's readout shows 4′ 3 13/16″ above the amber fraction row and the blue unit row",
+		from: 390,
+		alt: "The app's readout shows 4′ 3 13/16″ above the amber fraction row and the green unit row",
 	},
 	{
 		title: "Chain the math",
@@ -40,8 +40,8 @@ const steps: Step[] = [
 		title: "Reuse a result from the tape",
 		body: "Every calculation goes on a scrolling tape. Tap a line to put its result back into the calculator.",
 		shot: calculatorShot,
-		from: 0,
-		alt: "The app's tape lists 12′ 0″ ÷ 1′ 4″ = 9, then 3′ 3 3/8″, then 8′ 7 5/8″ ÷ 2 = 4′ 3 13/16″",
+		from: 95,
+		alt: "The app's tape lists 3′ 3 3/8″, then 8′ 7 5/8″ ÷ 2 = 4′ 3 13/16″",
 	},
 ];
 
@@ -131,7 +131,7 @@ export function Features() {
 					<figure className="w-1/2 max-w-[13rem] lg:w-[13rem]">
 						<PhoneFrame
 							shot={rafterShot}
-							alt="Rafter and Triangle in the app: a 12′ run at 6 in 12 pitch gives a 6′ 0″ rise, a 13′ 5″ diagonal and a 26.6° angle"
+							alt="Rafter and Triangle in the app: a 12′ run at 6 in 12 pitch gives a 6′ 0″ rise and a 13′ 5″ diagonal"
 							theme={graphite}
 						/>
 						<figcaption className="mt-3 text-app-small text-app-muted">
@@ -141,7 +141,7 @@ export function Features() {
 					<figure className="mt-10 w-1/2 max-w-[13rem] lg:w-[13rem]">
 						<PhoneFrame
 							shot={stairsShot}
-							alt="Stairs in the app: a 9′ 0 1/2″ total rise gives 14 risers of 7 3/4″, 13 treads and a 14′ 1 5/16″ stringer"
+							alt="Stairs in the app: a 9′ 0 1/2″ total rise gives 14 risers of 7 3/4″ and 13 treads"
 							theme={graphite}
 						/>
 						<figcaption className="mt-3 text-app-small text-app-muted">
