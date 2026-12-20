@@ -7,7 +7,7 @@ import { app, theme } from "./theme";
 const screens = [
 	{
 		title: "Choose a plan",
-		body: "Pick a training goal and a food preference to get workout and meal ideas.",
+		body: "Choose a workout goal or open Templates for a ready-made week.",
 		shot: app.screenshots[1],
 	},
 	{
@@ -17,7 +17,7 @@ const screens = [
 	},
 	{
 		title: "Review your day",
-		body: "Look back at meals and workouts in your journal, or export your entries as a CSV.",
+		body: "Open Progress and tap History to review meals and workouts. Export your entries as a CSV.",
 		shot: app.screenshots[3],
 	},
 ];
