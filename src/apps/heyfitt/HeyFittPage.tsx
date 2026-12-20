@@ -1,6 +1,7 @@
 import {
 	AppBar,
 	Footer,
+	heroShot,
 	Page,
 	PhoneFrame,
 	PlanComparison,
@@ -26,7 +27,7 @@ const features = [
 		detail: "On phones with a supported on-device model",
 		free: false,
 	},
-	{ label: "Four weeks of trends", free: false },
+	{ label: "Four weeks or three months of trends", free: false },
 	{ label: "Start with a meal photo or scan a label", free: false },
 ];
 
@@ -43,14 +44,13 @@ export function HeyFittPage() {
 					<div>
 						<AppBar app={app} />
 						<h1 className="hf-hero-h1 mt-3 sm:mt-6">
-							Your personal trainer
+							Plan your week.
 							<br />
-							<em>always online</em>
+							<em>Track your protein.</em>
 						</h1>
 						<p className="mt-5 max-w-md text-lg leading-snug text-app-muted md:text-xl">
-							Pick strength, endurance or mobility and get workout and meal
-							ideas for today. Log food from 326,000 items and watch your
-							protein add up.
+							Log workouts and meals offline. Sign in to sync your training plan
+							across devices. Your journal stays on your phone.
 						</p>
 						<div className="mt-6">
 							<StoreButton app={app} theme={theme} />
@@ -69,7 +69,8 @@ export function HeyFittPage() {
 						<div className="relative w-[39%] -rotate-6">
 							<PhoneFrame
 								theme={theme}
-								shot={app.screenshots[0]}
+								shot={heroShot(app)}
+								priority
 								alt="HeyFitt showing workout minutes, calories and protein for today"
 								className="border-black shadow-[8px_16px_24px_#181e0a66]"
 							/>
@@ -111,7 +112,7 @@ export function HeyFittPage() {
 				<PriceTable
 					app={app}
 					theme={theme}
-					intro="HeyFitt is not on the App Store yet. Prices will appear here when it ships."
+					intro="Plan workouts and log meals for free. Pro adds meal photos and longer trend charts."
 				/>
 				<Support app={app} theme={theme} className="bg-app-surface" />
 			</main>

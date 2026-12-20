@@ -19,8 +19,8 @@ import ToolControls from "./ToolControls";
 import { type GuidelineTableID, tableById } from "./tables";
 import { app, theme } from "./theme";
 
-// public/heatcheck/s1.jpg to s4.jpg: this hour, the next 24 hours, the practice log, the table picker.
-const [nowShot, hourlyShot, logShot, tableShot] = app.screenshots;
+// public/heatcheck/s1.jpg to s4.jpg: this hour, hour detail, the table picker, the practice log.
+const [nowShot, hourlyShot, tableShot, logShot] = app.screenshots;
 
 // Wording from the app's own support text and store listing.
 const steps = [
@@ -40,7 +40,7 @@ const steps = [
 		title: "4 PM beside 6 PM",
 		body: "The next 24 hours are listed below the card, hour by hour. Tap an hour to see its guidance.",
 		shot: hourlyShot,
-		alt: "HeatCheck listing the WBGT forecast and category for each of the next 24 hours",
+		alt: "The 5 PM forecast shows 89°F and the Orange category with practice guidance",
 	},
 ];
 
@@ -204,14 +204,15 @@ export function HeatCheckPage() {
 								<p>
 									Works in the United States and its territories where the
 									National Weather Service publishes a WBGT forecast. Works
-									without an account. Your places and log stay on your iPhone.
+									without an account. Sign in to sync saved fields and your
+									practice log across devices.
 								</p>
 							</div>
 						</div>
 						<figure className="mx-auto lg:mx-0 lg:justify-self-end">
 							<PhoneFrame
 								shot={logShot}
-								alt="The HeatCheck practice log: dated entries with WBGT, category, source and a note"
+								alt="HeatCheck practice log with a button to add the first entry"
 								theme={theme}
 							/>
 							<figcaption className="mt-4 max-w-[17.5rem] text-app-small text-app-muted">

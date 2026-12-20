@@ -104,7 +104,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "Does Evade work offline?",
-				"a": "Yes. After you install Evade, play without a network. Scores and unlocks stay on the device. Purchases need a store connection to buy or restore Remove Ads and diamond packs. Use Restore Purchases on a new phone with the same Apple or Google account."
+				"a": "Yes. After you install Evade, play without a network. Sign in to sync progress across devices. Purchases need a store connection to buy or restore Remove Ads and diamond packs. Use Restore Purchases on a new phone with the same Apple or Google account."
 			},
 			{
 				"q": "What one-finger dodge game is on the App Store?",
@@ -112,7 +112,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "Is Evade good for short arcade sessions?",
-				"a": "Yes. A run ends when you lift your finger or hit a shape, so sessions stay short. Six shapes at three speeds and boosters change the pace. High scores stay on the device."
+				"a": "Yes. A run ends when you lift your finger or hit a shape, so sessions stay short. Six shapes at three speeds and boosters change the pace."
 			}
 		],
 		"tool": null,
@@ -555,7 +555,7 @@ export const apps: Record<Slug, AppData> = {
 		"design": {
 			"display": {
 				"family": "Barlow Condensed",
-				"file": "assets/fonts/BarlowCondensed-Bold.ttf",
+				"file": "design/fonts/BarlowCondensed-Bold.ttf",
 				"css": "\"Barlow Condensed\", \"Arial Narrow\", system-ui, -apple-system, \"Segoe UI\", sans-serif"
 			},
 			"text": {
@@ -845,6 +845,12 @@ export const apps: Record<Slug, AppData> = {
 				"width": 506,
 				"height": 1100,
 				"caption": "Invite a private room"
+			},
+			{
+				"src": "/taleme/s5.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": "Five players, one phone"
 			}
 		],
 		"support": [
@@ -1465,7 +1471,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "The tape keeps your results. Tap a line to reuse its value. Long-press a line to copy or delete it. Share the whole tape from the tape header or Settings."
+									"text": "The tape keeps your results. Sign in to sync your tape and saved results across devices. Tap a line to reuse its value. Long-press a line to copy or delete it. Share the whole tape from the tape header or Settings."
 								}
 							]
 						]
@@ -1716,7 +1722,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "What tip tracker shows hourly rate for servers?",
-				"a": "Cashout logs hours, cash tips, card tips and tip-out for each shift, then shows hourly pay with wage included. It works without an account. Data stays on the phone. It is not tax advice."
+				"a": "Cashout logs hours, cash tips, card tips and tip-out for each shift, then shows hourly pay with wage included. It works without an account. Sign in to sync shifts and jobs across devices. It is not tax advice."
 			},
 			{
 				"q": "How do I track tip-out and real hourly pay?",
@@ -1728,7 +1734,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "Cashout vs TipJoy",
-				"a": "TipJoy’s site says it is iPhone-only (iOS 17+) and keeps tip data on the device with optional iCloud backup. Cashout also keeps shifts on the device with no account, and the portfolio ships Cashout for iOS and Android. Both separate cash, card and tip-out. Source: tipjoy.app and Cashout’s App Store / Play listing plans."
+				"a": "TipJoy’s site says it is iPhone-only (iOS 17+) and keeps tip data on the device with optional iCloud backup. Cashout works offline and offers optional account sync for shifts and jobs. Both separate cash, card and tip-out. Source: tipjoy.app and Cashout’s App Store / Play listing plans."
 			}
 		],
 		"tool": {
@@ -2176,7 +2182,7 @@ export const apps: Record<Slug, AppData> = {
 				"src": "/cashout/s3.jpg",
 				"width": 506,
 				"height": 1100,
-				"caption": "A wage for each job"
+				"caption": null
 			},
 			{
 				"src": "/cashout/s4.jpg",
@@ -2248,7 +2254,7 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Cashout works without an account. Your shifts are saved on your iPhone. They are included in your iPhone's iCloud or computer backup."
+									"text": "Cashout works without an account. Sign in to sync your shifts and jobs across devices."
 								}
 							],
 							[
@@ -2437,30 +2443,27 @@ export const apps: Record<Slug, AppData> = {
 		],
 		"design": {
 			"display": {
-				"family": "Besley",
-				"file": "design/fonts/Besley-Variable.ttf",
-				"css": "\"Besley Variable\", ui-serif, Georgia, \"Times New Roman\", serif",
-				"axes": {
-					"Weight": 800
-				}
+				"family": "Bree Serif",
+				"file": "design/fonts/BreeSerif-Regular.ttf",
+				"css": "\"Bree Serif\", ui-serif, Georgia, \"Times New Roman\", serif"
 			},
 			"text": {
-				"family": "Archivo",
+				"family": "SF Pro / Roboto",
 				"file": "design/fonts/Archivo-Variable.ttf",
-				"css": "\"Archivo Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+				"css": "-apple-system, BlinkMacSystemFont, Roboto, system-ui, sans-serif",
 				"axes": {
 					"Weight": 500
 				}
 			},
 			"palette": {
-				"ground": "#F3EDDB",
-				"surface": "#FFFDF6",
-				"ink": "#14261C",
-				"muted": "#47584C",
-				"accent": "#17784A",
-				"accentDark": "#3DD68C",
+				"ground": "#F5F8FF",
+				"surface": "#FFFFFF",
+				"ink": "#142B50",
+				"muted": "#475D7D",
+				"accent": "#1546AD",
+				"accentDark": "#A4C7FF",
 				"onAccent": "#FFFFFF",
-				"em": "#17784A"
+				"em": "#1546AD"
 			}
 		}
 	},
@@ -2688,7 +2691,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Works in the United States and its territories where the National Weather Service publishes a WBGT forecast. Works without an account. Your places and log stay on your iPhone."
+								"text": "Works in the United States and its territories where the National Weather Service publishes a WBGT forecast. Works without an account. Sign in to sync saved fields and your practice log across devices."
 							}
 						]
 					},
@@ -2912,7 +2915,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Your practice log is stored only on your iPhone. Export it from the Log tab. Existing entries can always be exported, with or without Pro."
+									"text": "Your practice log stays on your iPhone unless you sign in. Sign in to sync your log and saved fields across devices. Export it from the Log tab. Existing entries can always be exported, with or without Pro."
 								}
 							],
 							[
@@ -3000,32 +3003,24 @@ export const apps: Record<Slug, AppData> = {
 		],
 		"design": {
 			"display": {
-				"family": "Archivo",
-				"file": "design/fonts/Archivo-Variable.ttf",
-				"css": "\"Archivo Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
-				"axes": {
-					"Weight": 800,
-					"Width": 112
-				}
+				"family": "Graduate",
+				"file": "design/fonts/Graduate.ttf",
+				"css": "\"Graduate\", Georgia, serif"
 			},
 			"text": {
-				"family": "Archivo",
-				"file": "design/fonts/Archivo-Variable.ttf",
-				"css": "\"Archivo Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
-				"axes": {
-					"Weight": 500,
-					"Width": 100
-				}
+				"family": "System",
+				"file": "",
+				"css": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
 			},
 			"palette": {
-				"ground": "#121214",
-				"surface": "#1C1C20",
-				"ink": "#FFFFFF",
-				"muted": "#B5B5BC",
-				"accent": "#9E4500",
-				"accentDark": "#FA8F40",
+				"ground": "#F1FAF5",
+				"surface": "#FFFFFF",
+				"ink": "#092F33",
+				"muted": "#2E5457",
+				"accent": "#006859",
+				"accentDark": "#76E9CA",
 				"onAccent": "#FFFFFF",
-				"em": "#FA8F40"
+				"em": "#006859"
 			}
 		}
 	},
@@ -3053,7 +3048,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "Is there a teleprompter app that follows my voice?",
-				"a": "Cuecard can scroll by voice on iPhone when you allow the microphone. It matches what you say to the script and moves the line. You can also set a fixed scroll speed. Scripts stay on the device."
+				"a": "Cuecard can scroll by voice on iPhone when you allow the microphone. It matches what you say to the script and moves the line. You can also set a fixed scroll speed. Sign in to sync scripts across devices."
 			},
 			{
 				"q": "What teleprompter works for YouTube recording?",
@@ -3065,7 +3060,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "Cuecard vs Open Prompter",
-				"a": "Open Prompter (openprompter.app) is a free open-source teleprompter for iPhone and iPad with on-device voice follow and no account. Cuecard is a teleprompter from Lior Polak with optional voice follow on iPhone, fixed-speed scroll and mirrored text for glass. Both keep scripts on the device. Source: openprompter.app and Cuecard’s App Store listing."
+				"a": "Open Prompter (openprompter.app) is a free open-source teleprompter for iPhone and iPad with on-device voice follow and no account. Cuecard is a teleprompter from Lior Polak with optional voice follow on iPhone, fixed-speed scroll and mirrored text for glass. Cuecard can sync scripts when you sign in. Source: openprompter.app and Cuecard’s App Store listing."
 			}
 		],
 		"tool": {
@@ -3505,7 +3500,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Export all scripts as text files from Settings. Scripts are stored only on your iPhone."
+									"text": "Export all scripts as text files from Settings. Sign in to sync scripts across devices."
 								}
 							]
 						]
@@ -3649,11 +3644,11 @@ export const apps: Record<Slug, AppData> = {
 		],
 		"design": {
 			"display": {
-				"family": "Radio Canada Big",
-				"file": "design/fonts/RadioCanadaBig-Variable.ttf",
-				"css": "\"Radio Canada Big\", \"Helvetica Neue\", Arial, sans-serif",
+				"family": "Big Shoulders Display",
+				"file": "design/fonts/BigShouldersDisplay-Variable.ttf",
+				"css": "\"Big Shoulders Display\", \"Helvetica Neue\", Arial, sans-serif",
 				"axes": {
-					"Weight": 700
+					"Weight": 820
 				}
 			},
 			"text": {
@@ -3665,14 +3660,14 @@ export const apps: Record<Slug, AppData> = {
 				}
 			},
 			"palette": {
-				"ground": "#000000",
-				"surface": "#161615",
-				"ink": "#F5F0E6",
-				"muted": "#AAA59B",
-				"accent": "#C72921",
-				"accentDark": "#FF4F45",
+				"ground": "#F6F3FF",
+				"surface": "#FFFFFF",
+				"ink": "#191534",
+				"muted": "#5E577D",
+				"accent": "#4830BA",
+				"accentDark": "#CABDFF",
 				"onAccent": "#FFFFFF",
-				"em": "#FF4F45"
+				"em": "#FF9460"
 			}
 		}
 	},
@@ -3704,7 +3699,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "Can I measure land area without an account?",
-				"a": "Yes. Acreage opens to the map with no sign-up. Your current shape stays on the phone. You can save a small number of measurements for free. Pro raises the save limit and adds walk mode and exports."
+				"a": "Yes. Acreage opens to the map with no sign-up. Sign in to sync saved measurements and units across devices. You can save a small number of measurements for free. Pro raises the save limit and adds walk mode and exports."
 			},
 			{
 				"q": "How do I measure fence length on a map?",
@@ -4383,7 +4378,7 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Works without an account. Measurements, names, notes and your location stay on your iPhone. Deleting the app deletes them. Use Share to keep a copy."
+									"text": "Works without an account. Sign in to sync saved measurements and unit preferences across devices. Deleting the app removes local copies. Use Share to keep a copy."
 								}
 							],
 							[
@@ -4490,7 +4485,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "What app shows deep sleep trends from Apple Health?",
-				"a": "DeepWave reads sleep stages from Apple Health on iPhone or Health Connect on Android. It charts deep sleep over days and weeks so you can see what moved with habits you log. Health data stays on the device."
+				"a": "DeepWave reads sleep stages from Apple Health on iPhone or Health Connect on Android. It charts deep sleep over days and weeks so you can see what moved with habits you log. Health data stays on the device. Sign in to sync sound settings."
 			},
 			{
 				"q": "Is there an app that plays sounds during deep sleep?",
@@ -4980,6 +4975,18 @@ export const apps: Record<Slug, AppData> = {
 				"width": 506,
 				"height": 1100,
 				"caption": null
+			},
+			{
+				"src": "/deepwave/s5.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": null
+			},
+			{
+				"src": "/deepwave/s6.jpg",
+				"width": 506,
+				"height": 1100,
+				"caption": "Noise with a sleep timer"
 			}
 		],
 		"support": [
@@ -5158,7 +5165,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Sleep data stays on your device. No account is required. Export and Import in Settings transfer your evening log. Import merges logs. Messages and recordings stay on the original device."
+								"text": "Sleep data stays on your device. Sign in to sync sound settings across devices. Export and Import in Settings transfer your evening log. Import merges logs. Messages and recordings stay on the original device."
 							}
 						]
 					}
@@ -5221,13 +5228,9 @@ export const apps: Record<Slug, AppData> = {
 		],
 		"design": {
 			"display": {
-				"family": "Newsreader",
-				"file": "design/fonts/Newsreader-Variable.ttf",
-				"css": "\"Newsreader Variable\", ui-serif, \"New York\", Georgia, \"Times New Roman\", serif",
-				"axes": {
-					"Weight": 600,
-					"Optical Size": 60
-				}
+				"family": "Radio Canada Big",
+				"file": "design/fonts/RadioCanadaBig.ttf",
+				"css": "\"Radio Canada Big\", system-ui, -apple-system, \"Segoe UI\", sans-serif"
 			},
 			"text": {
 				"family": "Figtree",
@@ -5238,30 +5241,30 @@ export const apps: Record<Slug, AppData> = {
 				}
 			},
 			"palette": {
-				"ground": "#0B1018",
-				"surface": "#141C3D",
-				"ink": "#F2F5F9",
-				"muted": "#C9D4E7",
-				"accent": "#274BA8",
-				"accentDark": "#A5BAFF",
-				"onAccent": "#070A10",
-				"em": "#A5BAFF"
+				"ground": "#082826",
+				"surface": "#0F3632",
+				"ink": "#EBFFF6",
+				"muted": "#B8D6CA",
+				"accent": "#005C48",
+				"accentDark": "#B0F599",
+				"onAccent": "#082826",
+				"em": "#B0F599"
 			}
 		}
 	},
 	"heyfitt": {
-		"intent": "Your personal trainer, always online",
-		"title": "HeyFitt Workout and Protein Log | Your Personal Trainer, Always Online",
-		"metaDescription": "Your personal trainer, always online. Get workout and meal ideas for your goal, log food from 326,000 items and watch your protein add up.",
-		"answer": "HeyFitt is an offline workout and meal log for people who want food and sessions on the same day.",
+		"intent": "Plan your week and track your protein",
+		"title": "HeyFitt Workout and Meal Log | Plan Your Week and Track Protein",
+		"metaDescription": "Plan your workouts and track protein from 326,000 foods. Sign in to sync training plans across devices. Your daily journal stays on your phone.",
+		"answer": "HeyFitt lets you plan workouts and log meals offline. Sign in to sync your training plan across devices.",
 		"questions": [
 			{
 				"q": "What is HeyFitt?",
-				"a": "HeyFitt is an offline workout and meal log for your phone. You plan sessions, log meals, and track protein, minutes and weight without creating an account. Data stays on the device until you export it. Pro unlocks more history and restore across phones through the App Store or Google Play."
+				"a": "HeyFitt is a workout and meal log for iPhone. Plan your week and track workout minutes and protein each day."
 			},
 			{
 				"q": "How do I log workouts offline?",
-				"a": "Open today’s plan and mark each exercise as you finish it. HeyFitt stores the session on your phone, so logging works without a network. Enter sets, minutes or notes in the journal. Sync or export later when you have a connection if you want a backup outside the device."
+				"a": "Open today’s plan and mark each exercise as you finish it. HeyFitt saves the session in your journal on this device. Export a CSV to keep a copy."
 			},
 			{
 				"q": "Can I track protein without an account?",
@@ -5269,11 +5272,11 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "Does HeyFitt work without the internet?",
-				"a": "Yes. Planning workouts and logging meals runs on the device. You do not need an account or a live connection for daily use. Purchases and restore need the store when you buy Pro. After that, the offline log keeps working the same way on the phone."
+				"a": "Yes. You can plan workouts and log meals offline. Connect to the internet to sync plans or restore purchases."
 			},
 			{
-				"q": "What offline workout and meal log needs no account?",
-				"a": "HeyFitt is an offline workout and meal log. You plan sessions, log meals from an on-device food search, and track protein, minutes and weight without creating an account. Export when you want a backup."
+				"q": "What does HeyFitt sync across devices?",
+				"a": "Sign in with the same account on each device to sync your training plan. Journal entries and daily targets stay on each device. Export your journal as a CSV before switching phones."
 			},
 			{
 				"q": "Can I log calories and workouts on the same day without signing up?",
@@ -7017,24 +7020,29 @@ export const apps: Record<Slug, AppData> = {
 		],
 		"design": {
 			"display": {
-				"family": "system-ui",
-				"file": "",
-				"css": "system-ui, sans-serif"
+				"family": "Bricolage Grotesque",
+				"file": "ios/App/Resources/Fonts/BricolageGrotesque-ExtraBold.ttf",
+				"css": "'Bricolage Grotesque', system-ui, sans-serif",
+				"axes": {
+					"wght": 800,
+					"opsz": 96,
+					"wdth": 100
+				}
 			},
 			"text": {
 				"family": "system-ui",
 				"file": "",
-				"css": "system-ui, sans-serif"
+				"css": "system-ui, -apple-system, 'SF Pro Text', Roboto, sans-serif"
 			},
 			"palette": {
-				"ground": "#103C48",
-				"surface": "#0A2B38",
-				"ink": "#FFFFFF",
-				"muted": "#B9D2D6",
-				"accent": "#006C68",
-				"accentDark": "#62DFBE",
-				"onAccent": "#FFFFFF",
-				"em": "#FFDF91"
+				"ground": "#FFF3DB",
+				"surface": "#FFE7BD",
+				"ink": "#182F49",
+				"muted": "#43566B",
+				"accent": "#2459B5",
+				"accentDark": "#80B5FF",
+				"onAccent": "#FFF8DF",
+				"em": "#B63224"
 			}
 		}
 	},

@@ -20,7 +20,7 @@ Home: https://www.liorp.dev/ · GitHub: https://github.com/liorp · LinkedIn: ht
 - [Acreage](https://www.liorp.dev/acreage/): Acreage helps farmers and landowners estimate field size and fence length on a satellite map.
   - Tool: [Acreage calculator](https://www.liorp.dev/acreage/#tool)
 - [DeepWave](https://www.liorp.dev/deepwave/): DeepWave reads sleep stages from Apple Health or Health Connect for people who want to know what moves their deep sleep.
-- [HeyFitt](https://www.liorp.dev/heyfitt/): HeyFitt is an offline workout and meal log for people who want food and sessions on the same day.
+- [HeyFitt](https://www.liorp.dev/heyfitt/): HeyFitt lets you plan workouts and log meals offline. Sign in to sync your training plan across devices.
 - [Liftwind](https://www.liorp.dev/liftwind/): Liftwind shows drone pilots in the US the National Weather Service forecast for where they stand, judged against the limits they set for their drone.
 - [Wanderink](https://www.liorp.dev/wanderink/): Wanderink is a countries visited map. Tap a country to mark it visited, lived or want, and the counts add up.
 - [Windhold](https://www.liorp.dev/windhold/): Windhold shows hunters which stand the wind favors for the next sit. It draws the scent cone for each stand from the National Weather Service forecast.

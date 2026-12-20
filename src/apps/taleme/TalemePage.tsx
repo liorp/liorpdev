@@ -22,12 +22,14 @@ import {
 	vermilionTheme,
 } from "./theme";
 
-/*
- * Real app screens, cut from the store screenshots in ~/Web/apps/taleme/store/screenshots
- * to the app's own sheet (no store caption, no second frame). 560x1219 each.
- */
-type Shot = { src: string; alt: string; tone?: "vermilion" | "outline" };
-const shotSize = { width: 560, height: 1219 };
+const [revealShot, writing, handoff, room, setup] = app.screenshots;
+type Shot = {
+	src: string;
+	width: number;
+	height: number;
+	alt: string;
+	tone?: "vermilion" | "outline";
+};
 
 // How it works. Wording from the store listing and the app's own "How to play" text.
 const steps: { title: string; body: string; shot: Shot; tilt: string }[] = [
@@ -35,8 +37,8 @@ const steps: { title: string; body: string; shot: Shot; tilt: string }[] = [
 		title: "Write from one word",
 		body: "Write a sentence using the single word clue. The rest of the story stays hidden.",
 		shot: {
-			src: "/taleme/step-write.jpg",
-			alt: "The writing screen: Ada's clue is the word fly, with a sentence half written below it",
+			...writing,
+			alt: "The writing screen shows a one-word clue above the sentence box.",
 		},
 		tilt: "-2deg",
 	},
@@ -44,8 +46,8 @@ const steps: { title: string; body: string; shot: Shot; tilt: string }[] = [
 		title: "Pass with one word showing",
 		body: "Pass it to the next player. They see only your last word.",
 		shot: {
-			src: "/taleme/step-pass.jpg",
-			alt: "The hand-off screen: Pass to Mira. Everyone else, look away.",
+			...handoff,
+			alt: "The hand-off screen: Pass to Maya. Everyone else, look away.",
 			tone: "vermilion",
 		},
 		tilt: "1.6deg",
@@ -54,8 +56,8 @@ const steps: { title: string; body: string; shot: Shot; tilt: string }[] = [
 		title: "Read it aloud together",
 		body: "After ten sentences, the whole story is revealed line by line, with who wrote each line.",
 		shot: {
-			src: "/taleme/step-reveal.jpg",
-			alt: "The reveal screen: a finished story, each line with its author and its last word in red",
+			...revealShot,
+			alt: "The reveal screen: a finished story with the author beside each sentence",
 		},
 		tilt: "-1.2deg",
 	},
@@ -96,7 +98,8 @@ function ShotFrame({
 				<img
 					src={shot.src}
 					alt={shot.alt}
-					{...shotSize}
+					width={shot.width}
+					height={shot.height}
 					loading="lazy"
 					decoding="async"
 				/>
@@ -232,8 +235,8 @@ export function TalemePage() {
 					<div className="tm-feature tm-feature-a">
 						<ShotFrame
 							shot={{
-								src: "/taleme/setup.jpg",
-								alt: "The setup screen with four named players: Ada, Bo, Mira and Theo",
+								...setup,
+								alt: "The setup screen with four named players: Maya, Sam, Ari and Noor",
 								tone: "outline",
 							}}
 							tilt="-1.5deg"
@@ -245,8 +248,8 @@ export function TalemePage() {
 						<FeatureCopy group={online} />
 						<ShotFrame
 							shot={{
-								src: "/taleme/online.jpg",
-								alt: "An online waiting room: Ada hosts, three players are ready and one seat is open",
+								...room,
+								alt: "An online waiting room: Maya hosts and one seat is open",
 								tone: "outline",
 							}}
 							tilt="1.5deg"

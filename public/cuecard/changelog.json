@@ -2,12 +2,133 @@
 	"app": "cuecard",
 	"releases": [
 		{
-			"version": "1.3.0",
+			"version": "1.7.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 24,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 24,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"The Open-source licenses row in Settings is now called Licenses."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		},
+		{
+			"version": "1.6.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 21,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 21,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Settings now sit on the same layout as our other apps, with your account at the top."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					"Screen titles sit in the navigation bar and the space above settings is gone.",
+					"The navigation bar keeps the accent color after launch."
+				]
+			}
+		},
+		{
+			"version": "1.5.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 18,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 18,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Cuecard now uses one type scale and spacing on every screen.",
+					"Script covers, cards and buttons match on iPhone and iPad."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					"The Pro banner lines up with the plan cards on iPad.",
+					"Prompter controls, settings and sheets keep the same cards in light and dark."
+				]
+			}
+		},
+		{
+			"version": "1.4.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 17,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 17,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Each script now has an illustrated cover in your library. The same cover appears when you edit the script."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					{
+						"text": "Switching scripts keeps your clipboard draft.",
+						"platforms": ["android"]
+					}
+				]
+			}
+		},
+		{
+			"version": "1.3.1",
 			"date": null,
 			"platforms": {
 				"ios": {
 					"build": 16,
-					"status": "unreleased"
+					"status": "in_review"
+				}
+			},
+			"highlights": {
+				"en-US": []
+			},
+			"fixes": {
+				"en-US": [
+					{
+						"text": "Recording waits for the camera to be ready when you tap Play.",
+						"platforms": ["ios"]
+					}
+				]
+			}
+		},
+		{
+			"version": "1.3.0",
+			"date": "2026-12-15",
+			"platforms": {
+				"ios": {
+					"build": 15,
+					"status": "live"
 				},
 				"android": {
 					"versionCode": 12,
@@ -20,12 +141,7 @@
 				]
 			},
 			"fixes": {
-				"en-US": [
-					{
-						"text": "Recording waits for the camera to be ready when you tap Play.",
-						"platforms": ["ios"]
-					}
-				]
+				"en-US": []
 			}
 		},
 		{

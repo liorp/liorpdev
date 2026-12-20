@@ -31,21 +31,22 @@ const features = [
 	{ label: "Remove ads", free: false },
 ];
 
+const [, finding, , trends, , sounds] = app.screenshots;
 const gallery = [
 	{
 		title: "Set tonight before you sleep",
 		body: "Wear your watch to bed. Set a timer for pink noise. Start a session when you are ready to sleep.",
-		shots: [["06-sounds", "Pink noise with a 30-minute timer"]],
+		shots: [[sounds, "Pink noise with a 30-minute timer"]],
 	},
 	{
 		title: "See what late coffee costs you",
 		body: "Tag the evenings you had coffee late. DeepWave sets those nights against the rest and tells you the difference in minutes of deep sleep.",
 		shots: [
-			["03-compare", "20 minutes less deep sleep on nights with late caffeine"],
-			["02-trends", "Deep sleep over 14 nights"],
+			[finding, "20 minutes less deep sleep on nights with late caffeine"],
+			[trends, "Deep sleep trends by night"],
 		],
 	},
-];
+] as const;
 
 export function DeepWavePage() {
 	return (
@@ -78,16 +79,16 @@ export function DeepWavePage() {
 										: "app-shots grid grid-cols-2 items-start gap-4 sm:max-w-lg sm:gap-6"
 								}
 							>
-								{shots.map(([file, alt]) => (
+								{shots.map(([shot, alt]) => (
 									<a
-										key={file}
-										href={`/deepwave/${file}.webp`}
+										key={shot.src}
+										href={shot.src}
 										className="rounded-[12%/7%] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-app-accent even:mt-8"
 									>
 										<img
-											src={`/deepwave/${file}.webp`}
-											width={552}
-											height={962}
+											src={shot.src}
+											width={shot.width}
+											height={shot.height}
 											alt={alt}
 											loading="lazy"
 											className="dw-shot w-full"
@@ -104,7 +105,7 @@ export function DeepWavePage() {
 					theme={theme}
 					title="Free and Pro"
 					className="bg-app-surface"
-					intro="Your sleep data stays on your device. You can use DeepWave without an account."
+					intro="Your sleep data stays on your device. Sign in to sync sound settings across devices."
 				>
 					<PlanComparison rows={features} theme={theme} />
 					<p className="mt-8 text-app-small text-app-muted">

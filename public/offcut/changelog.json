@@ -2,6 +2,29 @@
 	"app": "offcut",
 	"releases": [
 		{
+			"version": "1.4.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 14,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 14,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": ["Settings now follow the same layout as our other apps."]
+			},
+			"fixes": {
+				"en-US": [
+					"The screen title sits in the navigation bar and the accent color holds after launch.",
+					"The newest tape row stays on screen on short phones."
+				]
+			}
+		},
+		{
 			"version": "1.3.0",
 			"date": null,
 			"platforms": {

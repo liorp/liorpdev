@@ -2,6 +2,29 @@
 	"app": "deepwave",
 	"releases": [
 		{
+			"version": "1.4.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 15,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 15,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Follow each sleep stage on its own row in the new timeline.",
+					"Drag across Trends to see how much deep sleep you recorded each night."
+				]
+			},
+			"fixes": {
+				"en-US": ["Missing sleep stages no longer show as zero minutes."]
+			}
+		},
+		{
 			"version": "1.3.0",
 			"date": null,
 			"platforms": {
