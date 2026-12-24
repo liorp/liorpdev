@@ -6,11 +6,11 @@
 			"date": null,
 			"platforms": {
 				"ios": {
-					"build": 13,
+					"build": 20,
 					"status": "unreleased"
 				},
 				"android": {
-					"versionCode": 13,
+					"versionCode": 20,
 					"status": "unreleased"
 				}
 			},

@@ -2,23 +2,54 @@
 	"app": "heyfitt",
 	"releases": [
 		{
+			"version": "1.7.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 16,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 16,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": ["Crash reports help us find where the app stopped working."]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		},
+		{
 			"version": "1.6.0",
 			"date": null,
 			"platforms": {
 				"ios": {
-					"build": 13,
+					"build": 14,
 					"status": "unreleased"
 				},
 				"android": {
-					"versionCode": 13,
+					"versionCode": 14,
 					"status": "unreleased"
 				}
 			},
 			"highlights": {
 				"en-US": [
 					"Log or ask from a bar at the bottom of Today, with examples to start from.",
+					"Tap the date on Today to see and log a past day.",
+					{
+						"text": "Turn on Apple Health sync to save workouts, meal calories, protein, water and weight.",
+						"platforms": ["ios"]
+					},
+					{
+						"text": "Turn on Health Connect sync to save workouts, meal calories, protein, water and weight.",
+						"platforms": ["android"]
+					},
+					"Pro: add a meal photo from the paperclip next to the composer.",
 					"Progress and History now share one tab, so there are four tabs instead of five.",
 					"Cleaner Plan screen, and suggestion buttons stay in one row at larger text sizes.",
+					"Water joins the summary card on Today, and tapping outside closes the keyboard.",
 					"Reminder times sit beside each reminder, and data credits moved into Licenses in Settings."
 				]
 			},

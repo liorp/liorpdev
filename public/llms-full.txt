@@ -440,7 +440,7 @@ Cashout works without an account. Sign in to sync your shifts and jobs across de
 The free version logs shifts, shows totals and the calendar, and makes backups. These have no limits. Cashout Pro adds best day of the week, trend charts, income goals, CSV export for taxes and Quick entry. It also removes all ads. Remove Ads is a one-time purchase. It removes ads and keeps the free features. It does not include Pro features.
 
 **How much does Cashout Pro cost?**
-Subscribe to Pro Monthly or Pro Yearly. Eligible new yearly subscribers may get a free trial when the App Store offers one. Sale prices, when active, are on the Price section of this page. Prices are in US dollars and vary by country. The app shows the price for your country before you buy.
+Subscribe to Pro Monthly or Pro Yearly. Eligible new yearly subscribers may get an introductory offer. The App Store shows it before you buy. Sale prices, when active, are on the Price section of this page. Prices are in US dollars and vary by country. The app shows the price for your country before you buy.
 
 **How do I cancel a subscription?**
 Subscriptions renew automatically. Cancel at least 24 hours before the period ends to stop the next charge. Manage subscriptions in Settings on your iPhone, under your name and Subscriptions.
@@ -467,31 +467,39 @@ Who it is for: Plan 4 PM practice by noon
 App Store: https://apps.apple.com/us/app/heatcheck-wbgt-for-coaches/id6846025098
 
 ### What it does
-HeatCheck shows coaches and athletic trainers the WBGT for their field and the activity category that applies.
-It reads the National Weather Service hourly Wet Bulb Globe Temperature forecast for your location or a place you search for.
-- The WBGT for this hour, in large type.
-- The category and the activity guidance from the table you chose.
-- The next 24 hours, hour by hour. Tap an hour for its guidance.
-Pick the table your organisation uses.
-- Korey Stringer Institute regional table, Category 1, 2 or 3.
-- American College of Sports Medicine national table, for fit or for high-risk athletes.
-Every threshold comes from the published table. The app shows the source for each one.
-Free features have no time limit: the current reading, its category and guidance, and the 24-hour forecast. The free version shows a banner ad on the Log and Settings screens. The reading screen has no ads.
-HeatCheck Pro adds:
-- Saved places for every field and venue you coach at.
-- A practice log with time, WBGT, category and a note. Log the forecast or your own meter reading.
-- PDF and CSV export of the log.
-- A notification before the forecast rises into the category you choose.
+Plan 4 PM practice by noon.
+For coaches and athletic trainers who follow a heat table.
+See this hour's WBGT, the activity call, and the next 24 hours.
+Free Hourly Forecast
+Search for a field or use your current location.
+Save one place without an account.
+Compare practice times by color and category.
+Choose Your Heat Table
+Pick a Korey Stringer Institute (KSI) regional table, Category 1, 2 or 3.
+Select an American College of Sports Medicine (ACSM) table for fit or high-risk athletes.
+Check each threshold's source in Settings.
+Appearance
+Choose System, Light or Dark in Settings.
+HeatCheck Pro
+Get an alert before the forecast reaches your chosen category.
+Compare forecasts for multiple saved fields.
+Log a forecast or an on-site meter reading with a note.
+Export the practice log as a PDF or CSV file.
+Forecast Coverage
+The National Weather Service provides Wet Bulb Globe Temperature (WBGT) forecasts.
+Coverage depends on local WBGT forecasts in the US and its territories.
+The forecast covers a 2.5 km area. Turf, shade and wind can affect conditions at your field. Measure on site if your policy requires it. Follow your organization's heat policy. HeatCheck does not give medical advice.
+Your Data and Ads
+Saved places and log entries stay on your device unless you sign in to sync them. Synced coordinates are rounded to two decimal places.
+The free version shows banner ads on Log and Settings.
 Every purchase removes ads.
-Prices in the US:
-- Pro Yearly: $9.99 a year, with a 7-day free trial for new subscribers.
-- Pro Monthly: $2.99 a month.
-- Remove Ads: $2.99 once. Pro features stay locked.
-Safety: the number is a National Weather Service forecast for a 2.5 km area. Turf, shade and wind at your field can change it. Measure on site if your policy requires it. Always follow your school's, association's or employer's heat policy. HeatCheck does not give medical advice.
-Works in the United States and its territories where the National Weather Service publishes a WBGT forecast. Works without an account. Sign in to sync saved fields and your practice log across devices.
-Subscription terms: Pro Monthly and Pro Yearly renew automatically at the price shown. Payment is charged to your Apple Account when you confirm the purchase. A free trial converts to a paid subscription when it ends. A subscription renews unless you cancel at least 24 hours before the end of the current period. Manage or cancel it in your Apple Account settings.
+Plans
+Pro is a monthly or yearly subscription. Eligible new subscribers can get a lower price for the first year. The App Store shows the current offer before you buy. Remove Ads is a one-time purchase.
+Subscription Terms
+Apple charges your Apple Account when you confirm a purchase. An introductory offer converts to the regular price when it ends. Pro subscriptions renew automatically unless canceled at least 24 hours before the current period ends. Manage or cancel your subscription in your Apple Account settings.
 Terms of Use: https://www.liorp.dev/terms/
 Privacy Policy: https://www.liorp.dev/privacy/#heatcheck
+Made by Lior Polak, an independent app developer.
 
 ### Price model
 Free to download. Optional Remove Ads and/or Pro subscriptions are sold through the App Store or Google Play. No lifetime Pro purchase.
@@ -561,7 +569,7 @@ HeatCheck works in the United States and its territories where the National Weat
 When you are offline or the weather service is down, HeatCheck shows the last forecast it downloaded. It also shows when it was downloaded.
 
 **What does HeatCheck Pro add, and what does it cost?**
-Subscribe to Pro Monthly or Pro Yearly. Pro adds saved places for every field, the practice log with PDF and CSV export, and forecast alerts. Pro Yearly and Pro Monthly are subscriptions. Remove Ads is a one-time purchase that removes ads only. US prices and any sale are on the Price section of this page. The app shows your local price before you buy. Eligible new yearly subscribers may get a free trial when the App Store offers one.
+Subscribe to Pro Monthly or Pro Yearly. Pro adds saved places for every field, the practice log with PDF and CSV export, and forecast alerts. Pro Yearly and Pro Monthly are subscriptions. Remove Ads is a one-time purchase that removes ads only. US prices and any sale are on the Price section of this page. The app shows your local price before you buy. Eligible new yearly subscribers may get an introductory offer. The App Store shows it before you buy.
 
 **How do I cancel a subscription?**
 Subscriptions renew automatically unless you cancel at least 24 hours before the period ends. Manage or cancel them in your Apple Account settings.
@@ -712,13 +720,13 @@ Record films you with the front camera while the script scrolls. Videos save to 
 Script tools in the editor: Tighten shortens a script and keeps its meaning. Split into lines breaks it into short lines and keeps every word. They run on your iPhone with Apple Intelligence, and your script is not sent anywhere. You see the result before it replaces your script.
 
 **How much does Cuecard Pro cost?**
-Pro Yearly and Pro Monthly are subscriptions. Remove Ads is a one-time purchase that removes ads only. US prices and any sale are on the Price section of this page. The app shows your local price before you buy. Eligible new yearly subscribers may get a free trial when the App Store offers one. Pro Yearly and Pro Monthly are subscriptions that include voice follow, recording, script tools and no ads. They renew automatically unless canceled at least 24 hours before the end of the period. Manage or cancel them in Settings, your name, Subscriptions. Free users can watch a short ad to use voice follow or a script tool once.
+Pro Yearly and Pro Monthly are subscriptions. Remove Ads is a one-time purchase that removes ads only. US prices and any sale are on the Price section of this page. The app shows your local price before you buy. Eligible new yearly subscribers may get an introductory offer. The App Store shows it before you buy. Pro Yearly and Pro Monthly are subscriptions that include voice follow, recording, script tools and no ads. They renew automatically unless canceled at least 24 hours before the end of the period. Manage or cancel them in Settings, your name, Subscriptions. Free users can watch a short ad to use voice follow or a script tool once.
 
 **What does Remove Ads include?**
 Remove Ads is a one-time purchase that removes ads only.
 
 **How do I cancel a subscription?**
-Pro Yearly and Pro Monthly are subscriptions. Remove Ads is a one-time purchase that removes ads only. US prices and any sale are on the Price section of this page. The app shows your local price before you buy. Eligible new yearly subscribers may get a free trial when the App Store offers one. Pro Yearly and Pro Monthly are subscriptions that include voice follow, recording, script tools and no ads. They renew automatically unless canceled at least 24 hours before the end of the period. Manage or cancel them in Settings, your name, Subscriptions.
+Pro Yearly and Pro Monthly are subscriptions. Remove Ads is a one-time purchase that removes ads only. US prices and any sale are on the Price section of this page. The app shows your local price before you buy. Eligible new yearly subscribers may get an introductory offer. The App Store shows it before you buy. Pro Yearly and Pro Monthly are subscriptions that include voice follow, recording, script tools and no ads. They renew automatically unless canceled at least 24 hours before the end of the period. Manage or cancel them in Settings, your name, Subscriptions.
 
 **How do I restore my purchases?**
 On a new phone or after reinstalling the app, tap Restore Purchases in Settings with the same Apple Account or Google Account.
@@ -854,7 +862,7 @@ Area is computed on the WGS84 ellipsoid. The calculation is within 0.01% at any 
 Measuring, units, search and 3 saved measurements are free. The free version shows a banner on the Saved list. It sometimes shows an ad after you save or share. Ads never appear while you measure. Acreage Pro adds walk mode, unlimited saves with notes, picture, KML and GeoJSON export, and side lengths. It removes ads. Remove Ads is a one-time purchase. It removes ads only. On the Pro screen you can watch a short ad to walk one boundary or share one export.
 
 **How do I buy Pro or cancel a subscription?**
-Pro Yearly and Pro Monthly are subscriptions. Remove Ads is a one-time purchase that removes ads only. US prices and any sale are on the Price section of this page. The app shows your local price before you buy. Eligible new yearly subscribers may get a free trial when the App Store offers one. Subscriptions renew automatically. Cancel in Settings › Apple Account › Subscriptions at least 24 hours before the period ends. Terms of Use · Privacy Policy
+Pro Yearly and Pro Monthly are subscriptions. Remove Ads is a one-time purchase that removes ads only. US prices and any sale are on the Price section of this page. The app shows your local price before you buy. Eligible new yearly subscribers may get an introductory offer. The App Store shows it before you buy. Subscriptions renew automatically. Cancel in Settings › Apple Account › Subscriptions at least 24 hours before the period ends. Terms of Use · Privacy Policy
 
 **How do I restore my purchases?**
 On a new or reset iPhone, tap Restore Purchases in Settings. Use the same Apple Account.
@@ -1098,7 +1106,7 @@ Page: https://www.liorp.dev/liftwind/
 Available on: the App Store (iPhone)
 Who it is for: Can I fly right now?
 
-App Store: coming soon
+App Store: https://apps.apple.com/us/app/liftwind-drone-weather/id6848051852
 
 ### What it does
 Can I fly right now?
@@ -1132,7 +1140,7 @@ Free and Pro
 Free covers the verdict now, the next 6 hours, every check, one saved spot and your own limits.
 Pro Monthly and Pro Yearly add the 7-day hourly forecast and unlimited saved spots.
 You also get a flyable alert for a window you choose, Home and Lock Screen widgets, and no ads.
-Pro Yearly includes a 7-day free trial for new subscribers.
+The App Store shows any introductory offer you qualify for before you subscribe.
 Remove Ads is a one-time purchase that removes ads only.
 Your Data
 Saved spots, limits and presets stay on your device.
@@ -1201,10 +1209,13 @@ A flyable alert checks a saved spot in the window you choose. One saved spot is 
 On a new iPhone, tap Restore Purchases in Settings with the same Apple Account.
 
 **How do I cancel a subscription?**
-Subscriptions renew automatically unless you cancel at least 24 hours before the period ends. Manage or cancel a subscription in your Apple Account settings. Pro Monthly and Pro Yearly add the 7-day hourly forecast, unlimited saved spots, a flyable alert and Home and Lock Screen widgets. Remove Ads is a one-time purchase. It removes ads and leaves Pro features locked. Pro Yearly includes a 7-day free trial for new subscribers. The App Store shows the current price and any offer before you buy. Apple handles refunds at reportaproblem.apple.com.
+Subscriptions renew automatically unless you cancel at least 24 hours before the period ends. Manage or cancel a subscription in your Apple Account settings. Pro Monthly and Pro Yearly add the 7-day hourly forecast, unlimited saved spots, a flyable alert and Home and Lock Screen widgets. Remove Ads is a one-time purchase. It removes ads and leaves Pro features locked. Apple handles refunds at reportaproblem.apple.com.
 
 **Is the verdict a clearance to fly?**
 Liftwind is a planning aid. Check your aircraft, your airspace and the conditions on site before you fly.
+
+**Purchases**
+New Pro Yearly subscribers may get an introductory offer. The App Store shows the current price and any offer before you buy.
 
 ## Wanderink: Countries Visited
 

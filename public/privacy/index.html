@@ -110,6 +110,7 @@ applySiteTheme(readSiteTheme());
 <li>Shows AdMob ads with Google's consent form. It doesn't request tracking permission, so it doesn't access the IDFA.</li>
 <li>Purchases (Remove Ads, diamond packs) are verified by our Cloudflare server using the transaction details and the random wallet ID.</li>
 <li>Optional Game Center / Google Play Games leaderboards.</li>
+<li>Firebase Crashlytics collects crash reports, stack traces, device details and installation identifiers. We use these reports to diagnose crashes. We do not use them for advertising.</li>
 </ul>
 
 <h2 id="taleme">TaleMe: Pass the Word</h2>
@@ -121,8 +122,8 @@ applySiteTheme(readSiteTheme());
 <li>Delete your account any time from Account → Delete account. This erases every room you joined, removes your TaleMe device tokens and blocks, and signs you out. Your sign-in for other apps stays available.</li>
 <li>Remove Ads purchases and restores are handled by RevenueCat with an anonymous app user ID and your Apple/Google purchase history.</li>
 <li>Shows AdMob banner ads with Google's consent form. It may ask for tracking permission on iOS, and you can decline.</li>
-<li>The browser version at taleme.liorp.dev shows Google AdSense ads, which set cookies. Remove Ads is available only in the store apps.</li>
 <li>Firebase Analytics collects usage events. Remote Config controls app features. We do not send story text to analytics.</li>
+<li>Firebase Crashlytics collects crash reports, stack traces, device details and installation identifiers. We use these reports to diagnose crashes. We do not use them for advertising.</li>
 </ul>
 
 <h2 id="offcut">Offcut: Feet Inch Calculator</h2>
@@ -137,6 +138,7 @@ applySiteTheme(readSiteTheme());
 <li>Firebase Authentication and Cloud Firestore back optional sign-in. After you sign in, your email address (from Apple or Google) and a user ID identify your account. Synced tape lines and saved results are stored under your account.</li>
 <li>RevenueCat manages purchases and restores through Apple In-App Purchase or Google Play Billing. It receives an anonymous identifier, or your Firebase user ID after optional sign-in, and purchase history. It may infer your country from your IP address. Your payment details stay with your store.</li>
 <li>Feedback opens an email draft with your app version, device model and operating system version. You can edit it before sending. If you send it, we receive your message and email address at <a href="mailto:offcut@liorp.dev">offcut@liorp.dev</a>.</li>
+<li>Firebase Crashlytics collects crash reports, stack traces, device details and installation identifiers. We use these reports to diagnose crashes. We do not use them for advertising.</li>
 </ul>
 
 <h2 id="cashout">Cashout: Server Tip Log</h2>
@@ -150,6 +152,7 @@ applySiteTheme(readSiteTheme());
 <li>Google AdMob serves banner, full-screen and optional rewarded ads. Google uses device identifiers, approximate location, ad interactions and diagnostics to serve and measure ads and prevent fraud. Google asks for consent where required. Change your choice under Privacy in Settings where available. On iPhone, declining tracking blocks access to the advertising identifier.</li>
 <li>Apple or Google Play handles payment. RevenueCat checks purchases using a random identifier, purchase history and country inferred from your IP address. Pro and Remove Ads turn off ads.</li>
 <li>Contact <a href="mailto:cashout@liorp.dev">cashout@liorp.dev</a> with privacy questions.</li>
+<li>Firebase Crashlytics collects crash reports, stack traces, device details and installation identifiers. We use these reports to diagnose crashes. We do not use them for advertising.</li>
 </ul>
 
 <h2 id="heatcheck">HeatCheck: WBGT for Coaches</h2>
@@ -163,6 +166,7 @@ applySiteTheme(readSiteTheme());
 <li>Forecast alerts are local notifications scheduled on your device. Signed-in sync uses Firebase Auth and Cloud Firestore in the shared lior-apps project; each user can only read and write their own data.</li>
 <li>RevenueCat manages purchases and subscription access. Apple or Google processes payments. RevenueCat receives purchase history under an anonymous app user identifier, or your Firebase Auth user id after optional sign-in.</li>
 <li>Feedback opens a draft with your app and device details. You decide whether to send it.</li>
+<li>Firebase Crashlytics collects crash reports, stack traces, device details and installation identifiers. We use these reports to diagnose crashes. We do not use them for advertising.</li>
 </ul>
 
 <h2 id="cuecard">Cuecard</h2>
@@ -175,6 +179,7 @@ applySiteTheme(readSiteTheme());
 <li>Google AdMob shows ads on the script list and after some sessions. Rewarded ads are optional. Google asks for consent where required. You can decline tracking on iPhone. Buying any plan removes ads.</li>
 <li>Firebase Analytics counts usage such as sessions and purchases. Firebase Remote Config sets limits such as ad frequency. Both use a Firebase installation ID. Neither receives script text or speech.</li>
 <li>Apple or Google Play handles purchases. RevenueCat checks your purchase history under a random ID, or your signed-in account id, to confirm access.</li>
+<li>Firebase Crashlytics collects crash reports, stack traces, device details and installation identifiers. We use these reports to diagnose crashes. We do not use them for advertising.</li>
 </ul>
 
 <h2 id="acreage">Acreage: Land Area Measure</h2>
@@ -186,6 +191,7 @@ applySiteTheme(readSiteTheme());
 <li>Remote Config: the app downloads settings from Google Firebase Remote Config (for example how often ads may appear, or which Pro screen layout to show). The request uses the same random Firebase installation ID as Analytics and carries no measurement data.</li>
 <li>Advertising: the free version shows a Google AdMob banner on the Saved list, at most a few full-screen ads a day after you finish saving or sharing, and an optional rewarded ad you choose to watch to use a Pro feature once. Before any ad is requested, after a completed measurement the app explains ad privacy, then shows Google's consent form where required (for example in the EEA, the UK and Switzerland) and then Apple's App Tracking Transparency prompt. If you decline tracking, the app doesn't access your device's advertising identifier (IDFA). AdMob may still collect device and usage information to serve and measure ads and prevent fraud, as described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. You can change your choice in Settings › Privacy choices.</li>
 <li>Purchases (Remove Ads, Pro Monthly, Pro Yearly) are processed by Apple. RevenueCat receives your purchase history under a random ID, or your account ID after optional sign-in, to know which purchases are active. Pro and Remove Ads remove all ads. The ads SDK does not start for those users.</li>
+<li>Firebase Crashlytics collects crash reports, stack traces, device details and installation identifiers. We use these reports to diagnose crashes. We do not use them for advertising.</li>
 </ul>
 
 <h2 id="deepwave">DeepWave: Deep Sleep Trends</h2>
@@ -202,12 +208,14 @@ applySiteTheme(readSiteTheme());
 <li>Notifications: the bedtime reminder and the morning notification are local notifications scheduled on your device.</li>
 <li>Feedback: Send feedback opens your own mail app with the app version, device model and system version in the message. Nothing is sent until you press send.</li>
 <li>DeepWave does not use the camera, contacts, photos or precise location.</li>
+<li>Firebase Crashlytics collects crash reports, stack traces, device details and installation identifiers. We use these reports to diagnose crashes. We do not use them for advertising.</li>
 </ul>
 
 <h2 id="heyfitt">HeyFitt</h2>
 <p>HeyFitt saves your journal and preferences on your device. You can use it without an account. Optional sign-in (Sign in with Apple or Google on iPhone; Google on Android) keeps training plans on your account across devices. Delete account in Settings removes the cloud copy and keeps data on this device. HeyFitt processes the meal photo you choose on your device and does not save the image in your journal. Optional notifications are scheduled locally. Daily progress can show workout and meal totals on the lock screen. Entry names stay private. On supported devices, Pro uses Apple Foundation Models or Google ML Kit to process text on your device. ML Kit collects usage and diagnostic information. The app sends no journal entries or prompts to advertising or analytics. You choose where an exported CSV goes. Anyone with the file can read it.</p>
 <p>Firebase Analytics and Remote Config use app activity, installation identifiers and device information for usage reports and feature settings. RevenueCat uses an anonymous identifier (or your account id after sign-in) and purchase history to check access and restore purchases.</p>
 <p>Delete individual entries in History. Deleting the app removes its local journal. Delete exported copies separately. For privacy questions, email <a href="mailto:heyfitt@liorp.dev">heyfitt@liorp.dev</a>.</p>
+<p>Firebase Crashlytics collects crash reports, stack traces, device details and installation identifiers. We use these reports to diagnose crashes. We do not use them for advertising.</p>
 
 <h2 id="liftwind">Liftwind: Drone Weather</h2>
 <ul>
@@ -219,6 +227,7 @@ applySiteTheme(readSiteTheme());
 <li>Remote Config: the app downloads settings from Firebase Remote Config. The request uses the same Firebase installation identifier as Analytics.</li>
 <li>Purchases: Apple or Google processes payment. RevenueCat receives purchase history under an anonymous app user identifier. It has no name or email. Purchase history is not used for tracking.</li>
 <li>Feedback opens a draft in your mail app with the app version and device model. Nothing is sent until you send it. For privacy questions, email <a href="mailto:liftwind@liorp.dev">liftwind@liorp.dev</a>.</li>
+<li>Firebase Crashlytics collects crash reports, stack traces, device details and installation identifiers. We use these reports to diagnose crashes. We do not use them for advertising.</li>
 </ul>
 
 <h2 id="wanderink">Wanderink: Countries Visited</h2>
@@ -230,6 +239,7 @@ applySiteTheme(readSiteTheme());
 <li>Remote Config: the app downloads settings from Firebase Remote Config with the same Firebase installation identifier as Analytics.</li>
 <li>Purchases: Apple or Google processes payment. RevenueCat receives purchase history under an anonymous app user identifier. Purchase history is not used for tracking. Crash data, performance data and other diagnostics are not used for tracking.</li>
 <li>For privacy questions, email <a href="mailto:wanderink@liorp.dev">wanderink@liorp.dev</a>.</li>
+<li>Firebase Crashlytics collects crash reports, stack traces, device details and installation identifiers. We use these reports to diagnose crashes. We do not use them for advertising.</li>
 </ul>
 
 <h2 id="windhold">Windhold: Hunting Wind &amp; Scent</h2>
@@ -241,6 +251,7 @@ applySiteTheme(readSiteTheme());
 <li>Remote Config: the app downloads settings from Firebase Remote Config with the same Firebase installation identifier as Analytics.</li>
 <li>Purchases: Apple or Google processes payment. RevenueCat receives purchase history under an anonymous app user identifier. Purchase history is not used for tracking. Crash data, performance data and other diagnostics are not used for tracking.</li>
 <li>For privacy questions, email <a href="mailto:windhold@liorp.dev">windhold@liorp.dev</a>.</li>
+<li>Firebase Crashlytics collects crash reports, stack traces, device details and installation identifiers. We use these reports to diagnose crashes. We do not use them for advertising.</li>
 </ul>
 <!-- /app-sections -->
 

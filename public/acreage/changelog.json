@@ -6,11 +6,11 @@
 			"date": null,
 			"platforms": {
 				"ios": {
-					"build": 12,
+					"build": 18,
 					"status": "unreleased"
 				},
 				"android": {
-					"versionCode": 12,
+					"versionCode": 18,
 					"status": "unreleased"
 				}
 			},
@@ -21,7 +21,10 @@
 				]
 			},
 			"fixes": {
-				"en-US": []
+				"en-US": [
+					"Sign in and Delete account always show in Settings.",
+					"The walk accuracy label shows Waiting for GPS when the reading is invalid."
+				]
 			}
 		},
 		{
