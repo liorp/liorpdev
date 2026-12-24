@@ -104,7 +104,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "Does Evade work offline?",
-				"a": "Yes. After you install Evade, play without a network. Sign in to sync progress across devices. Purchases need a store connection to buy or restore Remove Ads and diamond packs. Use Restore Purchases on a new phone with the same Apple or Google account."
+				"a": "Yes. After you install Evade, play without a network. Sign in or turn on Sync with iCloud on Apple devices to sync progress. Purchases need a store connection to buy or restore Remove Ads and diamond packs. Use Restore Purchases on a new phone with the same Apple or Google account."
 			},
 			{
 				"q": "What one-finger dodge game is on the App Store?",
@@ -261,7 +261,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Sign in with Apple or Google to sync progress."
+								"text": "Sign in with Apple or Google to sync progress. You can also turn on Sync with iCloud without signing in to Evade."
 							}
 						]
 					},
@@ -491,7 +491,7 @@ export const apps: Record<Slug, AppData> = {
 									"bold": true
 								},
 								{
-									"text": " are consumable and stored on your device. They can't be restored after deleting the app."
+									"text": " are consumable. Restore Purchases does not restore them. Sign in to sync progress, including diamond transactions, scores, cosmetics and settings. On Apple devices you can also turn on Sync with iCloud."
 								}
 							],
 							[
@@ -739,7 +739,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Choose System, Light or Dark in Settings."
+								"text": "Choose System, Light or Dark in Settings. TaleMe copies only your Appearance choice across Apple devices. This happens only after you turn on Sync with iCloud in Account."
 							}
 						]
 					}
@@ -913,6 +913,19 @@ export const apps: Record<Slug, AppData> = {
 									"text": ") or Google Play."
 								}
 							]
+						]
+					}
+				]
+			},
+			{
+				"title": "Sync with iCloud",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Only Appearance is copied across Apple devices, and only after you turn on Sync with iCloud in Account. Turning it off, deleting your account or deleting the app leaves the copy in iCloud."
+							}
 						]
 					}
 				]
@@ -1287,7 +1300,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Calculations stay on your device."
+								"text": "Calculations stay on your device unless you sign in or enable Sync with iCloud to sync your tape and saved results."
 							}
 						]
 					},
@@ -1471,7 +1484,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "The tape keeps your results. Sign in to sync your tape and saved results across devices. Tap a line to reuse its value. Long-press a line to copy or delete it. Share the whole tape from the tape header or Settings."
+									"text": "The tape keeps your results. Sign in or turn on Sync with iCloud on Apple devices to sync your newest 500 tape lines and saved results. Tap a line to reuse its value. Long-press a line to copy or delete it. Share the whole tape from the tape header or Settings."
 								}
 							]
 						]
@@ -1722,7 +1735,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "What tip tracker shows hourly rate for servers?",
-				"a": "Cashout logs hours, cash tips, card tips and tip-out for each shift, then shows hourly pay with wage included. It works without an account. Sign in to sync shifts and jobs across devices. It is not tax advice."
+				"a": "Cashout logs hours, cash tips, card tips and tip-out for each shift, then shows hourly pay with wage included. It works without an account. Sign in or turn on Sync with iCloud on Apple devices to sync shifts, jobs and non-device settings. It is not tax advice."
 			},
 			{
 				"q": "How do I track tip-out and real hourly pay?",
@@ -1734,7 +1747,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "Cashout vs TipJoy",
-				"a": "TipJoy’s site says it is iPhone-only (iOS 17+) and keeps tip data on the device with optional iCloud backup. Cashout works offline and offers optional account sync for shifts and jobs. Both separate cash, card and tip-out. Source: tipjoy.app and Cashout’s App Store / Play listing plans."
+				"a": "TipJoy’s site says it is iPhone-only (iOS 17+) and keeps tip data on the device with optional iCloud backup. Cashout works offline and offers optional account sync for shifts, jobs and non-device settings, plus optional iCloud sync on Apple devices. Both separate cash, card and tip-out. Source: tipjoy.app and Cashout’s App Store / Play listing plans."
 			}
 		],
 		"tool": {
@@ -1881,7 +1894,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Save shifts on your device without an account."
+								"text": "Save shifts on your device without an account. Sync shifts, jobs and settings with iCloud or sign in to sync across platforms."
 							}
 						]
 					},
@@ -2254,7 +2267,7 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Cashout works without an account. Sign in to sync your shifts and jobs across devices."
+									"text": "Cashout works without an account. Sign in or turn on Sync with iCloud on Apple devices to sync shifts, jobs and non-device settings."
 								}
 							],
 							[
@@ -2705,7 +2718,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Saved places and log entries stay on your device unless you sign in to sync them. Synced coordinates are rounded to two decimal places."
+								"text": "Saved places and log entries stay on your device unless you sign in or turn on Sync with iCloud. Synced coordinates are rounded to two decimal places."
 							}
 						]
 					},
@@ -2971,7 +2984,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Your practice log stays on your iPhone unless you sign in. Sign in to sync your log and saved fields across devices. Export it from the Log tab. Existing entries can always be exported, with or without Pro."
+									"text": "Your practice log and saved fields stay on your device unless you sign in or turn on Sync with iCloud on Apple devices. Both options sync your log and saved fields. Export it from the Log tab. Existing entries can always be exported, with or without Pro."
 								}
 							],
 							[
@@ -3104,7 +3117,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "Is there a teleprompter app that follows my voice?",
-				"a": "Cuecard can scroll by voice on iPhone when you allow the microphone. It matches what you say to the script and moves the line. You can also set a fixed scroll speed. Sign in to sync scripts across devices."
+				"a": "Cuecard can scroll by voice on iPhone when you allow the microphone. It matches what you say to the script and moves the line. You can also set a fixed scroll speed. Sign in or turn on Sync with iCloud on Apple devices to sync only scripts. Settings stay on this device."
 			},
 			{
 				"q": "What teleprompter works for YouTube recording?",
@@ -3116,7 +3129,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "Cuecard vs Open Prompter",
-				"a": "Open Prompter (openprompter.app) is a free open-source teleprompter for iPhone and iPad with on-device voice follow and no account. Cuecard is a teleprompter from Lior Polak with optional voice follow on iPhone, fixed-speed scroll and mirrored text for glass. Cuecard can sync scripts when you sign in. Source: openprompter.app and Cuecard’s App Store listing."
+				"a": "Open Prompter (openprompter.app) is a free open-source teleprompter for iPhone and iPad with on-device voice follow and no account. Cuecard is a teleprompter from Lior Polak with optional voice follow on iPhone, fixed-speed scroll and mirrored text for glass. Cuecard can sync scripts through sign-in or optional iCloud sync on Apple devices. Source: openprompter.app and Cuecard’s App Store listing."
 			}
 		],
 		"tool": {
@@ -3282,7 +3295,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Cuecard works without an account."
+								"text": "Sync with iCloud works without a Cuecard account."
 							}
 						]
 					}
@@ -3556,7 +3569,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Export all scripts as text files from Settings. Sign in to sync scripts across devices."
+									"text": "Export all scripts as text files from Settings. Sign in or turn on Sync with iCloud on Apple devices to sync only scripts. Settings stay on this device."
 								}
 							]
 						]
@@ -3755,7 +3768,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "Can I measure land area without an account?",
-				"a": "Yes. Acreage opens to the map with no sign-up. Sign in to sync saved measurements and units across devices. You can save a small number of measurements for free. Pro raises the save limit and adds walk mode and exports."
+				"a": "Yes. Acreage opens to the map with no sign-up. Sign in or turn on Sync with iCloud on iPhone to sync only area and length units. Saved measurements stay on this device. You can save a small number of measurements for free. Pro raises the save limit and adds walk mode and exports."
 			},
 			{
 				"q": "How do I measure fence length on a map?",
@@ -3815,7 +3828,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Measure on a satellite map without an account."
+								"text": "Measure on a satellite map without an account. To sync area and length units, sign in or turn on Sync with iCloud in Settings."
 							}
 						]
 					}
@@ -4434,7 +4447,7 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Works without an account. Sign in to sync saved measurements and unit preferences across devices. Deleting the app removes local copies. Use Share to keep a copy."
+									"text": "Works without an account. Sign in or turn on Sync with iCloud on iPhone to sync only area and length units. Saved measurements stay on this device. Deleting the app removes local copies. Use Share to keep a copy."
 								}
 							],
 							[
@@ -4541,7 +4554,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "What app shows deep sleep trends from Apple Health?",
-				"a": "DeepWave reads sleep stages from Apple Health on iPhone or Health Connect on Android. It charts deep sleep over days and weeks so you can see what moved with habits you log. Health data stays on the device. Sign in to sync sound settings."
+				"a": "DeepWave reads sleep stages from Apple Health on iPhone or Health Connect on Android. It charts deep sleep over days and weeks so you can see what moved with habits you log. Health data stays on the device. Sign in to sync only noise color, volume and timer. On iPhone and iPad, you can also turn on Sync with iCloud for those three settings. It starts off."
 			},
 			{
 				"q": "Is there an app that plays sounds during deep sleep?",
@@ -4794,7 +4807,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "DeepWave works without an account."
+								"text": "DeepWave works without an account. Sign in or turn on Sync with iCloud to sync just noise color, volume and timer."
 							}
 						]
 					},
@@ -5221,7 +5234,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Sleep data stays on your device. Sign in to sync sound settings across devices. Export and Import in Settings transfer your evening log. Import merges logs. Messages and recordings stay on the original device."
+								"text": "Sleep data stays on your device. Sign in to sync only noise color, volume and timer. On iPhone and iPad, you can also turn on Sync with iCloud for those three settings. It starts off. Export and Import in Settings transfer your evening log. Import merges logs. Messages and recordings stay on the original device."
 							}
 						]
 					}
@@ -5311,8 +5324,8 @@ export const apps: Record<Slug, AppData> = {
 	"heyfitt": {
 		"intent": "Plan your week and track your protein",
 		"title": "HeyFitt Workout and Meal Log | Plan Your Week and Track Protein",
-		"metaDescription": "Plan your workouts and track protein from 326,000 foods. Sign in to sync training plans across devices. Your daily journal stays on your phone.",
-		"answer": "HeyFitt lets you plan workouts and log meals offline. Sign in to sync your training plan across devices.",
+		"metaDescription": "Plan your workouts and track protein from 326,000 foods. Sign in or turn on Sync with iCloud on Apple devices to sync only your training plan. Your daily journal stays on your phone.",
+		"answer": "HeyFitt lets you plan workouts and log meals offline. Sign in or turn on Sync with iCloud on Apple devices to sync only your training plan.",
 		"questions": [
 			{
 				"q": "What is HeyFitt?",
@@ -5332,7 +5345,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "What does HeyFitt sync across devices?",
-				"a": "Sign in with the same account on each device to sync your training plan. Journal entries and daily targets stay on each device. Export your journal as a CSV before switching phones."
+				"a": "Sign in or turn on Sync with iCloud on Apple devices to sync only your training plan. Journal entries and daily targets stay on each device. Export your journal as a CSV before switching phones."
 			},
 			{
 				"q": "Can I log calories and workouts on the same day without signing up?",
@@ -5470,7 +5483,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Your journal works offline without an account. Review nutrition values before saving. HeyFitt is a personal log for general wellness."
+								"text": "Your journal works offline without an account. Sign in or turn on Sync with iCloud to sync just your training plan. Review nutrition values before saving. HeyFitt is a personal log for general wellness."
 							}
 						]
 					}
@@ -5641,6 +5654,14 @@ export const apps: Record<Slug, AppData> = {
 						"content": [
 							{
 								"text": "Open Plan and select a goal and food preference. Tap a suggestion. Log it for today or choose another day."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Sign in to sync your training plan across devices. On Apple devices, you can also turn on Sync with iCloud in Settings. It starts off. Only the plan syncs. Your journal stays on this device."
 							}
 						]
 					}
@@ -6077,7 +6098,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Saved spots, limits and presets stay on your device."
+								"text": "Saved spots stay on your device. You can sync your limits and alert hours with iCloud or an optional account."
 							}
 						]
 					},
@@ -6324,7 +6345,7 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Saved spots, limits and presets stay on your device. Liftwind works without an account."
+									"text": "Saved spots and presets stay on your device. Sign in with Apple or Google to sync limits and alert hours. Firebase Authentication uses your email and user ID. Delete account removes the Firestore copy. On Apple devices, Sync with iCloud starts off. If you turn it on, your device and iCloud copies stay after account deletion."
 								}
 							],
 							[
@@ -6469,7 +6490,7 @@ export const apps: Record<Slug, AppData> = {
 	"wanderink": {
 		"intent": "Every country you have been, inked onto one map",
 		"title": "Wanderink Countries Visited Map | Tap the Countries You Have Been",
-		"metaDescription": "Tap the countries you have been and the map fills in. All 242 countries and 50 US states are free, with iCloud sync and CSV export on your phone.",
+		"metaDescription": "Tap the countries you have been and the map fills in. All 242 countries and 50 US states are free, with optional account sync, iCloud sync on Apple devices and CSV export.",
 		"answer": "Wanderink is a countries visited map. Tap a country to mark it visited, lived or want, and the counts add up.",
 		"questions": [
 			{
@@ -6478,7 +6499,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "What is free in Wanderink?",
-				"a": "Marking every country and US state, the counts, iCloud sync, and CSV and JSON export and import are free. The free version shows a banner ad on List and Stats. Pro adds the extra state maps, dates, notes, the timeline and chart, the poster image, color themes and the widget."
+				"a": "Marking every country and US state, the counts, optional account sync, iCloud sync on Apple devices, and CSV and JSON export and import are free. The free version shows a banner ad on List and Stats. Pro adds the extra state maps, dates, notes, the timeline and chart, the poster image, color themes and the widget."
 			},
 			{
 				"q": "Where does the Wanderink map come from?",
@@ -6486,7 +6507,7 @@ export const apps: Record<Slug, AppData> = {
 			},
 			{
 				"q": "Can I move my map to a new phone?",
-				"a": "Sign in to iCloud and turn on iCloud sync in Settings. On the new phone, install Wanderink and turn sync on. For a copy outside iCloud, export CSV or JSON on the old phone and import it on the new one."
+				"a": "In Settings, open Account and sign in on both phones to sync places, dates, notes and map colors. On Apple devices, Sync with iCloud starts off. You can turn it on for both devices using the same iCloud account. For a copy outside iCloud, export CSV or JSON on the old phone and import it on the new one."
 			}
 		],
 		"tool": null,
@@ -6603,7 +6624,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "iCloud sync keeps the map on your devices."
+								"text": "Turn on Sync with iCloud in Settings or sign in to sync places, dates, notes and map colors across devices."
 							}
 						]
 					},
@@ -6918,7 +6939,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Marking every country and US state is free. iCloud sync, CSV export and JSON export and import are free. The free version shows a banner ad on List and Stats."
+									"text": "Marking every country and US state is free. Optional account sync, Sync with iCloud on Apple devices, CSV export and JSON export and import are free. The free version shows a banner ad on List and Stats."
 								}
 							],
 							[
@@ -6968,7 +6989,7 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Your map stays in iCloud and on your device. The developer has no access to your iCloud storage."
+									"text": "Sign in to sync places, dates, notes and map colors. Firestore stores the signed-in copy. On Apple devices, Sync with iCloud is off by default."
 								}
 							],
 							[
@@ -6978,7 +6999,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Turn on iCloud sync in Settings, then install Wanderink on the new phone and turn sync on."
+									"text": "In Settings, open Account and sign in on both phones. Use the same account on iPhone or Android. On Apple devices, you can also turn on Sync with iCloud on both devices using the same iCloud account."
 								}
 							],
 							[
@@ -7405,7 +7426,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Stands and bearings stay on your device."
+								"text": "Stand names, bearings and notes stay on your device. Sign in or turn on Sync with iCloud to sync your evening alert preference."
 							}
 						]
 					},
@@ -7640,7 +7661,7 @@ export const apps: Record<Slug, AppData> = {
 						"items": [
 							[
 								{
-									"text": "Windhold has no account and no sign in. Your stands, bearings and notes stay on your device."
+									"text": "Sign in to sync your evening alert preference. Signing in also links purchases to your account. You can turn on Sync with iCloud separately on Apple devices. Your stands, bearings and notes stay on your device."
 								}
 							],
 							[
