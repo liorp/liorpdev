@@ -2312,7 +2312,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Subscribe to Pro Monthly or Pro Yearly. Eligible new yearly subscribers may get a free trial when the App Store offers one. Sale prices, when active, are on the Price section of this page."
+									"text": "Subscribe to Pro Monthly or Pro Yearly. Eligible new yearly subscribers may get an introductory offer. The App Store shows it before you buy. Sale prices, when active, are on the Price section of this page."
 								}
 							],
 							[
@@ -2539,7 +2539,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "HeatCheck shows coaches and athletic trainers the WBGT for their field and the activity category that applies."
+								"text": "Plan 4 PM practice by noon."
 							}
 						]
 					},
@@ -2547,58 +2547,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "It reads the National Weather Service hourly Wet Bulb Globe Temperature forecast for your location or a place you search for."
-							}
-						]
-					},
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "The WBGT for this hour, in large type."
-								}
-							],
-							[
-								{
-									"text": "The category and the activity guidance from the table you chose."
-								}
-							],
-							[
-								{
-									"text": "The next 24 hours, hour by hour. Tap an hour for its guidance."
-								}
-							]
-						]
-					},
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Pick the table your organisation uses."
-							}
-						]
-					},
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Korey Stringer Institute regional table, Category 1, 2 or 3."
-								}
-							],
-							[
-								{
-									"text": "American College of Sports Medicine national table, for fit or for high-risk athletes."
-								}
-							]
-						]
-					},
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Every threshold comes from the published table. The app shows the source for each one."
+								"text": "For coaches and athletic trainers who follow a heat table."
 							}
 						]
 					},
@@ -2606,7 +2555,20 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Free features have no time limit: the current reading, its category and guidance, and the 24-hour forecast. The free version shows a banner ad on the Log and Settings screens. The reading screen has no ads."
+								"text": "See this hour's WBGT, the activity call, and the next 24 hours."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Free Hourly Forecast",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Search for a field or use your current location."
 							}
 						]
 					},
@@ -2614,33 +2576,145 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "HeatCheck Pro adds:"
+								"text": "Save one place without an account."
 							}
 						]
 					},
 					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Saved places for every field and venue you coach at."
-								}
-							],
-							[
-								{
-									"text": "A practice log with time, WBGT, category and a note. Log the forecast or your own meter reading."
-								}
-							],
-							[
-								{
-									"text": "PDF and CSV export of the log."
-								}
-							],
-							[
-								{
-									"text": "A notification before the forecast rises into the category you choose."
-								}
-							]
+						"type": "p",
+						"content": [
+							{
+								"text": "Compare practice times by color and category."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Choose Your Heat Table",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Pick a Korey Stringer Institute (KSI) regional table, Category 1, 2 or 3."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Select an American College of Sports Medicine (ACSM) table for fit or high-risk athletes."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Check each threshold's source in Settings."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Appearance",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Choose System, Light or Dark in Settings."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "HeatCheck Pro",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Get an alert before the forecast reaches your chosen category."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Compare forecasts for multiple saved fields."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Log a forecast or an on-site meter reading with a note."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Export the practice log as a PDF or CSV file."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Forecast Coverage",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The National Weather Service provides Wet Bulb Globe Temperature (WBGT) forecasts."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Coverage depends on local WBGT forecasts in the US and its territories."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The forecast covers a 2.5 km area. Turf, shade and wind can affect conditions at your field. Measure on site if your policy requires it. Follow your organization's heat policy. HeatCheck does not give medical advice."
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Your Data and Ads",
+				"blocks": [
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Saved places and log entries stay on your device unless you sign in to sync them. Synced coordinates are rounded to two decimal places."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "The free version shows banner ads on Log and Settings."
+							}
 						]
 					},
 					{
@@ -2650,56 +2724,30 @@ export const apps: Record<Slug, AppData> = {
 								"text": "Every purchase removes ads."
 							}
 						]
-					},
+					}
+				]
+			},
+			{
+				"title": "Plans",
+				"blocks": [
 					{
 						"type": "p",
 						"content": [
 							{
-								"text": "Prices in the US:"
+								"text": "Pro is a monthly or yearly subscription. Eligible new subscribers can get a lower price for the first year. The App Store shows the current offer before you buy. Remove Ads is a one-time purchase."
 							}
 						]
-					},
-					{
-						"type": "list",
-						"items": [
-							[
-								{
-									"text": "Pro Yearly: $9.99 a year, with a 7-day free trial for new subscribers."
-								}
-							],
-							[
-								{
-									"text": "Pro Monthly: $2.99 a month."
-								}
-							],
-							[
-								{
-									"text": "Remove Ads: $2.99 once. Pro features stay locked."
-								}
-							]
-						]
-					},
+					}
+				]
+			},
+			{
+				"title": "Subscription Terms",
+				"blocks": [
 					{
 						"type": "p",
 						"content": [
 							{
-								"text": "Safety: the number is a National Weather Service forecast for a 2.5 km area. Turf, shade and wind at your field can change it. Measure on site if your policy requires it. Always follow your school's, association's or employer's heat policy. HeatCheck does not give medical advice."
-							}
-						]
-					},
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Works in the United States and its territories where the National Weather Service publishes a WBGT forecast. Works without an account. Sign in to sync saved fields and your practice log across devices."
-							}
-						]
-					},
-					{
-						"type": "p",
-						"content": [
-							{
-								"text": "Subscription terms: Pro Monthly and Pro Yearly renew automatically at the price shown. Payment is charged to your Apple Account when you confirm the purchase. A free trial converts to a paid subscription when it ends. A subscription renews unless you cancel at least 24 hours before the end of the current period. Manage or cancel it in your Apple Account settings."
+								"text": "Apple charges your Apple Account when you confirm a purchase. An introductory offer converts to the regular price when it ends. Pro subscriptions renew automatically unless canceled at least 24 hours before the current period ends. Manage or cancel your subscription in your Apple Account settings."
 							}
 						]
 					},
@@ -2724,6 +2772,14 @@ export const apps: Record<Slug, AppData> = {
 							{
 								"text": "https://www.liorp.dev/privacy/#heatcheck",
 								"href": "https://www.liorp.dev/privacy/#heatcheck"
+							}
+						]
+					},
+					{
+						"type": "p",
+						"content": [
+							{
+								"text": "Made by Lior Polak, an independent app developer."
 							}
 						]
 					}
@@ -2888,7 +2944,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Pro Yearly and Pro Monthly are subscriptions. Remove Ads is a one-time purchase that removes ads only. US prices and any sale are on the Price section of this page. The app shows your local price before you buy. Eligible new yearly subscribers may get a free trial when the App Store offers one."
+									"text": "Pro Yearly and Pro Monthly are subscriptions. Remove Ads is a one-time purchase that removes ads only. US prices and any sale are on the Price section of this page. The app shows your local price before you buy. Eligible new yearly subscribers may get an introductory offer. The App Store shows it before you buy."
 								}
 							],
 							[
@@ -3549,7 +3605,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Pro Yearly and Pro Monthly are subscriptions. Remove Ads is a one-time purchase that removes ads only. US prices and any sale are on the Price section of this page. The app shows your local price before you buy. Eligible new yearly subscribers may get a free trial when the App Store offers one."
+								"text": "Pro Yearly and Pro Monthly are subscriptions. Remove Ads is a one-time purchase that removes ads only. US prices and any sale are on the Price section of this page. The app shows your local price before you buy. Eligible new yearly subscribers may get an introductory offer. The App Store shows it before you buy."
 							}
 						]
 					},
@@ -4312,7 +4368,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Pro Yearly and Pro Monthly are subscriptions. Remove Ads is a one-time purchase that removes ads only. US prices and any sale are on the Price section of this page. The app shows your local price before you buy. Eligible new yearly subscribers may get a free trial when the App Store offers one. Subscriptions renew automatically. Cancel in Settings › Apple Account › Subscriptions at least 24 hours before the period ends."
+									"text": "Pro Yearly and Pro Monthly are subscriptions. Remove Ads is a one-time purchase that removes ads only. US prices and any sale are on the Price section of this page. The app shows your local price before you buy. Eligible new yearly subscribers may get an introductory offer. The App Store shows it before you buy. Subscriptions renew automatically. Cancel in Settings › Apple Account › Subscriptions at least 24 hours before the period ends."
 								}
 							],
 							[
@@ -6000,7 +6056,7 @@ export const apps: Record<Slug, AppData> = {
 						"type": "p",
 						"content": [
 							{
-								"text": "Pro Yearly includes a 7-day free trial for new subscribers."
+								"text": "The App Store shows any introductory offer you qualify for before you subscribe."
 							}
 						]
 					},
@@ -6159,7 +6215,7 @@ export const apps: Record<Slug, AppData> = {
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6848051852",
-		"storeUrl": null,
+		"storeUrl": "https://apps.apple.com/us/app/liftwind-drone-weather/id6848051852",
 		"accent": "#006160",
 		"supportEmail": "liftwind@liorp.dev",
 		"icon": "/liftwind/icon.png",
@@ -6308,7 +6364,7 @@ export const apps: Record<Slug, AppData> = {
 							],
 							[
 								{
-									"text": "Pro Yearly includes a 7-day free trial for new subscribers. The App Store shows the current price and any offer before you buy."
+									"text": "New Pro Yearly subscribers may get an introductory offer. The App Store shows the current price and any offer before you buy."
 								}
 							],
 							[

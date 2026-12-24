@@ -2,6 +2,48 @@
 	"app": "offcut",
 	"releases": [
 		{
+			"version": "1.6.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 19,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 19,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": ["Crash reports help us find where the app stopped working."]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		},
+		{
+			"version": "1.5.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 17,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 17,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"The Settings row for open-source credits is now named Licenses."
+				]
+			},
+			"fixes": {
+				"en-US": []
+			}
+		},
+		{
 			"version": "1.4.0",
 			"date": null,
 			"platforms": {

@@ -2,6 +2,32 @@
 	"app": "heatcheck",
 	"releases": [
 		{
+			"version": "1.5.0",
+			"date": null,
+			"platforms": {
+				"ios": {
+					"build": 26,
+					"status": "unreleased"
+				},
+				"android": {
+					"versionCode": 19,
+					"status": "unreleased"
+				}
+			},
+			"highlights": {
+				"en-US": [
+					"Delete account now removes your cloud data in all Lior Polak apps. Data on this device stays."
+				]
+			},
+			"fixes": {
+				"en-US": [
+					"The purchase screen shows the introductory price, how long it lasts and the renewal price from the store.",
+					"Yearly is always the plan selected first on the purchase screen.",
+					"Which ad types you see no longer depends on a remote setting."
+				]
+			}
+		},
+		{
 			"version": "1.4.0",
 			"date": null,
 			"platforms": {
