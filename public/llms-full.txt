@@ -33,7 +33,7 @@ Spend diamonds on new shapes or colors.
 Add a trail or change the background.
 Play Offline
 Start without an account. Evade saves progress on your device.
-Sign in with Apple or Google to sync progress.
+Sign in with Apple or Google to sync progress. You can also turn on Sync with iCloud without signing in to Evade.
 Choose a left-handed or right-handed layout.
 Appearance
 Choose System, Light or Dark in Settings.
@@ -67,7 +67,7 @@ Evade is a one-thumb dodge game. Shapes chase the green dot and you drag to stay
 Collect boosters during a run to change how the green dot moves or how shapes behave for a short time. Debuffs do the opposite when you hit them. Read each pickup’s effect on the tutorial screen. Diamonds you earn can buy more help in the shop between runs.
 
 **Does Evade work offline?**
-Yes. After you install Evade, play without a network. Sign in to sync progress across devices. Purchases need a store connection to buy or restore Remove Ads and diamond packs. Use Restore Purchases on a new phone with the same Apple or Google account.
+Yes. After you install Evade, play without a network. Sign in or turn on Sync with iCloud on Apple devices to sync progress. Purchases need a store connection to buy or restore Remove Ads and diamond packs. Use Restore Purchases on a new phone with the same Apple or Google account.
 
 **What one-finger dodge game is on the App Store?**
 Evade is a one-finger arcade game. Drag the green dot through gaps as shapes fall. Points rise for every shape you avoid. It runs offline after install. Remove Ads is a one-time purchase.
@@ -91,7 +91,7 @@ You can replay the intro tutorial any time from Settings.
 Remove Ads is a one-time purchase. To get it back on a new device, tap Restore Purchases in Settings with the same Apple or Google account.
 
 **Can I restore diamond packs?**
-Diamond packs are consumable and stored on your device. They can't be restored after deleting the app.
+Diamond packs are consumable. Restore Purchases does not restore them. Sign in to sync progress, including diamond transactions, scores, cosmetics and settings. On Apple devices you can also turn on Sync with iCloud.
 
 **How do I get a refund?**
 Refunds are handled by Apple (reportaproblem.apple.com) or Google Play.
@@ -125,7 +125,7 @@ Send the finished story to friends from the reveal screen.
 On supported iPhones with Apple Intelligence, tap Name this story.
 Your iPhone suggests a title on device with iOS 26 or later.
 Appearance
-Choose System, Light or Dark in Settings.
+Choose System, Light or Dark in Settings. TaleMe copies only your Appearance choice across Apple devices. This happens only after you turn on Sync with iCloud in Account.
 Plans
 Free to play.
 Remove Ads is a one-time purchase.
@@ -172,6 +172,9 @@ Remove Ads is a one-time purchase. To restore it on a new device, go to Account 
 **How do I get a refund?**
 Refunds are handled by Apple (reportaproblem.apple.com) or Google Play.
 
+**What does TaleMe copy to iCloud?**
+Only Appearance is copied across Apple devices, and only after you turn on Sync with iCloud in Account. Turning it off, deleting your account or deleting the app leaves the copy in iCloud.
+
 **How do I delete my account?**
 Account → Delete account erases every room you joined and signs you out. Pass-and-play stories on your device are removed when you delete the app.
 
@@ -215,7 +218,7 @@ Count wall studs and plate boards at your chosen spacing.
 Save results by name and export them as CSV.
 Both Pro plans turn off ads.
 Free Access
-Calculations stay on your device.
+Calculations stay on your device unless you sign in or enable Sync with iCloud to sync your tape and saved results.
 You may see ads on Trades and Settings.
 When available, watch an ad to use a trade tool once.
 Plans
@@ -288,7 +291,7 @@ Length × length gives an area, × a third length gives a volume. Length ÷ leng
 Each result lists its conversions underneath. Tap one to show results that way. Set fraction precision and default units in Settings.
 
 **How does the tape work?**
-The tape keeps your results. Sign in to sync your tape and saved results across devices. Tap a line to reuse its value. Long-press a line to copy or delete it. Share the whole tape from the tape header or Settings.
+The tape keeps your results. Sign in or turn on Sync with iCloud on Apple devices to sync your newest 500 tape lines and saved results. Tap a line to reuse its value. Long-press a line to copy or delete it. Share the whole tape from the tape header or Settings.
 
 **How do the trade tools work?**
 Rafter & Triangle: fill any two of rise, run, diagonal and pitch (inches of rise per 12 of run). Stairs: total rise from finished floor to finished floor, maximum riser (7 3/4″ by default) and tread depth. Always check your local building code. Board Feet, Concrete and Studs & Plates: bare numbers use the unit shown in each tool's note. Type ′ ″ ft in mm or m to use another unit. Tap a dimension in any result to send it to the calculator. Save results by name and export them as CSV.
@@ -336,7 +339,7 @@ Choose when your workweek starts.
 Compare totals by week, month or year.
 Share an earnings card or your year in review.
 Back Up Your Shifts
-Save shifts on your device without an account.
+Save shifts on your device without an account. Sync shifts, jobs and settings with iCloud or sign in to sync across platforms.
 Export a backup file.
 Import a backup without deleting existing shifts.
 Cashout does not give tax advice.
@@ -404,7 +407,7 @@ Tip-out is the share of tips you give coworkers such as bussers, bartenders or h
 Tap Log a shift, pick the job, and enter hours, wages, tips and tip-out. Cashout stores each shift on the phone and totals the week. Add more jobs when you work more than one place. Pro adds Quick entry and longer history for busy weeks.
 
 **What tip tracker shows hourly rate for servers?**
-Cashout logs hours, cash tips, card tips and tip-out for each shift, then shows hourly pay with wage included. It works without an account. Sign in to sync shifts and jobs across devices. It is not tax advice.
+Cashout logs hours, cash tips, card tips and tip-out for each shift, then shows hourly pay with wage included. It works without an account. Sign in or turn on Sync with iCloud on Apple devices to sync shifts, jobs and non-device settings. It is not tax advice.
 
 **How do I track tip-out and real hourly pay?**
 Enter tip-out as its own field when you save a shift. Cashout subtracts tip-out before it computes take-home and hourly rate. Keep cash and card tips separate so paycheck checks stay clear.
@@ -413,7 +416,7 @@ Enter tip-out as its own field when you save a shift. Cashout subtracts tip-out 
 Yes. Cashout is built for servers, bartenders and delivery drivers. Each job can have its own wage. The calendar shows shifts by day. Free covers totals and the calendar. Pro adds comparisons, goals and CSV export.
 
 **Cashout vs TipJoy**
-TipJoy’s site says it is iPhone-only (iOS 17+) and keeps tip data on the device with optional iCloud backup. Cashout works offline and offers optional account sync for shifts and jobs. Both separate cash, card and tip-out. Source: tipjoy.app and Cashout’s App Store / Play listing plans.
+TipJoy’s site says it is iPhone-only (iOS 17+) and keeps tip data on the device with optional iCloud backup. Cashout works offline and offers optional account sync for shifts, jobs and non-device settings, plus optional iCloud sync on Apple devices. Both separate cash, card and tip-out. Source: tipjoy.app and Cashout’s App Store / Play listing plans.
 
 **What counts as tip-out?**
 Enter the tips you shared with coworkers during the shift. Tip-out lowers the hourly rate Cashout reports for that shift.
@@ -434,7 +437,7 @@ Add more jobs in Settings, under Jobs and wages. Each job has its own wage. A ne
 Tap any shift to edit or delete it. Pick the day your pay week starts in Settings.
 
 **How do I back up my shifts?**
-Cashout works without an account. Sign in to sync your shifts and jobs across devices. In Settings, Export Backup saves one file with all your data. Keep it in Files, iCloud Drive or email. In Settings, Import Backup adds the shifts from a backup file. Shifts you already have stay as they are. Importing the same file twice is safe. Deleting the app deletes its data. Export a backup first.
+Cashout works without an account. Sign in or turn on Sync with iCloud on Apple devices to sync shifts, jobs and non-device settings. In Settings, Export Backup saves one file with all your data. Keep it in Files, iCloud Drive or email. In Settings, Import Backup adds the shifts from a backup file. Shifts you already have stay as they are. Importing the same file twice is safe. Deleting the app deletes its data. Export a backup first.
 
 **What is free, and what does Cashout Pro add?**
 The free version logs shifts, shows totals and the calendar, and makes backups. These have no limits. Cashout Pro adds best day of the week, trend charts, income goals, CSV export for taxes and Quick entry. It also removes all ads. Remove Ads is a one-time purchase. It removes ads and keeps the free features. It does not include Pro features.
@@ -490,7 +493,7 @@ The National Weather Service provides Wet Bulb Globe Temperature (WBGT) forecast
 Coverage depends on local WBGT forecasts in the US and its territories.
 The forecast covers a 2.5 km area. Turf, shade and wind can affect conditions at your field. Measure on site if your policy requires it. Follow your organization's heat policy. HeatCheck does not give medical advice.
 Your Data and Ads
-Saved places and log entries stay on your device unless you sign in to sync them. Synced coordinates are rounded to two decimal places.
+Saved places and log entries stay on your device unless you sign in or turn on Sync with iCloud. Synced coordinates are rounded to two decimal places.
 The free version shows banner ads on Log and Settings.
 Every purchase removes ads.
 Plans
@@ -581,7 +584,7 @@ Forecast alerts use the last forecast the app downloaded. They refresh when you 
 On a new iPhone, use Restore Purchases in Settings with the same Apple Account.
 
 **Where is my practice log stored?**
-Your practice log stays on your iPhone unless you sign in. Sign in to sync your log and saved fields across devices. Export it from the Log tab. Existing entries can always be exported, with or without Pro.
+Your practice log and saved fields stay on your device unless you sign in or turn on Sync with iCloud on Apple devices. Both options sync your log and saved fields. Export it from the Log tab. Existing entries can always be exported, with or without Pro.
 
 **How do I get a refund?**
 Apple handles refunds at reportaproblem.apple.com.
@@ -619,7 +622,7 @@ Import plain text, Markdown or RTF files.
 Check the word count and estimated reading time as you write.
 Export scripts as text files.
 Your scripts sync across devices when you sign in.
-Cuecard works without an account.
+Sync with iCloud works without a Cuecard account.
 Appearance
 Choose System, Light or Dark in Settings.
 Record With Cuecard Pro
@@ -678,7 +681,7 @@ Cuecard Pro listens as you speak and advances the script with Voice follow. Spee
 Start near your natural speaking pace, then nudge slower if you rush. Faster speeds suit short lines you already know. Adjust while the prompter runs so the current line stays near the center. Save the speed with the script in Cuecard for the next take.
 
 **Is there a teleprompter app that follows my voice?**
-Cuecard can scroll by voice on iPhone when you allow the microphone. It matches what you say to the script and moves the line. You can also set a fixed scroll speed. Sign in to sync scripts across devices.
+Cuecard can scroll by voice on iPhone when you allow the microphone. It matches what you say to the script and moves the line. You can also set a fixed scroll speed. Sign in or turn on Sync with iCloud on Apple devices to sync only scripts. Settings stay on this device.
 
 **What teleprompter works for YouTube recording?**
 Cuecard is a teleprompter for reading to a camera or a room. Paste a script, mirror the text if you use glass, and scroll by speed or by voice. It works without an account. Record with your usual camera app beside it.
@@ -687,7 +690,7 @@ Cuecard is a teleprompter for reading to a camera or a room. Paste a script, mir
 Cuecard lets you paste a script and scroll for free. Ads may appear in the free version. Pro unlocks longer scripts and extra controls through the App Store. Restore Purchases brings Pro back on a new phone.
 
 **Cuecard vs Open Prompter**
-Open Prompter (openprompter.app) is a free open-source teleprompter for iPhone and iPad with on-device voice follow and no account. Cuecard is a teleprompter from Lior Polak with optional voice follow on iPhone, fixed-speed scroll and mirrored text for glass. Cuecard can sync scripts when you sign in. Source: openprompter.app and Cuecard’s App Store listing.
+Open Prompter (openprompter.app) is a free open-source teleprompter for iPhone and iPad with on-device voice follow and no account. Cuecard is a teleprompter from Lior Polak with optional voice follow on iPhone, fixed-speed scroll and mirrored text for glass. Cuecard can sync scripts through sign-in or optional iCloud sync on Apple devices. Source: openprompter.app and Cuecard’s App Store listing.
 
 **When should I mirror my script?**
 Mirror the text when reading its reflection in teleprompter glass. Leave mirror off when the phone screen faces you directly.
@@ -708,7 +711,7 @@ Mirror flips the text so it reads correctly in teleprompter glass.
 A Bluetooth keyboard or page turner works. Space starts and pauses. The arrow keys move the text.
 
 **Where are my scripts stored?**
-Export all scripts as text files from Settings. Sign in to sync scripts across devices.
+Export all scripts as text files from Settings. Sign in or turn on Sync with iCloud on Apple devices to sync only scripts. Settings stay on this device.
 
 **How does voice follow work?**
 Voice follow listens as you read and scrolls to match. It waits when you pause and finds your place after an ad-lib. Speech recognition runs on your iPhone. Audio is not sent anywhere. If your language has no on-device model, Cuecard tells you and you can keep using scroll mode.
@@ -752,7 +755,7 @@ App Store: https://apps.apple.com/us/app/acreage-land-area-measure/id6846025501
 ### What it does
 Tap the corners. See the acres.
 For farmers and landowners who need field size and fence length.
-Measure on a satellite map without an account.
+Measure on a satellite map without an account. To sync area and length units, sign in or turn on Sync with iCloud in Settings.
 Measure a Field
 Search by address, place name or coordinates.
 Drag a corner to adjust the outline. Undo any step.
@@ -832,7 +835,7 @@ Map taps follow the satellite imagery and mapping data on the device. Accuracy i
 Acreage lets you tap field corners on a satellite map and read acres, hectares and perimeter as you go. Measuring is free and needs no account. Walk mode with GPS is a Pro feature. Results are estimates. Hire a surveyor for legal boundaries.
 
 **Can I measure land area without an account?**
-Yes. Acreage opens to the map with no sign-up. Sign in to sync saved measurements and units across devices. You can save a small number of measurements for free. Pro raises the save limit and adds walk mode and exports.
+Yes. Acreage opens to the map with no sign-up. Sign in or turn on Sync with iCloud on iPhone to sync only area and length units. Saved measurements stay on this device. You can save a small number of measurements for free. Pro raises the save limit and adds walk mode and exports.
 
 **How do I measure fence length on a map?**
 Use Distance mode in Acreage. Tap along the fence line on the satellite map. The length updates as you add points. Area mode is for closed shapes such as a field or lot.
@@ -871,7 +874,7 @@ On a new or reset iPhone, tap Restore Purchases in Settings. Use the same Apple 
 Refunds are handled by Apple (reportaproblem.apple.com).
 
 **Where are my measurements stored?**
-Works without an account. Sign in to sync saved measurements and unit preferences across devices. Deleting the app removes local copies. Use Share to keep a copy.
+Works without an account. Sign in or turn on Sync with iCloud on iPhone to sync only area and length units. Saved measurements stay on this device. Deleting the app removes local copies. Use Share to keep a copy.
 
 **Where do I change ad and analytics choices?**
 Ad and analytics choices: Settings › Privacy choices (shown in some regions), and iOS Settings › Privacy & Security › Tracking.
@@ -920,7 +923,7 @@ Choose the volume and let the sound fade out.
 Appearance
 Choose System, Light or Dark in Settings.
 Your data
-DeepWave works without an account.
+DeepWave works without an account. Sign in or turn on Sync with iCloud to sync just noise color, volume and timer.
 It processes health data on your device.
 Ads and analytics receive no health data.
 Export your evening log and import it on another device.
@@ -967,7 +970,7 @@ Sleep age compares your recent sleep pattern with typical patterns for different
 DeepWave reads sleep you already store in Apple Health or Health Connect. A wearable or phone sleep tracker that writes those stages is enough. The app does not replace your tracker. It summarizes deep sleep, scores and tags once the Health data is available on the device.
 
 **What app shows deep sleep trends from Apple Health?**
-DeepWave reads sleep stages from Apple Health on iPhone or Health Connect on Android. It charts deep sleep over days and weeks so you can see what moved with habits you log. Health data stays on the device. Sign in to sync sound settings.
+DeepWave reads sleep stages from Apple Health on iPhone or Health Connect on Android. It charts deep sleep over days and weeks so you can see what moved with habits you log. Health data stays on the device. Sign in to sync only noise color, volume and timer. On iPhone and iPad, you can also turn on Sync with iCloud for those three settings. It starts off.
 
 **Is there an app that plays sounds during deep sleep?**
 DeepWave focuses on reading sleep stages and trends from Health data. It is not a white-noise player that starts sounds when deep sleep begins. Use it to review deep sleep after the night, then adjust habits you track in the app.
@@ -1000,16 +1003,16 @@ Pink, white or brown noise plays with the screen off. Set the volume and sleep t
 Free includes sleep history, the score, tags, deep sleep trends, sounds and the watch app. Pro adds sleep age, messages, experiments and more measures. Every purchase removes ads. Subscriptions renew until cancelled. Cancel at least 24 hours before renewal in Apple Account settings or Google Play subscriptions. Use Restore Purchases in Settings with the purchasing Apple or Google account. Purchases stay on their original store platform. Request Apple refunds at reportaproblem.apple.com. Request Google Play refunds from your order history.
 
 **Where does DeepWave store my data?**
-Sleep data stays on your device. Sign in to sync sound settings across devices. Export and Import in Settings transfer your evening log. Import merges logs. Messages and recordings stay on the original device.
+Sleep data stays on your device. Sign in to sync only noise color, volume and timer. On iPhone and iPad, you can also turn on Sync with iCloud for those three settings. It starts off. Export and Import in Settings transfer your evening log. Import merges logs. Messages and recordings stay on the original device.
 
 **Where do ads appear?**
 Banners appear on Compare and Settings. Rewarded ads grant one use of a Pro feature. Change consent in Settings, Privacy choices.
 
 ## HeyFitt: Workout & Meal Log
 
-HeyFitt lets you plan workouts and log meals offline. Sign in to sync your training plan across devices.
+HeyFitt lets you plan workouts and log meals offline. Sign in or turn on Sync with iCloud on Apple devices to sync only your training plan.
 
-Plan your workouts and track protein from 326,000 foods. Sign in to sync training plans across devices. Your daily journal stays on your phone.
+Plan your workouts and track protein from 326,000 foods. Sign in or turn on Sync with iCloud on Apple devices to sync only your training plan. Your daily journal stays on your phone.
 
 Page: https://www.liorp.dev/heyfitt/
 Available on: the App Store (iPhone)
@@ -1037,7 +1040,7 @@ Plan
 - See your weekly aerobic minutes and strength days.
 - Pick mixed, vegetarian or vegan meal ideas.
 - Choose a date and log a suggested workout or meal.
-Your journal works offline without an account. Review nutrition values before saving. HeyFitt is a personal log for general wellness.
+Your journal works offline without an account. Sign in or turn on Sync with iCloud to sync just your training plan. Review nutrition values before saving. HeyFitt is a personal log for general wellness.
 HeyFitt Pro
 - Choose from 9 more plans, including dumbbell workouts and intervals.
 - Take or choose a meal photo to read a nutrition label. Check the serving size before saving.
@@ -1070,7 +1073,7 @@ Yes. Log meals and protein totals on the day view with no sign-up. HeyFitt keeps
 Yes. You can plan workouts and log meals offline. Connect to the internet to sync plans or restore purchases.
 
 **What does HeyFitt sync across devices?**
-Sign in with the same account on each device to sync your training plan. Journal entries and daily targets stay on each device. Export your journal as a CSV before switching phones.
+Sign in or turn on Sync with iCloud on Apple devices to sync only your training plan. Journal entries and daily targets stay on each device. Export your journal as a CSV before switching phones.
 
 **Can I log calories and workouts on the same day without signing up?**
 Yes. HeyFitt keeps food and training on the same day view. Search foods offline, log the meal, then mark exercises as you finish them. Nothing requires a cloud profile for daily use.
@@ -1079,7 +1082,7 @@ Yes. HeyFitt keeps food and training on the same day view. Search foods offline,
 HeyFitt keeps the journal on the device. Meal photos you choose for quick text are processed on the device and are not saved in the journal. Ads and analytics services do not receive journal entries.
 
 **How do I choose a plan?**
-Open Plan and select a goal and food preference. Tap a suggestion. Log it for today or choose another day.
+Open Plan and select a goal and food preference. Tap a suggestion. Log it for today or choose another day. Sign in to sync your training plan across devices. On Apple devices, you can also turn on Sync with iCloud in Settings. It starts off. Only the plan syncs. Your journal stays on this device.
 
 **How do I log a meal?**
 Open Today to record a workout or meal. In Meal, tap Find nutrition facts. Search by food, brand or barcode, select a match, enter grams and tap Apply to meal. Review before saving. Data from OpenNutrition and © Open Food Facts contributors. Data and licenses.
@@ -1143,7 +1146,7 @@ You also get a flyable alert for a window you choose, Home and Lock Screen widge
 The App Store shows any introductory offer you qualify for before you subscribe.
 Remove Ads is a one-time purchase that removes ads only.
 Your Data
-Saved spots, limits and presets stay on your device.
+Saved spots stay on your device. You can sync your limits and alert hours with iCloud or an optional account.
 Liftwind works without an account.
 The free version shows ads.
 Any purchase removes ads.
@@ -1197,7 +1200,7 @@ The National Weather Service supplies the weather forecast for wind, gusts, wind
 Liftwind forecasts the weather in the United States and its territories. Outside that coverage the app says so, and Kp and daylight still show.
 
 **What stays on my phone?**
-Saved spots, limits and presets stay on your device. Liftwind works without an account. Liftwind sends the coordinates of a spot to the National Weather Service, rounded to two decimal places, to request the forecast. The Kp request carries no coordinates. The free version shows ads. Any purchase removes ads.
+Saved spots and presets stay on your device. Sign in with Apple or Google to sync limits and alert hours. Firebase Authentication uses your email and user ID. Delete account removes the Firestore copy. On Apple devices, Sync with iCloud starts off. If you turn it on, your device and iCloud copies stay after account deletion. Liftwind sends the coordinates of a spot to the National Weather Service, rounded to two decimal places, to request the forecast. The Kp request carries no coordinates. The free version shows ads. Any purchase removes ads.
 
 **How do I set limits for my drone?**
 Choose a drone preset on first launch. Start from a sub-250 g, mid-size folding or large camera drone preset. Edit a limit and every hour is judged against it. A failing check shows its value and your limit.
@@ -1209,19 +1212,16 @@ A flyable alert checks a saved spot in the window you choose. One saved spot is 
 On a new iPhone, tap Restore Purchases in Settings with the same Apple Account.
 
 **How do I cancel a subscription?**
-Subscriptions renew automatically unless you cancel at least 24 hours before the period ends. Manage or cancel a subscription in your Apple Account settings. Pro Monthly and Pro Yearly add the 7-day hourly forecast, unlimited saved spots, a flyable alert and Home and Lock Screen widgets. Remove Ads is a one-time purchase. It removes ads and leaves Pro features locked. Apple handles refunds at reportaproblem.apple.com.
+Subscriptions renew automatically unless you cancel at least 24 hours before the period ends. Manage or cancel a subscription in your Apple Account settings. Pro Monthly and Pro Yearly add the 7-day hourly forecast, unlimited saved spots, a flyable alert and Home and Lock Screen widgets. Remove Ads is a one-time purchase. It removes ads and leaves Pro features locked. New Pro Yearly subscribers may get an introductory offer. The App Store shows the current price and any offer before you buy. Apple handles refunds at reportaproblem.apple.com.
 
 **Is the verdict a clearance to fly?**
 Liftwind is a planning aid. Check your aircraft, your airspace and the conditions on site before you fly.
-
-**Purchases**
-New Pro Yearly subscribers may get an introductory offer. The App Store shows the current price and any offer before you buy.
 
 ## Wanderink: Countries Visited
 
 Wanderink is a countries visited map. Tap a country to mark it visited, lived or want, and the counts add up.
 
-Tap the countries you have been and the map fills in. All 242 countries and 50 US states are free, with iCloud sync and CSV export on your phone.
+Tap the countries you have been and the map fills in. All 242 countries and 50 US states are free, with optional account sync, iCloud sync on Apple devices and CSV export.
 
 Page: https://www.liorp.dev/wanderink/
 Available on: the App Store (iPhone)
@@ -1244,7 +1244,7 @@ List and Search
 Search a list grouped by continent and check places off.
 Pro adds first and last visit dates and a note for each place.
 Sync and Export
-iCloud sync keeps the map on your devices.
+Turn on Sync with iCloud in Settings or sign in to sync places, dates, notes and map colors across devices.
 Export CSV or JSON and import them back at any time.
 Sync, export and import are free.
 Share
@@ -1288,13 +1288,13 @@ See https://www.liorp.dev/privacy/#wanderink. Most data stays on the device. No 
 Visited is a place you have been. Lived is a place you stayed in. Want is a place on your list. Each tap on a country moves it to the next state, and a fourth tap clears it. Visited and lived count toward your total. Want stays on the list.
 
 **What is free in Wanderink?**
-Marking every country and US state, the counts, iCloud sync, and CSV and JSON export and import are free. The free version shows a banner ad on List and Stats. Pro adds the extra state maps, dates, notes, the timeline and chart, the poster image, color themes and the widget.
+Marking every country and US state, the counts, optional account sync, iCloud sync on Apple devices, and CSV and JSON export and import are free. The free version shows a banner ad on List and Stats. Pro adds the extra state maps, dates, notes, the timeline and chart, the poster image, color themes and the widget.
 
 **Where does the Wanderink map come from?**
 Country and state outlines come from Natural Earth 1:50m public domain data, simplified and bundled with the app. Country names are in English. Borders follow the Natural Earth default view, noted in About.
 
 **Can I move my map to a new phone?**
-Sign in to iCloud and turn on iCloud sync in Settings. On the new phone, install Wanderink and turn sync on. For a copy outside iCloud, export CSV or JSON on the old phone and import it on the new one.
+In Settings, open Account and sign in on both phones to sync places, dates, notes and map colors. On Apple devices, Sync with iCloud starts off. You can turn it on for both devices using the same iCloud account. For a copy outside iCloud, export CSV or JSON on the old phone and import it on the new one.
 
 **How do I cancel my Wanderink subscription?**
 Subscriptions renew automatically unless canceled at least 24 hours before the current period ends. Manage or cancel in your Apple Account settings. Removing the app does not cancel a subscription. Remove Ads is a one-time purchase and leaves Pro features locked. Apple handles refunds at reportaproblem.apple.com.
@@ -1303,13 +1303,13 @@ Subscriptions renew automatically unless canceled at least 24 hours before the c
 Restore Purchases sits on the purchase screen and in Settings. On a new phone, sign in with the same Apple Account and tap Restore Purchases.
 
 **What is free in Wanderink?**
-Free, with no time limit: marking, counts, sync, export and import. Marking every country and US state is free. iCloud sync, CSV export and JSON export and import are free. The free version shows a banner ad on List and Stats. Pro adds state maps for Canada, Australia, Mexico, Brazil and India, a year timeline, a continent chart, visit dates, notes, a poster image, map color themes and a Home Screen widget.
+Free, with no time limit: marking, counts, sync, export and import. Marking every country and US state is free. Optional account sync, Sync with iCloud on Apple devices, CSV export and JSON export and import are free. The free version shows a banner ad on List and Stats. Pro adds state maps for Canada, Australia, Mexico, Brazil and India, a year timeline, a continent chart, visit dates, notes, a poster image, map color themes and a Home Screen widget.
 
 **Where does the map data come from?**
 Natural Earth 1:50m public domain data supplies country and state outlines, simplified and bundled with the app. Country names are in English. Borders follow the Natural Earth default view, noted in About.
 
 **What data leaves my phone?**
-Your map stays in iCloud and on your device. The developer has no access to your iCloud storage. Ads and privacy choices leave every free feature available. Google's consent form appears where the law requires it. You can change it in Settings.
+Sign in to sync places, dates, notes and map colors. Firestore stores the signed-in copy. On Apple devices, Sync with iCloud is off by default. Ads and privacy choices leave every free feature available. Google's consent form appears where the law requires it. You can change it in Settings.
 
 **Does Wanderink work in my country?**
 The map data covers the whole world, so marking, counts and the list work without a network. There is no region limit.
@@ -1318,7 +1318,7 @@ The map data covers the whole world, so marking, counts and the list work withou
 Tap a country on Map to cycle visited, lived, want and clear. A fourth tap clears it. Each tap moves the country to the next state. Visited is a place you have been. Lived is a place you stayed in. Want is a place on your list. Search the list grouped by continent and check places off. Stats shows countries visited, percent of the world, US states out of 50 and UN members out of 193. Zoom to states for the US on the free map. Canada, Australia, Mexico, Brazil and India state maps are Pro.
 
 **How do I move my map to a new phone?**
-Turn on iCloud sync in Settings, then install Wanderink on the new phone and turn sync on. Export CSV or JSON and import it on the new phone when you want a copy outside iCloud.
+In Settings, open Account and sign in on both phones. Use the same account on iPhone or Android. On Apple devices, you can also turn on Sync with iCloud on both devices using the same iCloud account. Export CSV or JSON and import it on the new phone when you want a copy outside iCloud.
 
 ## Windhold: Hunting Wind & Scent
 
@@ -1370,7 +1370,7 @@ Estimate
 The cone is an estimate from the forecast wind. Terrain, cover and thermals change where scent travels. Check the wind at the stand before you sit.
 Your Data and Ads
 Windhold works without an account.
-Stands and bearings stay on your device.
+Stand names, bearings and notes stay on your device. Sign in or turn on Sync with iCloud to sync your evening alert preference.
 The free version shows a banner ad on the Stand screen.
 Plans
 Pro Monthly and Pro Yearly include every Pro feature. The App Store shows the price and any current offer before you buy.
@@ -1417,7 +1417,7 @@ Windhold is free with up to 2 stands, with no time limit. You get today's wind, 
 Wind speed, gust and direction come from the National Weather Service gridpoint forecast, hourly. Elevation comes from the USGS Elevation Point Query Service. Pro uses it for the slope at your stand. Sunrise and sunset are computed on your device from the NOAA solar equations. The cone is an estimate from the forecast wind. Terrain, cover and thermals change where scent travels. Check the wind at the stand before you sit.
 
 **What data does Windhold collect?**
-Windhold has no account and no sign in. Your stands, bearings and notes stay on your device. Selecting a point sends its latitude and longitude, rounded to four decimal places, to the National Weather Service. Pro also sends the stand and four nearby sample coordinates to the USGS elevation service. Map providers receive the map area you are viewing.
+Sign in to sync your evening alert preference. Signing in also links purchases to your account. You can turn on Sync with iCloud separately on Apple devices. Your stands, bearings and notes stay on your device. Selecting a point sends its latitude and longitude, rounded to four decimal places, to the National Weather Service. Pro also sends the stand and four nearby sample coordinates to the USGS elevation service. Map providers receive the map area you are viewing.
 
 **Does Windhold work outside the United States?**
 Windhold covers stands in the United States. A stand outside National Weather Service coverage shows no verdict.

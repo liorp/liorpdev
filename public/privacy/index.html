@@ -36,7 +36,7 @@ applySiteTheme(readSiteTheme());
 </button>
 </nav>
 <h1>Privacy Policy</h1>
-<p class="muted">Applies to all apps and games published by Lior Polak · Last updated December 16, 2026</p>
+<p class="muted">Applies to all apps and games published by Lior Polak · Last updated December 24, 2026</p>
 
 <p>This policy covers every mobile app, game and website published by Lior Polak ("we", "us"), including <a href="#evade">Evade</a> and <a href="#taleme">TaleMe</a>. Not every app uses every service listed here. Each app's App Store and Google Play privacy labels show exactly what that app collects.</p>
 
@@ -48,7 +48,10 @@ applySiteTheme(readSiteTheme());
 </ul>
 
 <h2>Data stored on your device</h2>
-<p>Progress, scores, settings, in-app currency, unlocked items and random identifiers used by the app are stored locally on your device. Deleting the app deletes them. Unless an app says otherwise, we can't recover them.</p>
+<p>Progress, scores, settings, in-app currency, unlocked items and random identifiers used by the app are stored locally on your device. Deleting the app deletes the copy on your device. Unless an app says otherwise, we can't recover it.</p>
+
+<h2>Optional sign-in and sync</h2>
+<p>Some apps let you sign in with Apple or Google, or turn on Sync with iCloud. Both are optional and off until you choose them. Sign-in stores your email and a user ID with Firebase Authentication and keeps the records that app lists below in Cloud Firestore. Sync with iCloud keeps those records in your own iCloud account, which Apple holds; we can't read it. Deleting the app does not delete these copies. Deleting your account inside the app removes its Firestore copy. The iCloud copy stays in your iCloud until you remove it. Each app's section says what it syncs.</p>
 
 <h2>Anonymous guest accounts and online play</h2>
 <p>Apps with online features may create an anonymous guest account the first time you play online. It consists of a random user ID and a sign-in token stored on your device. It has no email, phone number or real name. Text you enter for online play, such as a nickname or game content, is stored on our servers (Cloudflare) so the game can work. IP addresses are processed briefly for rate limiting and security. Where an app has accounts, you can delete yours inside the app. Deletion erases your online content and signs you out.</p>
@@ -92,8 +95,8 @@ applySiteTheme(readSiteTheme());
 
 <h2>Service providers</h2>
 <ul>
-<li><a href="https://policies.google.com/privacy">Google</a> (Firebase Analytics, AdMob, AdSense, Google Play, Play Games)</li>
-<li><a href="https://www.apple.com/legal/privacy/">Apple</a> (App Store, Game Center)</li>
+<li><a href="https://policies.google.com/privacy">Google</a> (Firebase Analytics, Firebase Authentication, Cloud Firestore, AdMob, AdSense, Google Play, Play Games)</li>
+<li><a href="https://www.apple.com/legal/privacy/">Apple</a> (App Store, Game Center, Sign in with Apple, iCloud)</li>
 <li><a href="https://posthog.com/privacy">PostHog</a></li>
 <li><a href="https://www.revenuecat.com/privacy/">RevenueCat</a> (purchases, where used)</li>
 <li>Better Auth, self-hosted on Cloudflare (anonymous guest accounts, where used)</li>
@@ -104,8 +107,10 @@ applySiteTheme(readSiteTheme());
 
 <!-- app-sections -->
 <h2 id="evade">Evade</h2>
+<p>Updated December 24, 2026</p>
 <ul>
-<li>You can play without an account. Sign in with Apple or Google to sync progress. Firebase Authentication handles sign-in. Cloud Firestore stores scores, settings, cosmetics and purchase records under your user ID. Delete account in Settings removes your synced data and account.</li>
+<li>You can play without an account. Sign in with Apple or Google to sync progress. Firebase Authentication receives your email address and user ID. Cloud Firestore stores scores, settings, cosmetics, diamond transactions and purchase IDs under your user ID. Delete account in Settings removes the account and Firestore copy. Your local data stays.</li>
+<li>On Apple devices, Sync with iCloud starts off. If you turn it on, Apple stores the same progress in your iCloud account. Turning it off or deleting your app account leaves the iCloud copy in place.</li>
 <li>Uses Firebase Analytics, and may use PostHog, for gameplay analytics.</li>
 <li>Shows AdMob ads with Google's consent form. It doesn't request tracking permission, so it doesn't access the IDFA.</li>
 <li>Purchases (Remove Ads, diamond packs) are verified by our Cloudflare server using the transaction details and the random wallet ID.</li>
@@ -114,7 +119,9 @@ applySiteTheme(readSiteTheme());
 </ul>
 
 <h2 id="taleme">TaleMe: Pass the Word</h2>
+<p>Updated December 24, 2026</p>
 <ul>
+<li>Sync with iCloud is off by default. If you turn it on, Apple stores only your appearance choice in your iCloud account. That copy stays in iCloud when you turn sync off, delete your TaleMe account or delete the app.</li>
 <li>Pass-and-play stories stay only on your device.</li>
 <li>Online play uses Firebase Authentication. You can play as a guest with a random identifier or use Apple or Google to recover rooms across devices. When you sign in, Firebase receives your provider identifier and any name or email you share.</li>
 <li>Cloudflare Pages processes game requests. Firestore stores nicknames and sentences. The next writer sees only the last word until the story is complete. Closing a room erases its story.</li>
@@ -128,8 +135,8 @@ applySiteTheme(readSiteTheme());
 
 <h2 id="offcut">Offcut: Feet Inch Calculator</h2>
 <ul>
-<li>Offcut works without an account. Calculations, tape entries, saved results and preferences stay on your device. You can clear the tape and delete saved results. You choose what to share and where to send it.</li>
-<li>Optional sign-in (Sign in with Apple or Google on iPhone; Google on Android) keeps your tape and saved results on your account across devices. Delete account in Settings removes the cloud copy and keeps data on this device.</li>
+<li>Offcut works without an account. Your tape and saved results stay on your device unless you choose to sync them. You can clear the tape and delete saved results. You choose what to share and where to send it.</li>
+<li>Optional sign-in (Sign in with Apple or Google on iPhone; Google on Android) keeps your tape and saved results on your account across devices. On iPhone and iPad, Sync with iCloud separately stores the same records in iCloud when enabled. Turning it off keeps existing copies. Delete account in Settings removes account data across our apps and keeps local and iCloud copies.</li>
 <li>Google AdMob can show banners on Trades and Settings. A full-screen ad may appear after you clear the tape. You can watch an ad to use a locked tool once. Pro and Remove Ads turn off ads.</li>
 <li>Google shows a consent form where required. On iPhone and iPad, Apple may ask for tracking permission. If you decline, AdMob cannot use your Apple advertising identifier. On Android, you can manage your advertising ID in system settings. Offcut Settings offers privacy choices where available.</li>
 <li>AdMob may collect device identifiers, ad views and interactions. It may also collect crash logs, performance data and approximate location from your IP address. Google uses this information for advertising, measurement and fraud prevention.</li>
@@ -143,7 +150,7 @@ applySiteTheme(readSiteTheme());
 
 <h2 id="cashout">Cashout: Server Tip Log</h2>
 <ul>
-<li>Cashout saves shifts, jobs, wages, tips, sales, notes and goals on your device. You can use it without an account. Optional sign-in (Sign in with Apple or Google on iPhone; Google on Android) keeps shifts, jobs and non-device settings on your account across devices. Your device backup can include these records. Delete account in Settings removes the cloud copy and keeps data on this device.</li>
+<li>Cashout saves shifts, jobs, wages, tips, sales, notes and goals on your device. You can use it without an account. Optional sign-in (Sign in with Apple or Google on iPhone; Google on Android) keeps shifts, jobs and non-device settings on your account across devices. Your device backup can include these records. Delete account in Settings removes the account copy and keeps data on this device. Sync with iCloud is optional on Apple devices. It stores the same records in iCloud. Turning it off or deleting your app account leaves iCloud copies in place.</li>
 <li>On Android, Cashout uses Google Play services to sync your records and Pro status with your paired Wear OS watch. The watch sends tips back to your phone. Sync uses encrypted Bluetooth or an end-to-end encrypted connection through Google Cloud.</li>
 <li>Quick entry processes your text on supported devices. It uses Apple Intelligence on iPhone and Google ML Kit on Android. ML Kit collects usage and diagnostic information.</li>
 <li>You choose where to send backup files, CSV exports and feedback. Widgets and active shift updates can show earnings outside the app.</li>
@@ -157,7 +164,7 @@ applySiteTheme(readSiteTheme());
 
 <h2 id="heatcheck">HeatCheck: WBGT for Coaches</h2>
 <ul>
-<li>HeatCheck works without an account. Your saved places, heat table and practice log stay on your device. Optional sign-in (Sign in with Apple or Google on iPhone; Google on Android) keeps the practice log and saved fields on your account across devices. The log holds times, readings, categories and notes. You choose whether to share an export. Delete account in Settings removes the cloud copy and keeps data on this device.</li>
+<li>HeatCheck works without an account. Your saved places, heat table and practice log stay on your device. Optional sign-in (Sign in with Apple or Google on iPhone; Google on Android) keeps the practice log and saved fields on your account across devices. The log holds times, readings, categories and notes. You choose whether to share an export. Delete account in Settings removes the account copy and keeps data on this device. On Apple devices, Sync with iCloud stores saved places and practice logs in iCloud. It starts off. Turning it off or deleting your app account leaves iCloud copies in place.</li>
 <li>HeatCheck sends rounded coordinates directly to the US National Weather Service (api.weather.gov). It rounds your current or selected location to two decimal places, about 1 km. The <a href="https://www.weather.gov/privacy">National Weather Service privacy policy</a> applies.</li>
 <li>Location permission is optional. You can search for a place instead. Search text goes to Apple Maps on iPhone and iPad. On Android it goes to the device’s Android Geocoder service.</li>
 <li>Google AdMob serves ads in the free version. Google’s consent form appears where required. You can change consent in Settings under Privacy choices where available. On iPhone and iPad, declining tracking prevents access to Apple’s advertising identifier. AdMob can collect device identifiers, usage data, approximate location from your IP address and diagnostics. Google uses these to deliver and measure ads and prevent fraud. Any purchase removes ads.</li>
@@ -170,9 +177,11 @@ applySiteTheme(readSiteTheme());
 </ul>
 
 <h2 id="cuecard">Cuecard</h2>
+<p>Updated December 24, 2026</p>
 <ul>
-<li>Cuecard works without an account. Scripts and settings stay on your device unless you sign in, export or share them.</li>
-<li>Optional sign-in (Apple or Google on iPhone; Google on Android) keeps your scripts on all your devices. You can delete your account in Settings. Deleting removes synced cloud data and keeps the copy on the device.</li>
+<li>Cuecard works without an account. Settings stay on your device. Scripts stay on your device unless you sign in, turn on iCloud sync, export or share them.</li>
+<li>You can sign in with Apple or Google on iPhone and iPad, or Google on Android. Firebase Authentication receives your email and assigns a user ID. Cloud Firestore stores your scripts under that ID. You can delete your account in Settings. Deleting removes account data from Firebase. Local copies stay.</li>
+<li>Sync with iCloud is off by default. Apple stores scripts in your iCloud account when you turn it on. Turning it off or deleting your Cuecard account leaves those copies in iCloud.</li>
 <li>Voice follow recognizes speech on supported iPhone and Android devices. It processes your voice locally.</li>
 <li>Script tools use Apple Intelligence on iPhone or ML Kit on supported Android devices. They process your script locally.</li>
 <li>Recording uses the camera and microphone. Videos include your voice and save to Photos on iPhone or Gallery on Android. Cuecard does not read your existing photos.</li>
@@ -184,7 +193,7 @@ applySiteTheme(readSiteTheme());
 
 <h2 id="acreage">Acreage: Land Area Measure</h2>
 <ul>
-<li>Acreage works without an account. Measurements, their names and notes, and saved shapes are stored on your device. Optional sign-in (Sign in with Apple or Google on iPhone; Google on Android) keeps saved measurements and unit preferences on your account across devices. Delete account in Settings removes the cloud copy and keeps data on this device. Deleting the app deletes the on-device copy.</li>
+<li>Acreage works without an account. Measurements, their names and notes, and saved shapes are stored on your device. Optional sign-in (Sign in with Apple or Google on iPhone; Google on Android) syncs only area and length units. On iPhone, Sync with iCloud separately stores the same units in iCloud when enabled. Delete account in Settings removes account data across our apps. Local and iCloud copies stay. Deleting the app deletes the on-device copy.</li>
 <li>Location is used while the app is open. It centres the map and, in Walk mode, records a boundary as you walk. It stays on your device. The app does not use location in the background.</li>
 <li>Map tiles and address search come from Apple Maps (MapKit) under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Search text goes to Apple. We do not receive it.</li>
 <li>Analytics: the app uses Google Analytics for Firebase to count a few actions (finishing a save, sharing, viewing the Pro screen, unlocking a feature with an ad, purchases, screens viewed) and your plan (free, Remove Ads or Pro) together with device, app-version and approximate-location information derived from IP address and a random app-instance ID. It never sends coordinates, addresses, names, notes, areas or lengths. Analytics data is not linked to your identity.</li>
@@ -196,9 +205,9 @@ applySiteTheme(readSiteTheme());
 
 <h2 id="deepwave">DeepWave: Deep Sleep Trends</h2>
 <ul>
-<li>DeepWave works without an account. Sign in to sync your sound settings. Deleting the account in Settings keeps your local data.</li>
+<li>DeepWave works without an account. If you sign in, Firebase Authentication stores your email and user ID. Delete account removes your account and its Cloud Firestore copy. Local and iCloud copies stay.</li>
 <li>Health data: with your permission the app reads sleep, heart rate, heart rate variability, breathing rate and wrist temperature from Apple Health on iPhone and iPad, or from Health Connect on Android. It only reads. Raw Health samples stay on your device and are never uploaded. Sleep score, sleep age and comparisons computed from them are not sent to advertising or analytics services.</li>
-<li>Only noise color, volume and timer preferences sync through Firebase Auth and Cloud Firestore. Tags, evening logs and night messages stay out of account sync. You can also export a portable log file and import it on another device. Deleting the app deletes local data.</li>
+<li>Sign in to sync only noise color, volume and timer through Cloud Firestore. On iPhone and iPad, Sync with iCloud stores the same three settings separately. It starts off. Turning it off leaves the iCloud copy in place. Tags, evening logs and night messages stay out of both services. You can export a log file and import it on another device. Deleting the app deletes local data.</li>
 <li>Watch: the last 14 night summaries and your tag list travel directly between your phone and your own paired watch.</li>
 <li>Messages: the text you write and the recordings you make stay on your device. Typed messages are spoken by the device's own voice, on the device. The microphone is used only while you record a message. The app uses motion sensing only to stop messages when the phone is moved, and to notice a shake for feedback.</li>
 <li>Advertising: the free version shows Google AdMob ads. A banner shows on the Compare and Settings screens. You can choose to watch a rewarded ad to use a Pro feature once. Google's consent form appears first where the law requires it. Then, on iPhone and iPad, the app asks for tracking permission (App Tracking Transparency). If you decline, the advertising identifier (IDFA) is not used. AdMob may collect device and usage information, approximate location from your IP address, and diagnostics. Google uses this to show and measure ads. No ad request carries health data, tags or anything derived from them. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a>.</li>
@@ -212,44 +221,57 @@ applySiteTheme(readSiteTheme());
 </ul>
 
 <h2 id="heyfitt">HeyFitt</h2>
-<p>HeyFitt saves your journal and preferences on your device. You can use it without an account. Optional sign-in (Sign in with Apple or Google on iPhone; Google on Android) keeps training plans on your account across devices. Delete account in Settings removes the cloud copy and keeps data on this device. HeyFitt processes the meal photo you choose on your device and does not save the image in your journal. Optional notifications are scheduled locally. Daily progress can show workout and meal totals on the lock screen. Entry names stay private. On supported devices, Pro uses Apple Foundation Models or Google ML Kit to process text on your device. ML Kit collects usage and diagnostic information. The app sends no journal entries or prompts to advertising or analytics. You choose where an exported CSV goes. Anyone with the file can read it.</p>
+<p>Updated December 24, 2026</p>
+<p>HeyFitt saves your journal and preferences on your device. You can use it without an account. You can sign in with Apple or Google on iPhone and iPad, or Google on Android. Firebase Authentication receives your email and assigns a user ID. Cloud Firestore stores your training plan under that ID. Delete account in Settings removes the account copy and keeps data on this device. On Apple devices, Sync with iCloud stores only your training plan in iCloud. It starts off. Turning it off or deleting your app account leaves iCloud copies in place. HeyFitt processes the meal photo you choose on your device and does not save the image in your journal. Optional notifications are scheduled locally. Daily progress can show workout and meal totals on the lock screen. Entry names stay private. On supported devices, Pro uses Apple Foundation Models or Google ML Kit to process text on your device. ML Kit collects usage and diagnostic information. The app sends no journal entries or prompts to advertising or analytics. You choose where an exported CSV goes. Anyone with the file can read it.</p>
 <p>Firebase Analytics and Remote Config use app activity, installation identifiers and device information for usage reports and feature settings. RevenueCat uses an anonymous identifier (or your account id after sign-in) and purchase history to check access and restore purchases.</p>
 <p>Delete individual entries in History. Deleting the app removes its local journal. Delete exported copies separately. For privacy questions, email <a href="mailto:heyfitt@liorp.dev">heyfitt@liorp.dev</a>.</p>
 <p>Firebase Crashlytics collects crash reports, stack traces, device details and installation identifiers. We use these reports to diagnose crashes. We do not use them for advertising.</p>
 
 <h2 id="liftwind">Liftwind: Drone Weather</h2>
+<p>Updated December 24, 2026</p>
 <ul>
-<li>Liftwind works without an account. Saved spots, drone limits, presets and the last forecast for a spot stay on your device. Deleting the app deletes them. The system can clear a cached forecast. A Home Screen or Lock Screen widget reads that saved forecast on the device.</li>
+<li>Sign-in is optional. Use Apple or Google on iPhone and iPad, or Google on Android. Firebase Authentication records your email address and user ID. Cloud Firestore stores your drone limits and alert hours under that ID.</li>
+<li>On Apple devices, Sync with iCloud is off by default. Turn it on to save your drone limits and alert hours in your private iCloud storage. Turning sync off leaves that copy in iCloud.</li>
+<li>Delete account in Settings removes the Firestore copy. Your device and iCloud copies stay.</li>
+<li>Saved spots, presets and the last forecast for a spot stay on your device. Deleting the app deletes them. The system can clear a cached forecast. A Home Screen or Lock Screen widget reads that saved forecast on the device.</li>
 <li>Weather: Liftwind sends coordinates rounded to two decimal places (about 1 km) to the US National Weather Service at api.weather.gov to request the hourly forecast. The <a href="https://www.weather.gov/privacy">National Weather Service privacy policy</a> applies. The planetary K index request goes to NOAA SWPC and carries no coordinates.</li>
 <li>Location permission is optional. You can open a saved spot instead of using current location. Place search on iPhone and iPad goes to Apple Maps. On Android it goes to the device Geocoder.</li>
 <li>Advertising: the free version shows ads from Google AdMob. Device identifiers, advertising data, product interaction and coarse location can be linked to you and used for tracking when you allow tracking. On iPhone and iPad, declining tracking keeps the advertising identifier (IDFA) unused. Google's consent form appears where the law requires it. You can change that choice in Settings. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a>. Any purchase removes ads.</li>
 <li>Analytics: Google Analytics for Firebase records screen views, a few actions, purchases and plan status, plus sessions, app version and device model. It derives approximate location from your IP address. Liftwind does not send precise coordinates, spot names, limits or preset lists to Analytics. Crash data, performance data and other diagnostics are not used for tracking.</li>
 <li>Remote Config: the app downloads settings from Firebase Remote Config. The request uses the same Firebase installation identifier as Analytics.</li>
-<li>Purchases: Apple or Google processes payment. RevenueCat receives purchase history under an anonymous app user identifier. It has no name or email. Purchase history is not used for tracking.</li>
+<li>Purchases: Apple or Google processes payment. RevenueCat uses an anonymous ID until you sign in. It then links purchase history to your account ID. It has no name or email. Purchase history is not used for tracking.</li>
 <li>Feedback opens a draft in your mail app with the app version and device model. Nothing is sent until you send it. For privacy questions, email <a href="mailto:liftwind@liorp.dev">liftwind@liorp.dev</a>.</li>
 <li>Firebase Crashlytics collects crash reports, stack traces, device details and installation identifiers. We use these reports to diagnose crashes. We do not use them for advertising.</li>
 </ul>
 
 <h2 id="wanderink">Wanderink: Countries Visited</h2>
+<p>Updated December 24, 2026</p>
 <ul>
-<li>Wanderink works without an account on our servers. The countries, states, dates and notes you mark stay on your device. On Apple devices, iCloud sync can keep that map in your private iCloud storage. We cannot read that storage. You choose where an exported CSV or JSON file goes, and anyone with the file can read it.</li>
+<li>Sign-in is optional. Use Apple or Google on iPhone and iPad, or Google on Android. Firebase Authentication records your email address and user ID. Cloud Firestore stores your places, dates, notes and map colors under that ID.</li>
+<li>On Apple devices, Sync with iCloud is off by default. Turn it on to save your places, dates, notes and map colors in your private iCloud storage. Turning sync off leaves that copy in iCloud.</li>
+<li>Delete account in Settings removes the Firestore copy. Your device and iCloud copies stay.</li>
+<li>You choose where an exported CSV or JSON file goes, and anyone with the file can read it.</li>
 <li>Wanderink does not ask for location permission. The map outlines are bundled in the app from Natural Earth public domain data.</li>
 <li>Advertising: the free version shows a Google AdMob banner on List and Stats. Device identifiers, advertising data, product interaction and coarse location can be linked to you and used for tracking when you allow tracking. Declining tracking, or the consent form where the law requires it, leaves every free feature available. On iPhone and iPad, declining tracking keeps the advertising identifier (IDFA) unused. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a>. Remove Ads and Pro both remove ads.</li>
 <li>Analytics: Google Analytics for Firebase records screen views, a few actions, purchases and plan status, plus sessions, app version and device model. It derives approximate location from your IP address. Wanderink does not send your country list, dates or notes to Analytics.</li>
 <li>Remote Config: the app downloads settings from Firebase Remote Config with the same Firebase installation identifier as Analytics.</li>
-<li>Purchases: Apple or Google processes payment. RevenueCat receives purchase history under an anonymous app user identifier. Purchase history is not used for tracking. Crash data, performance data and other diagnostics are not used for tracking.</li>
+<li>Purchases: Apple or Google processes payment. RevenueCat uses an anonymous ID until you sign in. It then links purchase history to your account ID. Purchase history is not used for tracking. Crash data, performance data and other diagnostics are not used for tracking.</li>
 <li>For privacy questions, email <a href="mailto:wanderink@liorp.dev">wanderink@liorp.dev</a>.</li>
 <li>Firebase Crashlytics collects crash reports, stack traces, device details and installation identifiers. We use these reports to diagnose crashes. We do not use them for advertising.</li>
 </ul>
 
 <h2 id="windhold">Windhold: Hunting Wind &amp; Scent</h2>
+<p>Updated December 24, 2026</p>
 <ul>
-<li>Windhold works without an account. Stand names, bearings and notes stay on your device. Deleting the app deletes them. Windhold does not ask for your device location. You pin a stand by tapping the map. Alerts are local notifications scheduled on the device.</li>
+<li>Sign-in is optional. Use Apple or Google on iPhone and iPad, or Google on Android. Firebase Authentication records your email address and user ID. Cloud Firestore stores your evening alert preference under that ID.</li>
+<li>On Apple devices, Sync with iCloud is off by default. Turn it on to save your evening alert preference in your private iCloud storage. Turning sync off leaves that copy in iCloud.</li>
+<li>Delete account in Settings removes the Firestore copy. Your device and iCloud copies stay.</li>
+<li>Stand names, bearings and notes stay on your device. Deleting the app deletes them. Windhold does not ask for your device location. You pin a stand by tapping the map. Alerts are local notifications scheduled on the device.</li>
 <li>Weather: selecting a point sends its latitude and longitude, rounded to four decimal places, to the US National Weather Service at api.weather.gov. The <a href="https://www.weather.gov/privacy">National Weather Service privacy policy</a> applies. With Pro, the app also sends the stand and four nearby sample coordinates to the USGS Elevation Point Query Service at epqs.nationalmap.gov to estimate the slope. The map provider receives the map area on screen. On iPhone and iPad that provider is Apple Maps. On Android it is Google Maps when configured, otherwise MapLibre with public USGS imagery.</li>
 <li>Advertising: the free version shows a Google AdMob banner on the Stand screen. Device identifiers, advertising data, product interaction and coarse location can be linked to you and used for tracking when you allow tracking. Declining tracking leaves every free feature available. On iPhone and iPad, declining tracking keeps the advertising identifier (IDFA) unused. Google's consent form appears where the law requires it. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a>. Any purchase removes ads.</li>
 <li>Analytics: Google Analytics for Firebase records screen views, a few actions, purchases and plan status, plus sessions, app version and device model. It derives approximate location from your IP address. Windhold does not send stand names, bearings, notes or a stand list to Analytics. The coordinates sent for a forecast are not sent to Analytics.</li>
 <li>Remote Config: the app downloads settings from Firebase Remote Config with the same Firebase installation identifier as Analytics.</li>
-<li>Purchases: Apple or Google processes payment. RevenueCat receives purchase history under an anonymous app user identifier. Purchase history is not used for tracking. Crash data, performance data and other diagnostics are not used for tracking.</li>
+<li>Purchases: Apple or Google processes payment. RevenueCat uses an anonymous ID until you sign in. It then links purchase history to your account ID. Purchase history is not used for tracking. Crash data, performance data and other diagnostics are not used for tracking.</li>
 <li>For privacy questions, email <a href="mailto:windhold@liorp.dev">windhold@liorp.dev</a>.</li>
 <li>Firebase Crashlytics collects crash reports, stack traces, device details and installation identifiers. We use these reports to diagnose crashes. We do not use them for advertising.</li>
 </ul>
