@@ -14,6 +14,7 @@ import {
 	TopBar,
 	themed,
 } from "../shared";
+import { track } from "../shared/analytics";
 import { reveal } from "../shared/motion";
 import { ToolSection } from "../shared/ToolSection";
 import { ShiftCheck } from "./ShiftCheck";
@@ -157,6 +158,27 @@ export function CashoutPage() {
 							</p>
 						</div>
 					</Sheet>
+				</Section>
+
+				{/* The free spreadsheet. Built by app-machine/distribution/assets/build_tip_log.py. */}
+				<Section
+					id="spreadsheet"
+					theme={felt}
+					title="Free 2027 tip log spreadsheet"
+					intro="Enter your hours, wage, cash tips, card tips and tip-out. The sheet works out your hourly rate and totals each month. It opens in Excel and Google Sheets."
+				>
+					<a
+						href="/cashout/cashout-2027-tip-log.xlsx"
+						download
+						onClick={() => track("tip_log_download", { app: app.slug })}
+						className="inline-flex min-h-12 items-center rounded-full bg-app-accent px-6 font-semibold text-app-on-accent outline-offset-4 focus-visible:outline-2 focus-visible:outline-app-accent"
+					>
+						Download the spreadsheet
+					</a>
+					<p className="mt-4 text-pretty text-app-small text-app-muted">
+						Three sample shifts show the math. Replace them with your own. This
+						is not tax advice.
+					</p>
 				</Section>
 
 				{/* 3. How it works: the phones lie on the counter. */}

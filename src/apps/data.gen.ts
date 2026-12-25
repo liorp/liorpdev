@@ -7532,7 +7532,7 @@ export const apps: Record<Slug, AppData> = {
 			"yearlyTrialDays": 7
 		},
 		"appStoreId": "6848052379",
-		"storeUrl": null,
+		"storeUrl": "https://apps.apple.com/us/app/windhold-hunting-wind-scent/id6848052379",
 		"accent": "#0A6152",
 		"supportEmail": "windhold@liorp.dev",
 		"icon": "/windhold/icon.png",
